@@ -1,0 +1,5 @@
+INPUT@@/home/user/Documents/1tops/SPYGLASS_LINT/processor_soc/processor_soc/lint/lint_rtl/spyglass_reports@@/home/user/Documents/1tops/SPYGLASS_LINT/processor_soc/html_reports/data_files/@@processor_soc@@lint-lint_rtl@@
+COPY@@/home/user/Documents/1tops/SPYGLASS_LINT/processor_soc/processor_soc/lint/lint_rtl/spyglass_reports/moresimple.rpt@@data_files/processor_soc_lint-lint_rtl_moresimple.rpt@@
+COPY@@/home/user/Documents/1tops/SPYGLASS_LINT/processor_soc/processor_soc/lint/lint_rtl/spyglass_reports/no_msg_reporting_rules.rpt@@data_files/processor_soc_lint-lint_rtl_no_msg_reporting_rules.rpt@@
+PROCESS@@Audits@@area@@lowpower@@clock-reset@@const_intern1@@constraints@@dft@@dft_dsm@@power_est@@txv@@miscellaneous@@starc2002@@timing@@morelint@@latch@@lint@@simulation@@erc@@starc2005@@starc@@openmore@@SpyGlass
+COPY@@/home/user/Documents/1tops/SPYGLASS_LINT/processor_soc/processor_soc/lint/lint_rtl/spyglass.log@@data_files/processor_soc_lint-lint_rtl_spyglass.log@@

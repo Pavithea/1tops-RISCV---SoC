@@ -1,0 +1,13 @@
+0 /home/user/Documents/1tops/SPYGLASS_LINT/rtl/processor_soc.v
+1 /home/user/Documents/1tops/SPYGLASS_LINT/rtl/pc.v
+2 /home/user/Documents/1tops/SPYGLASS_LINT/rtl/inst_dec.v
+3 /home/user/Documents/1tops/SPYGLASS_LINT/rtl/reg_file.v
+4 /home/user/Documents/1tops/SPYGLASS_LINT/rtl/controller.v
+5 /home/user/Documents/1tops/SPYGLASS_LINT/rtl/imm_gen.v
+6 /home/user/Documents/1tops/SPYGLASS_LINT/rtl/alu.v
+7 /home/user/Documents/1tops/SPYGLASS_LINT/rtl/adder_unit.v
+8 /home/user/Documents/1tops/SPYGLASS_LINT/rtl/br_cond.v
+9 /home/user/Documents/1tops/SPYGLASS_LINT/rtl/csr_reg.v
+10 /home/user/Documents/1tops/SPYGLASS_LINT/rtl/hazard_unit.v
+11 /home/user/Documents/1tops/SPYGLASS_LINT/rtl/mux_2x1.v
+12 /home/user/Documents/1tops/SPYGLASS_LINT/rtl/mux_4x1.v

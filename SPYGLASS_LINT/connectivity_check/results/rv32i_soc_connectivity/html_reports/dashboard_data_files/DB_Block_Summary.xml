@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+        <modules xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="file://Dashboard/DB_Block_Summary.xsd">
+<!-- This file schema is internal to SpyGlass DashBoard and subject to change in future without notice --> 
+<module name="rv32i_soc_top_bootrom_spiflash" header_link="dashboard_data_files/DashBoard_Main.xml#rv32i_soc_top_bootrom_spiflash"> 
+                          <design_objectives> 
+</design_objectives> 
+<quality_goals>
+<goal name="lint/lint_rtl" header_link="dashboard_data_files/lint-lint_rtl.xml" pass_status="Pass" cell_link="dashboard_data_files/rv32i_soc_top_bootrom_spiflash_lint-lint_rtl-trend.xml" date_time="12/01/2026 (10:30)"/>
+ </quality_goals>
+<oldest_update>12/01/2026 (10:30) </oldest_update>
+                </module> 
+</modules>

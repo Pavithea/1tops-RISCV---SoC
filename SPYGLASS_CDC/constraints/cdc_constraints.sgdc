@@ -1,0 +1,29 @@
+
+# ============================================================
+# G2 RV32I Processor - SpyGlass CDC Constraints
+# Top module : processor_soc
+# Clock      : 50 MHz (20 ns)
+# Reset      : Synchronous, active HIGH
+# ============================================================
+
+current_design processor_soc
+
+# Primary clock
+clock -name clk -domain domain1 -period 20 -edge {0 10}
+
+# Synchronous active-high reset
+reset -name rst -value 1 -sync
+
+# Interface assumptions - documentation only
+# Interrupt inputs:
+# timer_irq, software_irq, external_irq
+#
+# Instruction memory inputs:
+# imem_ready, imem_rdata, imem_resp_addr, imem_error
+#
+# Data memory inputs:
+# dmem_ready, dmem_rdata, dmem_error
+#
+# These interfaces are assumed synchronous to clk.
+# Confirm this assumption at integration level.
+

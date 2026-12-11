@@ -1,0 +1,16 @@
+spi_flash_boot_loader_axi,/home/user/Documents/1tops/SPYGLASS_SOC_CDC/rtl/rv32i_soc_top_bootrom_spiflash.v_328,1,boot_en,1'b1
+spi_byte_master_cont,/home/user/Documents/1tops/SPYGLASS_SOC_CDC/rtl/spi_flash_boot_loader_axi.v_144,1,clk_div,SPI_CLK_DIV
+adder_unit,/home/user/Documents/1tops/SPYGLASS_SOC_CDC/rtl/processor_soc.v_293,1,sub,1'b0
+SPRAM_1024x36,/home/user/Documents/1tops/SPYGLASS_SOC_CDC/rtl/sram_16kb_collar.v_38,1,OEB,1'b0
+SPRAM_1024x36,/home/user/Documents/1tops/SPYGLASS_SOC_CDC/rtl/sram_16kb_collar.v_43,1,OEB,1'b0
+SPRAM_1024x36,/home/user/Documents/1tops/SPYGLASS_SOC_CDC/rtl/sram_16kb_collar.v_48,1,OEB,1'b0
+SPRAM_1024x36,/home/user/Documents/1tops/SPYGLASS_SOC_CDC/rtl/sram_16kb_collar.v_53,1,OEB,1'b0
+uart16550_apb,/home/user/Documents/1tops/SPYGLASS_SOC_CDC/rtl/apb_uart_soc_wrapper.v_88,1,uart_cts_n,1'b1
+uart16550_apb,/home/user/Documents/1tops/SPYGLASS_SOC_CDC/rtl/apb_uart_soc_wrapper.v_88,1,uart_dsr_n,1'b1
+uart16550_apb,/home/user/Documents/1tops/SPYGLASS_SOC_CDC/rtl/apb_uart_soc_wrapper.v_88,1,uart_ri_n,1'b1
+uart16550_apb,/home/user/Documents/1tops/SPYGLASS_SOC_CDC/rtl/apb_uart_soc_wrapper.v_88,1,uart_dcd_n,1'b1
+sync_fifo,/home/user/Documents/1tops/SPYGLASS_SOC_CDC/rtl/uart16550_core.v_84,1,trigger_level,5'd1
+uart16550_apb,/home/user/Documents/1tops/SPYGLASS_SOC_CDC/rtl/apb_uart_soc_wrapper.v_88,1,uart_cts_n,1'b1
+uart16550_apb,/home/user/Documents/1tops/SPYGLASS_SOC_CDC/rtl/apb_uart_soc_wrapper.v_88,1,uart_dsr_n,1'b1
+uart16550_apb,/home/user/Documents/1tops/SPYGLASS_SOC_CDC/rtl/apb_uart_soc_wrapper.v_88,1,uart_ri_n,1'b1
+uart16550_apb,/home/user/Documents/1tops/SPYGLASS_SOC_CDC/rtl/apb_uart_soc_wrapper.v_88,1,uart_dcd_n,1'b1

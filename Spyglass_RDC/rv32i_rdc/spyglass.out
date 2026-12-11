@@ -1,0 +1,1473 @@
+current_goal: info: loading goal `rdc/rdc_verify_struct' with top `rv32i_soc_top_bootrom_spiflash' (in progress)
+current_goal: info: finished loading goal `rdc/rdc_verify_struct' (ok)
+
+INFO:    SpyGlass will run goal(s) 'rdc/rdc_verify_struct'.
+
+
+RULE-CHECKING IN MIXED MODE
+Loading spyglass (SpyGlass_vU-2023.03-SP2) ... (picked from /home/sysn/spyglass/U-2023.03-SP2/SPYGLASS_HOME/policies/spyglass)
+Loading clock-reset (SpyGlass_vU-2023.03-SP2) ... (picked from /home/sysn/spyglass/U-2023.03-SP2/SPYGLASS_HOME/policies/clock)
+Loading txv (SpyGlass_vU-2023.03-SP2) ... (picked from /home/sysn/spyglass/U-2023.03-SP2/SPYGLASS_HOME/policies/txv)
+
+TXV_INFO Parameter txv_extract_domain will be renamed to txv_domain_mode in future!
+
+Loading timing (SpyGlass_vU-2023.03-SP2) ... (picked from /home/sysn/spyglass/U-2023.03-SP2/SPYGLASS_HOME/policies/timing)
+Loading starcad-21 (SpyGlass_vU-2023.03-SP2) ... (picked from /home/sysn/spyglass/U-2023.03-SP2/SPYGLASS_HOME/policies/starcad-21)
+Loading starc2005 (SpyGlass_vU-2023.03-SP2) ... (picked from /home/sysn/spyglass/U-2023.03-SP2/SPYGLASS_HOME/policies/starc2005)
+Loading starc2002 (SpyGlass_vU-2023.03-SP2) ... (picked from /home/sysn/spyglass/U-2023.03-SP2/SPYGLASS_HOME/policies/starc2002)
+Loading starc (SpyGlass_vU-2023.03-SP2) ... (picked from /home/sysn/spyglass/U-2023.03-SP2/SPYGLASS_HOME/policies/starc)
+Loading simulation (SpyGlass_vU-2023.03-SP2) ... (picked from /home/sysn/spyglass/U-2023.03-SP2/SPYGLASS_HOME/policies/simulation)
+Loading power_est (SpyGlass_vU-2023.03-SP2) ... (picked from /home/sysn/spyglass/U-2023.03-SP2/SPYGLASS_HOME/policies/power_est)
+Loading openmore (SpyGlass_vU-2023.03-SP2) ... (picked from /home/sysn/spyglass/U-2023.03-SP2/SPYGLASS_HOME/policies/openmore)
+Loading morelint (SpyGlass_vU-2023.03-SP2) ... (picked from /home/sysn/spyglass/U-2023.03-SP2/SPYGLASS_HOME/policies/morelint)
+Loading miscellaneous (SpyGlass_vU-2023.03-SP2) ... (picked from /home/sysn/spyglass/U-2023.03-SP2/SPYGLASS_HOME/policies/miscellaneous)
+Loading lowpower (5.6.1) ... (picked from /home/sysn/spyglass/U-2023.03-SP2/SPYGLASS_HOME/policies/lowpower)
+Loading lint (SpyGlass_vU-2023.03-SP2) ... (picked from /home/sysn/spyglass/U-2023.03-SP2/SPYGLASS_HOME/policies/lint)
+Loading latch (SpyGlass_vU-2023.03-SP2) ... (picked from /home/sysn/spyglass/U-2023.03-SP2/SPYGLASS_HOME/policies/latch)
+Loading erc (SpyGlass_vU-2023.03-SP2) ... (picked from /home/sysn/spyglass/U-2023.03-SP2/SPYGLASS_HOME/policies/erc)
+Loading dft_dsm (SpyGlass_vU-2023.03-SP2) ... (picked from /home/sysn/spyglass/U-2023.03-SP2/SPYGLASS_HOME/policies/dft_dsm)
+Loading dft (SpyGlass_vU-2023.03-SP2) ... (picked from /home/sysn/spyglass/U-2023.03-SP2/SPYGLASS_HOME/policies/dft)
+Loading constraints (SpyGlass_vU-2023.03-SP2) ... (picked from /home/sysn/spyglass/U-2023.03-SP2/SPYGLASS_HOME/policies/constraints)
+Loading const_intern1 (SpyGlass_vU-2023.03-SP2) ... (picked from /home/sysn/spyglass/U-2023.03-SP2/SPYGLASS_HOME/policies/constraints)
+Loading area (SpyGlass_vU-2023.03-SP2) ... (picked from /home/sysn/spyglass/U-2023.03-SP2/SPYGLASS_HOME/policies/area)
+Loading Audits (SpyGlass_vU-2023.03-SP2) ... (picked from /home/sysn/spyglass/U-2023.03-SP2/SPYGLASS_HOME/policies/Audits)
+ Reading sgdc file "/home/user/Documents/1tops/Spyglass_RDC/Constraints/constraint.sgdc" ...
+Performing unification checks on SGDC... done
+
+INFO [6]    Work Directory '/home/user/Documents/1tops/Spyglass_RDC/rv32i_rdc/rv32i_soc_top_bootrom_spiflash/WORK' does not exist.
+
+INFO [75]    Creating the Work Directory '/home/user/Documents/1tops/Spyglass_RDC/rv32i_rdc/rv32i_soc_top_bootrom_spiflash/WORK/64' for 64bit  precompiled dump.
+Checking Rule SGDC_power_est29 (Rule 1 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PECHECK04 (Rule 2 of total 491) .... done (Time = 0.00s, Memory = 56.0K)
+Checking Rule PECHECK18 (Rule 3 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PEMVDD01 (Rule 4 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Param_clockreset07 (Rule 5 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Clock_setup01 (Rule 6 of total 491) .... done (Time = 0.00s, Memory = 184.0K)
+Checking Rule Param_clockreset06 (Rule 7 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Param_clockreset08 (Rule 8 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_meta_monitor_attributes01 (Rule 9 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule LP_POWERDATA_CHECK (Rule 10 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule LP_POWERDATA_READ (Rule 11 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule Ar_auxi01 (Rule 12 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PrecompileLibCheck01 (Rule 13 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PrecompileLibCheck02 (Rule 14 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PrecompileLibCheck03 (Rule 15 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PrecompileLibCheck04 (Rule 16 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule AbstractInterface (Rule 17 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_assume_path01 (Rule 18 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_sdcschema02 (Rule 19 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking Rule SGDC_clock05 (Rule 20 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_clock09 (Rule 21 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_force_ta05 (Rule 22 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_require_path03 (Rule 23 of total 491) .... done (Time = 0.00s, Memory = -32.0K)
+Checking Rule SGDC_require_value03 (Rule 24 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_voltagedomain05 (Rule 25 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_voltagedomain06 (Rule 26 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_voltagedomain07 (Rule 27 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_powerdomainoutputs02 (Rule 28 of total 491) .... done (Time = 0.00s, Memory = -24.0K)
+Checking Rule SGDC_supply01 (Rule 29 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive01 (Rule 30 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive02 (Rule 31 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive03 (Rule 32 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive04 (Rule 33 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive05 (Rule 34 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive06 (Rule 35 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive07 (Rule 36 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive08 (Rule 37 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_waive09 (Rule 38 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive10 (Rule 39 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive11 (Rule 40 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive12 (Rule 41 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_waive13 (Rule 42 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive21 (Rule 43 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive22 (Rule 44 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive30 (Rule 45 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive32 (Rule 46 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive33 (Rule 47 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive36 (Rule 48 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive38 (Rule 49 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_fifo01 (Rule 50 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_libgroup01 (Rule 51 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_libgroup02 (Rule 52 of total 491) .... done (Time = 0.00s, Memory = 16.0K)
+Checking Rule SGDC_libgroup04 (Rule 53 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_power_data01 (Rule 54 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_ungroup01 (Rule 55 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_abstract_port06 (Rule 56 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_abstract_port14 (Rule 57 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_abstract_port15 (Rule 58 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_abstract_port18 (Rule 59 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule sdc_init_rule (Rule 60 of total 491) .... done (Time = 0.00s, Memory = -32.0K)
+Checking Rule CMD_ignorelibs01 (Rule 61 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule ReportRuleNotRun (Rule 62 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_generated_clock03 (Rule 63 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_generated_clock04 (Rule 64 of total 491) .... done (Time = 0.00s, Memory = 16.0K)
+Checking Rule SGDC_generated_clock05 (Rule 65 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_quasi_static_style02 (Rule 66 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_syncresetstyle01 (Rule 67 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_network_allowed_cells01 (Rule 68 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_numflops01 (Rule 69 of total 491) .... done (Time = 0.00s, Memory = -32.0K)
+Checking Rule SGDC_numflops07 (Rule 70 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_numflops08 (Rule 71 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_numflops09 (Rule 72 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_clocksense04 (Rule 73 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_reset_sense04 (Rule 74 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_reset_prop01 (Rule 75 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_sgclkgroup04 (Rule 76 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_clock_relation05a (Rule 77 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_clock_relation05b (Rule 78 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_sync_cell08a (Rule 79 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_sync_cell09a (Rule 80 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_glitch_free_mux_cell01 (Rule 81 of total 491) .... done (Time = 0.00s, Memory = 16.0K)
+Checking Rule SGDC_qualifier06 (Rule 82 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_cdc_waive03 (Rule 83 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_qualifier15 (Rule 84 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_qualifier29 (Rule 85 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_allow_combo_logic01 (Rule 86 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_reset_filter_path01 (Rule 87 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_glitchfree_cell01 (Rule 88 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_cdc_false_path05 (Rule 89 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Param_clockreset05 (Rule 90 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_sanity01 (Rule 91 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_sanity06 (Rule 92 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_license01 (Rule 93 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_reset_synchronizer07 (Rule 94 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_abstract_module02 (Rule 95 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule ReportStopSummary (Rule 96 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule ReportIgnoreSummary (Rule 97 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/adder_unit.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/alu.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/br_cond.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/controller.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/csr_reg.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/hazard_unit.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/imm_gen.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/inst_dec.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/mux_2x1.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/mux_4x1.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/pc.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/reg_file.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/processor_soc.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/reset_sync.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/rv32i_axi_master_wrapper.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/axi4lite_boot_rom.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/axi4lite_sram_slave.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/axi4lite_soc_interconnect.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/axi4lite_to_apb_bridge.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/axi_apb_peripheral_subsystem.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/apb_clint.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/apb_gpio.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/apb_peripheral_decoder.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/apb_plic.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/apb_spi_slave.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/apb_timer.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/apb_uart_soc_wrapper.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/rv32i_soc_top_bootrom_spiflash.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/sram_16kb_collar.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/sram_macro_blackbox.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/spi_byte_master_cont.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/spi_flash_boot_loader_axi.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/spi_master.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/sync_fifo.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/uart16550_apb.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/uart16550_core.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/uart_baud_gen_dyn.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/uart_rx_engine.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/uart_tx_engine.v" ....
+ Elaborating Top Verilog Design Unit 'rv32i_soc_top_bootrom_spiflash' ..... done
+Checking Rule ElabSummary (Rule 98 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule ReportCheckDataSummary (Rule 99 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+ Reading waiver file "/home/user/Documents/1tops/Spyglass_RDC/rv32i_rdc/rv32i_soc_top_bootrom_spiflash/rdc/rdc_verify_struct/spyglass_spysch/constraint/spg_autogenerated_waivers.sgdc" ...
+ Generating WAIVER file "/home/user/Documents/1tops/Spyglass_RDC/rv32i_rdc/rv32i_soc_top_bootrom_spiflash/rdc/rdc_verify_struct/spyglass_spysch/waiver/pragma2Waiver.swl" from pragmas in HDL source files ....
+Checking Rule DetectTopDesignUnits (Rule 100 of total 491)
+ Detected 1 top level design units:
+     rv32i_soc_top_bootrom_spiflash
+ .... done (Time = 0.00s, Memory = 0.0K)
+Performing semantic checks on SGDC contents
+Checking Rule SGDC_testmode03 (Rule 101 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PECHECK09 (Rule 102 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule ReportObsoletePragmas (Rule 103 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule ReportCksum (Rule 104 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule GenerateConfMap (Rule 105 of total 491) .... done (Time = 0.00s, Memory = 40.0K)
+Checking Rule HdlLibDuCheck (Rule 106 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_multitop01 (Rule 107 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule RtlDesignInfo (Rule 108 of total 491) .... done (Time = 0.01s, Memory = 8.0K)
+Checking Rule Ac_sanity05 (Rule 109 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_sanity05 (Rule 110 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Pragma_setupa (Rule 111 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Pragma_setupb (Rule 112 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CheckCelldefine (Rule 113 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive23 (Rule 114 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive26 (Rule 115 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_waive27 (Rule 116 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive29 (Rule 117 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_numflops12 (Rule 118 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_sync_cell11 (Rule 119 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _metaDeltaDelay (Rule 120 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _metaDeltaDelay (Rule 121 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _deltaDelay (Rule 122 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _deltaDelay (Rule 123 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking ELABDU Rules for designUnit rv32i_soc_top_bootrom_spiflash
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit reset_sync
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit spi_flash_boot_loader_axi
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit spi_byte_master_cont
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit processor_soc
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit adder_unit
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit mux_2x1
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit pc
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit inst_dec
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit reg_file
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit controller
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit imm_gen
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit alu
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit br_cond
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 24.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit csr_reg
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit mux_4x1
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = 24.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit hazard_unit
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit rv32i_axi_master_wrapper
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = -8.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = -8.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit axi4lite_soc_interconnect
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit axi4lite_boot_rom
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = -24.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit axi4lite_sram_slave
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit sram_16kb_collar
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = 56.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = -8.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit SPRAM_1024x36
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = -8.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit axi_apb_peripheral_subsystem
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit axi4lite_to_apb_bridge
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit apb_peripheral_decoder
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit apb_timer
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit apb_gpio
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit apb_spi_slave
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit spi_master
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit WORK_apb_uart_soc_wrapper_268447744
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit uart16550_apb
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit uart16550_core
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit uart_baud_gen_dyn
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = -8.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit sync_fifo
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit uart_tx_engine
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = -40.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 64.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit uart_rx_engine
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = -8.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit WORK_apb_uart_soc_wrapper_268451840
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit apb_clint
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit apb_plic
+    Checking Rule Prereqs_ConstantInput-ML (Rule 124 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Prereqs_ConstantInput-ML (Rule 125 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+    Checking Rule GenTopLevelBlocksForAutoSoc (Rule 126 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule Ac_classify_param01 (Rule 127 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 128 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+    Checking Rule AcOvlRtl (Rule 129 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking ELABDU Rules for designUnit rv32i_soc_top_bootrom_spiflash
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking ELABDU Rules for designUnit reset_sync
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking ELABDU Rules for designUnit spi_flash_boot_loader_axi
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking ELABDU Rules for designUnit spi_byte_master_cont
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking ELABDU Rules for designUnit processor_soc
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking ELABDU Rules for designUnit adder_unit
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking ELABDU Rules for designUnit mux_2x1
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking ELABDU Rules for designUnit pc
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = -8.0K)
+Checking ELABDU Rules for designUnit inst_dec
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking ELABDU Rules for designUnit reg_file
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = -8.0K)
+Checking ELABDU Rules for designUnit controller
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking ELABDU Rules for designUnit imm_gen
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking ELABDU Rules for designUnit alu
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking ELABDU Rules for designUnit br_cond
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking ELABDU Rules for designUnit csr_reg
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking ELABDU Rules for designUnit mux_4x1
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking ELABDU Rules for designUnit hazard_unit
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking ELABDU Rules for designUnit rv32i_axi_master_wrapper
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking ELABDU Rules for designUnit axi4lite_soc_interconnect
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking ELABDU Rules for designUnit axi4lite_boot_rom
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking ELABDU Rules for designUnit axi4lite_sram_slave
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking ELABDU Rules for designUnit sram_16kb_collar
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking ELABDU Rules for designUnit SPRAM_1024x36
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking ELABDU Rules for designUnit axi_apb_peripheral_subsystem
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking ELABDU Rules for designUnit axi4lite_to_apb_bridge
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = 24.0K)
+Checking ELABDU Rules for designUnit apb_peripheral_decoder
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking ELABDU Rules for designUnit apb_timer
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking ELABDU Rules for designUnit apb_gpio
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = -8.0K)
+Checking ELABDU Rules for designUnit apb_spi_slave
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking ELABDU Rules for designUnit spi_master
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking ELABDU Rules for designUnit WORK_apb_uart_soc_wrapper_268447744
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking ELABDU Rules for designUnit uart16550_apb
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking ELABDU Rules for designUnit uart16550_core
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking ELABDU Rules for designUnit uart_baud_gen_dyn
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking ELABDU Rules for designUnit sync_fifo
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking ELABDU Rules for designUnit uart_tx_engine
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking ELABDU Rules for designUnit uart_rx_engine
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking ELABDU Rules for designUnit WORK_apb_uart_soc_wrapper_268451840
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking ELABDU Rules for designUnit apb_clint
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking ELABDU Rules for designUnit apb_plic
+    Checking Rule Ac_setOvlDataInSynthesis (Rule 130 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PECHECK56 (Rule 131 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_meta_design_hier01 (Rule 132 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive24 (Rule 133 of total 491) .... done (Time = 0.00s, Memory = -8.0K)
+Checking Rule SGDC_waive25 (Rule 134 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_waive31 (Rule 135 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_waive35 (Rule 136 of total 491) .... done (Time = 0.00s, Memory = -8.0K)
+ Synthesizing module: apb_plic (elaborated name: apb_plic) ... (Module 1 of total 40)  done 
+ Synthesizing module: apb_clint (elaborated name: apb_clint) ... (Module 2 of total 40)  done 
+ Synthesizing module: sync_fifo (elaborated name: sync_fifo) ... (Module 3 of total 40)  done 
+ Synthesizing module: uart_rx_engine (elaborated name: uart_rx_engine) ... (Module 4 of total 40)  done 
+ Synthesizing module: uart_tx_engine (elaborated name: uart_tx_engine) ... (Module 5 of total 40)  done 
+ Synthesizing module: uart_baud_gen_dyn (elaborated name: uart_baud_gen_dyn) ... (Module 6 of total 40)  done 
+ Synthesizing module: uart16550_core (elaborated name: uart16550_core) ... (Module 7 of total 40)  done 
+ Synthesizing module: uart16550_apb (elaborated name: uart16550_apb) ... (Module 8 of total 40)  done 
+ Synthesizing module: apb_uart_soc_wrapper (elaborated name: WORK_apb_uart_soc_wrapper_268451840) ... (Module 9 of total 40)  done 
+ Synthesizing module: apb_uart_soc_wrapper (elaborated name: WORK_apb_uart_soc_wrapper_268447744) ... (Module 10 of total 40)  done 
+ Synthesizing module: spi_master (elaborated name: spi_master) ... (Module 11 of total 40)  done 
+ Synthesizing module: apb_spi_slave (elaborated name: apb_spi_slave) ... (Module 12 of total 40)  done 
+ Synthesizing module: apb_gpio (elaborated name: apb_gpio) ... (Module 13 of total 40)  done 
+ Synthesizing module: apb_timer (elaborated name: apb_timer) ... (Module 14 of total 40)  done 
+ Synthesizing module: apb_peripheral_decoder (elaborated name: apb_peripheral_decoder) ... (Module 15 of total 40)  done 
+ Synthesizing module: axi4lite_to_apb_bridge (elaborated name: axi4lite_to_apb_bridge) ... (Module 16 of total 40)  done 
+ Synthesizing module: axi_apb_peripheral_subsystem (elaborated name: axi_apb_peripheral_subsystem) ... (Module 17 of total 40)  done 
+ Synthesizing module: SPRAM_1024x36 (elaborated name: SPRAM_1024x36) ... (Module 18 of total 40)  done 
+ Synthesizing module: sram_16kb_collar (elaborated name: sram_16kb_collar) ... (Module 19 of total 40)  done 
+ Synthesizing module: axi4lite_sram_slave (elaborated name: axi4lite_sram_slave) ... (Module 20 of total 40)  done 
+ Synthesizing module: axi4lite_boot_rom (elaborated name: axi4lite_boot_rom) ... (Module 21 of total 40)  done 
+ Synthesizing module: axi4lite_soc_interconnect (elaborated name: axi4lite_soc_interconnect) ... (Module 22 of total 40)  done 
+ Synthesizing module: rv32i_axi_master_wrapper (elaborated name: rv32i_axi_master_wrapper) ... (Module 23 of total 40)  done 
+ Synthesizing module: hazard_unit (elaborated name: hazard_unit) ... (Module 24 of total 40)  done 
+ Synthesizing module: mux_4x1 (elaborated name: mux_4x1) ... (Module 25 of total 40)  done 
+ Synthesizing module: csr_reg (elaborated name: csr_reg) ... (Module 26 of total 40)  done 
+ Synthesizing module: br_cond (elaborated name: br_cond) ... (Module 27 of total 40)  done 
+ Synthesizing module: adder_unit (elaborated name: adder_unit) ... (Module 28 of total 40)  done 
+ Synthesizing module: alu (elaborated name: alu) ... (Module 29 of total 40)  done 
+ Synthesizing module: mux_2x1 (elaborated name: mux_2x1) ... (Module 30 of total 40)  done 
+ Synthesizing module: imm_gen (elaborated name: imm_gen) ... (Module 31 of total 40)  done 
+ Synthesizing module: controller (elaborated name: controller) ... (Module 32 of total 40)  done 
+ Synthesizing module: reg_file (elaborated name: reg_file) ... (Module 33 of total 40)  done 
+ Synthesizing module: inst_dec (elaborated name: inst_dec) ... (Module 34 of total 40)  done 
+ Synthesizing module: pc (elaborated name: pc) ... (Module 35 of total 40)  done 
+ Synthesizing module: processor_soc (elaborated name: processor_soc) ... (Module 36 of total 40)  done 
+ Synthesizing module: spi_byte_master_cont (elaborated name: spi_byte_master_cont) ... (Module 37 of total 40)  done 
+ Synthesizing module: spi_flash_boot_loader_axi (elaborated name: spi_flash_boot_loader_axi) ... (Module 38 of total 40)  done 
+ Synthesizing module: reset_sync (elaborated name: reset_sync) ... (Module 39 of total 40)  done 
+ Synthesizing module: rv32i_soc_top_bootrom_spiflash (elaborated name: rv32i_soc_top_bootrom_spiflash) ... (Module 40 of total 40)  done 
+ Synthesis completed.
+Checking Rule InferBlackBox (Rule 137 of total 491) .... done (Time = 0.01s, Memory = 0.0K)
+Checking Rule checkCMD_mthresh (Rule 138 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+
+INFO [234]    Saving design database in directory '/home/user/Documents/1tops/Spyglass_RDC/rv32i_rdc/rv32i_soc_top_bootrom_spiflash/.SG_SaveRestoreDB/autogenerated__default_snapshot' ...
+              done
+
+Checking Rule SGDC_waive37 (Rule 139 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module apb_plic (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module apb_plic (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module apb_plic (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module apb_plic (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module apb_plic (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module apb_plic (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module apb_plic (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module apb_clint (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module apb_clint (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module apb_clint (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module apb_clint (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module apb_clint (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module apb_clint (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module apb_clint (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module sync_fifo (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module sync_fifo (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module sync_fifo (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module sync_fifo (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module sync_fifo (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module sync_fifo (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module sync_fifo (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module uart_rx_engine (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module uart_rx_engine (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module uart_rx_engine (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module uart_rx_engine (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module uart_rx_engine (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module uart_rx_engine (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module uart_rx_engine (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module uart_tx_engine (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module uart_tx_engine (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module uart_tx_engine (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module uart_tx_engine (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module uart_tx_engine (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module uart_tx_engine (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module uart_tx_engine (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module uart_baud_gen_dyn (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module uart_baud_gen_dyn (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module uart_baud_gen_dyn (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module uart_baud_gen_dyn (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module uart_baud_gen_dyn (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module uart_baud_gen_dyn (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module uart_baud_gen_dyn (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module uart16550_core (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module uart16550_core (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module uart16550_core (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module uart16550_core (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module uart16550_core (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module uart16550_core (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module uart16550_core (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module uart16550_apb (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module uart16550_apb (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module uart16550_apb (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module uart16550_apb (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module uart16550_apb (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module uart16550_apb (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module uart16550_apb (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module apb_uart_soc_wrapper (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module apb_uart_soc_wrapper (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module apb_uart_soc_wrapper (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module apb_uart_soc_wrapper (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module apb_uart_soc_wrapper (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module apb_uart_soc_wrapper (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module apb_uart_soc_wrapper (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module apb_uart_soc_wrapper (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module apb_uart_soc_wrapper (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module apb_uart_soc_wrapper (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module apb_uart_soc_wrapper (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module apb_uart_soc_wrapper (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module apb_uart_soc_wrapper (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module apb_uart_soc_wrapper (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module spi_master (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module spi_master (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module spi_master (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module spi_master (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module spi_master (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module spi_master (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module spi_master (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module apb_spi_slave (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module apb_spi_slave (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module apb_spi_slave (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module apb_spi_slave (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module apb_spi_slave (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module apb_spi_slave (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module apb_spi_slave (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module apb_gpio (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module apb_gpio (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module apb_gpio (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module apb_gpio (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module apb_gpio (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module apb_gpio (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module apb_gpio (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module apb_timer (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module apb_timer (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module apb_timer (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module apb_timer (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module apb_timer (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module apb_timer (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module apb_timer (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module apb_peripheral_decoder (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module apb_peripheral_decoder (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module apb_peripheral_decoder (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module apb_peripheral_decoder (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module apb_peripheral_decoder (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module apb_peripheral_decoder (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module apb_peripheral_decoder (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module axi4lite_to_apb_bridge (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module axi4lite_to_apb_bridge (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module axi4lite_to_apb_bridge (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module axi4lite_to_apb_bridge (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module axi4lite_to_apb_bridge (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module axi4lite_to_apb_bridge (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module axi4lite_to_apb_bridge (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module axi_apb_peripheral_subsystem (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module axi_apb_peripheral_subsystem (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module axi_apb_peripheral_subsystem (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module axi_apb_peripheral_subsystem (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module axi_apb_peripheral_subsystem (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module axi_apb_peripheral_subsystem (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module axi_apb_peripheral_subsystem (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module SPRAM_1024x36 (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module SPRAM_1024x36 (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module SPRAM_1024x36 (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module SPRAM_1024x36 (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module SPRAM_1024x36 (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module SPRAM_1024x36 (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module SPRAM_1024x36 (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module sram_16kb_collar (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module sram_16kb_collar (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module sram_16kb_collar (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module sram_16kb_collar (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module sram_16kb_collar (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module sram_16kb_collar (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module sram_16kb_collar (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module axi4lite_sram_slave (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module axi4lite_sram_slave (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module axi4lite_sram_slave (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module axi4lite_sram_slave (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module axi4lite_sram_slave (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module axi4lite_sram_slave (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module axi4lite_sram_slave (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module axi4lite_boot_rom (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module axi4lite_boot_rom (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module axi4lite_boot_rom (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module axi4lite_boot_rom (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module axi4lite_boot_rom (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module axi4lite_boot_rom (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module axi4lite_boot_rom (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module axi4lite_soc_interconnect (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module axi4lite_soc_interconnect (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module axi4lite_soc_interconnect (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module axi4lite_soc_interconnect (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module axi4lite_soc_interconnect (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module axi4lite_soc_interconnect (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module axi4lite_soc_interconnect (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module rv32i_axi_master_wrapper (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module rv32i_axi_master_wrapper (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module rv32i_axi_master_wrapper (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module rv32i_axi_master_wrapper (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module rv32i_axi_master_wrapper (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module rv32i_axi_master_wrapper (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module rv32i_axi_master_wrapper (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module hazard_unit (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module hazard_unit (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module hazard_unit (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module hazard_unit (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module hazard_unit (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module hazard_unit (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module hazard_unit (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module mux_4x1 (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module mux_4x1 (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module mux_4x1 (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module mux_4x1 (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module mux_4x1 (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module mux_4x1 (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module mux_4x1 (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module csr_reg (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module csr_reg (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module csr_reg (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module csr_reg (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module csr_reg (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module csr_reg (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module csr_reg (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module br_cond (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module br_cond (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module br_cond (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module br_cond (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module br_cond (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module br_cond (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module br_cond (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module adder_unit (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module adder_unit (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module adder_unit (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module adder_unit (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module adder_unit (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module adder_unit (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module adder_unit (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module alu (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module alu (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module alu (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module alu (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module alu (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module alu (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module alu (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module mux_2x1 (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module mux_2x1 (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module mux_2x1 (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module mux_2x1 (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module mux_2x1 (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module mux_2x1 (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module mux_2x1 (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module imm_gen (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module imm_gen (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module imm_gen (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module imm_gen (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module imm_gen (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module imm_gen (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module imm_gen (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module controller (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module controller (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module controller (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module controller (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module controller (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module controller (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module controller (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module reg_file (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module reg_file (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module reg_file (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module reg_file (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module reg_file (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module reg_file (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module reg_file (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module inst_dec (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module inst_dec (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module inst_dec (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module inst_dec (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module inst_dec (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module inst_dec (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module inst_dec (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module pc (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module pc (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module pc (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module pc (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module pc (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module pc (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module pc (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module processor_soc (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module processor_soc (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module processor_soc (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module processor_soc (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module processor_soc (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module processor_soc (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module processor_soc (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module spi_byte_master_cont (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module spi_byte_master_cont (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module spi_byte_master_cont (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module spi_byte_master_cont (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module spi_byte_master_cont (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module spi_byte_master_cont (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module spi_byte_master_cont (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module spi_flash_boot_loader_axi (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module spi_flash_boot_loader_axi (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module spi_flash_boot_loader_axi (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module spi_flash_boot_loader_axi (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module spi_flash_boot_loader_axi (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module spi_flash_boot_loader_axi (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module spi_flash_boot_loader_axi (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module reset_sync (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module reset_sync (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module reset_sync (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module reset_sync (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module reset_sync (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module reset_sync (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module reset_sync (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Txv_SvaSetup01 for module rv32i_soc_top_bootrom_spiflash (Rule 140 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PESVASETUP01 for module rv32i_soc_top_bootrom_spiflash (Rule 141 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CondOpInReset-ML for module rv32i_soc_top_bootrom_spiflash (Rule 142 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _meta_delay01 for module rv32i_soc_top_bootrom_spiflash (Rule 143 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _cdc_save_license01 for module rv32i_soc_top_bootrom_spiflash (Rule 144 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncResetStyleRTL for module rv32i_soc_top_bootrom_spiflash (Rule 145 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_svasetup01 for module rv32i_soc_top_bootrom_spiflash (Rule 146 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Performing semantic checks on SGDC contents
+Checking Rule SGDC_testmode03 (Rule 101 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule checkSGDC_01 (Rule 147 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule checkSGDC_03 (Rule 148 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule checkSGDC_08 (Rule 149 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_memorywritepin04 (Rule 150 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking Rule SGDC_reset02 (Rule 151 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_reset03 (Rule 152 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_libgroup03 (Rule 153 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_ungroup02 (Rule 154 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _abstractPortSGDC (Rule 155 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_abstract_port03 (Rule 156 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_abstract_port04 (Rule 157 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_abstract_port05 (Rule 158 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_abstract_port07 (Rule 159 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_abstract_port08 (Rule 160 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_abstract_port10 (Rule 161 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_abstract_port11 (Rule 162 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_abstract_port12 (Rule 163 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_abstract_port13 (Rule 164 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _deltaDelayNom (Rule 165 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule ReportUngroup (Rule 166 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule ResetFlop-ML (Rule 167 of total 491) .... done (Time = 0.03s, Memory = 0.0K)
+Checking Rule SGDC_allow_combo_logic02 (Rule 168 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _portRetenClocknReset (Rule 169 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _portReten (Rule 170 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule LP_POWERDATA_INFO (Rule 171 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_abstract_port21 (Rule 172 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_input03 (Rule 173 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_output04 (Rule 174 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_numflops03a (Rule 175 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_numflops03b (Rule 176 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_sync_cell02b (Rule 177 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_qualifier_depth (Rule 178 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule LPwrRulesSetup (Rule 179 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_assume_path05 (Rule 180 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+ Flattening rv32i_soc_top_bootrom_spiflash (.lib instances separately flattened) ....
+ Flattening completed
+Checking Rule SGDC_clock_ref_clock01 (Rule 181 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_quasi_static_style01 (Rule 182 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CheckBackToBackSyncCellSetup (Rule 183 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SignalTypeSetup (Rule 184 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_qualifier34 (Rule 185 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_abstract_port27 (Rule 186 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _allowInst (Rule 187 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _ipblock (Rule 188 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _rstSyncCellInst (Rule 189 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncCellDelayedQualifier (Rule 190 of total 491) .... done (Time = 0.00s, Memory = -8.0K)
+Checking Rule _repeaterCellInst (Rule 191 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _abstract_port (Rule 192 of total 491) .... done (Time = 0.00s, Memory = 88.0K)
+Checking Rule SGDC_glitch_free_module01 (Rule 193 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Clock_setup02 (Rule 194 of total 491) .... done (Time = 0.03s, Memory = 2608.0K)
+Checking Rule _propagate_cdcAttrib (Rule 195 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Clock_prop (Rule 196 of total 491) .... done (Time = 0.01s, Memory = 1280.0K)
+Checking Rule Reset_prop (Rule 197 of total 491) .... done (Time = 0.03s, Memory = 920.0K)
+Checking Rule SGDC_generated_clock06 (Rule 198 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_clock_sanity01 (Rule 199 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _sync_sanity (Rule 200 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncreset_prop (Rule 201 of total 491) .... done (Time = 0.00s, Memory = 16.0K)
+Checking Rule Propagate_Clocks (Rule 202 of total 491) .... done (Time = 0.07s, Memory = 2016.0K)
+Checking Rule _syncc (Rule 203 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncb (Rule 204 of total 491) .... done (Time = 0.00s, Memory = 16.0K)
+Checking Rule _resetPathCross (Rule 205 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule FalsePathSetup (Rule 206 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule FalsePathSetupFieldIgnored (Rule 207 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _fifo01 (Rule 208 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncfifo (Rule 209 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncUDfifo (Rule 210 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncdw (Rule 211 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncd (Rule 212 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _syncg (Rule 213 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _sync_clock (Rule 214 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _sync_gp (Rule 215 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _sync_and (Rule 216 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _synci (Rule 217 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _sync_qualifier (Rule 218 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_fifo11 (Rule 219 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_fifo12 (Rule 220 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_fifo13 (Rule 221 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_fifo14 (Rule 222 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _debugData (Rule 223 of total 491) .... done (Time = 0.10s, Memory = 192.0K)
+Checking Rule _auto_dom_abstraction (Rule 224 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_Sync_Init (Rule 225 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Clockmatrix01_Init (Rule 226 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _resetDeassertStable (Rule 227 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ar_Cross_Init (Rule 228 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_clockreset03 (Rule 229 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_cdc_define_transition01 (Rule 230 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_cdc_glitch_end_point (Rule 231 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CdcAttributeSetup (Rule 232 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_multiple_virtual_clock01 (Rule 233 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Param_SCAValidation (Rule 234 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_reset_filter_path_validation_Init (Rule 235 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_block_abstract_config_validation (Rule 236 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule UPF_lowpower08PR (Rule 237 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule UPF_lowpower08 (Rule 238 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Setup_check01 (Rule 239 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Setup_check02 (Rule 240 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Info_Case_Analysis (Rule 241 of total 491) .... done (Time = 0.01s, Memory = 136.0K)
+Checking Rule SGDC_set_case_analysis_LC (Rule 242 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_input02 (Rule 243 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_output02 (Rule 244 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_clock_relation01 (Rule 245 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_quasi_static02 (Rule 246 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_quasi_static04 (Rule 247 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_glitch_multi_src_unate_check01 (Rule 248 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_glitch_multi_src_unate_check02 (Rule 249 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_signal_in_domain02 (Rule 250 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_signal_in_domain04 (Rule 251 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_numflops03c (Rule 252 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_numflops04 (Rule 253 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_numflops05 (Rule 254 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_numflops06 (Rule 255 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_numflops11 (Rule 256 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_numflops13 (Rule 257 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_numflops14 (Rule 258 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_numflops15 (Rule 259 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_numflops16 (Rule 260 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_clocksense02 (Rule 261 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_clocksense03 (Rule 262 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_sgclkgroup01 (Rule 263 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_sgclkgroup02 (Rule 264 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_sgclkgroup03 (Rule 265 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_clock_relation01a (Rule 266 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_clock_relation01b (Rule 267 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_clock_relation01c (Rule 268 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_clock_relation02a (Rule 269 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_clock_relation02b (Rule 270 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_clock_relation02c (Rule 271 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_clock_relation03b (Rule 272 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_clock_relation04b (Rule 273 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_clock_relation06b (Rule 274 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_clock_relation06c (Rule 275 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CheckClockRelationSetup (Rule 276 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_gray_signals01 (Rule 277 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_gray_signals02 (Rule 278 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_gray_signals03 (Rule 279 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_qualifier02a (Rule 280 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_qualifier02c (Rule 281 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_qualifier03a (Rule 282 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_qualifier03c (Rule 283 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_qualifier04 (Rule 284 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_qualifier05 (Rule 285 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_qualifier07 (Rule 286 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_qualifier08 (Rule 287 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_qualifier32a (Rule 288 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_qualifier32c (Rule 289 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_qualifier32d (Rule 290 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_qualifier33a (Rule 291 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_qualifier33c (Rule 292 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_qualifier33d (Rule 293 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_qualifier35 (Rule 294 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule QualifierSetup (Rule 295 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_same_domain_signals01 (Rule 296 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule ResetSynchronizerSetup (Rule 297 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_cdc_waive04 (Rule 298 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_cdc_waive05 (Rule 299 of total 491) .... done (Time = 0.00s, Memory = -8.0K)
+Checking Rule SGDC_cdc_waive06 (Rule 300 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_cdc_waive07 (Rule 301 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_validation_filter_path03 (Rule 302 of total 491) .... done (Time = 0.00s, Memory = 24.0K)
+Checking Rule SGDC_qualifier09 (Rule 303 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_qualifier10 (Rule 304 of total 491) .... done (Time = 0.01s, Memory = -24.0K)
+Checking Rule SGDC_qualifier11 (Rule 305 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_qualifier12 (Rule 306 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_qualifier13 (Rule 307 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_qualifier14 (Rule 308 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_qualifier16 (Rule 309 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_qualifier18 (Rule 310 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_qualifier19a (Rule 311 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_qualifier19b (Rule 312 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_qualifier19c (Rule 313 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_qualifier20b (Rule 314 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_qualifier21 (Rule 315 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_qualifier22 (Rule 316 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_qualifier23 (Rule 317 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_qualifier24 (Rule 318 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_qualifier25 (Rule 319 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_qualifier26 (Rule 320 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_qualifier27 (Rule 321 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_qualifier28 (Rule 322 of total 491) .... done (Time = 0.00s, Memory = -8.0K)
+Checking Rule SGDC_qualifier30 (Rule 323 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_qualifier31 (Rule 324 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_virtualclock01 (Rule 325 of total 491) .... done (Time = 0.00s, Memory = -32.0K)
+Checking Rule SGDC_virtualclock02 (Rule 326 of total 491) .... done (Time = 0.00s, Memory = -24.0K)
+Checking Rule SGDC_virtualreset01 (Rule 327 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_abstract_port19 (Rule 328 of total 491) .... done (Time = 0.00s, Memory = -8.0K)
+Checking Rule SGDC_abstract_port20 (Rule 329 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_abstract_port25 (Rule 330 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_abstract_port23 (Rule 331 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_abstract_port24 (Rule 332 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_abstract_port25a (Rule 333 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_abstract_port25b (Rule 334 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_abstract_port28 (Rule 335 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule RFPSetup (Rule 336 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_quasi_static_rdc01a (Rule 337 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_quasi_static_rdc01b (Rule 338 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_quasi_static_rdc01c (Rule 339 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule QuasiStaticRdcSetup (Rule 340 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_quasi_static_rdc02 (Rule 341 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_quasi_static_rdc03 (Rule 342 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_quasi_static_rdc04 (Rule 343 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_quasi_static_rdc05 (Rule 344 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_reset_filter_path02a (Rule 345 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_reset_filter_path02b (Rule 346 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_reset_filter_path02c (Rule 347 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_reset_filter_path03a (Rule 348 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_reset_filter_path03b (Rule 349 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_reset_filter_path03c (Rule 350 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_reset_filter_path04b (Rule 351 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_reset_filter_path05a (Rule 352 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_reset_filter_path06a (Rule 353 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_reset_filter_path07a (Rule 354 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_reset_filter_path07b (Rule 355 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_reset_filter_path07c (Rule 356 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_reset_filter_path08a (Rule 357 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_reset_filter_path08b (Rule 358 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_reset_filter_path09a (Rule 359 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_reset_filter_path10 (Rule 360 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_define_reset_order03 (Rule 361 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_define_reset_order04 (Rule 362 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_define_reset_order05 (Rule 363 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_define_reset_order06 (Rule 364 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_virtualclock03 (Rule 365 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_cdc_false_path06 (Rule 366 of total 491) .... done (Time = 0.00s, Memory = -8.0K)
+Checking Rule SGDC_cdc_false_path07 (Rule 367 of total 491) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_cdc_false_path08 (Rule 368 of total 491) .... done (Time = 0.00s, Memory = -8.0K)
+Checking Rule SGDC_cdc_false_path09 (Rule 369 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_cdc_false_path10 (Rule 370 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_cdc_false_path11 (Rule 371 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CDCSet_License01 (Rule 372 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Clock_info03a (Rule 373 of total 491) .... done (Time = 0.01s, Memory = 0.0K)
+Checking Rule Clock_info03b (Rule 374 of total 491) .... done (Time = 0.01s, Memory = 40.0K)
+Checking Rule Clock_info03c (Rule 375 of total 491) .... done (Time = 0.01s, Memory = 8.0K)
+Checking Rule Propagate_Resets (Rule 376 of total 491) .... done (Time = 0.02s, Memory = 128.0K)
+Checking Rule _reset_sync (Rule 377 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Setup_port01 (Rule 378 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Setup_blackbox01 (Rule 379 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Reset_info09a (Rule 380 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Clock_glitch_init (Rule 381 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule FilterClockOverlapSetup (Rule 382 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _clkWrapModules (Rule 383 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _clock_hier_rules (Rule 384 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ar_sync_init (Rule 385 of total 491) .... done (Time = 0.03s, Memory = 80.0K)
+Checking Rule _constrCoverage (Rule 386 of total 491) .... done (Time = 0.01s, Memory = 24.0K)
+Checking Rule Clock_info15 (Rule 387 of total 491) .... done (Time = 0.01s, Memory = 24.0K)
+Checking Rule SGDC_clockreset02 (Rule 388 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Param_clockreset02 (Rule 389 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Param_clockreset04 (Rule 390 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Setup_clockreset01 (Rule 391 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Clock_check07 (Rule 392 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Reset_check08 (Rule 393 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule DeltaDelaySetup01 (Rule 394 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_noclockcell_start01 (Rule 395 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_initseq01 (Rule 396 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_init01 (Rule 397 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _ac_Auxi01 (Rule 398 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_sanity02 (Rule 399 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule _glitch_init (Rule 400 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_initstate01 (Rule 401 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_conv02setup01 (Rule 402 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_conv01a (Rule 403 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_conv02a (Rule 404 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_conv03a (Rule 405 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_abs01 (Rule 406 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule AllowComboLogicSetup (Rule 407 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ar_resetcross01 (Rule 408 of total 491) .... done (Time = 8.13s, Memory = 114464.0K)
+Checking Rule Ac_upfsetup02 (Rule 409 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_upfsetup01 (Rule 410 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_psync_init (Rule 411 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_psetup01 (Rule 412 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ar_resetcross_matrix01 (Rule 413 of total 491) .... done (Time = 0.00s, Memory = -32.0K)
+Checking Rule SGDC_reset_synchronizer02 (Rule 414 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_reset_synchronizer04 (Rule 415 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_reset_synchronizer06 (Rule 416 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_reset_synchronizer08 (Rule 417 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_reset_synchronizer10 (Rule 418 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_abstract_module01 (Rule 419 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_abstract_module04 (Rule 420 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_abstract_module05 (Rule 421 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_abstract_module06 (Rule 422 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_abstract_module07 (Rule 423 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Propagate_DataAsReset (Rule 424 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule DataAsReset_setup01 (Rule 425 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule DataAsReset_setup02 (Rule 426 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule DataAsReset_setup03 (Rule 427 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule DataAsReset_setup04 (Rule 428 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule Ac_report01 (Rule 429 of total 491) .... done (Time = 0.00s, Memory = 32.0K)
+Checking Rule Clock_exit01 (Rule 430 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule AnalyzeBBox (Rule 431 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule ReportCheckDataSummary (Rule 99 of total 491) .... done (Time = 0.00s, Memory = 0.0K)
+
+Generating data for Console...
+
+SpyGlass Rule Checking Complete.
+
+Generating moresimple report from '/home/user/Documents/1tops/Spyglass_RDC/rv32i_rdc/rv32i_soc_top_bootrom_spiflash/rdc/rdc_verify_struct/spyglass.vdb' to '/home/user/Documents/1tops/Spyglass_RDC/rv32i_rdc/rv32i_soc_top_bootrom_spiflash/rdc/rdc_verify_struct/spyglass_reports/moresimple.rpt' ....
+
+Generating runsummary report from '/home/user/Documents/1tops/Spyglass_RDC/rv32i_rdc/rv32i_soc_top_bootrom_spiflash/rdc/rdc_verify_struct/spyglass.vdb' ....
+
+Generating no_msg_reporting_rules report from '/home/user/Documents/1tops/Spyglass_RDC/rv32i_rdc/rv32i_soc_top_bootrom_spiflash/rdc/rdc_verify_struct/spyglass.vdb' to '/home/user/Documents/1tops/Spyglass_RDC/rv32i_rdc/rv32i_soc_top_bootrom_spiflash/rdc/rdc_verify_struct/spyglass_reports/no_msg_reporting_rules.rpt' ....
+
+Generating CDC-report report from '/home/user/Documents/1tops/Spyglass_RDC/rv32i_rdc/rv32i_soc_top_bootrom_spiflash/rdc/rdc_verify_struct/spyglass.vdb' to '/home/user/Documents/1tops/Spyglass_RDC/rv32i_rdc/rv32i_soc_top_bootrom_spiflash/rdc/rdc_verify_struct/spyglass_reports/CDC-report.rpt' ....
+
+Policy specific data (reports) are present in the directory '/home/user/Documents/1tops/Spyglass_RDC/rv32i_rdc/rv32i_soc_top_bootrom_spiflash/rdc/rdc_verify_struct/spyglass_reports'.
+
+SpyGlass critical reports for the current run are present in directory '/home/user/Documents/1tops/Spyglass_RDC/rv32i_rdc/consolidated_reports/rv32i_soc_top_bootrom_spiflash_rdc_rdc_verify_struct/'.
+
+---------------------------------------------------------------------------------------------
+Results Summary:
+---------------------------------------------------------------------------------------------
+   Goal Run           :      rdc/rdc_verify_struct
+   Command-line read  :      0 error,      0 warning,      1 information message 
+   Design Read        :      0 error,      0 warning,      3 information messages
+      Found 1 top module:
+         rv32i_soc_top_bootrom_spiflash   (file: /home/user/Documents/1tops/Spyglass_RDC/rtl/rv32i_soc_top_bootrom_spiflash.v)
+
+   Blackbox Resolution:      0 error,      1 warning,      0 information message 
+   SGDC Checks        :      0 error,      0 warning,      0 information message 
+** Policy clock-reset :   2238 errors,     0 warning,     39 information messages
+   -------------------------------------------------------------------------------------
+   Total              :   2238 errors,     1 warning,     43 information messages
+
+  Total Number of Generated Messages     :      2282 (2238 errors, 1 warning, 43 Infos)
+  Number of Reported Messages            :      2282 (2238 errors, 1 warning, 43 Infos)
+
+  NOTE: It is recommended to first fix/reconcile fatals/errors reported on
+        lines starting with ** as subsequent issues might be related to it.
+        Please re-run SpyGlass once ** prefixed lines are fatal/error clean.
+
+---------------------------------------------------------------------------------------------
+
+
+run_goal: info: updating spyglass.log with goal summary
+---------------------------------------------------------------------------------------------------
+Results Summary:
+---------------------------------------------------------------------------------------------------
+   Goal Run           :      rdc/rdc_verify_struct
+   Top Module         :      rv32i_soc_top_bootrom_spiflash
+---------------------------------------------------------------------------------------------------
+   Reports Directory: 
+   /home/user/Documents/1tops/Spyglass_RDC/rv32i_rdc/consolidated_reports/rv32i_soc_top_bootrom_spiflash_rdc_rdc_verify_struct/ 
+
+   SpyGlass LogFile: 
+    /home/user/Documents/1tops/Spyglass_RDC/rv32i_rdc/rv32i_soc_top_bootrom_spiflash/rdc/rdc_verify_struct/spyglass.log 
+
+   Standard Reports: 
+     moresimple.rpt          no_msg_reporting_rules.rpt       
+
+   HTML report:
+    /home/user/Documents/1tops/Spyglass_RDC/rv32i_rdc/html_reports/goals_summary.html
+  
+
+   Technology Reports:  
+     CDC-report.rpt        
+   
+---------------------------------------------------------------------------------------------------
+   Goal Violation Summary:
+       Waived   Messages:                      0 Errors,      0 Warnings,      0 Infos
+       Reported Messages:         0 Fatals, 2238 Errors,      1 Warnings,     43 Infos
+---------------------------------------------------------------------------------------------------
+   
+---------------------------------------------------------------------------------------------------
+ 
+run_goal: info: spyglass.log successfully updated with goal summary
+run_goal: info: setting design top `rv32i_soc_top_bootrom_spiflash' as current_design
+0 {Rule-checking completed with errors}yescurrent_goal: warning: design query data not saved for last active goal `rdc/rdc_verify_struct'
+                       (use `save_goal' command or enable `auto_save' option to save design query data for subsequent goals)
+current_goal: info: loading goal `Design_Read' with top `rv32i_soc_top_bootrom_spiflash' (in progress)
+current_goal: info: finished loading goal `Design_Read' (ok)
+
+INFO:    SpyGlass will run goal(s) 'Design_Read'.
+
+
+RULE-CHECKING IN MIXED MODE
+Loading spyglass (SpyGlass_vU-2023.03-SP2) ... (picked from /home/sysn/spyglass/U-2023.03-SP2/SPYGLASS_HOME/policies/spyglass)
+ Reading sgdc file "/home/user/Documents/1tops/Spyglass_RDC/Constraints/constraint.sgdc" ...
+Performing unification checks on SGDC... done
+RTL SGDC checks have been disabled as synthesis is not happening in the run.
+
+INFO [76]    Using '/home/user/Documents/1tops/Spyglass_RDC/rv32i_rdc/rv32i_soc_top_bootrom_spiflash/WORK/64' as the Work Directory for 64bit precompiled dump.
+Checking Rule ZeroSizeFile (Rule 1 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PrecompileLibCheck01 (Rule 2 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PrecompileLibCheck02 (Rule 3 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PrecompileLibCheck03 (Rule 4 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PrecompileLibCheck04 (Rule 5 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule AbstractInterface (Rule 6 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule ReportObsoleteRules (Rule 7 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule ReportDeprecatedRules (Rule 8 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_assume_path01 (Rule 9 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_sdcschema02 (Rule 10 of total 115) .... done (Time = 0.00s, Memory = 32.0K)
+Checking Rule SGDC_clock05 (Rule 11 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_clock09 (Rule 12 of total 115) .... done (Time = 0.00s, Memory = -8.0K)
+Checking Rule SGDC_force_ta05 (Rule 13 of total 115) .... done (Time = 0.00s, Memory = -8.0K)
+Checking Rule SGDC_require_path03 (Rule 14 of total 115) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_require_value03 (Rule 15 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_voltagedomain05 (Rule 16 of total 115) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_voltagedomain06 (Rule 17 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_voltagedomain07 (Rule 18 of total 115) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_powerdomainoutputs02 (Rule 19 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_supply01 (Rule 20 of total 115) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_waive01 (Rule 21 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive02 (Rule 22 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive03 (Rule 23 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive04 (Rule 24 of total 115) .... done (Time = 0.00s, Memory = 32.0K)
+Checking Rule SGDC_waive05 (Rule 25 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive06 (Rule 26 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive07 (Rule 27 of total 115) .... done (Time = 0.00s, Memory = -256.0K)
+Checking Rule SGDC_waive08 (Rule 28 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive09 (Rule 29 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive10 (Rule 30 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive11 (Rule 31 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive12 (Rule 32 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive13 (Rule 33 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive21 (Rule 34 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive22 (Rule 35 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive30 (Rule 36 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive32 (Rule 37 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive33 (Rule 38 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive36 (Rule 39 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive38 (Rule 40 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_fifo01 (Rule 41 of total 115) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_libgroup01 (Rule 42 of total 115) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_libgroup02 (Rule 43 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_libgroup04 (Rule 44 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_power_data01 (Rule 45 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_ungroup01 (Rule 46 of total 115) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_abstract_port06 (Rule 47 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_abstract_port14 (Rule 48 of total 115) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_abstract_port15 (Rule 49 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_abstract_port18 (Rule 50 of total 115) .... done (Time = 0.00s, Memory = 40.0K)
+Checking Rule sdc_init_rule (Rule 51 of total 115) .... done (Time = 0.00s, Memory = 72.0K)
+Checking Rule CMD_ignorelibs01 (Rule 52 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule ReportRuleNotRun (Rule 53 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule ReportStopSummary (Rule 54 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule ReportIgnoreSummary (Rule 55 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/adder_unit.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/alu.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/br_cond.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/controller.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/csr_reg.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/hazard_unit.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/imm_gen.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/inst_dec.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/mux_2x1.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/mux_4x1.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/pc.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/reg_file.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/processor_soc.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/reset_sync.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/rv32i_axi_master_wrapper.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/axi4lite_boot_rom.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/axi4lite_sram_slave.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/axi4lite_soc_interconnect.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/axi4lite_to_apb_bridge.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/axi_apb_peripheral_subsystem.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/apb_clint.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/apb_gpio.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/apb_peripheral_decoder.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/apb_plic.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/apb_spi_slave.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/apb_timer.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/apb_uart_soc_wrapper.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/rv32i_soc_top_bootrom_spiflash.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/sram_16kb_collar.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/sram_macro_blackbox.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/spi_byte_master_cont.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/spi_flash_boot_loader_axi.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/spi_master.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/sync_fifo.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/uart16550_apb.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/uart16550_core.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/uart_baud_gen_dyn.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/uart_rx_engine.v" ....
+ Analyzing source file "/home/user/Documents/1tops/Spyglass_RDC/rtl/uart_tx_engine.v" ....
+ Elaborating Top Verilog Design Unit 'rv32i_soc_top_bootrom_spiflash' ..... done
+Checking Rule ElabSummary (Rule 56 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule ReportCheckDataSummary (Rule 57 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+ Reading waiver file "/home/user/Documents/1tops/Spyglass_RDC/rv32i_rdc/rv32i_soc_top_bootrom_spiflash/Design_Read/spyglass_spysch/constraint/spg_autogenerated_waivers.sgdc" ...
+ Generating WAIVER file "/home/user/Documents/1tops/Spyglass_RDC/rv32i_rdc/rv32i_soc_top_bootrom_spiflash/Design_Read/spyglass_spysch/waiver/pragma2Waiver.swl" from pragmas in HDL source files ....
+Checking Rule SGDC_waive37 (Rule 58 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule DetectTopDesignUnits (Rule 59 of total 115)
+ Detected 1 top level design units:
+     rv32i_soc_top_bootrom_spiflash
+ .... done (Time = 0.00s, Memory = 0.0K)
+Performing semantic checks on SGDC contents
+Checking Rule SGDC_testmode03 (Rule 60 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule ReportObsoletePragmas (Rule 61 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule GenerateConfMap (Rule 62 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule HdlLibDuCheck (Rule 63 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule RtlDesignInfo (Rule 64 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CheckCelldefine (Rule 65 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive23 (Rule 66 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive26 (Rule 67 of total 115) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_waive27 (Rule 68 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive29 (Rule 69 of total 115) .... done (Time = 0.00s, Memory = 16.0K)
+Checking Rule SGDC_waive24 (Rule 70 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive25 (Rule 71 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive31 (Rule 72 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive35 (Rule 73 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule checkCMD_mthresh (Rule 74 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule AnalyzeBBox (Rule 75 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule ReportCheckDataSummary (Rule 57 of total 115) .... done (Time = 0.00s, Memory = 0.0K)
+
+Generating data for Console...
+
+SpyGlass Rule Checking Complete.
+
+Generating moresimple report from '/home/user/Documents/1tops/Spyglass_RDC/rv32i_rdc/rv32i_soc_top_bootrom_spiflash/Design_Read/spyglass.vdb' to '/home/user/Documents/1tops/Spyglass_RDC/rv32i_rdc/rv32i_soc_top_bootrom_spiflash/Design_Read/spyglass_reports/moresimple.rpt' ....
+
+Generating runsummary report from '/home/user/Documents/1tops/Spyglass_RDC/rv32i_rdc/rv32i_soc_top_bootrom_spiflash/Design_Read/spyglass.vdb' ....
+
+Generating no_msg_reporting_rules report from '/home/user/Documents/1tops/Spyglass_RDC/rv32i_rdc/rv32i_soc_top_bootrom_spiflash/Design_Read/spyglass.vdb' to '/home/user/Documents/1tops/Spyglass_RDC/rv32i_rdc/rv32i_soc_top_bootrom_spiflash/Design_Read/spyglass_reports/no_msg_reporting_rules.rpt' ....
+
+Policy specific data (reports) are present in the directory '/home/user/Documents/1tops/Spyglass_RDC/rv32i_rdc/rv32i_soc_top_bootrom_spiflash/Design_Read/spyglass_reports'.
+
+SpyGlass critical reports for the current run are present in directory '/home/user/Documents/1tops/Spyglass_RDC/rv32i_rdc/consolidated_reports/rv32i_soc_top_bootrom_spiflash_Design_Read/'.
+
+---------------------------------------------------------------------------------------------
+Results Summary:
+---------------------------------------------------------------------------------------------
+   Goal Run           :      Design_Read
+   Command-line read  :      0 error,      0 warning,      1 information message 
+   Design Read        :      0 error,      0 warning,      2 information messages
+      Found 1 top module:
+         rv32i_soc_top_bootrom_spiflash   (file: /home/user/Documents/1tops/Spyglass_RDC/rtl/rv32i_soc_top_bootrom_spiflash.v)
+
+   Blackbox Resolution:      0 error,      1 warning,      0 information message 
+   SGDC Checks        :      0 error,      0 warning,      0 information message 
+   -------------------------------------------------------------------------------------
+   Total              :      0 error,      1 warning,      3 information messages
+
+  Total Number of Generated Messages     :         4 (0 error, 1 warning, 3 Infos)
+  Number of Reported Messages            :         4 (0 error, 1 warning, 3 Infos)
+
+---------------------------------------------------------------------------------------------
+
+
+run_goal: info: updating spyglass.log with goal summary
+---------------------------------------------------------------------------------------------------
+Results Summary:
+---------------------------------------------------------------------------------------------------
+   Goal Run           :      Design_Read
+   Top Module         :      rv32i_soc_top_bootrom_spiflash
+---------------------------------------------------------------------------------------------------
+   Reports Directory: 
+   /home/user/Documents/1tops/Spyglass_RDC/rv32i_rdc/consolidated_reports/rv32i_soc_top_bootrom_spiflash_Design_Read/ 
+
+   SpyGlass LogFile: 
+    /home/user/Documents/1tops/Spyglass_RDC/rv32i_rdc/rv32i_soc_top_bootrom_spiflash/Design_Read/spyglass.log 
+
+   Standard Reports: 
+     moresimple.rpt          no_msg_reporting_rules.rpt       
+
+   HTML report:
+     <Not Available>
+  
+
+   Technology Reports:  
+     <Not Available>
+   
+   
+---------------------------------------------------------------------------------------------------
+   Goal Violation Summary:
+       Waived   Messages:                      0 Errors,      0 Warnings,      0 Infos
+       Reported Messages:         0 Fatals,    0 Errors,      1 Warnings,      3 Infos
+---------------------------------------------------------------------------------------------------
+   
+---------------------------------------------------------------------------------------------------
+ 
+run_goal: info: spyglass.log successfully updated with goal summary
+0 {Rule-checking completed with warnings}

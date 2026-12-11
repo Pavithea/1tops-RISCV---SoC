@@ -1,0 +1,53 @@
+#!SPYGLASS_PROJECT_FILE
+#!VERSION 3.0
+#  -------------------------------------------------------------------
+#  This is a software generated project file. Manual edits to this file could be lost during the next save operation
+#  Copyright Synopsys Inc.
+#  Last Updated By: SpyGlass SpyGlass_vU-2023.03-SP2
+#  Last Updated On Wed Nov 18 05:08:33 2026
+#
+#  -------------------------------------------------------------------
+
+##Data Import Section
+
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/processor_soc.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint_core.tcl #LineNumber:102
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/pc.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint_core.tcl #LineNumber:102
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/inst_dec.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint_core.tcl #LineNumber:102
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/reg_file.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint_core.tcl #LineNumber:102
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/controller.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint_core.tcl #LineNumber:102
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/imm_gen.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint_core.tcl #LineNumber:102
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/alu.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint_core.tcl #LineNumber:102
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/adder_unit.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint_core.tcl #LineNumber:102
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/br_cond.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint_core.tcl #LineNumber:102
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/csr_reg.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint_core.tcl #LineNumber:102
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/hazard_unit.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint_core.tcl #LineNumber:102
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/mux_2x1.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint_core.tcl #LineNumber:102
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/mux_4x1.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint_core.tcl #LineNumber:102
+
+##Common Options Section
+
+set_option projectwdir /home/user/Documents/1tops/SPYGLASS_LINT
+set_option language_mode mixed
+set_option designread_enable_synthesis no
+set_option designread_disable_flatten no
+set_option top processor_soc
+set_option active_methodology $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff
+
+
+##Goal Setup Section
+
+current_methodology $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff
+

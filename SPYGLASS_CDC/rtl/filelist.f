@@ -1,0 +1,14 @@
+/home/user/Documents/1tops/SPYGLASS_CDC/rtl/adder_unit.v
+/home/user/Documents/1tops/SPYGLASS_CDC/rtl/alu.v
+/home/user/Documents/1tops/SPYGLASS_CDC/rtl/br_cond.v
+/home/user/Documents/1tops/SPYGLASS_CDC/rtl/controller.v
+/home/user/Documents/1tops/SPYGLASS_CDC/rtl/csr_reg.v
+/home/user/Documents/1tops/SPYGLASS_CDC/rtl/hazard_unit.v
+/home/user/Documents/1tops/SPYGLASS_CDC/rtl/imm_gen.v
+/home/user/Documents/1tops/SPYGLASS_CDC/rtl/inst_dec.v
+/home/user/Documents/1tops/SPYGLASS_CDC/rtl/mux_2x1.v
+/home/user/Documents/1tops/SPYGLASS_CDC/rtl/mux_4x1.v
+/home/user/Documents/1tops/SPYGLASS_CDC/rtl/pc.v
+/home/user/Documents/1tops/SPYGLASS_CDC/rtl/processor_soc.v
+/home/user/Documents/1tops/SPYGLASS_CDC/rtl/reg_file.v
+/home/user/Documents/1tops/SPYGLASS_CDC/rtl/reset_sync.v

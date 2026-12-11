@@ -1,0 +1,97 @@
+IO Definitions
+Pin,Direction,Range,Type,Reference Clock,Registered,Internally Synchronized,IO Delay,Mode,Description
+br_taken_dbg,OUTPUT,,-,-,No,-,,,-
+clk,INPUT,,-,-,Yes,-,,,-
+cpu_rst_dbg,OUTPUT,,-,-,Yes,-,,,-
+debug_out,OUTPUT,[31:0],-,-,Yes,-,,,-
+epc_debug,OUTPUT,[31:0],-,-,Yes,-,,,-
+gpio_in,INPUT,[31:0],-,-,No,-,,,-
+gpio_oe,OUTPUT,[31:0],-,-,Yes,-,,,-
+gpio_out,OUTPUT,[31:0],-,-,Yes,-,,,-
+inst_debug,OUTPUT,[31:0],-,-,Yes,-,,,-
+loader_busy,OUTPUT,,-,-,Yes,-,,,-
+loader_done,OUTPUT,,-,-,No,-,,,-
+loader_error,OUTPUT,,-,-,Yes,-,,,-
+loader_error_code,OUTPUT,[3:0],-,-,Yes,-,,,-
+loader_words_loaded,OUTPUT,[12:0],-,-,Yes,-,,,-
+mem_addr,OUTPUT,[31:0],-,-,Yes,-,,,-
+mem_rdata,OUTPUT,[31:0],-,-,Yes,-,,,-
+mem_re,OUTPUT,,-,-,No,-,,,-
+mem_wdata,OUTPUT,[31:0],-,-,Yes,-,,,-
+mem_we,OUTPUT,,-,-,No,-,,,-
+pc_debug,OUTPUT,[31:0],-,-,Yes,-,,,-
+rf_waddr,OUTPUT,[4:0],-,-,No,-,,,-
+rf_wdata,OUTPUT,[31:0],-,-,No,-,,,-
+rf_we,OUTPUT,,-,-,No,-,,,-
+rst_n,INPUT,,-,-,Yes,-,,,-
+spi_flash_cs_n,OUTPUT,,-,-,No,-,,,-
+spi_flash_miso,INPUT,,-,-,No,-,,,-
+spi_flash_mosi,OUTPUT,,-,-,No,-,,,-
+spi_flash_sclk,OUTPUT,,-,-,No,-,,,active-low chip-select output.
+spi_peripheral_cs_n,OUTPUT,,-,-,No,-,,,-
+timer_irq_dbg,OUTPUT,,-,-,Yes,-,,,-
+trap_taken,OUTPUT,,-,-,Yes,-,,,-
+uart0_rx,INPUT,,-,-,No,-,,,-
+uart0_tx,OUTPUT,,-,-,No,-,,,-
+uart1_rx,INPUT,,-,-,No,-,,,-
+uart1_tx,OUTPUT,,-,-,No,-,,,-
+*** Port clock info not available. Please refer to documentation for help
+*** Input/Output delay information unavailable. Please refer to documentation for help
+
+ Clock Trees
+
+Power 
+Technology - 
+Register bit width threshold for clock gating - 
+Registers enabled with clock gating -  (Total -) 
+Number of non gated registers - 
+Clock Gating percentage -% 
+Clock Gating efficiency -% 
+Annotation percentage -% 
+Inferred clock gating percentage -% 
+Number of registers with new enable(ODC) - 
+Number of registers with new enable(STC) - 
+Number of registers with stronger enable(ODC) - 
+Number of registers with stronger enable(STC) - 
+Leakage Power,Internal Power,Switching Power,Total Power,Power Savings
+-,-,-,-,-
+
+Power Clocks
+
+Potential Table
+
+Number of Registers (CGE v/s ROADF table)
+
+ VCLP Power Domain Statistics 
+Current Scope,Element Count,Level Shifter Strategies,Repeater Strategies,Isolation Strategies,Retention Strategies,Power Switch Strategies,Power,Ground,Pwell,Nwell
+*** VCLP PowerDomainStats data not available. Please refer to documentation for help
+
+ VCLP UPF Statistics 
+Statistics,Value
+*** VCLP UPFStats data not available. Please refer to documentation for help
+
+Constraints
+Ports constrained -% 
+Registers constrained -% 
+Exception Type,Total Number of exceptions
+*** Constraints data not available. Please refer to documentation for help
+*** FP/MCP data not available.Please refer to documentation for help
+
+Testability 
+*** Undetected Faults data not available.
+*** Transition Faults data not available. Please refer to documentation for help
+Testability,Fault Coverage,Test Coverage
+Stuck-at Test,-%,-% 
+Transition Fault,-%,-% 
+
+Design Statistics
+*** Gate counts not available. Please refer to documentation for help
+*** Audit counts not available. Please refer to documentation for help
+Statistic,Count
+Synthesizable gates (NAND2 equivalent),-
+Registers,-
+Latches,-
+Tristates,-
+
+Black Boxes (Analog, Mixed-Signal, Memory, Custom IP)
+Name,Number of Ports

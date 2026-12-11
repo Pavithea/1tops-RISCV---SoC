@@ -1,0 +1,96 @@
+================================================================================
+Elaborated Name: 'adder_unit'
+    (RTL Design Unit name: 'adder_unit', /home/user/Documents/1tops/SPYGLASS_LINT/rtl/adder_unit.v:5)
+     Parameters (Total: 0)
+     Instances (Total: 2): processor_soc.alu_i.u_adder, processor_soc.pc_target_adder_i 
+
+================================================================================
+
+Elaborated Name: 'mux_2x1'
+    (RTL Design Unit name: 'mux_2x1', /home/user/Documents/1tops/SPYGLASS_LINT/rtl/mux_2x1.v:2)
+     Parameters (Total: 0)
+     Instances (Total: 4): processor_soc.mux_2x1_alu_opr_b, processor_soc.mux_2x1_alu_opr_a, processor_soc.mux_2x1_epc, processor_soc.mux_2x1_pc 
+
+================================================================================
+
+Elaborated Name: 'pc'
+    (RTL Design Unit name: 'pc', /home/user/Documents/1tops/SPYGLASS_LINT/rtl/pc.v:3)
+     Parameters (Total: 0)
+     Instances (Total: 1): processor_soc.pc_i 
+
+================================================================================
+
+Elaborated Name: 'inst_dec'
+    (RTL Design Unit name: 'inst_dec', /home/user/Documents/1tops/SPYGLASS_LINT/rtl/inst_dec.v:2)
+     Parameters (Total: 0)
+     Instances (Total: 1): processor_soc.inst_dec_i 
+
+================================================================================
+
+Elaborated Name: 'reg_file'
+    (RTL Design Unit name: 'reg_file', /home/user/Documents/1tops/SPYGLASS_LINT/rtl/reg_file.v:2)
+     Parameters (Total: 0)
+     Instances (Total: 1): processor_soc.reg_file_i 
+
+================================================================================
+
+Elaborated Name: 'controller'
+    (RTL Design Unit name: 'controller', /home/user/Documents/1tops/SPYGLASS_LINT/rtl/controller.v:4)
+     Parameters (Total: 0)
+     Instances (Total: 1): processor_soc.controller_i 
+
+================================================================================
+
+Elaborated Name: 'imm_gen'
+    (RTL Design Unit name: 'imm_gen', /home/user/Documents/1tops/SPYGLASS_LINT/rtl/imm_gen.v:5)
+     Parameters (Total: 0)
+     Instances (Total: 1): processor_soc.imm_gen_i 
+
+================================================================================
+
+Elaborated Name: 'alu'
+    (RTL Design Unit name: 'alu', /home/user/Documents/1tops/SPYGLASS_LINT/rtl/alu.v:45)
+     Parameters (Total: 0)
+     Instances (Total: 1): processor_soc.alu_i 
+
+================================================================================
+
+Elaborated Name: 'br_cond'
+    (RTL Design Unit name: 'br_cond', /home/user/Documents/1tops/SPYGLASS_LINT/rtl/br_cond.v:22)
+     Parameters (Total: 0)
+     Instances (Total: 1): processor_soc.br_cond_i 
+
+================================================================================
+
+Elaborated Name: 'csr_reg'
+    (RTL Design Unit name: 'csr_reg', /home/user/Documents/1tops/SPYGLASS_LINT/rtl/csr_reg.v:16)
+     Parameters (Total: 7)
+         MISA_VALUE       = 0 (default: 32'h00000000)
+         MSTATUSH_VALUE   = 0 (default: 32'h00000000)
+         MVENDORID_VALUE  = 0 (default: 32'h00000000)
+         MARCHID_VALUE    = 0 (default: 32'h00000000)
+         MIMPID_VALUE     = 0 (default: 32'h00000000)
+         MHARTID_VALUE    = 0 (default: 32'h00000000)
+         MCONFIGPTR_VALUE = 0 (default: 32'h00000000)
+     Instances (Total: 1): processor_soc.csr_reg_i 
+
+================================================================================
+
+Elaborated Name: 'mux_4x1'
+    (RTL Design Unit name: 'mux_4x1', /home/user/Documents/1tops/SPYGLASS_LINT/rtl/mux_4x1.v:2)
+     Parameters (Total: 0)
+     Instances (Total: 1): processor_soc.wb_mux 
+
+================================================================================
+
+Elaborated Name: 'hazard_unit'
+    (RTL Design Unit name: 'hazard_unit', /home/user/Documents/1tops/SPYGLASS_LINT/rtl/hazard_unit.v:2)
+     Parameters (Total: 0)
+     Instances (Total: 1): processor_soc.hazard_unit_i 
+
+================================================================================
+
+Elaborated Name: 'processor_soc'
+    (RTL Design Unit name: 'processor_soc', /home/user/Documents/1tops/SPYGLASS_LINT/rtl/processor_soc.v:10)
+     Parameters (Total: 0)
+================================================================================

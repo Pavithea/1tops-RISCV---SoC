@@ -1,0 +1,116 @@
+
+
+# Simulation waveforms
+*.fsdb
+*.vcd
+*.vpd
+
+# Simulation executables and databases
+simv
+simv_*
+*.daidir/
+csrc/
+*.sdb
+*.db
+*.vdb
+*.vdbdir/
+
+# Simulation and tool logs
+*.log
+novas_dump.log
+
+# Verdi generated files
+verdiLog/
+verdi_config_file
+novas.conf
+novas.rc
+ucli.key
+
+# SpyGlass generated databases
+spyglass_spysch/
+in_tool_debug_data/
+*.dump.bin.gz
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+# SpyGlass generated RDC databases
+Spyglass_RDC/rv32i_rdc/rv32i_soc_top_bootrom_spiflash/
+Spyglass_RDC/rv32i_rdc/.tmp_*/
+Spyglass_RDC/rv32i_rdc/.tmp_xml/
+Spyglass_RDC/rv32i_rdc/.design_setup_db/
+Spyglass_RDC/rv32i_rdc/.designread_setup_db/
+Spyglass_RDC/rv32i_rdc/.project_status
+Spyglass_RDC/rv32i_rdc/.project_snapshot
+Spyglass_RDC/rv32i_rdc/.project_current
+Spyglass_RDC/rv32i_rdc/.CurrentSessionRunSummaryFiles
+Spyglass_RDC/rv32i_rdc/in_tool_debug_data/
+
+# VCS and Verdi generated directories
+verdiLog/
+*.daidir/
+simv
+simv_*
+
+# Generated simulation key files
+ucli.key
+git check-ignore -v RTL/pc_sim/pc.fsdb RTL/pc_sim/simv.daidir/simv.kdb RTL/pc_sim/ucli.key RTL/pc_sim/pc_compile.log
+# VCS simulation generated files
+*.fsdb
+*.vcd
+*.vpd
+*.key
+*.kdb
+*.log
+simv
+simv_*
+*.daidir/
+csrc/
+
+# Verdi generated files
+verdiLog/
+novas.conf
+novas.rc
+novas_dump.log
+verdi_config_file
+ucli.key
+
+# SpyGlass temporary and generated databases
+.tmp_sg_current_goal/
+.tmp_load_session_goal/
+.tmp_validate_incr_design/
+.design_setup_db/
+.designread_setup_db/
+in_tool_debug_data/
+*.dump.bin.gz
+
+# SpyGlass generated session databases
+Spyglass_RDC/rv32i_rdc/rv32i_soc_top_bootrom_spiflash/
+SPYGLASS_LINT/rv32i_processor_soc/.tmp_sg_current_goal/
+SPYGLASS_LINT/rv32i_processor_soc/.tmp_load_session_goal/
+SPYGLASS_LINT/processor_soc/.tmp_sg_current_goal/
+SPYGLASS_LINT/processor_soc/.tmp_load_session_goal/
+SPYGLASS_SOC_CDC/spyglass-1/.tmp_sg_current_goal/
+SPYGLASS_SOC_CDC/spyglass-1/.tmp_load_session_goal/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+# Duplicate project ZIP archives
+RTL.zip
+Spyglass_RDC.zip
+core_sanity_csr.zip
+git check-ignore -v RTL.zip
+
+# SpyGlass generated databases
+spyglass_spysch/
+
+# Generated database files
+*.db
+
+# Windows thumbnail files
+Thumbs.db
+

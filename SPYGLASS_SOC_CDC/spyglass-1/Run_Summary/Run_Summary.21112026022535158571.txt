@@ -1,0 +1,15 @@
+Date Created     : 21-11-2026 02:25:35
+SpyGlass Version : SpyGlass_vU-2023.03-SP2
+Project Name     : spyglass-1
+Goal Name        : cdc/cdc_setup_check
+Scenario Name    : default_scenario
+Top              : rv32i_soc_top_bootrom_spiflash
+
+Message Summary
+Severity   Non-Waived  Waived
+FATAL           0         0
+ERROR           0         0
+WARNING         1         0
+INFO           51         0
+
+-dashboard_data sync_crossings 0

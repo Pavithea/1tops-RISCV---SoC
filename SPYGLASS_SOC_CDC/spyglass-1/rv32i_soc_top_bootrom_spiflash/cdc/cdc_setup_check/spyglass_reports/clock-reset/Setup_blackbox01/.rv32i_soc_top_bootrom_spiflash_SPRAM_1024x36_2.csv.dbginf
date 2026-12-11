@@ -1,0 +1,11 @@
+#CELL_FIELDS : COLUMN_X_PROBE_VAL
+#CELL_FIELDS_SEPARATOR : @@
+#CrossProbeTag : SETUP_BBOX01_SS_SCH,,,SETUP_BBOX01_SDC_TAG,,
+10,,,,,
+11,,,,,
+12,,,13,,
+14,,,,,
+15,,,,,
+16,,,,,
+17,,,,,
+18,,,,,

@@ -1,0 +1,4404 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="Author" content="<username>"> <meta name="GENERATOR" content="urg/version [en] (platform name) [urg]">
+<title>Unified Coverage Report :: Module :: tb_core_sanity</title>
+<link type="text/css" rel="stylesheet" href="css/.urg.css">
+<link type="text/css" rel="stylesheet" href="css/.layout.css">
+<link type="text/css" rel="stylesheet" href="css/.breadcrumb.css">
+<script type="text/javascript" src="js/.jquery.js"></script>
+<script type="text/javascript" src="js/.jquery-ui.js"></script>
+<script type="text/javascript" src="js/.sortable.js"></script>
+<script type="text/javascript" src="js/.layout.js"></script>
+<script type="text/javascript" src="js/.breadcrumb.js"></script>
+<script type="text/javascript">
+var layout, westLayout, centerLayout;
+$(document).ready(function () {
+  if ($("#north-bread-crumb")) {
+    $("#north-bread-crumb").jBreadCrumb({easing:'swing'})
+  }
+  layout = $("body").layout({ 
+    resizable: true,
+    spacing_open: 4,
+    spacing_closed: 4,
+    north: {
+      size: 76
+    },
+    south: {
+      size: 45,
+      initClosed: true
+    },
+    west: {
+      size: 500,
+      resizable: true,
+      initClosed: false
+    }
+  });
+  centerLayout = $('div.ui-layout-center').layout({
+    north__paneSelector: ".ui-layout-center-inner-north",
+    center__paneSelector: ".ui-layout-center-inner-center", 
+    north__size: 50,
+    spacing_open: 4,
+    spacing_closed: 4
+  });
+});
+</script>
+</head>
+<body onLoad="initPage();"><div class="ui-layout-north">
+<div class="logo"></div>
+<center class="pagetitle">Module Definition</center>
+<div align="center"><a href="dashboard.html" ><b>dashboard</b></a> | <a href="hierarchy.html" ><b>hierarchy</b></a> | <a href="modlist.html" ><b>modlist</b></a> | groups | <a href="tests.html" ><b>tests</b></a> | asserts</div>
+
+</div>
+<div class="ui-layout-west">
+<div name='tag_tb_core_sanity'>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module : <a href="#"  onclick="showContent('tag_tb_core_sanity')">tb_core_sanity</a></span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s6 cl rt"> 67.36</td>
+<td class="s9 cl rt"><a href="mod10.html#Line" > 90.55</a></td>
+<td class="s7 cl rt"><a href="mod10.html#Cond" > 71.19</a></td>
+<td class="s3 cl rt"><a href="mod10.html#Toggle" > 37.93</a></td>
+<td class="wht cl rt"></td>
+<td class="s6 cl rt"><a href="mod10.html#Branch" > 69.77</a></td>
+</tr></table><br clear=all>
+<span class=repname>Source File(s) : </span>
+<br clear=all>
+<a href="javascript:void(0);"  onclick="openSrcFile('/home/user/Documents/1tops/core_sanity/tb_core_sanity.sv')">/home/user/Documents/1tops/core_sanity/tb_core_sanity.sv</a><br clear=all>
+<br clear=all>
+<span class=repname>Module self-instances :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="wht cl wordwrap"><a href="mod10.html#inst_tag_10"  onclick="showContent('inst_tag_10')">tb_core_sanity</a></td>
+<td class="s6 cl rt"> 67.36</td>
+<td class="s9 cl rt"><a href="mod10.html#Line" > 90.55</a></td>
+<td class="s7 cl rt"><a href="mod10.html#Cond" > 71.19</a></td>
+<td class="s3 cl rt"><a href="mod10.html#Toggle" > 37.93</a></td>
+<td class="wht cl rt"></td>
+<td class="s6 cl rt"><a href="mod10.html#Branch" > 69.77</a></td>
+</tr></table></div>
+</div>
+<br clear=all>
+<div name='tag_tb_core_sanity'>
+<hr>
+<a name="inst_tag_10"></a>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module Instance : <a href="hierarchy.html#tag_urg_inst_10" >tb_core_sanity</a></span>
+<br clear=all>
+<br clear=all>
+<span class=repname>Instance :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s6 cl rt"> 67.36</td>
+<td class="s9 cl rt"><a href="mod10.html#Line" > 90.55</a></td>
+<td class="s7 cl rt"><a href="mod10.html#Cond" > 71.19</a></td>
+<td class="s3 cl rt"><a href="mod10.html#Toggle" > 37.93</a></td>
+<td class="wht cl rt"></td>
+<td class="s6 cl rt"><a href="mod10.html#Branch" > 69.77</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Instance's subtree :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s5 cl rt"> 53.90</td>
+<td class="s7 cl rt"> 75.88</td>
+<td class="s5 cl rt"> 54.61</td>
+<td class="s4 cl rt"> 40.36</td>
+<td class="s3 cl rt"> 33.33</td>
+<td class="s6 cl rt"> 65.30</td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Parent : </span>
+<br clear=all>
+<span class=inst>none</span>
+<br clear=all>
+<br clear=all>
+<span class=repname>Subtrees :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="wht cl wordwrap"><a href="mod8.html#inst_tag_8" id="tag_urg_inst_8">dut</a></td>
+<td class="s5 cl rt"> 51.39</td>
+<td class="s6 cl rt"> 66.53</td>
+<td class="s5 cl rt"> 53.04</td>
+<td class="s4 cl rt"> 40.74</td>
+<td class="s3 cl rt"> 33.33</td>
+<td class="s6 cl rt"> 63.29</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<hr>
+Since this is the module's only instance, the coverage report is the same as for the module.</div>
+<div class="ui-layout-center">
+<div class="ui-layout-center-inner-center">
+<div name='tag_tb_core_sanity'>
+<a name="Line"></a>
+Line Coverage for Module : <a href="mod10.html" >tb_core_sanity</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="4" width="82">
+<tr><th></th><th>Line No.</th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s9"><td class="lf">TOTAL</td><td></td><td>455</td><td>412</td><td>90.55</td></tr>
+<tr class="s10"><td class="lf">INITIAL</td><td>31</td><td>1</td><td>1</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>32</td><td>2</td><td>2</td><td>100.00</td></tr>
+<tr class="s8"><td class="lf">ROUTINE</td><td>148</td><td>57</td><td>51</td><td>89.47</td></tr>
+<tr class="s10"><td class="lf">INITIAL</td><td>221</td><td>2</td><td>2</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ROUTINE</td><td>237</td><td>2</td><td>2</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ROUTINE</td><td>250</td><td>1</td><td>1</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ROUTINE</td><td>262</td><td>2</td><td>2</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ROUTINE</td><td>275</td><td>2</td><td>2</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ROUTINE</td><td>286</td><td>1</td><td>1</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ROUTINE</td><td>295</td><td>2</td><td>2</td><td>100.00</td></tr>
+<tr class="s9"><td class="lf">ALWAYS</td><td>311</td><td>28</td><td>26</td><td>92.86</td></tr>
+<tr class="s8"><td class="lf">ALWAYS</td><td>377</td><td>58</td><td>51</td><td>87.93</td></tr>
+<tr class="s9"><td class="lf">ALWAYS</td><td>473</td><td>27</td><td>25</td><td>92.59</td></tr>
+<tr class="s9"><td class="lf">INITIAL</td><td>513</td><td>257</td><td>237</td><td>92.22</td></tr>
+<tr class="s7"><td class="lf">ROUTINE</td><td>843</td><td>7</td><td>5</td><td>71.43</td></tr>
+<tr class="s3"><td class="lf">ROUTINE</td><td>863</td><td>3</td><td>1</td><td>33.33</td></tr>
+<tr class="s3"><td class="lf">INITIAL</td><td>872</td><td>3</td><td>1</td><td>33.33</td></tr>
+</table>
+<pre class="code"><br clear=all>
+30                      
+31         1/1              initial clk = 1'b0;
+32         2/2              always #5 clk = ~clk;
+33                      
+34                          // Interrupts are tied inactive for this base RV32I test.
+35                          reg timer_irq;
+36                          reg software_irq;
+37                          reg external_irq;
+38                      
+39                          // Instruction memory interface
+40                          wire        imem_req;
+41                          wire [31:0] imem_addr;
+42                          reg         imem_ready;
+43                          reg  [31:0] imem_rdata;
+44                          reg  [31:0] imem_resp_addr;
+45                          reg         imem_error;
+46                      
+47                          // Data memory interface
+48                          wire        dmem_req;
+49                          wire        dmem_wr;
+50                          wire [31:0] dmem_addr;
+51                          wire [2:0]  dmem_acc_mode;
+52                          wire [31:0] dmem_wdata;
+53                          reg         dmem_ready;
+54                          reg  [31:0] dmem_rdata;
+55                          reg         dmem_error;
+56                      
+57                          // Retire/debug interface
+58                          wire [31:0] pc_debug;
+59                          wire [31:0] inst_debug;
+60                          wire        rf_we;
+61                          wire [4:0]  rf_waddr;
+62                          wire [31:0] rf_wdata;
+63                          wire        mem_we;
+64                          wire        mem_re;
+65                          wire [31:0] mem_addr;
+66                          wire [31:0] mem_wdata;
+67                          wire [31:0] mem_rdata;
+68                          wire        br_taken_dbg;
+69                          wire        trap_taken;
+70                          wire [31:0] epc_debug;
+71                          wire        timer_irq_dbg;
+72                          wire        illegal_inst_dbg;
+73                      
+74                          processor_soc dut (
+75                              .clk              (clk),
+76                              .rst              (rst),
+77                              .timer_irq        (timer_irq),
+78                              .software_irq     (software_irq),
+79                              .external_irq     (external_irq),
+80                      
+81                              .imem_req         (imem_req),
+82                              .imem_addr        (imem_addr),
+83                              .imem_ready       (imem_ready),
+84                              .imem_rdata       (imem_rdata),
+85                              .imem_resp_addr   (imem_resp_addr),
+86                              .imem_error       (imem_error),
+87                      
+88                              .dmem_req         (dmem_req),
+89                              .dmem_wr          (dmem_wr),
+90                              .dmem_addr        (dmem_addr),
+91                              .dmem_acc_mode    (dmem_acc_mode),
+92                              .dmem_wdata       (dmem_wdata),
+93                              .dmem_ready       (dmem_ready),
+94                              .dmem_rdata       (dmem_rdata),
+95                              .dmem_error       (dmem_error),
+96                      
+97                              .pc_debug         (pc_debug),
+98                              .inst_debug       (inst_debug),
+99                              .rf_we            (rf_we),
+100                             .rf_waddr         (rf_waddr),
+101                             .rf_wdata         (rf_wdata),
+102                             .mem_we           (mem_we),
+103                             .mem_re           (mem_re),
+104                             .mem_addr         (mem_addr),
+105                             .mem_wdata        (mem_wdata),
+106                             .mem_rdata        (mem_rdata),
+107                             .br_taken_dbg     (br_taken_dbg),
+108                             .trap_taken       (trap_taken),
+109                             .epc_debug        (epc_debug),
+110                             .timer_irq_dbg    (timer_irq_dbg),
+111                             .illegal_inst_dbg (illegal_inst_dbg)
+112                         );
+113                     
+114                         reg [31:0] imem [0:IMEM_WORDS-1];
+115                         reg [7:0]  dmem [0:DMEM_BYTES-1];
+116                     
+117                         integer i;
+118                         integer data_read_count;
+119                         integer data_write_count;
+120                         integer branch_count;
+121                         integer jal_count;
+122                         integer jalr_count;
+123                         integer imem_response_count;
+124                         integer imem_wait_cycles;
+125                         integer dmem_wait_cycles;
+126                     
+127                     
+128                         // ------------------------------------------------------------
+129                         // RV32I instruction functional coverage (37 mnemonics in the
+130                         // supplied instruction-set table and this directed Core Sanity scope).
+131                         // M-extension, FENCE and SYSTEM/privileged instructions are not part
+132                         // of this directed test's 37-mnemonic coverage target.
+133                         // ------------------------------------------------------------
+134                         integer rv32i_cov [0:36];
+135                         integer cov_i;
+136                         integer cov_reset_i;
+137                         integer cov_index;
+138                         integer retired_instruction_count;
+139                         integer not_covered_count;
+140                         reg [8*8-1:0] rv32i_cov_name [0:36];
+141                     
+142                         function integer rv32i_cov_index;
+143                             input [31:0] ins;
+144                             reg [6:0] op;
+145                             reg [2:0] f3;
+146                             reg [6:0] f7;
+147                             begin
+148        3/3                      op=ins[6:0]; f3=ins[14:12]; f7=ins[31:25];
+149        1/1                      rv32i_cov_index=-1;
+150        1/1                      case(op)
+151        1/1                        7'b0110011: case({f7,f3})
+152        1/1                          {7'b0000000,3'b000}: rv32i_cov_index=0;  // ADD
+153        1/1                          {7'b0100000,3'b000}: rv32i_cov_index=1;  // SUB
+154        1/1                          {7'b0000000,3'b001}: rv32i_cov_index=2;  // SLL
+155        1/1                          {7'b0000000,3'b010}: rv32i_cov_index=3;  // SLT
+156        1/1                          {7'b0000000,3'b011}: rv32i_cov_index=4;  // SLTU
+157        1/1                          {7'b0000000,3'b100}: rv32i_cov_index=5;  // XOR
+158        1/1                          {7'b0000000,3'b101}: rv32i_cov_index=6;  // SRL
+159        1/1                          {7'b0100000,3'b101}: rv32i_cov_index=7;  // SRA
+160        1/1                          {7'b0000000,3'b110}: rv32i_cov_index=8;  // OR
+161        1/1                          {7'b0000000,3'b111}: rv32i_cov_index=9;  // AND
+162        <font color = "red">0/1     ==>                  default: rv32i_cov_index=-1;</font>
+163                                   endcase
+164        1/1                        7'b0010011: case(f3)
+165        1/1                          3'b000: rv32i_cov_index=10; // ADDI
+166        1/1                          3'b010: rv32i_cov_index=11; // SLTI
+167        1/1                          3'b011: rv32i_cov_index=12; // SLTIU
+168        1/1                          3'b100: rv32i_cov_index=13; // XORI
+169        1/1                          3'b110: rv32i_cov_index=14; // ORI
+170        1/1                          3'b111: rv32i_cov_index=15; // ANDI
+171        2/2                          3'b001: if(f7==7'b0000000) rv32i_cov_index=16; // SLLI
+                   <font color = "red">==>  MISSING_ELSE</font>
+172                                     3'b101: begin
+173        2/2                            if(f7==7'b0000000) rv32i_cov_index=17; // SRLI
+174        2/2                            else if(f7==7'b0100000) rv32i_cov_index=18; // SRAI
+                   <font color = "red">==>  MISSING_ELSE</font>
+175                                     end
+176        <font color = "red">0/1     ==>                  default: rv32i_cov_index=-1;</font>
+177                                   endcase
+178        1/1                        7'b0000011: case(f3)
+179        1/1                          3'b000: rv32i_cov_index=19; // LB
+180        1/1                          3'b001: rv32i_cov_index=20; // LH
+181        1/1                          3'b010: rv32i_cov_index=21; // LW
+182        1/1                          3'b100: rv32i_cov_index=22; // LBU
+183        1/1                          3'b101: rv32i_cov_index=23; // LHU
+184        <font color = "red">0/1     ==>                  default: rv32i_cov_index=-1;</font>
+185                                   endcase
+186        1/1                        7'b0100011: case(f3)
+187        1/1                          3'b000: rv32i_cov_index=24; // SB
+188        1/1                          3'b001: rv32i_cov_index=25; // SH
+189        1/1                          3'b010: rv32i_cov_index=26; // SW
+190        <font color = "red">0/1     ==>                  default: rv32i_cov_index=-1;</font>
+191                                   endcase
+192        1/1                        7'b1100011: case(f3)
+193        1/1                          3'b000: rv32i_cov_index=27; // BEQ
+194        1/1                          3'b001: rv32i_cov_index=28; // BNE
+195        1/1                          3'b100: rv32i_cov_index=29; // BLT
+196        1/1                          3'b101: rv32i_cov_index=30; // BGE
+197        1/1                          3'b110: rv32i_cov_index=31; // BLTU
+198        1/1                          3'b111: rv32i_cov_index=32; // BGEU
+199        <font color = "red">0/1     ==>                  default: rv32i_cov_index=-1;</font>
+200                                   endcase
+201        1/1                        7'b1101111: rv32i_cov_index=33; // JAL
+202        2/2                        7'b1100111: if(f3==3'b000) rv32i_cov_index=34; // JALR
+                   <font color = "red">==>  MISSING_ELSE</font>
+203        1/1                        7'b0110111: rv32i_cov_index=35; // LUI
+204        1/1                        7'b0010111: rv32i_cov_index=36; // AUIPC
+205        <font color = "red">0/1     ==>                default: rv32i_cov_index=-1;</font>
+206                                 endcase
+207                             end
+208                         endfunction
+209                     
+210                         // processor_soc has no external retire_valid port. These internal
+211                         // signals define a completed MW instruction for this RTL version:
+212                         // valid MW, not stalled, no exception, and memory response complete.
+213                         wire core_instruction_retire =
+214                             dut.valid_MW &amp;&amp; !dut.data_wait &amp;&amp; !dut.exception_block_wb_MW &amp;&amp;
+215                             (!(dut.rd_en_MW || dut.wr_en_MW) || dmem_ready);
+216                     
+217                         reg reset_pc_seen;
+218                         reg illegal_seen;
+219                         reg trap_seen;
+220                         initial begin
+221        1/1              $fsdbDumpfile(&quot;core_sanity.fsdb&quot;);
+222        1/1              $fsdbDumpvars(0, tb_core_sanity, &quot;+all&quot;);
+223                         //$fsdbDumpMDA();
+224                         end
+225                     
+226                         // ------------------------------------------------------------
+227                         // Instruction encoders (RV32I)
+228                         // ------------------------------------------------------------
+229                         function automatic [31:0] enc_i;
+230                             input integer imm;
+231                             input [4:0] rs1;
+232                             input [2:0] funct3;
+233                             input [4:0] rd;
+234                             input [6:0] opcode;
+235                             reg [11:0] imm12;
+236                             begin
+237        1/1                      imm12 = imm[11:0];
+238        1/1                      enc_i = {imm12, rs1, funct3, rd, opcode};
+239                             end
+240                         endfunction
+241                     
+242                         function automatic [31:0] enc_r;
+243                             input [6:0] funct7;
+244                             input [4:0] rs2;
+245                             input [4:0] rs1;
+246                             input [2:0] funct3;
+247                             input [4:0] rd;
+248                             input [6:0] opcode;
+249                             begin
+250        1/1                      enc_r = {funct7, rs2, rs1, funct3, rd, opcode};
+251                             end
+252                         endfunction
+253                     
+254                         function automatic [31:0] enc_s;
+255                             input integer imm;
+256                             input [4:0] rs2;
+257                             input [4:0] rs1;
+258                             input [2:0] funct3;
+259                             input [6:0] opcode;
+260                             reg [11:0] imm12;
+261                             begin
+262        1/1                      imm12 = imm[11:0];
+263        1/1                      enc_s = {imm12[11:5], rs2, rs1, funct3,
+264                                          imm12[4:0], opcode};
+265                             end
+266                         endfunction
+267                     
+268                         function automatic [31:0] enc_b;
+269                             input integer imm;
+270                             input [4:0] rs2;
+271                             input [4:0] rs1;
+272                             input [2:0] funct3;
+273                             reg [12:0] bimm;
+274                             begin
+275        1/1                      bimm = imm[12:0];
+276        1/1                      enc_b = {bimm[12], bimm[10:5], rs2, rs1, funct3,
+277                                          bimm[4:1], bimm[11], 7'b1100011};
+278                             end
+279                         endfunction
+280                     
+281                         function automatic [31:0] enc_u;
+282                             input [19:0] imm20;
+283                             input [4:0] rd;
+284                             input [6:0] opcode;
+285                             begin
+286        1/1                      enc_u = {imm20, rd, opcode};
+287                             end
+288                         endfunction
+289                     
+290                         function automatic [31:0] enc_j;
+291                             input integer imm;
+292                             input [4:0] rd;
+293                             reg [20:0] jimm;
+294                             begin
+295        1/1                      jimm = imm[20:0];
+296        1/1                      enc_j = {jimm[20], jimm[10:1], jimm[11],
+297                                          jimm[19:12], rd, 7'b1101111};
+298                             end
+299                         endfunction
+300                     
+301                         // ------------------------------------------------------------
+302                         // Instruction memory model
+303                         // The DUT expects imem_ready as a one-cycle response pulse and
+304                         // imem_resp_addr must match the outstanding imem_addr.
+305                         // ------------------------------------------------------------
+306                         reg        imem_pending;
+307                         reg [31:0] imem_saved_addr;
+308                         integer    imem_delay_count;
+309                     
+310                         always @(posedge clk) begin
+311        1/1                  if (rst) begin
+312        1/1                      imem_ready          &lt;= 1'b0;
+313        1/1                      imem_rdata          &lt;= 32'h0000_0013; // NOP
+314        1/1                      imem_resp_addr      &lt;= 32'b0;
+315        1/1                      imem_error          &lt;= 1'b0;
+316        1/1                      imem_pending        &lt;= 1'b0;
+317        1/1                      imem_saved_addr     &lt;= 32'b0;
+318        1/1                      imem_delay_count    &lt;= 0;
+319        1/1                      imem_response_count &lt;= 0;
+320        1/1                      imem_wait_cycles     &lt;= 0;
+321                             end
+322                             else begin
+323        1/1                      imem_ready &lt;= 1'b0;
+324        1/1                      imem_error &lt;= 1'b0;
+325                     
+326        1/1                      if (imem_pending) begin
+327        1/1                          if (imem_delay_count == 0) begin
+328        1/1                              imem_ready     &lt;= 1'b1;
+329        1/1                              imem_resp_addr &lt;= imem_saved_addr;
+330        1/1                              if (imem_saved_addr[1:0] != 2'b00 ||
+331                                             (imem_saved_addr &gt;&gt; 2) &gt;= IMEM_WORDS) begin
+332        <font color = "red">0/1     ==>                          imem_rdata &lt;= 32'h0000_0013;</font>
+333        <font color = "red">0/1     ==>                          imem_error &lt;= 1'b1;</font>
+334                                         end
+335                                         else begin
+336        1/1                                  imem_rdata &lt;= imem[imem_saved_addr[9:2]];
+337                                         end
+338        1/1                              imem_pending        &lt;= 1'b0;
+339        1/1                              imem_response_count &lt;= imem_response_count + 1;
+340                                     end
+341                                     else begin
+342        1/1                              imem_delay_count &lt;= imem_delay_count - 1;
+343                                     end
+344                                 end
+345        1/1                      else if (imem_req) begin
+346        1/1                          imem_pending    &lt;= 1'b1;
+347        1/1                          imem_saved_addr &lt;= imem_addr;
+348        1/1                          imem_delay_count &lt;= 1; // add wait states to exercise IF hold
+349        1/1                          imem_wait_cycles &lt;= imem_wait_cycles + 1;
+350                                 end
+                        MISSING_ELSE
+351                             end
+352                         end
+353                     
+354                         // ------------------------------------------------------------
+355                         // Data memory model
+356                         // Access modes from controller:
+357                         // 000 = byte, 001 = halfword, 010 = word,
+358                         // 011 = unsigned byte load, 100 = unsigned halfword load.
+359                         //
+360                         // The model returns the extracted/sign-extended load value,
+361                         // matching the data-memory wrapper contract expected by this RTL.
+362                         // Store data is taken from the low bits of dmem_wdata and written
+363                         // starting at the byte address.
+364                         // ------------------------------------------------------------
+365                         reg        dmem_pending;
+366                         reg        dmem_saved_wr;
+367                         reg [31:0] dmem_saved_addr;
+368                         reg [31:0] dmem_saved_wdata;
+369                         reg [2:0]  dmem_saved_mode;
+370                         integer    dmem_delay_count;
+371                     
+372                         reg [31:0] load_word;
+373                         reg [15:0] load_half;
+374                         reg [7:0]  load_byte;
+375                     
+376                         always @(posedge clk) begin
+377        1/1                  if (rst) begin
+378        1/1                      dmem_ready       &lt;= 1'b0;
+379        1/1                      dmem_rdata       &lt;= 32'b0;
+380        1/1                      dmem_error       &lt;= 1'b0;
+381        1/1                      dmem_pending     &lt;= 1'b0;
+382        1/1                      dmem_saved_wr    &lt;= 1'b0;
+383        1/1                      dmem_saved_addr  &lt;= 32'b0;
+384        1/1                      dmem_saved_wdata &lt;= 32'b0;
+385        1/1                      dmem_saved_mode  &lt;= 3'b0;
+386        1/1                      dmem_delay_count &lt;= 0;
+387        1/1                      data_read_count  &lt;= 0;
+388        1/1                      data_write_count &lt;= 0;
+389        1/1                      dmem_wait_cycles &lt;= 0;
+390                             end
+391                             else begin
+392        1/1                      dmem_ready &lt;= 1'b0;
+393        1/1                      dmem_error &lt;= 1'b0;
+394                     
+395        1/1                      if (dmem_pending) begin
+396        1/1                          if (dmem_delay_count == 0) begin
+397        1/1                              dmem_ready &lt;= 1'b1;
+398                     
+399        1/1                              if (dmem_saved_addr &gt;= DMEM_BYTES) begin
+400        <font color = "red">0/1     ==>                          dmem_error &lt;= 1'b1;</font>
+401        <font color = "red">0/1     ==>                          dmem_rdata &lt;= 32'b0;</font>
+402                                         end
+403        1/1                              else if (dmem_saved_wr) begin
+404        1/1                                  case (dmem_saved_mode)
+405                                                 3'b000: begin // SB
+406        1/1                                          dmem[dmem_saved_addr] &lt;= dmem_saved_wdata[7:0];
+407                                                 end
+408                                                 3'b001: begin // SH
+409        1/1                                          if (dmem_saved_addr + 1 &lt; DMEM_BYTES) begin
+410        1/1                                              dmem[dmem_saved_addr]   &lt;= dmem_saved_wdata[7:0];
+411        1/1                                              dmem[dmem_saved_addr+1] &lt;= dmem_saved_wdata[15:8];
+412                                                     end
+413        <font color = "red">0/1     ==>                                  else dmem_error &lt;= 1'b1;</font>
+414                                                 end
+415                                                 3'b010: begin // SW
+416        1/1                                          if (dmem_saved_addr + 3 &lt; DMEM_BYTES) begin
+417        1/1                                              dmem[dmem_saved_addr]   &lt;= dmem_saved_wdata[7:0];
+418        1/1                                              dmem[dmem_saved_addr+1] &lt;= dmem_saved_wdata[15:8];
+419        1/1                                              dmem[dmem_saved_addr+2] &lt;= dmem_saved_wdata[23:16];
+420        1/1                                              dmem[dmem_saved_addr+3] &lt;= dmem_saved_wdata[31:24];
+421                                                     end
+422        <font color = "red">0/1     ==>                                  else dmem_error &lt;= 1'b1;</font>
+423                                                 end
+424        <font color = "red">0/1     ==>                              default: dmem_error &lt;= 1'b1;</font>
+425                                             endcase
+426        1/1                                  data_write_count &lt;= data_write_count + 1;
+427                                         end
+428                                         else begin
+429        1/1                                  load_word = {dmem[dmem_saved_addr+3],
+430                                                          dmem[dmem_saved_addr+2],
+431                                                          dmem[dmem_saved_addr+1],
+432                                                          dmem[dmem_saved_addr]};
+433        1/1                                  load_half = {dmem[dmem_saved_addr+1],
+434                                                          dmem[dmem_saved_addr]};
+435        1/1                                  load_byte = dmem[dmem_saved_addr];
+436                     
+437        1/1                                  case (dmem_saved_mode)
+438        1/1                                      3'b000: dmem_rdata &lt;= {{24{load_byte[7]}}, load_byte}; // LB
+439        1/1                                      3'b001: dmem_rdata &lt;= {{16{load_half[15]}}, load_half}; // LH
+440        1/1                                      3'b010: dmem_rdata &lt;= load_word;                       // LW
+441        1/1                                      3'b011: dmem_rdata &lt;= {24'b0, load_byte};              // LBU
+442        1/1                                      3'b100: dmem_rdata &lt;= {16'b0, load_half};              // LHU
+443                                                 default: begin
+444        <font color = "red">0/1     ==>                                  dmem_rdata &lt;= 32'b0;</font>
+445        <font color = "red">0/1     ==>                                  dmem_error &lt;= 1'b1;</font>
+446                                                 end
+447                                             endcase
+448        1/1                                  data_read_count &lt;= data_read_count + 1;
+449                                         end
+450                     
+451        1/1                              dmem_pending &lt;= 1'b0;
+452                                     end
+453                                     else begin
+454        1/1                              dmem_delay_count &lt;= dmem_delay_count - 1;
+455                                     end
+456                                 end
+457        1/1                      else if (dmem_req) begin
+458        1/1                          dmem_pending     &lt;= 1'b1;
+459        1/1                          dmem_saved_wr    &lt;= dmem_wr;
+460        1/1                          dmem_saved_addr  &lt;= dmem_addr;
+461        1/1                          dmem_saved_wdata &lt;= dmem_wdata;
+462        1/1                          dmem_saved_mode  &lt;= dmem_acc_mode;
+463        1/1                          dmem_delay_count &lt;= 2; // exercise MW backpressure
+464        1/1                          dmem_wait_cycles &lt;= dmem_wait_cycles + 1;
+465                                 end
+                        MISSING_ELSE
+466                             end
+467                         end
+468                     
+469                         // ------------------------------------------------------------
+470                         // Runtime monitors
+471                         // ------------------------------------------------------------
+472                         always @(posedge clk) begin
+473        1/1                  if (rst) begin
+474        1/1                      reset_pc_seen &lt;= 1'b0;
+475        1/1                      illegal_seen  &lt;= 1'b0;
+476        1/1                      trap_seen     &lt;= 1'b0;
+477        1/1                      branch_count  &lt;= 0;
+478        1/1                      jal_count     &lt;= 0;
+479        1/1                      jalr_count    &lt;= 0;
+480        1/1                      retired_instruction_count &lt;= 0;
+481        1/1                      for (cov_reset_i=0; cov_reset_i&lt;37; cov_reset_i=cov_reset_i+1)
+482        1/1                          rv32i_cov[cov_reset_i] &lt;= 0;
+483                             end
+484                             else begin
+485        1/1                      if (imem_req &amp;&amp; (imem_addr == RESET_PC))
+486        1/1                          reset_pc_seen &lt;= 1'b1;
+                        MISSING_ELSE
+487        1/1                      if (illegal_inst_dbg)
+488        <font color = "red">0/1     ==>                  illegal_seen &lt;= 1'b1;</font>
+                        MISSING_ELSE
+489        1/1                      if (trap_taken)
+490        <font color = "red">0/1     ==>                  trap_seen &lt;= 1'b1;</font>
+                        MISSING_ELSE
+491        1/1                      if (core_instruction_retire) begin
+492        1/1                          cov_index = rv32i_cov_index(inst_debug);
+493        1/1                          if (cov_index &gt;= 0) begin
+494        1/1                              rv32i_cov[cov_index] &lt;= rv32i_cov[cov_index] + 1;
+495        1/1                              retired_instruction_count &lt;= retired_instruction_count + 1;
+496                                     end
+                   <font color = "red">==>  MISSING_ELSE</font>
+497                                 end
+                        MISSING_ELSE
+498        1/1                      if (br_taken_dbg)
+499        1/1                          branch_count &lt;= branch_count + 1;
+                        MISSING_ELSE
+500        1/1                      if (inst_debug[6:0] == 7'b1101111 &amp;&amp; rf_we)
+501        1/1                          jal_count &lt;= jal_count + 1;
+                        MISSING_ELSE
+502        1/1                      if (inst_debug[6:0] == 7'b1100111 &amp;&amp; rf_we)
+503        1/1                          jalr_count &lt;= jalr_count + 1;
+                        MISSING_ELSE
+504                             end
+505                         end
+506                     
+507                         // ------------------------------------------------------------
+508                         // Directed RV32I program
+509                         // The program ends in JAL x0,0.
+510                         // All branch displacements are +8 bytes (skip one instruction).
+511                         // ------------------------------------------------------------
+512                         initial begin
+513        1/1                  rst = 1'b1;
+514        1/1                  timer_irq = 1'b0;
+515        1/1                  software_irq = 1'b0;
+516        1/1                  external_irq = 1'b0;
+517                     
+518        1/1                  reset_pc_seen = 1'b0;
+519        1/1                  illegal_seen = 1'b0;
+520        1/1                  trap_seen = 1'b0;
+521        1/1                  branch_count = 0;
+522        1/1                  jal_count = 0;
+523        1/1                  jalr_count = 0;
+524                     
+525        1/1                  rv32i_cov_name[0] = &quot;ADD&quot;;
+526        1/1                  rv32i_cov_name[1] = &quot;SUB&quot;;
+527        1/1                  rv32i_cov_name[2] = &quot;SLL&quot;;
+528        1/1                  rv32i_cov_name[3] = &quot;SLT&quot;;
+529        1/1                  rv32i_cov_name[4] = &quot;SLTU&quot;;
+530        1/1                  rv32i_cov_name[5] = &quot;XOR&quot;;
+531        1/1                  rv32i_cov_name[6] = &quot;SRL&quot;;
+532        1/1                  rv32i_cov_name[7] = &quot;SRA&quot;;
+533        1/1                  rv32i_cov_name[8] = &quot;OR&quot;;
+534        1/1                  rv32i_cov_name[9] = &quot;AND&quot;;
+535        1/1                  rv32i_cov_name[10] = &quot;ADDI&quot;;
+536        1/1                  rv32i_cov_name[11] = &quot;SLTI&quot;;
+537        1/1                  rv32i_cov_name[12] = &quot;SLTIU&quot;;
+538        1/1                  rv32i_cov_name[13] = &quot;XORI&quot;;
+539        1/1                  rv32i_cov_name[14] = &quot;ORI&quot;;
+540        1/1                  rv32i_cov_name[15] = &quot;ANDI&quot;;
+541        1/1                  rv32i_cov_name[16] = &quot;SLLI&quot;;
+542        1/1                  rv32i_cov_name[17] = &quot;SRLI&quot;;
+543        1/1                  rv32i_cov_name[18] = &quot;SRAI&quot;;
+544        1/1                  rv32i_cov_name[19] = &quot;LB&quot;;
+545        1/1                  rv32i_cov_name[20] = &quot;LH&quot;;
+546        1/1                  rv32i_cov_name[21] = &quot;LW&quot;;
+547        1/1                  rv32i_cov_name[22] = &quot;LBU&quot;;
+548        1/1                  rv32i_cov_name[23] = &quot;LHU&quot;;
+549        1/1                  rv32i_cov_name[24] = &quot;SB&quot;;
+550        1/1                  rv32i_cov_name[25] = &quot;SH&quot;;
+551        1/1                  rv32i_cov_name[26] = &quot;SW&quot;;
+552        1/1                  rv32i_cov_name[27] = &quot;BEQ&quot;;
+553        1/1                  rv32i_cov_name[28] = &quot;BNE&quot;;
+554        1/1                  rv32i_cov_name[29] = &quot;BLT&quot;;
+555        1/1                  rv32i_cov_name[30] = &quot;BGE&quot;;
+556        1/1                  rv32i_cov_name[31] = &quot;BLTU&quot;;
+557        1/1                  rv32i_cov_name[32] = &quot;BGEU&quot;;
+558        1/1                  rv32i_cov_name[33] = &quot;JAL&quot;;
+559        1/1                  rv32i_cov_name[34] = &quot;JALR&quot;;
+560        1/1                  rv32i_cov_name[35] = &quot;LUI&quot;;
+561        1/1                  rv32i_cov_name[36] = &quot;AUIPC&quot;;
+562        1/1                  for (i = 0; i &lt; IMEM_WORDS; i = i + 1)
+563        1/1                      imem[i] = 32'h0000_0013; // NOP
+564                     
+565        1/1                  for (i = 0; i &lt; DMEM_BYTES; i = i + 1)
+566        1/1                      dmem[i] = 8'h00;
+567                     
+568                             // Integer register/immediate operations
+569        1/1                  imem[0]  = enc_i(5,  5'd0, 3'b000, 5'd1,  7'b0010011); // ADDI x1, x0, 5
+570        1/1                  imem[1]  = enc_i(7,  5'd0, 3'b000, 5'd2,  7'b0010011); // ADDI x2, x0, 7
+571        1/1                  imem[2]  = enc_r(7'b0000000,5'd2,5'd1,3'b000,5'd3,7'b0110011); // ADD
+572        1/1                  imem[3]  = enc_r(7'b0100000,5'd1,5'd2,3'b000,5'd4,7'b0110011); // SUB
+573        1/1                  imem[4]  = enc_r(7'b0000000,5'd2,5'd1,3'b001,5'd5,7'b0110011); // SLL
+574        1/1                  imem[5]  = enc_r(7'b0000000,5'd2,5'd1,3'b010,5'd6,7'b0110011); // SLT
+575        1/1                  imem[6]  = enc_r(7'b0000000,5'd2,5'd1,3'b011,5'd7,7'b0110011); // SLTU
+576        1/1                  imem[7]  = enc_r(7'b0000000,5'd2,5'd1,3'b100,5'd8,7'b0110011); // XOR
+577        1/1                  imem[8]  = enc_r(7'b0000000,5'd1,5'd2,3'b101,5'd9,7'b0110011); // SRL
+578        1/1                  imem[9]  = enc_r(7'b0100000,5'd1,5'd2,3'b101,5'd10,7'b0110011);// SRA
+579        1/1                  imem[10] = enc_r(7'b0000000,5'd2,5'd1,3'b110,5'd11,7'b0110011);// OR
+580        1/1                  imem[11] = enc_r(7'b0000000,5'd2,5'd1,3'b111,5'd12,7'b0110011);// AND
+581                     
+582        1/1                  imem[12] = enc_i(-2, 5'd1,3'b000,5'd13,7'b0010011); // ADDI
+583        1/1                  imem[13] = enc_i(6,  5'd1,3'b010,5'd14,7'b0010011); // SLTI
+584        1/1                  imem[14] = enc_i(6,  5'd1,3'b011,5'd15,7'b0010011); // SLTIU
+585        1/1                  imem[15] = enc_i(3,  5'd1,3'b100,5'd16,7'b0010011); // XORI
+586        1/1                  imem[16] = enc_i(2,  5'd1,3'b110,5'd17,7'b0010011); // ORI
+587        1/1                  imem[17] = enc_i(3,  5'd1,3'b111,5'd18,7'b0010011); // ANDI
+588        1/1                  imem[18] = enc_i(2,  5'd1,3'b001,5'd19,7'b0010011); // SLLI
+589        1/1                  imem[19] = enc_i(1,  5'd2,3'b101,5'd20,7'b0010011); // SRLI
+590        1/1                  imem[20] = enc_i(12'h401,5'd2,3'b101,5'd21,7'b0010011); // SRAI
+591                     
+592        1/1                  imem[21] = enc_u(20'h12345,5'd22,7'b0110111); // LUI x22,12345
+593        1/1                  imem[22] = enc_u(20'h00000,5'd23,7'b0010111); // AUIPC x23,0
+594                     
+595                             // Memory operations. Data region starts at byte address 0x100.
+596        1/1                  imem[23] = enc_s(16'h100,5'd3,5'd0,3'b010,7'b0100011); // SW x3,0x100(x0)
+597        1/1                  imem[24] = enc_i(16'h100,5'd0,3'b010,5'd24,7'b0000011); // LW x24
+598        1/1                  imem[25] = enc_s(16'h104,5'd1,5'd0,3'b000,7'b0100011); // SB x1
+599        1/1                  imem[26] = enc_i(16'h104,5'd0,3'b000,5'd25,7'b0000011); // LB
+600        1/1                  imem[27] = enc_i(16'h104,5'd0,3'b100,5'd26,7'b0000011); // LBU
+601        1/1                  imem[28] = enc_s(16'h106,5'd2,5'd0,3'b001,7'b0100011); // SH x2
+602        1/1                  imem[29] = enc_i(16'h106,5'd0,3'b001,5'd27,7'b0000011); // LH
+603        1/1                  imem[30] = enc_i(16'h106,5'd0,3'b101,5'd28,7'b0000011); // LHU
+604        1/1                  imem[31] = enc_s(16'h108,5'd22,5'd0,3'b010,7'b0100011); // SW x22
+605        1/1                  imem[32] = enc_i(16'h108,5'd0,3'b010,5'd29,7'b0000011); // LW
+606                     
+607                             // All six branch conditions taken; each skips the next instruction.
+608        1/1                  imem[33] = enc_b(8,5'd1,5'd1,3'b000); // BEQ
+609        1/1                  imem[34] = enc_i(99,5'd0,3'b000,5'd30,7'b0010011); // must be flushed
+610        1/1                  imem[35] = enc_b(8,5'd2,5'd1,3'b001); // BNE
+611        1/1                  imem[36] = enc_i(98,5'd0,3'b000,5'd30,7'b0010011); // flushed
+612        1/1                  imem[37] = enc_b(8,5'd2,5'd1,3'b100); // BLT
+613        1/1                  imem[38] = enc_i(97,5'd0,3'b000,5'd30,7'b0010011); // flushed
+614        1/1                  imem[39] = enc_b(8,5'd1,5'd2,3'b101); // BGE
+615        1/1                  imem[40] = enc_i(96,5'd0,3'b000,5'd30,7'b0010011); // flushed
+616        1/1                  imem[41] = enc_b(8,5'd2,5'd1,3'b110); // BLTU
+617        1/1                  imem[42] = enc_i(95,5'd0,3'b000,5'd30,7'b0010011); // flushed
+618        1/1                  imem[43] = enc_b(8,5'd1,5'd2,3'b111); // BGEU
+619        1/1                  imem[44] = enc_i(94,5'd0,3'b000,5'd30,7'b0010011); // flushed
+620                     
+621                             // JAL at index 45 -&gt; index 47, link x31 = PC+4 = 184
+622        1/1                  imem[45] = enc_j(8,5'd31);
+623        1/1                  imem[46] = enc_i(93,5'd0,3'b000,5'd30,7'b0010011); // flushed
+624                     
+625                             // JALR target is index 50 (PC=200). AUIPC at index 47 gives
+626                             // 188; ADDI adds 12; JALR at index 49 jumps to 200.
+627        1/1                  imem[47] = enc_u(20'h00000,5'd5,7'b0010111); // AUIPC x5,0
+628        1/1                  imem[48] = enc_i(12,5'd5,3'b000,5'd5,7'b0010011); // x5=200
+629        1/1                  imem[49] = enc_i(0,5'd5,3'b000,5'd6,7'b1100111); // JALR x6,0(x5)
+630        1/1                  imem[50] = enc_i(111,5'd0,3'b000,5'd30,7'b0010011); // target: x30=111
+631        1/1                  imem[51] = 32'h0000_006F; // JAL x0,0 (self-loop)
+632                     
+633        3/3                  repeat (5) @(posedge clk);
+                        REPEAT_FALSE
+634        2/2                  @(negedge clk);
+635        1/1                  rst = 1'b0;
+636                     
+637        1/1                  $display(&quot;&quot;);
+638        1/1                  $display(&quot;==================================================&quot;);
+639        1/1                  $display(&quot; RV32I CORE SANITY TEST START&quot;);
+640        1/1                  $display(&quot;==================================================&quot;);
+641                     
+642                             // Allow the program to execute and settle in the terminal loop.
+643        3/3                  repeat (1800) @(posedge clk);
+                        REPEAT_FALSE
+644        2/2                  #1;
+645                     
+646                             // --------------------------------------------------------
+647                             // Check register file contents
+648                             // reg_file_i/reg_mem is the actual instance and array name
+649                             // in processor_soc.v and reg_file.v from the supplied RTL.
+650                             // --------------------------------------------------------
+651        1/1                  check_reg(0,  32'h0000_0000);
+652        1/1                  check_reg(1,  32'h0000_0005);
+653        1/1                  check_reg(2,  32'h0000_0007);
+654        1/1                  check_reg(3,  32'h0000_000C);
+655        1/1                  check_reg(4,  32'h0000_0002);
+656        1/1                  check_reg(5,  32'h0000_00C8); // AUIPC(188) + 12 = 200
+657        1/1                  check_reg(6,  32'h0000_00C8); // JALR link = 200
+658        1/1                  check_reg(7,  32'h0000_0001);
+659        1/1                  check_reg(8,  32'h0000_0002);
+660        1/1                  check_reg(9,  32'h0000_0000);
+661        1/1                  check_reg(10, 32'h0000_0000);
+662        1/1                  check_reg(11, 32'h0000_0007);
+663        1/1                  check_reg(12, 32'h0000_0005);
+664        1/1                  check_reg(13, 32'h0000_0003);
+665        1/1                  check_reg(14, 32'h0000_0001);
+666        1/1                  check_reg(15, 32'h0000_0001);
+667        1/1                  check_reg(16, 32'h0000_0006);
+668        1/1                  check_reg(17, 32'h0000_0007);
+669        1/1                  check_reg(18, 32'h0000_0001);
+670        1/1                  check_reg(19, 32'h0000_0014);
+671        1/1                  check_reg(20, 32'h0000_0003);
+672        1/1                  check_reg(21, 32'h0000_0003);
+673        1/1                  check_reg(22, 32'h1234_5000);
+674        1/1                  check_reg(23, 32'h0000_0058); // AUIPC at PC 88
+675        1/1                  check_reg(24, 32'h0000_000C);
+676        1/1                  check_reg(25, 32'h0000_0005);
+677        1/1                  check_reg(26, 32'h0000_0005);
+678        1/1                  check_reg(27, 32'h0000_0007);
+679        1/1                  check_reg(28, 32'h0000_0007);
+680        1/1                  check_reg(29, 32'h1234_5000);
+681        1/1                  check_reg(30, 32'h0000_006F); // Note: x30 not written in target code
+682        1/1                  check_reg(31, 32'h0000_00B8); // JAL link = 184
+683                     
+684                             // Memory signature checks
+685        1/1                  check_mem_byte(16'h0100, 8'h0C);
+686        1/1                  check_mem_byte(16'h0101, 8'h00);
+687        1/1                  check_mem_byte(16'h0102, 8'h00);
+688        1/1                  check_mem_byte(16'h0103, 8'h00);
+689        1/1                  check_mem_byte(16'h0104, 8'h05);
+690        1/1                  check_mem_byte(16'h0106, 8'h07);
+691        1/1                  check_mem_byte(16'h0108, 8'h00);
+692        1/1                  check_mem_byte(16'h0109, 8'h50);
+693        1/1                  check_mem_byte(16'h010A, 8'h34);
+694        1/1                  check_mem_byte(16'h010B, 8'h12);
+695                     
+696        1/1                  if (!reset_pc_seen)
+697        <font color = "red">0/1     ==>              $fatal(1, &quot;FAIL: first instruction fetch was not observed at RESET_PC&quot;);</font>
+                        MISSING_ELSE
+698                     
+699        1/1                  if (branch_count &lt; 6)
+700        <font color = "red">0/1     ==>              $fatal(1, &quot;FAIL: expected six taken branches, observed %0d&quot;, branch_count);</font>
+                        MISSING_ELSE
+701                     
+702        1/1                  if (jal_count &lt; 1)
+703        <font color = "red">0/1     ==>              $fatal(1, &quot;FAIL: JAL was not observed&quot;);</font>
+                        MISSING_ELSE
+704                     
+705        1/1                  if (jalr_count &lt; 1)
+706        <font color = "red">0/1     ==>              $fatal(1, &quot;FAIL: JALR was not observed&quot;);</font>
+                        MISSING_ELSE
+707                     
+708        1/1                  if (data_read_count &lt; 6 || data_write_count &lt; 3)
+709        <font color = "red">0/1     ==>              $fatal(1, &quot;FAIL: memory transactions missing (reads=%0d writes=%0d)&quot;,</font>
+                        MISSING_ELSE
+710                                        data_read_count, data_write_count);
+711                     
+712        1/1                  if (imem_wait_cycles == 0 || dmem_wait_cycles == 0)
+713        <font color = "red">0/1     ==>              $fatal(1, &quot;FAIL: expected instruction/data memory wait states were not exercised&quot;);</font>
+                        MISSING_ELSE
+714                     
+715        1/1                  if (illegal_seen)
+716        <font color = "red">0/1     ==>              $fatal(1, &quot;FAIL: illegal instruction indication asserted&quot;);</font>
+                        MISSING_ELSE
+717                     
+718        1/1                  if (trap_seen)
+719        <font color = "red">0/1     ==>              $fatal(1, &quot;FAIL: unexpected trap observed in base RV32I test&quot;);</font>
+                        MISSING_ELSE
+720                     
+721        1/1                  not_covered_count = 0;
+722        1/1                  $display(&quot;\n==================================================&quot;);
+723        1/1                  $display(&quot; RV32I INSTRUCTION FUNCTIONAL COVERAGE&quot;);
+724        1/1                  $display(&quot;==================================================&quot;);
+725        1/1                  for (cov_i=0; cov_i&lt;37; cov_i=cov_i+1) begin
+726        1/1                      $display(&quot;  %-8s : %0d&quot;, rv32i_cov_name[cov_i], rv32i_cov[cov_i]);
+727        1/1                      if (rv32i_cov[cov_i] == 0)
+728        <font color = "red">0/1     ==>                  not_covered_count = not_covered_count + 1;</font>
+                        MISSING_ELSE
+729                             end
+730        1/1                  $display(&quot;--------------------------------------------------&quot;);
+731        1/1                  $display(&quot;Retired recognized instructions : %0d&quot;, retired_instruction_count);
+732        1/1                  $display(&quot;Covered mnemonics               : %0d / 37&quot;, 37-not_covered_count);
+733        1/1                  $display(&quot;Mnemonic coverage               : %0.2f%%&quot;, 100.0*(37-not_covered_count)/37.0);
+734        1/1                  $display(&quot;==================================================&quot;);
+735        1/1                  if (not_covered_count != 0)
+736        <font color = "red">0/1     ==>              $fatal(1, &quot;RV32I functional coverage incomplete: %0d mnemonics missing&quot;, not_covered_count);</font>
+                        MISSING_ELSE
+737                     
+738        1/1                  $display(&quot;&quot;);
+739        1/1                  $display(&quot;--------------------------------------------------&quot;);
+740        1/1                  $display(&quot;Coverage counters:&quot;);
+741        1/1                  $display(&quot;  Taken branches       : %0d&quot;, branch_count);
+742        1/1                  $display(&quot;  JAL count            : %0d&quot;, jal_count);
+743        1/1                  $display(&quot;  JALR count           : %0d&quot;, jalr_count);
+744        1/1                  $display(&quot;  Data-memory reads    : %0d&quot;, data_read_count);
+745        1/1                  $display(&quot;  Data-memory writes   : %0d&quot;, data_write_count);
+746        1/1                  $display(&quot;  I-memory wait cycles : %0d&quot;, imem_wait_cycles);
+747        1/1                  $display(&quot;  D-memory wait cycles : %0d&quot;, dmem_wait_cycles);
+748        1/1                  $display(&quot;--------------------------------------------------&quot;);
+749                     
+750                             // --------------------------------------------------------
+751                             // PHASE 2: EXTERNAL MACHINE- MODE INTERRUPT ACCEPTANCE
+752                             // This phase is intentionally separate from the RV32I checks.
+753                             // CSR registers are initialized hierarchically to isolate the
+754                             // interrupt acceptance/entry logic from CSR instruction decode.
+755                             // --------------------------------------------------------
+756        1/1                  $display(&quot;&quot;);
+757        1/1                  $display(&quot;==================================================&quot;);
+758        1/1                  $display(&quot; EXTERNAL MACHINE INTERRUPT TEST START&quot;);
+759        1/1                  $display(&quot;==================================================&quot;);
+760                     
+761                             // The RV32I program is now in its terminal JAL x0,0 loop.
+762                             // Configure a direct-mode, 4-byte-aligned trap vector.
+763        2/2                  @(negedge clk);
+764        1/1                  external_irq = 1'b0;
+765                     
+766        1/1                  dut.csr_reg_i.csr_mem[2] = 32'h0000_0100; // mtvec
+767        1/1                  dut.csr_reg_i.csr_mem[1] = 32'h0000_0800; // mie.MEIE = 1
+768        1/1                  dut.csr_reg_i.csr_mem[0][3] = 1'b1;       // mstatus.MIE = 1
+769                     
+770                             // Let the combinational interrupt qualification settle.
+771        2/2                  #1;
+772        1/1                  if (dut.csr_reg_i.csr_mem[1][11] !== 1'b1)
+773        <font color = "red">0/1     ==>              $fatal(1, &quot;FAIL: mie.MEIE was not configured&quot;);</font>
+                        MISSING_ELSE
+774        1/1                  if (dut.csr_reg_i.csr_mem[0][3] !== 1'b1)
+775        <font color = "red">0/1     ==>              $fatal(1, &quot;FAIL: mstatus.MIE was not configured&quot;);</font>
+                        MISSING_ELSE
+776                     
+777                             // Assert external interrupt away from the active clock edge.
+778        1/1                  external_irq = 1'b1;
+779        2/2                  #1;
+780                     
+781                             // The processor gates the external source during data waits and
+782                             // redirect-block cycles. The base program is parked in its terminal
+783                             // loop, so the source should be qualified in this stable condition.
+784        1/1                  if (dut.external_irq_taken_MW !== 1'b1)
+785        <font color = "red">0/1     ==>              $fatal(1, &quot;FAIL: external interrupt was not qualified; check data_wait/redirect gating&quot;);</font>
+                        MISSING_ELSE
+786                     
+787        1/1                  $display(&quot;PASS: external_irq_taken_MW asserted&quot;);
+788                     
+789                             // The next rising edge performs interrupt entry in csr_reg.
+790        2/2                  @(posedge clk);
+791        2/2                  #1;
+792                     
+793        1/1                  if (dut.csr_reg_i.csr_mem[4] !== 32'h8000_000B)
+794        <font color = "red">0/1     ==>              $fatal(1, &quot;FAIL: mcause expected 8000000B, got %08h&quot;,</font>
+                        MISSING_ELSE
+795                                        dut.csr_reg_i.csr_mem[4]);
+796        1/1                  $display(&quot;PASS: mcause = %08h (machine external interrupt)&quot;,
+797                                      dut.csr_reg_i.csr_mem[4]);
+798                     
+799        1/1                  if (dut.csr_reg_i.csr_mem[5] !== 32'h0000_0000)
+800        <font color = "red">0/1     ==>              $fatal(1, &quot;FAIL: mtval expected 00000000, got %08h&quot;,</font>
+                        MISSING_ELSE
+801                                        dut.csr_reg_i.csr_mem[5]);
+802        1/1                  $display(&quot;PASS: mtval = 00000000&quot;);
+803                     
+804        1/1                  if (dut.csr_reg_i.csr_mem[3][1:0] !== 2'b00)
+805        <font color = "red">0/1     ==>              $fatal(1, &quot;FAIL: mepc is not 4-byte aligned: %08h&quot;,</font>
+                        MISSING_ELSE
+806                                        dut.csr_reg_i.csr_mem[3]);
+807        1/1                  $display(&quot;PASS: mepc captured aligned resume PC = %08h&quot;,
+808                                      dut.csr_reg_i.csr_mem[3]);
+809                     
+810        1/1                  if (epc_debug !== 32'h0000_0100)
+811        <font color = "red">0/1     ==>              $fatal(1, &quot;FAIL: trap redirect expected 00000100, got %08h&quot;,</font>
+                        MISSING_ELSE
+812                                        epc_debug);
+813        1/1                  $display(&quot;PASS: trap redirected to mtvec = %08h&quot;, epc_debug);
+814                     
+815        1/1                  if (trap_taken !== 1'b1)
+816        <font color = "red">0/1     ==>              $fatal(1, &quot;FAIL: trap_taken/epc_taken was not asserted on entry&quot;);</font>
+                        MISSING_ELSE
+817        1/1                  $display(&quot;PASS: trap_taken asserted for interrupt entry&quot;);
+818                     
+819        1/1                  if (dut.csr_reg_i.csr_mem[0][3] !== 1'b0)
+820        <font color = "red">0/1     ==>              $fatal(1, &quot;FAIL: mstatus.MIE was not cleared on interrupt entry&quot;);</font>
+                        MISSING_ELSE
+821        1/1                  if (dut.csr_reg_i.csr_mem[0][7] !== 1'b1)
+822        <font color = "red">0/1     ==>              $fatal(1, &quot;FAIL: mstatus.MPIE did not capture previous MIE=1&quot;);</font>
+                        MISSING_ELSE
+823        1/1                  $display(&quot;PASS: mstatus updated (MIE=0, MPIE=1)&quot;);
+824                     
+825                             // Deassert the source after the interrupt has been accepted.
+826        2/2                  @(negedge clk);
+827        1/1                  external_irq = 1'b0;
+828                     
+829        1/1                  $display(&quot;==================================================&quot;);
+830        1/1                  $display(&quot; EXTERNAL MACHINE INTERRUPT TEST COMPLETED&quot;);
+831        1/1                  $display(&quot;==================================================&quot;);
+832                     
+833        1/1                  $display(&quot; RV32I CORE SANITY TEST COMPLETED&quot;);
+834        1/1                  $display(&quot;--------------------------------------------------&quot;);
+835        1/1                  $finish;
+836                         end
+837                     
+838                         task automatic check_reg;
+839                             input integer reg_num;
+840                             input [31:0] expected;
+841                             reg [31:0] actual;
+842                             begin
+843        1/1                      if (reg_num == 0)
+844        1/1                          actual = 32'b0;
+845                                 else
+846        1/1                          actual = dut.reg_file_i.reg_mem[reg_num];
+847                     
+848        1/1                      if (actual !== expected) begin
+849        <font color = "red">0/1     ==>                  $display(&quot;FAIL: x%0d expected %08h, got %08h&quot;,</font>
+850                                              reg_num, expected, actual);
+851        <font color = "red">0/1     ==>                  $fatal(1, &quot;CORE SANITY FAILED&quot;);</font>
+852                                 end
+853                                 else begin
+854        1/1                          $display(&quot;PASS: x%0d = %08h&quot;, reg_num, actual);
+855                                 end
+856                             end
+857                         endtask
+858                     
+859                         task automatic check_mem_byte;
+860                             input [15:0] address;
+861                             input [7:0] expected;
+862                             begin
+863        1/1                      if (dmem[address] !== expected) begin
+864        <font color = "red">0/1     ==>                  $display(&quot;FAIL: DMEM[%04h] expected %02h, got %02h&quot;,</font>
+865                                              address, expected, dmem[address]);
+866        <font color = "red">0/1     ==>                  $fatal(1, &quot;CORE SANITY FAILED&quot;);</font>
+867                                 end
+                        MISSING_ELSE
+868                             end
+869                         endtask
+870                     
+871                         initial begin
+872        <font color = "red">1/2     ==>          #200000;</font>
+873        <font color = "red">0/1     ==>          $fatal(1, &quot;WATCHDOG TIMEOUT: Core sanity test did not complete&quot;);</font>
+</pre>
+<hr>
+<a name="Cond"></a>
+Cond Coverage for Module : <a href="mod10.html" >tb_core_sanity</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="3" width="82">
+<tr><th></th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s7"><td class="lf">Conditions</td><td>59</td><td>42</td><td>71.19</td></tr>
+<tr class="s7"><td class="lf">Logical</td><td>59</td><td>42</td><td>71.19</td></tr>
+<tr class="wht"><td class="lf">Non-Logical</td><td>0</td><td>0</td><td></td></tr>
+<tr class="wht"><td class="lf">Event</td><td>0</td><td>0</td><td></td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       171
+ EXPRESSION (f7 == 7'b0)
+            ------1-----
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       173
+ EXPRESSION (f7 == 7'b0)
+            ------1-----
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       174
+ EXPRESSION (f7 == 7'b0100000)
+            ---------1--------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       202
+ EXPRESSION (f3 == 3'b0)
+            ------1-----
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       213
+ EXPRESSION 
+ Number  Term
+      1  tb_core_sanity.dut.valid_MW &amp;&amp; 
+      2  ((!tb_core_sanity.dut.data_wait)) &amp;&amp; 
+      3  ((!tb_core_sanity.dut.exception_block_wb_MW)) &amp;&amp; 
+      4  (( ! (tb_core_sanity.dut.rd_en_MW || tb_core_sanity.dut.wr_en_MW) ) || dmem_ready))
+</pre>
+<table class="noborder">
+<col span="4" width="40">
+<tr><th>-1-</th><th>-2-</th><th>-3-</th><th>-4-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td>1</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>1</td><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>1</td><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       213
+ SUB-EXPRESSION (( ! (tb_core_sanity.dut.rd_en_MW || tb_core_sanity.dut.wr_en_MW) ) || dmem_ready)
+                 ---------------------------------1--------------------------------    -----2----
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       213
+ SUB-EXPRESSION ( ! (tb_core_sanity.dut.rd_en_MW || tb_core_sanity.dut.wr_en_MW) )
+                    ------------------------------1-----------------------------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       213
+ SUB-EXPRESSION (tb_core_sanity.dut.rd_en_MW || tb_core_sanity.dut.wr_en_MW)
+                 -------------1-------------    -------------2-------------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       327
+ EXPRESSION (imem_delay_count == 0)
+            -----------1-----------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       330
+ EXPRESSION ((imem_saved_addr[1:0] != 2'b0) || ((imem_saved_addr &gt;&gt; 2) &gt;= IMEM_WORDS))
+             ---------------1--------------    -------------------2------------------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       330
+ SUB-EXPRESSION (imem_saved_addr[1:0] != 2'b0)
+                ---------------1--------------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       396
+ EXPRESSION (dmem_delay_count == 0)
+            -----------1-----------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       485
+ EXPRESSION (imem_req &amp;&amp; (imem_addr == RESET_PC))
+             ----1---    -----------2-----------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       485
+ SUB-EXPRESSION (imem_addr == RESET_PC)
+                -----------1-----------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       500
+ EXPRESSION ((inst_debug[6:0] == 7'b1101111) &amp;&amp; rf_we)
+             ---------------1---------------    --2--
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       500
+ SUB-EXPRESSION (inst_debug[6:0] == 7'b1101111)
+                ---------------1---------------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       502
+ EXPRESSION ((inst_debug[6:0] == 7'b1100111) &amp;&amp; rf_we)
+             ---------------1---------------    --2--
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       502
+ SUB-EXPRESSION (inst_debug[6:0] == 7'b1100111)
+                ---------------1---------------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       708
+ EXPRESSION ((data_read_count &lt; 6) || (data_write_count &lt; 3))
+             ----------1----------    -----------2----------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       712
+ EXPRESSION ((imem_wait_cycles == 0) || (dmem_wait_cycles == 0))
+             -----------1-----------    -----------2-----------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       712
+ SUB-EXPRESSION (imem_wait_cycles == 0)
+                -----------1-----------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       712
+ SUB-EXPRESSION (dmem_wait_cycles == 0)
+                -----------1-----------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       735
+ EXPRESSION (not_covered_count != 0)
+            ------------1-----------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       843
+ EXPRESSION (reg_num == 0)
+            -------1------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<hr>
+<a name="Toggle"></a>
+Toggle Coverage for Module : <a href="mod10.html" >tb_core_sanity</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s3">
+<td>Totals</td>
+<td class="rt">48</td>
+<td class="rt">17</td>
+<td class="rt">35.42 </td>
+</tr><tr class="s3">
+<td>Total Bits</td>
+<td class="rt">1210</td>
+<td class="rt">459</td>
+<td class="rt">37.93 </td>
+</tr><tr class="s4">
+<td nowrap>Total Bits 0->1</td>
+<td class="rt">605</td>
+<td class="rt">242</td>
+<td class="rt">40.00 </td>
+</tr><tr class="s3">
+<td nowrap>Total Bits 1->0</td>
+<td class="rt">605</td>
+<td class="rt">217</td>
+<td class="rt">35.87 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s3">
+<td>Signals</td>
+<td class="rt">48</td>
+<td class="rt">17</td>
+<td class="rt">35.42 </td>
+</tr><tr class="s3">
+<td>Signal Bits</td>
+<td class="rt">1210</td>
+<td class="rt">459</td>
+<td class="rt">37.93 </td>
+</tr><tr class="s4">
+<td nowrap>Signal Bits 0->1</td>
+<td class="rt">605</td>
+<td class="rt">242</td>
+<td class="rt">40.00 </td>
+</tr><tr class="s3">
+<td nowrap>Signal Bits 1->0</td>
+<td class="rt">605</td>
+<td class="rt">217</td>
+<td class="rt">35.87 </td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Signal Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td></tr><tr>
+<td>clk</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>rst</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>timer_irq</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>software_irq</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>external_irq</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>imem_req</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>imem_addr[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>imem_addr[6:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>imem_addr[7]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>imem_addr[31:8]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>imem_ready</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>imem_rdata[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>imem_rdata[18:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>imem_rdata[19]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>imem_rdata[31:20]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>imem_resp_addr[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>imem_resp_addr[6:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>imem_resp_addr[7]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>imem_resp_addr[31:8]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>imem_error</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dmem_req</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dmem_wr</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dmem_addr[9:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dmem_addr[11:10]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dmem_addr[12]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dmem_addr[13]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dmem_addr[14]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dmem_addr[17:15]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dmem_addr[18]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dmem_addr[19]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dmem_addr[21:20]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dmem_addr[24:22]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dmem_addr[25]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dmem_addr[27:26]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dmem_addr[28]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dmem_addr[31:29]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dmem_acc_mode[2:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dmem_wdata[3:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dmem_wdata[11:4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dmem_wdata[12]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dmem_wdata[13]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dmem_wdata[14]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dmem_wdata[17:15]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dmem_wdata[18]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dmem_wdata[19]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dmem_wdata[21:20]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dmem_wdata[24:22]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dmem_wdata[25]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dmem_wdata[27:26]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dmem_wdata[28]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dmem_wdata[31:29]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dmem_ready</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dmem_rdata[3:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dmem_rdata[11:4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dmem_rdata[12]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dmem_rdata[13]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dmem_rdata[14]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dmem_rdata[17:15]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dmem_rdata[18]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dmem_rdata[19]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dmem_rdata[21:20]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dmem_rdata[24:22]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dmem_rdata[25]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dmem_rdata[27:26]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dmem_rdata[28]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dmem_rdata[31:29]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dmem_error</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>pc_debug[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>pc_debug[7:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>pc_debug[31:8]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>inst_debug[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>inst_debug[18:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>inst_debug[19]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>inst_debug[31:20]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>rf_we</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>rf_waddr[4:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>rf_wdata[9:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>rf_wdata[11:10]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>rf_wdata[12]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>rf_wdata[13]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>rf_wdata[14]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>rf_wdata[17:15]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>rf_wdata[18]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>rf_wdata[19]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>rf_wdata[21:20]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>rf_wdata[24:22]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>rf_wdata[25]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>rf_wdata[27:26]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>rf_wdata[28]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>rf_wdata[31:29]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mem_we</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mem_re</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mem_addr[9:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mem_addr[11:10]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mem_addr[12]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mem_addr[13]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mem_addr[14]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mem_addr[17:15]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mem_addr[18]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mem_addr[19]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mem_addr[21:20]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mem_addr[24:22]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mem_addr[25]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mem_addr[27:26]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mem_addr[28]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mem_addr[31:29]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mem_wdata[3:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mem_wdata[11:4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mem_wdata[12]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mem_wdata[13]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mem_wdata[14]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mem_wdata[17:15]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mem_wdata[18]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mem_wdata[19]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mem_wdata[21:20]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mem_wdata[24:22]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mem_wdata[25]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mem_wdata[27:26]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mem_wdata[28]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mem_wdata[31:29]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mem_rdata[3:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mem_rdata[11:4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mem_rdata[12]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mem_rdata[13]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mem_rdata[14]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mem_rdata[17:15]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mem_rdata[18]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mem_rdata[19]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mem_rdata[21:20]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mem_rdata[24:22]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mem_rdata[25]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mem_rdata[27:26]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mem_rdata[28]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mem_rdata[31:29]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>br_taken_dbg</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>trap_taken</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>epc_debug[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>epc_debug[7:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>epc_debug[8]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>epc_debug[31:9]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>timer_irq_dbg</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>illegal_inst_dbg</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>core_instruction_retire</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>reset_pc_seen</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>illegal_seen</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>trap_seen</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>imem_pending</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>imem_saved_addr[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>imem_saved_addr[6:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>imem_saved_addr[7]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>imem_saved_addr[31:8]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dmem_pending</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dmem_saved_wr</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dmem_saved_addr[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dmem_saved_addr[2:1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dmem_saved_addr[3]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dmem_saved_addr[7:4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dmem_saved_addr[8]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dmem_saved_addr[31:9]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dmem_saved_wdata[3:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dmem_saved_wdata[11:4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dmem_saved_wdata[12]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dmem_saved_wdata[13]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dmem_saved_wdata[14]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dmem_saved_wdata[17:15]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dmem_saved_wdata[18]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dmem_saved_wdata[19]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dmem_saved_wdata[21:20]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dmem_saved_wdata[24:22]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dmem_saved_wdata[25]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dmem_saved_wdata[27:26]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dmem_saved_wdata[28]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>dmem_saved_wdata[31:29]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>dmem_saved_mode[2:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>load_word[1:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>load_word[3:2]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>load_word[11:4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>load_word[12]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>load_word[13]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>load_word[14]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>load_word[17:15]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>load_word[18]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>load_word[19]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>load_word[21:20]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>load_word[24:22]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>load_word[25]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>load_word[27:26]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>load_word[28]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>load_word[31:29]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>load_half[1:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>load_half[3:2]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>load_half[11:4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>load_half[12]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>load_half[13]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>load_half[14]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>load_half[15]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>load_byte[1:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>load_byte[3:2]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>load_byte[7:4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr></table><br clear=all>
+<hr>
+<a name="Branch"></a>
+Branch Coverage for Module : <a href="mod10.html" >tb_core_sanity</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Line No.</th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s6">
+<td>Branches</td>
+<td></td>
+<td class="rt">129</td>
+<td class="rt">90</td>
+<td class="rt">69.77 </td>
+</tr><tr class="s8">
+<td>IF</td>
+<td class="rt">311</td>
+<td class="rt">6</td>
+<td class="rt">5</td>
+<td class="rt">83.33 </td>
+</tr><tr class="s7">
+<td>IF</td>
+<td class="rt">377</td>
+<td class="rt">17</td>
+<td class="rt">12</td>
+<td class="rt">70.59 </td>
+</tr><tr class="s8">
+<td>IF</td>
+<td class="rt">473</td>
+<td class="rt">16</td>
+<td class="rt">13</td>
+<td class="rt">81.25 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">696</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">699</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">702</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">705</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">708</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">712</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">715</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">718</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">735</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">772</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">774</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">784</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">793</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">799</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">804</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">810</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">815</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">819</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">821</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s10">
+<td>IF</td>
+<td class="rt">843</td>
+<td class="rt">2</td>
+<td class="rt">2</td>
+<td class="rt">100.00</td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">848</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s5">
+<td>IF</td>
+<td class="rt">863</td>
+<td class="rt">2</td>
+<td class="rt">1</td>
+<td class="rt">50.00 </td>
+</tr><tr class="s8">
+<td>CASE</td>
+<td class="rt">150</td>
+<td class="rt">46</td>
+<td class="rt">37</td>
+<td class="rt">80.43 </td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+311                if (rst) begin
+                   <font color = "green">-1-</font>  
+312                    imem_ready          <= 1'b0;
+           <font color = "green">            ==></font>
+313                    imem_rdata          <= 32'h0000_0013; // NOP
+314                    imem_resp_addr      <= 32'b0;
+315                    imem_error          <= 1'b0;
+316                    imem_pending        <= 1'b0;
+317                    imem_saved_addr     <= 32'b0;
+318                    imem_delay_count    <= 0;
+319                    imem_response_count <= 0;
+320                    imem_wait_cycles     <= 0;
+321                end
+322                else begin
+323                    imem_ready <= 1'b0;
+324                    imem_error <= 1'b0;
+325        
+326                    if (imem_pending) begin
+                       <font color = "green">-2-</font>  
+327                        if (imem_delay_count == 0) begin
+                           <font color = "green">-3-</font>  
+328                            imem_ready     <= 1'b1;
+329                            imem_resp_addr <= imem_saved_addr;
+330                            if (imem_saved_addr[1:0] != 2'b00 ||
+                               <font color = "red">-4-</font>  
+331                                (imem_saved_addr >> 2) >= IMEM_WORDS) begin
+332                                imem_rdata <= 32'h0000_0013;
+           <font color = "red">                        ==></font>
+333                                imem_error <= 1'b1;
+334                            end
+335                            else begin
+336                                imem_rdata <= imem[imem_saved_addr[9:2]];
+           <font color = "green">                        ==></font>
+337                            end
+338                            imem_pending        <= 1'b0;
+339                            imem_response_count <= imem_response_count + 1;
+340                        end
+341                        else begin
+342                            imem_delay_count <= imem_delay_count - 1;
+           <font color = "green">                    ==></font>
+343                        end
+344                    end
+345                    else if (imem_req) begin
+                            <font color = "green">-5-</font>  
+346                        imem_pending    <= 1'b1;
+           <font color = "green">                ==></font>
+347                        imem_saved_addr <= imem_addr;
+348                        imem_delay_count <= 1; // add wait states to exercise IF hold
+349                        imem_wait_cycles <= imem_wait_cycles + 1;
+350                    end
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>-4-</th><th nowrap width=80>-5-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+377                if (rst) begin
+                   <font color = "green">-1-</font>  
+378                    dmem_ready       <= 1'b0;
+           <font color = "green">            ==></font>
+379                    dmem_rdata       <= 32'b0;
+380                    dmem_error       <= 1'b0;
+381                    dmem_pending     <= 1'b0;
+382                    dmem_saved_wr    <= 1'b0;
+383                    dmem_saved_addr  <= 32'b0;
+384                    dmem_saved_wdata <= 32'b0;
+385                    dmem_saved_mode  <= 3'b0;
+386                    dmem_delay_count <= 0;
+387                    data_read_count  <= 0;
+388                    data_write_count <= 0;
+389                    dmem_wait_cycles <= 0;
+390                end
+391                else begin
+392                    dmem_ready <= 1'b0;
+393                    dmem_error <= 1'b0;
+394        
+395                    if (dmem_pending) begin
+                       <font color = "green">-2-</font>  
+396                        if (dmem_delay_count == 0) begin
+                           <font color = "green">-3-</font>  
+397                            dmem_ready <= 1'b1;
+398        
+399                            if (dmem_saved_addr >= DMEM_BYTES) begin
+                               <font color = "red">-4-</font>  
+400                                dmem_error <= 1'b1;
+           <font color = "red">                        ==></font>
+401                                dmem_rdata <= 32'b0;
+402                            end
+403                            else if (dmem_saved_wr) begin
+                                    <font color = "green">-5-</font>  
+404                                case (dmem_saved_mode)
+                                   <font color = "red">-6-</font>  
+405                                    3'b000: begin // SB
+406                                        dmem[dmem_saved_addr] <= dmem_saved_wdata[7:0];
+           <font color = "green">                                ==></font>
+407                                    end
+408                                    3'b001: begin // SH
+409                                        if (dmem_saved_addr + 1 < DMEM_BYTES) begin
+                                           <font color = "red">-7-</font>  
+410                                            dmem[dmem_saved_addr]   <= dmem_saved_wdata[7:0];
+           <font color = "green">                                    ==></font>
+411                                            dmem[dmem_saved_addr+1] <= dmem_saved_wdata[15:8];
+412                                        end
+413                                        else dmem_error <= 1'b1;
+           <font color = "red">                                ==></font>
+414                                    end
+415                                    3'b010: begin // SW
+416                                        if (dmem_saved_addr + 3 < DMEM_BYTES) begin
+                                           <font color = "red">-8-</font>  
+417                                            dmem[dmem_saved_addr]   <= dmem_saved_wdata[7:0];
+           <font color = "green">                                    ==></font>
+418                                            dmem[dmem_saved_addr+1] <= dmem_saved_wdata[15:8];
+419                                            dmem[dmem_saved_addr+2] <= dmem_saved_wdata[23:16];
+420                                            dmem[dmem_saved_addr+3] <= dmem_saved_wdata[31:24];
+421                                        end
+422                                        else dmem_error <= 1'b1;
+           <font color = "red">                                ==></font>
+423                                    end
+424                                    default: dmem_error <= 1'b1;
+           <font color = "red">                            ==></font>
+425                                endcase
+426                                data_write_count <= data_write_count + 1;
+427                            end
+428                            else begin
+429                                load_word = {dmem[dmem_saved_addr+3],
+430                                             dmem[dmem_saved_addr+2],
+431                                             dmem[dmem_saved_addr+1],
+432                                             dmem[dmem_saved_addr]};
+433                                load_half = {dmem[dmem_saved_addr+1],
+434                                             dmem[dmem_saved_addr]};
+435                                load_byte = dmem[dmem_saved_addr];
+436        
+437                                case (dmem_saved_mode)
+                                   <font color = "red">-9-</font>  
+438                                    3'b000: dmem_rdata <= {{24{load_byte[7]}}, load_byte}; // LB
+           <font color = "green">                            ==></font>
+439                                    3'b001: dmem_rdata <= {{16{load_half[15]}}, load_half}; // LH
+           <font color = "green">                            ==></font>
+440                                    3'b010: dmem_rdata <= load_word;                       // LW
+           <font color = "green">                            ==></font>
+441                                    3'b011: dmem_rdata <= {24'b0, load_byte};              // LBU
+           <font color = "green">                            ==></font>
+442                                    3'b100: dmem_rdata <= {16'b0, load_half};              // LHU
+           <font color = "green">                            ==></font>
+443                                    default: begin
+444                                        dmem_rdata <= 32'b0;
+           <font color = "red">                                ==></font>
+445                                        dmem_error <= 1'b1;
+446                                    end
+447                                endcase
+448                                data_read_count <= data_read_count + 1;
+449                            end
+450        
+451                            dmem_pending <= 1'b0;
+452                        end
+453                        else begin
+454                            dmem_delay_count <= dmem_delay_count - 1;
+           <font color = "green">                    ==></font>
+455                        end
+456                    end
+457                    else if (dmem_req) begin
+                            <font color = "green">-10-</font>  
+458                        dmem_pending     <= 1'b1;
+           <font color = "green">                ==></font>
+459                        dmem_saved_wr    <= dmem_wr;
+460                        dmem_saved_addr  <= dmem_addr;
+461                        dmem_saved_wdata <= dmem_wdata;
+462                        dmem_saved_mode  <= dmem_acc_mode;
+463                        dmem_delay_count <= 2; // exercise MW backpressure
+464                        dmem_wait_cycles <= dmem_wait_cycles + 1;
+465                    end
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>-4-</th><th nowrap width=80>-5-</th><th nowrap width=80>-6-</th><th nowrap width=80>-7-</th><th nowrap width=80>-8-</th><th nowrap width=80>-9-</th><th nowrap width=80>-10-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>3'b000 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>3'b001 </td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>3'b001 </td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>3'b010 </td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>3'b010 </td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b000 </td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b001 </td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b010 </td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b011 </td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b100 </td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+473                if (rst) begin
+                   <font color = "green">-1-</font>  
+474                    reset_pc_seen <= 1'b0;
+           <font color = "green">            ==></font>
+475                    illegal_seen  <= 1'b0;
+476                    trap_seen     <= 1'b0;
+477                    branch_count  <= 0;
+478                    jal_count     <= 0;
+479                    jalr_count    <= 0;
+480                    retired_instruction_count <= 0;
+481                    for (cov_reset_i=0; cov_reset_i<37; cov_reset_i=cov_reset_i+1)
+482                        rv32i_cov[cov_reset_i] <= 0;
+483                end
+484                else begin
+485                    if (imem_req && (imem_addr == RESET_PC))
+                       <font color = "green">-2-</font>  
+486                        reset_pc_seen <= 1'b1;
+           <font color = "green">                ==></font>
+                           MISSING_ELSE
+           <font color = "green">                ==></font>
+487                    if (illegal_inst_dbg)
+                       <font color = "red">-3-</font>  
+488                        illegal_seen <= 1'b1;
+           <font color = "red">                ==></font>
+                           MISSING_ELSE
+           <font color = "green">                ==></font>
+489                    if (trap_taken)
+                       <font color = "red">-4-</font>  
+490                        trap_seen <= 1'b1;
+           <font color = "red">                ==></font>
+                           MISSING_ELSE
+           <font color = "green">                ==></font>
+491                    if (core_instruction_retire) begin
+                       <font color = "green">-5-</font>  
+492                        cov_index = rv32i_cov_index(inst_debug);
+493                        if (cov_index >= 0) begin
+                           <font color = "red">-6-</font>  
+494                            rv32i_cov[cov_index] <= rv32i_cov[cov_index] + 1;
+           <font color = "green">                    ==></font>
+495                            retired_instruction_count <= retired_instruction_count + 1;
+496                        end
+                           MISSING_ELSE
+           <font color = "red">                ==></font>
+497                    end
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+498                    if (br_taken_dbg)
+                       <font color = "green">-7-</font>  
+499                        branch_count <= branch_count + 1;
+           <font color = "green">                ==></font>
+                           MISSING_ELSE
+           <font color = "green">                ==></font>
+500                    if (inst_debug[6:0] == 7'b1101111 && rf_we)
+                       <font color = "green">-8-</font>  
+501                        jal_count <= jal_count + 1;
+           <font color = "green">                ==></font>
+                           MISSING_ELSE
+           <font color = "green">                ==></font>
+502                    if (inst_debug[6:0] == 7'b1100111 && rf_we)
+                       <font color = "green">-9-</font>  
+503                        jalr_count <= jalr_count + 1;
+           <font color = "green">                ==></font>
+                           MISSING_ELSE
+           <font color = "green">                ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>-4-</th><th nowrap width=80>-5-</th><th nowrap width=80>-6-</th><th nowrap width=80>-7-</th><th nowrap width=80>-8-</th><th nowrap width=80>-9-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+696                if (!reset_pc_seen)
+                   <font color = "red">-1-</font>  
+697                    $fatal(1, "FAIL: first instruction fetch was not observed at RESET_PC");
+           <font color = "red">            ==></font>
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+699                if (branch_count < 6)
+                   <font color = "red">-1-</font>  
+700                    $fatal(1, "FAIL: expected six taken branches, observed %0d", branch_count);
+           <font color = "red">            ==></font>
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+702                if (jal_count < 1)
+                   <font color = "red">-1-</font>  
+703                    $fatal(1, "FAIL: JAL was not observed");
+           <font color = "red">            ==></font>
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+705                if (jalr_count < 1)
+                   <font color = "red">-1-</font>  
+706                    $fatal(1, "FAIL: JALR was not observed");
+           <font color = "red">            ==></font>
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+708                if (data_read_count < 6 || data_write_count < 3)
+                   <font color = "red">-1-</font>  
+709                    $fatal(1, "FAIL: memory transactions missing (reads=%0d writes=%0d)",
+           <font color = "red">            ==></font>
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+712                if (imem_wait_cycles == 0 || dmem_wait_cycles == 0)
+                   <font color = "red">-1-</font>  
+713                    $fatal(1, "FAIL: expected instruction/data memory wait states were not exercised");
+           <font color = "red">            ==></font>
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+715                if (illegal_seen)
+                   <font color = "red">-1-</font>  
+716                    $fatal(1, "FAIL: illegal instruction indication asserted");
+           <font color = "red">            ==></font>
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+718                if (trap_seen)
+                   <font color = "red">-1-</font>  
+719                    $fatal(1, "FAIL: unexpected trap observed in base RV32I test");
+           <font color = "red">            ==></font>
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+735                if (not_covered_count != 0)
+                   <font color = "red">-1-</font>  
+736                    $fatal(1, "RV32I functional coverage incomplete: %0d mnemonics missing", not_covered_count);
+           <font color = "red">            ==></font>
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+772                if (dut.csr_reg_i.csr_mem[1][11] !== 1'b1)
+                   <font color = "red">-1-</font>  
+773                    $fatal(1, "FAIL: mie.MEIE was not configured");
+           <font color = "red">            ==></font>
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+774                if (dut.csr_reg_i.csr_mem[0][3] !== 1'b1)
+                   <font color = "red">-1-</font>  
+775                    $fatal(1, "FAIL: mstatus.MIE was not configured");
+           <font color = "red">            ==></font>
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+784                if (dut.external_irq_taken_MW !== 1'b1)
+                   <font color = "red">-1-</font>  
+785                    $fatal(1, "FAIL: external interrupt was not qualified; check data_wait/redirect gating");
+           <font color = "red">            ==></font>
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+793                if (dut.csr_reg_i.csr_mem[4] !== 32'h8000_000B)
+                   <font color = "red">-1-</font>  
+794                    $fatal(1, "FAIL: mcause expected 8000000B, got %08h",
+           <font color = "red">            ==></font>
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+799                if (dut.csr_reg_i.csr_mem[5] !== 32'h0000_0000)
+                   <font color = "red">-1-</font>  
+800                    $fatal(1, "FAIL: mtval expected 00000000, got %08h",
+           <font color = "red">            ==></font>
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+804                if (dut.csr_reg_i.csr_mem[3][1:0] !== 2'b00)
+                   <font color = "red">-1-</font>  
+805                    $fatal(1, "FAIL: mepc is not 4-byte aligned: %08h",
+           <font color = "red">            ==></font>
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+810                if (epc_debug !== 32'h0000_0100)
+                   <font color = "red">-1-</font>  
+811                    $fatal(1, "FAIL: trap redirect expected 00000100, got %08h",
+           <font color = "red">            ==></font>
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+815                if (trap_taken !== 1'b1)
+                   <font color = "red">-1-</font>  
+816                    $fatal(1, "FAIL: trap_taken/epc_taken was not asserted on entry");
+           <font color = "red">            ==></font>
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+819                if (dut.csr_reg_i.csr_mem[0][3] !== 1'b0)
+                   <font color = "red">-1-</font>  
+820                    $fatal(1, "FAIL: mstatus.MIE was not cleared on interrupt entry");
+           <font color = "red">            ==></font>
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+821                if (dut.csr_reg_i.csr_mem[0][7] !== 1'b1)
+                   <font color = "red">-1-</font>  
+822                    $fatal(1, "FAIL: mstatus.MPIE did not capture previous MIE=1");
+           <font color = "red">            ==></font>
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+843                    if (reg_num == 0)
+                       <font color = "green">-1-</font>  
+844                        actual = 32'b0;
+           <font color = "green">                ==></font>
+845                    else
+846                        actual = dut.reg_file_i.reg_mem[reg_num];
+           <font color = "green">                ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+848                    if (actual !== expected) begin
+                       <font color = "red">-1-</font>  
+849                        $display("FAIL: x%0d expected %08h, got %08h",
+           <font color = "red">                ==></font>
+850                                 reg_num, expected, actual);
+851                        $fatal(1, "CORE SANITY FAILED");
+852                    end
+853                    else begin
+854                        $display("PASS: x%0d = %08h", reg_num, actual);
+           <font color = "green">                ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+863                    if (dmem[address] !== expected) begin
+                       <font color = "red">-1-</font>  
+864                        $display("FAIL: DMEM[%04h] expected %02h, got %02h",
+           <font color = "red">                ==></font>
+865                                 address, expected, dmem[address]);
+866                        $fatal(1, "CORE SANITY FAILED");
+867                    end
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uRed">
+<td align=center>1</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+150                    case(op)
+                       <font color = "red">-1-</font>  
+151                      7'b0110011: case({f7,f3})
+                                     <font color = "red">-2-</font>  
+152                        {7'b0000000,3'b000}: rv32i_cov_index=0;  // ADD
+           <font color = "green">                ==></font>
+153                        {7'b0100000,3'b000}: rv32i_cov_index=1;  // SUB
+           <font color = "green">                ==></font>
+154                        {7'b0000000,3'b001}: rv32i_cov_index=2;  // SLL
+           <font color = "green">                ==></font>
+155                        {7'b0000000,3'b010}: rv32i_cov_index=3;  // SLT
+           <font color = "green">                ==></font>
+156                        {7'b0000000,3'b011}: rv32i_cov_index=4;  // SLTU
+           <font color = "green">                ==></font>
+157                        {7'b0000000,3'b100}: rv32i_cov_index=5;  // XOR
+           <font color = "green">                ==></font>
+158                        {7'b0000000,3'b101}: rv32i_cov_index=6;  // SRL
+           <font color = "green">                ==></font>
+159                        {7'b0100000,3'b101}: rv32i_cov_index=7;  // SRA
+           <font color = "green">                ==></font>
+160                        {7'b0000000,3'b110}: rv32i_cov_index=8;  // OR
+           <font color = "green">                ==></font>
+161                        {7'b0000000,3'b111}: rv32i_cov_index=9;  // AND
+           <font color = "green">                ==></font>
+162                        default: rv32i_cov_index=-1;
+           <font color = "red">                ==></font>
+163                      endcase
+164                      7'b0010011: case(f3)
+                                     <font color = "red">-3-</font>  
+165                        3'b000: rv32i_cov_index=10; // ADDI
+           <font color = "green">                ==></font>
+166                        3'b010: rv32i_cov_index=11; // SLTI
+           <font color = "green">                ==></font>
+167                        3'b011: rv32i_cov_index=12; // SLTIU
+           <font color = "green">                ==></font>
+168                        3'b100: rv32i_cov_index=13; // XORI
+           <font color = "green">                ==></font>
+169                        3'b110: rv32i_cov_index=14; // ORI
+           <font color = "green">                ==></font>
+170                        3'b111: rv32i_cov_index=15; // ANDI
+           <font color = "green">                ==></font>
+171                        3'b001: if(f7==7'b0000000) rv32i_cov_index=16; // SLLI
+                                   <font color = "red">-4-</font>  
+           <font color = "green">                ==></font>
+                           MISSING_ELSE
+           <font color = "red">                ==></font>
+172                        3'b101: begin
+173                          if(f7==7'b0000000) rv32i_cov_index=17; // SRLI
+                             <font color = "green">-5-</font>  
+           <font color = "green">                  ==></font>
+174                          else if(f7==7'b0100000) rv32i_cov_index=18; // SRAI
+                                  <font color = "red">-6-</font>  
+           <font color = "green">                  ==></font>
+                             MISSING_ELSE
+           <font color = "red">                  ==></font>
+175                        end
+176                        default: rv32i_cov_index=-1;
+           <font color = "red">                ==></font>
+177                      endcase
+178                      7'b0000011: case(f3)
+                                     <font color = "red">-7-</font>  
+179                        3'b000: rv32i_cov_index=19; // LB
+           <font color = "green">                ==></font>
+180                        3'b001: rv32i_cov_index=20; // LH
+           <font color = "green">                ==></font>
+181                        3'b010: rv32i_cov_index=21; // LW
+           <font color = "green">                ==></font>
+182                        3'b100: rv32i_cov_index=22; // LBU
+           <font color = "green">                ==></font>
+183                        3'b101: rv32i_cov_index=23; // LHU
+           <font color = "green">                ==></font>
+184                        default: rv32i_cov_index=-1;
+           <font color = "red">                ==></font>
+185                      endcase
+186                      7'b0100011: case(f3)
+                                     <font color = "red">-8-</font>  
+187                        3'b000: rv32i_cov_index=24; // SB
+           <font color = "green">                ==></font>
+188                        3'b001: rv32i_cov_index=25; // SH
+           <font color = "green">                ==></font>
+189                        3'b010: rv32i_cov_index=26; // SW
+           <font color = "green">                ==></font>
+190                        default: rv32i_cov_index=-1;
+           <font color = "red">                ==></font>
+191                      endcase
+192                      7'b1100011: case(f3)
+                                     <font color = "red">-9-</font>  
+193                        3'b000: rv32i_cov_index=27; // BEQ
+           <font color = "green">                ==></font>
+194                        3'b001: rv32i_cov_index=28; // BNE
+           <font color = "green">                ==></font>
+195                        3'b100: rv32i_cov_index=29; // BLT
+           <font color = "green">                ==></font>
+196                        3'b101: rv32i_cov_index=30; // BGE
+           <font color = "green">                ==></font>
+197                        3'b110: rv32i_cov_index=31; // BLTU
+           <font color = "green">                ==></font>
+198                        3'b111: rv32i_cov_index=32; // BGEU
+           <font color = "green">                ==></font>
+199                        default: rv32i_cov_index=-1;
+           <font color = "red">                ==></font>
+200                      endcase
+201                      7'b1101111: rv32i_cov_index=33; // JAL
+           <font color = "green">              ==></font>
+202                      7'b1100111: if(f3==3'b000) rv32i_cov_index=34; // JALR
+                                     <font color = "red">-10-</font>  
+           <font color = "green">              ==></font>
+                         MISSING_ELSE
+           <font color = "red">              ==></font>
+203                      7'b0110111: rv32i_cov_index=35; // LUI
+           <font color = "green">              ==></font>
+204                      7'b0010111: rv32i_cov_index=36; // AUIPC
+           <font color = "green">              ==></font>
+205                      default: rv32i_cov_index=-1;
+           <font color = "red">              ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>-4-</th><th nowrap width=80>-5-</th><th nowrap width=80>-6-</th><th nowrap width=80>-7-</th><th nowrap width=80>-8-</th><th nowrap width=80>-9-</th><th nowrap width=80>-10-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>7'b0110011 </td>
+<td align=center>{7'b0, 3'b0} </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0110011 </td>
+<td align=center>{7'b0100000, 3'b0} </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0110011 </td>
+<td align=center>{7'b0, 3'b1} </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0110011 </td>
+<td align=center>{7'b0, 3'b010} </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0110011 </td>
+<td align=center>{7'b0, 3'b011} </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0110011 </td>
+<td align=center>{7'b0, 3'b100} </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0110011 </td>
+<td align=center>{7'b0, 3'b101} </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0110011 </td>
+<td align=center>{7'b0100000, 3'b101} </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0110011 </td>
+<td align=center>{7'b0, 3'b110} </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0110011 </td>
+<td align=center>{7'b0, 3'b111} </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b0110011 </td>
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0010011 </td>
+<td align=center nowrap>-</td>
+<td align=center>3'b000 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0010011 </td>
+<td align=center nowrap>-</td>
+<td align=center>3'b010 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0010011 </td>
+<td align=center nowrap>-</td>
+<td align=center>3'b011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0010011 </td>
+<td align=center nowrap>-</td>
+<td align=center>3'b100 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0010011 </td>
+<td align=center nowrap>-</td>
+<td align=center>3'b110 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0010011 </td>
+<td align=center nowrap>-</td>
+<td align=center>3'b111 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0010011 </td>
+<td align=center nowrap>-</td>
+<td align=center>3'b001 </td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b0010011 </td>
+<td align=center nowrap>-</td>
+<td align=center>3'b001 </td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0010011 </td>
+<td align=center nowrap>-</td>
+<td align=center>3'b101 </td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0010011 </td>
+<td align=center nowrap>-</td>
+<td align=center>3'b101 </td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b0010011 </td>
+<td align=center nowrap>-</td>
+<td align=center>3'b101 </td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b0010011 </td>
+<td align=center nowrap>-</td>
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0000011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b000 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0000011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b001 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0000011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b010 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0000011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b100 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0000011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b101 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b0000011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0100011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b000 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0100011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b001 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0100011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b010 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b0100011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b1100011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b000 </td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b1100011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b001 </td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b1100011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b100 </td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b1100011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b101 </td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b1100011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b110 </td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b1100011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b111 </td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b1100011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b1101111 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b1100111 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b1100111 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0110111 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0010111 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<div class="ui-layout-center-inner-north">
+<div id="center-bread-crumb" class="breadCrumb module urg-margin-bottom">
+  <ul name="inst_tag_10">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+  <ul name="tag_tb_core_sanity">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+</div>
+</div>
+</div>
+<div class="ui-layout-south">
+<table align=center><tr><td class="s0 cl">0%</td>
+<td class="s1 cl">10%</td>
+<td class="s2 cl">20%</td>
+<td class="s3 cl">30%</td>
+<td class="s4 cl">40%</td>
+<td class="s5 cl">50%</td>
+<td class="s6 cl">60%</td>
+<td class="s7 cl">70%</td>
+<td class="s8 cl">80%</td>
+<td class="s9 cl">90%</td>
+<td class="s10 cl">100%</td></tr></table></div>
+</body>
+</html>

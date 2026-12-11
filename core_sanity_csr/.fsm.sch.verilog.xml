@@ -1,0 +1,8 @@
+<Command name="schRTLInfo"  delimiter="."  >
+<RTLBlock >
+<RTLInfo   name="mem_acc_mode_MW_0"  type="2"  fileName="/home/user/Documents/1tops/core_sanity_csr/processor_soc.v"  >
+    <Seg beginLine="41"  endLine="668"  />
+  </RTLInfo>
+<Instance name="tb_core_sanity.dut"  />
+</RTLBlock>
+</Command>

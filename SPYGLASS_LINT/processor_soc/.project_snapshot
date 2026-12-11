@@ -1,0 +1,43 @@
+##Data Import Section
+
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/processor_soc.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/processor_soc.prj #LineNumber:13
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/pc.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/processor_soc.prj #LineNumber:15
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/inst_dec.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/processor_soc.prj #LineNumber:17
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/reg_file.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/processor_soc.prj #LineNumber:19
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/controller.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/processor_soc.prj #LineNumber:21
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/imm_gen.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/processor_soc.prj #LineNumber:23
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/alu.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/processor_soc.prj #LineNumber:25
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/adder_unit.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/processor_soc.prj #LineNumber:27
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/br_cond.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/processor_soc.prj #LineNumber:29
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/csr_reg.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/processor_soc.prj #LineNumber:31
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/hazard_unit.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/processor_soc.prj #LineNumber:33
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/mux_2x1.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/processor_soc.prj #LineNumber:35
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/mux_4x1.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/processor_soc.prj #LineNumber:37
+
+##Common Options Section
+
+set_option projectwdir /home/user/Documents/1tops/SPYGLASS_LINT
+set_option language_mode mixed
+set_option designread_enable_synthesis no
+set_option designread_disable_flatten no
+set_option top processor_soc
+set_option active_methodology /home/sysn/spyglass/U-2023.03-SP2/SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff
+
+
+##Goal Setup Section
+
+current_methodology $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff
+

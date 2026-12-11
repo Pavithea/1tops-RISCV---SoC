@@ -1,0 +1,187 @@
+Command: /home/user/Documents/1tops/core_sanity_csr/./simv_csr -no_save -cm line+cond+branch+tgl+fsm -cm_dir coverage/csr_coverage.vdb -l simulation_cov.log, then run urg -full64 -dir coverage/csr_coverage.vdb -report coverage/csr_coverage_report -l urg.log.
+Chronologic VCS simulator copyright 1991-2023
+Contains Synopsys proprietary information.
+Compiler version U-2023.03_Full64; Runtime version U-2023.03_Full64;  Dec  5 02:10 2026
+*Verdi* Loading libsscore_vcs202303.so
+FSDB Dumper for VCS, Release Verdi_U-2023.03-SP1, Linux x86_64/64bit, 05/28/2023
+(C) 1996 - 2023 by Synopsys, Inc.
+*Verdi* FSDB WARNING: The FSDB file already exists. Overwriting the FSDB file may crash the programs that are using this file.
+*Verdi* : Create FSDB file 'core_sanity.fsdb'
+*Verdi* : Begin traversing the scope (tb_core_sanity), layer (0).
+*Verdi* : Enable +all dumping.
+*Verdi* : End of traversing.
+
+==================================================
+ RV32I CORE SANITY TEST START
+==================================================
+PASS: Standalone CSR directed tests completed
+[CSR_DIAG][DE] t=3095000000 pc=000000d0 inst=340b93f3 csr=340 funct3=001 rs1=23 rd=7 csr_rd_DE=1 csr_wr_DE=1 mret_DE=0
+[CSR_DIAG][MW] t=3105000000 pc=000000d0 inst=340b93f3 csr=340 funct3=001 csr_rd_MW=1 csr_wr_MW=1 csr_access=1 funct3_valid=1 addr_implemented=1 read_only=0 write_attempt=1 illegal_csr=0 exception_block=0 exception=0 cause=00000000 value=00000000
+[CSR_DIAG][DE] t=3135000000 pc=000000d4 inst=340013f3 csr=340 funct3=001 rs1=0 rd=7 csr_rd_DE=1 csr_wr_DE=1 mret_DE=0
+[CSR_DIAG][MW] t=3145000000 pc=000000d4 inst=340013f3 csr=340 funct3=001 csr_rd_MW=1 csr_wr_MW=1 csr_access=1 funct3_valid=1 addr_implemented=1 read_only=0 write_attempt=1 illegal_csr=0 exception_block=0 exception=0 cause=00000000 value=00000000
+[CSR_DIAG][DE] t=3175000000 pc=000000d8 inst=3400a3f3 csr=340 funct3=010 rs1=1 rd=7 csr_rd_DE=1 csr_wr_DE=1 mret_DE=0
+[CSR_DIAG][MW] t=3185000000 pc=000000d8 inst=3400a3f3 csr=340 funct3=010 csr_rd_MW=1 csr_wr_MW=1 csr_access=1 funct3_valid=1 addr_implemented=1 read_only=0 write_attempt=1 illegal_csr=0 exception_block=0 exception=0 cause=00000000 value=00000000
+[CSR_DIAG][DE] t=3215000000 pc=000000dc inst=340133f3 csr=340 funct3=011 rs1=2 rd=7 csr_rd_DE=1 csr_wr_DE=1 mret_DE=0
+[CSR_DIAG][MW] t=3225000000 pc=000000dc inst=340133f3 csr=340 funct3=011 csr_rd_MW=1 csr_wr_MW=1 csr_access=1 funct3_valid=1 addr_implemented=1 read_only=0 write_attempt=1 illegal_csr=0 exception_block=0 exception=0 cause=00000000 value=00000000
+[CSR_DIAG][DE] t=3255000000 pc=000000e0 inst=340fd3f3 csr=340 funct3=101 rs1=31 rd=7 csr_rd_DE=1 csr_wr_DE=1 mret_DE=0
+[CSR_DIAG][MW] t=3265000000 pc=000000e0 inst=340fd3f3 csr=340 funct3=101 csr_rd_MW=1 csr_wr_MW=1 csr_access=1 funct3_valid=1 addr_implemented=1 read_only=0 write_attempt=1 illegal_csr=0 exception_block=0 exception=0 cause=00000000 value=00000000
+[CSR_DIAG][DE] t=3295000000 pc=000000e4 inst=340463f3 csr=340 funct3=110 rs1=8 rd=7 csr_rd_DE=1 csr_wr_DE=1 mret_DE=0
+[CSR_DIAG][MW] t=3305000000 pc=000000e4 inst=340463f3 csr=340 funct3=110 csr_rd_MW=1 csr_wr_MW=1 csr_access=1 funct3_valid=1 addr_implemented=1 read_only=0 write_attempt=1 illegal_csr=0 exception_block=0 exception=0 cause=00000000 value=00000000
+[CSR_DIAG][DE] t=3335000000 pc=000000e8 inst=340ff3f3 csr=340 funct3=111 rs1=31 rd=7 csr_rd_DE=1 csr_wr_DE=1 mret_DE=0
+[CSR_DIAG][MW] t=3345000000 pc=000000e8 inst=340ff3f3 csr=340 funct3=111 csr_rd_MW=1 csr_wr_MW=1 csr_access=1 funct3_valid=1 addr_implemented=1 read_only=0 write_attempt=1 illegal_csr=0 exception_block=0 exception=0 cause=00000000 value=00000000
+[CSR_DIAG][DE] t=3375000000 pc=000000ec inst=305b93f3 csr=305 funct3=001 rs1=23 rd=7 csr_rd_DE=1 csr_wr_DE=1 mret_DE=0
+[CSR_DIAG][MW] t=3385000000 pc=000000ec inst=305b93f3 csr=305 funct3=001 csr_rd_MW=1 csr_wr_MW=1 csr_access=1 funct3_valid=1 addr_implemented=1 read_only=0 write_attempt=1 illegal_csr=0 exception_block=0 exception=0 cause=00000000 value=00000000
+[CSR_DIAG][DE] t=3415000000 pc=000000f0 inst=305013f3 csr=305 funct3=001 rs1=0 rd=7 csr_rd_DE=1 csr_wr_DE=1 mret_DE=0
+[CSR_DIAG][MW] t=3425000000 pc=000000f0 inst=305013f3 csr=305 funct3=001 csr_rd_MW=1 csr_wr_MW=1 csr_access=1 funct3_valid=1 addr_implemented=1 read_only=0 write_attempt=1 illegal_csr=0 exception_block=0 exception=0 cause=00000000 value=00000000
+[CSR_DIAG][DE] t=3455000000 pc=000000f4 inst=341b93f3 csr=341 funct3=001 rs1=23 rd=7 csr_rd_DE=1 csr_wr_DE=1 mret_DE=0
+[CSR_DIAG][MW] t=3465000000 pc=000000f4 inst=341b93f3 csr=341 funct3=001 csr_rd_MW=1 csr_wr_MW=1 csr_access=1 funct3_valid=1 addr_implemented=1 read_only=0 write_attempt=1 illegal_csr=0 exception_block=0 exception=0 cause=00000000 value=00000000
+[CSR_DIAG][DE] t=3495000000 pc=000000f8 inst=341013f3 csr=341 funct3=001 rs1=0 rd=7 csr_rd_DE=1 csr_wr_DE=1 mret_DE=0
+[CSR_DIAG][MW] t=3505000000 pc=000000f8 inst=341013f3 csr=341 funct3=001 csr_rd_MW=1 csr_wr_MW=1 csr_access=1 funct3_valid=1 addr_implemented=1 read_only=0 write_attempt=1 illegal_csr=0 exception_block=0 exception=0 cause=00000000 value=00000000
+[CSR_DIAG][DE] t=3535000000 pc=000000fc inst=342b93f3 csr=342 funct3=001 rs1=23 rd=7 csr_rd_DE=1 csr_wr_DE=1 mret_DE=0
+[CSR_DIAG][MW] t=3545000000 pc=000000fc inst=342b93f3 csr=342 funct3=001 csr_rd_MW=1 csr_wr_MW=1 csr_access=1 funct3_valid=1 addr_implemented=1 read_only=0 write_attempt=1 illegal_csr=0 exception_block=0 exception=0 cause=00000000 value=00000000
+[CSR_DIAG][DE] t=3575000000 pc=00000100 inst=342013f3 csr=342 funct3=001 rs1=0 rd=7 csr_rd_DE=1 csr_wr_DE=1 mret_DE=0
+[CSR_DIAG][MW] t=3585000000 pc=00000100 inst=342013f3 csr=342 funct3=001 csr_rd_MW=1 csr_wr_MW=1 csr_access=1 funct3_valid=1 addr_implemented=1 read_only=0 write_attempt=1 illegal_csr=0 exception_block=0 exception=0 cause=00000000 value=00000000
+[CSR_DIAG][DE] t=3615000000 pc=00000104 inst=343b93f3 csr=343 funct3=001 rs1=23 rd=7 csr_rd_DE=1 csr_wr_DE=1 mret_DE=0
+[CSR_DIAG][MW] t=3625000000 pc=00000104 inst=343b93f3 csr=343 funct3=001 csr_rd_MW=1 csr_wr_MW=1 csr_access=1 funct3_valid=1 addr_implemented=1 read_only=0 write_attempt=1 illegal_csr=0 exception_block=0 exception=0 cause=00000000 value=00000000
+[CSR_DIAG][DE] t=3655000000 pc=00000108 inst=343013f3 csr=343 funct3=001 rs1=0 rd=7 csr_rd_DE=1 csr_wr_DE=1 mret_DE=0
+[CSR_DIAG][MW] t=3665000000 pc=00000108 inst=343013f3 csr=343 funct3=001 csr_rd_MW=1 csr_wr_MW=1 csr_access=1 funct3_valid=1 addr_implemented=1 read_only=0 write_attempt=1 illegal_csr=0 exception_block=0 exception=0 cause=00000000 value=00000000
+[CSR_DIAG][DE] t=3695000000 pc=0000010c inst=304b93f3 csr=304 funct3=001 rs1=23 rd=7 csr_rd_DE=1 csr_wr_DE=1 mret_DE=0
+[CSR_DIAG][MW] t=3705000000 pc=0000010c inst=304b93f3 csr=304 funct3=001 csr_rd_MW=1 csr_wr_MW=1 csr_access=1 funct3_valid=1 addr_implemented=1 read_only=0 write_attempt=1 illegal_csr=0 exception_block=0 exception=0 cause=00000000 value=00000000
+[CSR_DIAG][DE] t=3735000000 pc=00000110 inst=304013f3 csr=304 funct3=001 rs1=0 rd=7 csr_rd_DE=1 csr_wr_DE=1 mret_DE=0
+[CSR_DIAG][MW] t=3745000000 pc=00000110 inst=304013f3 csr=304 funct3=001 csr_rd_MW=1 csr_wr_MW=1 csr_access=1 funct3_valid=1 addr_implemented=1 read_only=0 write_attempt=1 illegal_csr=0 exception_block=0 exception=0 cause=00000000 value=00000000
+[CSR_DIAG][DE] t=3775000000 pc=00000114 inst=300b93f3 csr=300 funct3=001 rs1=23 rd=7 csr_rd_DE=1 csr_wr_DE=1 mret_DE=0
+[CSR_DIAG][MW] t=3785000000 pc=00000114 inst=300b93f3 csr=300 funct3=001 csr_rd_MW=1 csr_wr_MW=1 csr_access=1 funct3_valid=1 addr_implemented=1 read_only=0 write_attempt=1 illegal_csr=0 exception_block=0 exception=0 cause=00000000 value=00000000
+[CSR_DIAG][DE] t=3815000000 pc=00000118 inst=300013f3 csr=300 funct3=001 rs1=0 rd=7 csr_rd_DE=1 csr_wr_DE=1 mret_DE=0
+[CSR_DIAG][MW] t=3825000000 pc=00000118 inst=300013f3 csr=300 funct3=001 csr_rd_MW=1 csr_wr_MW=1 csr_access=1 funct3_valid=1 addr_implemented=1 read_only=0 write_attempt=1 illegal_csr=0 exception_block=0 exception=0 cause=00000000 value=00000000
+[CSR_DIAG][DE] t=3855000000 pc=0000011c inst=301023f3 csr=301 funct3=010 rs1=0 rd=7 csr_rd_DE=1 csr_wr_DE=1 mret_DE=0
+[CSR_DIAG][MW] t=3865000000 pc=0000011c inst=301023f3 csr=301 funct3=010 csr_rd_MW=1 csr_wr_MW=1 csr_access=1 funct3_valid=1 addr_implemented=1 read_only=0 write_attempt=0 illegal_csr=0 exception_block=0 exception=0 cause=00000000 value=00000000
+[CSR_DIAG][DE] t=3895000000 pc=00000120 inst=310023f3 csr=310 funct3=010 rs1=0 rd=7 csr_rd_DE=1 csr_wr_DE=1 mret_DE=0
+[CSR_DIAG][MW] t=3905000000 pc=00000120 inst=310023f3 csr=310 funct3=010 csr_rd_MW=1 csr_wr_MW=1 csr_access=1 funct3_valid=1 addr_implemented=1 read_only=0 write_attempt=0 illegal_csr=0 exception_block=0 exception=0 cause=00000000 value=00000000
+[CSR_DIAG][DE] t=3935000000 pc=00000124 inst=344023f3 csr=344 funct3=010 rs1=0 rd=7 csr_rd_DE=1 csr_wr_DE=1 mret_DE=0
+[CSR_DIAG][MW] t=3945000000 pc=00000124 inst=344023f3 csr=344 funct3=010 csr_rd_MW=1 csr_wr_MW=1 csr_access=1 funct3_valid=1 addr_implemented=1 read_only=0 write_attempt=0 illegal_csr=0 exception_block=0 exception=0 cause=00000000 value=00000000
+[CSR_DIAG][DE] t=3975000000 pc=00000128 inst=f11023f3 csr=f11 funct3=010 rs1=0 rd=7 csr_rd_DE=1 csr_wr_DE=1 mret_DE=0
+[CSR_DIAG][MW] t=3985000000 pc=00000128 inst=f11023f3 csr=f11 funct3=010 csr_rd_MW=1 csr_wr_MW=1 csr_access=1 funct3_valid=1 addr_implemented=1 read_only=1 write_attempt=0 illegal_csr=0 exception_block=0 exception=0 cause=00000000 value=00000000
+[CSR_DIAG][DE] t=4015000000 pc=0000012c inst=f12023f3 csr=f12 funct3=010 rs1=0 rd=7 csr_rd_DE=1 csr_wr_DE=1 mret_DE=0
+[CSR_DIAG][MW] t=4025000000 pc=0000012c inst=f12023f3 csr=f12 funct3=010 csr_rd_MW=1 csr_wr_MW=1 csr_access=1 funct3_valid=1 addr_implemented=1 read_only=1 write_attempt=0 illegal_csr=0 exception_block=0 exception=0 cause=00000000 value=00000000
+[CSR_DIAG][DE] t=4055000000 pc=00000130 inst=f13023f3 csr=f13 funct3=010 rs1=0 rd=7 csr_rd_DE=1 csr_wr_DE=1 mret_DE=0
+[CSR_DIAG][MW] t=4065000000 pc=00000130 inst=f13023f3 csr=f13 funct3=010 csr_rd_MW=1 csr_wr_MW=1 csr_access=1 funct3_valid=1 addr_implemented=1 read_only=1 write_attempt=0 illegal_csr=0 exception_block=0 exception=0 cause=00000000 value=00000000
+[CSR_DIAG][DE] t=4095000000 pc=00000134 inst=f14023f3 csr=f14 funct3=010 rs1=0 rd=7 csr_rd_DE=1 csr_wr_DE=1 mret_DE=0
+[CSR_DIAG][MW] t=4105000000 pc=00000134 inst=f14023f3 csr=f14 funct3=010 csr_rd_MW=1 csr_wr_MW=1 csr_access=1 funct3_valid=1 addr_implemented=1 read_only=1 write_attempt=0 illegal_csr=0 exception_block=0 exception=0 cause=00000000 value=00000000
+[CSR_DIAG][DE] t=4135000000 pc=00000138 inst=f15023f3 csr=f15 funct3=010 rs1=0 rd=7 csr_rd_DE=1 csr_wr_DE=1 mret_DE=0
+[CSR_DIAG][MW] t=4145000000 pc=00000138 inst=f15023f3 csr=f15 funct3=010 csr_rd_MW=1 csr_wr_MW=1 csr_access=1 funct3_valid=1 addr_implemented=1 read_only=1 write_attempt=0 illegal_csr=0 exception_block=0 exception=0 cause=00000000 value=00000000
+PASS: x0 = 00000000
+PASS: x1 = 00000005
+PASS: x2 = 00000007
+PASS: x3 = 0000000c
+PASS: x4 = 00000002
+PASS: x5 = 000000c8
+PASS: x6 = 000000c8
+PASS: x7 = 00000001
+PASS: x8 = 00000002
+PASS: x9 = 00000000
+PASS: x10 = 00000000
+PASS: x11 = 00000007
+PASS: x12 = 00000005
+PASS: x13 = 00000003
+PASS: x14 = 00000001
+PASS: x15 = 00000001
+PASS: x16 = 00000006
+PASS: x17 = 00000007
+PASS: x18 = 00000001
+PASS: x19 = 00000014
+PASS: x20 = 00000003
+PASS: x21 = 00000003
+PASS: x22 = 12345000
+PASS: x23 = ffffffff
+PASS: x24 = 0000000c
+PASS: x25 = 00000005
+PASS: x26 = 00000005
+PASS: x27 = 00000007
+PASS: x28 = 00000007
+PASS: x29 = 12345000
+PASS: x30 = 0000006f
+PASS: x31 = 000000b8
+
+==================================================
+ RV32I INSTRUCTION FUNCTIONAL COVERAGE
+==================================================
+  ADD      : 1
+  SUB      : 1
+  SLL      : 1
+  SLT      : 1
+  SLTU     : 1
+  XOR      : 1
+  SRL      : 1
+  SRA      : 1
+  OR       : 1
+  AND      : 1
+  ADDI     : 7
+  SLTI     : 1
+  SLTIU    : 1
+  XORI     : 1
+  ORI      : 1
+  ANDI     : 1
+  SLLI     : 1
+  SRLI     : 1
+  SRAI     : 1
+  LB       : 1
+  LH       : 1
+  LW       : 2
+  LBU      : 1
+  LHU      : 1
+  SB       : 1
+  SH       : 1
+  SW       : 2
+  BEQ      : 1
+  BNE      : 1
+  BLT      : 1
+  BGE      : 1
+  BLTU     : 1
+  BGEU     : 1
+  JAL      : 117
+  JALR     : 1
+  LUI      : 1
+  AUIPC    : 2
+--------------------------------------------------
+Retired recognized instructions : 162
+Covered mnemonics               : 37 / 37
+Mnemonic coverage               : 100.00%
+==================================================
+
+--------------------------------------------------
+Coverage counters:
+  Taken branches       : 124
+  JAL count            : 1
+  JALR count           : 1
+  Data-memory reads    : 12
+  Data-memory writes   : 8
+  I-memory wait cycles : 445
+  D-memory wait cycles : 20
+--------------------------------------------------
+
+==================================================
+ EXTERNAL MACHINE INTERRUPT TEST START
+==================================================
+PASS: external_irq_taken_MW asserted
+PASS: mcause = 8000000b (machine external interrupt)
+PASS: mtval = 00000000
+PASS: mepc captured aligned resume PC = 00000140
+PASS: trap redirected to mtvec = 00000180
+PASS: trap_taken asserted for interrupt entry
+PASS: mstatus updated (MIE=0, MPIE=1)
+==================================================
+ EXTERNAL MACHINE INTERRUPT TEST COMPLETED
+==================================================
+ RV32I CORE SANITY TEST COMPLETED
+Waiting for standalone CSR directed tests...
+--------------------------------------------------
+$finish called from file "tb_core_sanity.sv", line 907.
+$finish at simulation time          18615000000
+
+---------------------------------------------------------------------------
+VCS Coverage Metrics: during simulation line, cond, FSM, branch, tgl was monitored
+---------------------------------------------------------------------------
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 18615000000 fs
+CPU Time:      0.200 seconds;       Data structure size:   0.1Mb
+Sat Dec  5 02:10:28 2026

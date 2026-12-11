@@ -1,0 +1,21 @@
+##Data Import Section
+
+read_file -type sourcelist /home/user/Documents/1tops/SPYGLASS_SOC_CDC/rtl/filelist.f
+#BackRefFile:cdc.tcl #LineNumber:21
+read_file -type sgdc /home/user/Documents/1tops/SPYGLASS_SOC_CDC/constraints/constraint.sgdc
+
+##Common Options Section
+
+set_option projectwdir .
+set_option language_mode mixed
+set_option designread_enable_synthesis no
+set_option designread_disable_flatten no
+set_option top rv32i_soc_top_bootrom_spiflash
+set_option enableSV yes
+set_option libext { .v .sv .vh }
+
+
+##Goal Setup Section
+
+current_methodology $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff
+

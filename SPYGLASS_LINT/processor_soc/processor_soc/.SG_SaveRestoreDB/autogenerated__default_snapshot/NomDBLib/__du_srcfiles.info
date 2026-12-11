@@ -1,0 +1,14 @@
+13
+60 /home/user/Documents/1tops/SPYGLASS_LINT/rtl/processor_soc.v 1 7ab07a147bffb06319f0e843ea7bb8d1
+49 /home/user/Documents/1tops/SPYGLASS_LINT/rtl/pc.v 1 60bf3e0c71d8178677247ac5a2689e23
+55 /home/user/Documents/1tops/SPYGLASS_LINT/rtl/inst_dec.v 1 92a936871f77ef363f0be991fb4718a0
+55 /home/user/Documents/1tops/SPYGLASS_LINT/rtl/reg_file.v 1 94b2f6a0d84d3d8741c88ec2cf5b45f2
+57 /home/user/Documents/1tops/SPYGLASS_LINT/rtl/controller.v 1 51647fa5b41bf04c3e55113a74bef17f
+54 /home/user/Documents/1tops/SPYGLASS_LINT/rtl/imm_gen.v 1 e92e79bf7f217802cab54f8f3da849e1
+50 /home/user/Documents/1tops/SPYGLASS_LINT/rtl/alu.v 1 54efbd48d4c582923d3e1f7a0198f0d9
+57 /home/user/Documents/1tops/SPYGLASS_LINT/rtl/adder_unit.v 1 01610cae675117823afa54b417cf7835
+54 /home/user/Documents/1tops/SPYGLASS_LINT/rtl/br_cond.v 1 d38953c0311dc7ba34398253b016992e
+54 /home/user/Documents/1tops/SPYGLASS_LINT/rtl/csr_reg.v 1 69c7e1e52e75131d85dd3bd1bb5ee9e0
+58 /home/user/Documents/1tops/SPYGLASS_LINT/rtl/hazard_unit.v 1 40d4995f00291e2733214f193717f40c
+54 /home/user/Documents/1tops/SPYGLASS_LINT/rtl/mux_2x1.v 1 143f39756eb56a8462c7723ae4927d62
+54 /home/user/Documents/1tops/SPYGLASS_LINT/rtl/mux_4x1.v 1 76e8838c0641485e1e799eb703b65782

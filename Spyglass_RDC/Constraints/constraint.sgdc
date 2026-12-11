@@ -1,0 +1,23 @@
+# SpyGlass RDC constraints - RV32I SoC
+# Tool: SpyGlass U-2023.03-SP2
+# Top: rv32i_soc_top_bootrom_spiflash
+# Clock: 50 MHz => 20 ns period
+#
+# Reset architecture:
+#   rst_n : external active-low asynchronous primary reset
+#   rst_raw: RTL alias of reset_sync_i.sync_ff2 (derived reset)
+#   rst    : internally generated boot-hold reset (derived reset)
+#
+# Constrain only the external primary reset here. The internal reset
+# relationships are inferred from RTL; do not declare rst_raw as a
+# separate independent reset root.
+
+current_design rv32i_soc_top_bootrom_spiflash
+
+clock -name "rv32i_soc_top_bootrom_spiflash.clk" \
+      -domain domain1 \
+      -period 20 \
+      -edge {0 10}
+
+reset -name "rv32i_soc_top_bootrom_spiflash.rst_n" \
+      -value 0 -async
