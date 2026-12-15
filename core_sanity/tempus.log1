@@ -1,0 +1,19 @@
+
+Cadence Tempus(TM) Timing Signoff Solution.
+Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+Version:	v21.18-s100_1, built Mon Jul 24 10:44:52 PDT 2023
+Options:	
+Date:		Thu Aug  6 15:09:44 2026
+Host:		seceece45.sece.ac.in (x86_64 w/Linux 4.18.0-425.3.1.el8.x86_64) (1core*20cpus*Intel(R) Core(TM) Ultra 7 265 30720KB)
+OS:		Red Hat Enterprise Linux 8.10 (Ootpa)
+
+License:
+		[15:09:44.275897] Configured Lic search path (21.01-s002): 5280@14.139.1.126
+
+		tpsxl	Tempus Timing Signoff Solution XL	21.1	checkout succeeded
+		16 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+Change the soft stacksize limit to 0.2%RAM (62 mbytes). Set global soft_stack_size_limit to change the value.
+environment variable TMPDIR is '/tmp/ssv_tmpdir_289984_4Ua6rs'.
+Has not load the powerDB, will keep enabled
+Has not load the powerDB, will keep enabled

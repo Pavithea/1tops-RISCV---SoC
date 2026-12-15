@@ -1,4 +1,3 @@
-`timescale 1ns/1fs
 module reg_file (
     input             clk,
     input             rst,

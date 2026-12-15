@@ -1,0 +1,31 @@
+[08/06 15:09:44      0s] 
+[08/06 15:09:44      0s] Cadence Tempus(TM) Timing Signoff Solution.
+[08/06 15:09:44      0s] Copyright 2021 Cadence Design Systems, Inc. All rights reserved worldwide.
+[08/06 15:09:44      0s] 
+[08/06 15:09:44      0s] Version:	v21.18-s100_1, built Mon Jul 24 10:44:52 PDT 2023
+[08/06 15:09:44      0s] Options:	
+[08/06 15:09:44      0s] Date:		Thu Aug  6 15:09:44 2026
+[08/06 15:09:44      0s] Host:		seceece45.sece.ac.in (x86_64 w/Linux 4.18.0-425.3.1.el8.x86_64) (1core*20cpus*Intel(R) Core(TM) Ultra 7 265 30720KB)
+[08/06 15:09:44      0s] OS:		Red Hat Enterprise Linux 8.10 (Ootpa)
+[08/06 15:09:44      0s] 
+[08/06 15:09:44      0s] License:
+[08/06 15:09:44      0s] 		[15:09:44.275897] Configured Lic search path (21.01-s002): 5280@14.139.1.126
+
+[08/06 15:09:46      0s] 		tpsxl	Tempus Timing Signoff Solution XL	21.1	checkout succeeded
+[08/06 15:09:46      0s] 		16 CPU jobs allowed with the current license(s). Use set_multi_cpu_usage to set your required CPU count.
+[08/06 15:09:50      4s] Reset Parastics called with the command setExtractRCMode -reset@(#)CDS: Tempus Timing Signoff Solution v21.18-s100_1 (64bit) 07/24/2023 10:44 (Linux 3.10.0-693.el7.x86_64)
+[08/06 15:09:52      6s] @(#)CDS: NanoRoute 21.18-s100_1 NR230707-1955/21_18-UB (database version 18.20.605) {superthreading v2.17}
+[08/06 15:09:52      6s] @(#)CDS: AAE 21.18-s017 (64bit) 07/24/2023 (Linux 3.10.0-693.el7.x86_64)
+[08/06 15:09:52      6s] @(#)CDS: CTE 21.18-s023_1 () Jul 22 2023 21:47:22 ( )
+[08/06 15:09:52      6s] @(#)CDS: SYNTECH 21.18-s011_1 () Jul 21 2023 10:04:21 ( )
+[08/06 15:09:52      6s] @(#)CDS: CPE v21.18-s054
+[08/06 15:09:52      6s] @(#)CDS: OA 22.60-p087 Thu Feb  9 09:35:26 2023
+[08/06 15:09:52      6s] @(#)CDS: SGN 20.10-d001 (01-Jun-2020) (64 bit executable, Qt5.9.0)
+[08/06 15:09:52      6s] @(#)CDS: RCDB 11.15.0
+[08/06 15:09:52      6s] @(#)CDS: STYLUS 21.12-s019_1 (12/20/2022 05:13 PST)
+[08/06 15:09:52      6s] Change the soft stacksize limit to 0.2%RAM (62 mbytes). Set global soft_stack_size_limit to change the value.
+[08/06 15:09:52      6s] **INFO: (TMPDIR-1001): The environment variable TMPDIR is not set.
+Create and set the environment variable TMPDIR to '/tmp/ssv_tmpdir_289984_4Ua6rs'.
+environment variable TMPDIR is '/tmp/ssv_tmpdir_289984_4Ua6rs'.
+[08/06 15:09:53      6s] Has not load the powerDB, will keep enabled
+[08/06 15:09:53      6s] Has not load the powerDB, will keep enabled

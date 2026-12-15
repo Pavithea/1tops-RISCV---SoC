@@ -1,0 +1,11 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-RELAX
+-ACCESS
++rwc
+-ACCESS
++rwc
+-COVERAGE
+all

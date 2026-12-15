@@ -2,7 +2,7 @@
 // =====================================================================
 //  SoC-integrated 3-stage pipelined RV32I processor  (Verilog-2001, Genus-synthesizable)
 //  Stages : IF  |  DE (decode+execute)  |  MW (mem+writeback)
-//  ALU add/sub use the technology-inferred adder_unit.
+//  ALU add/sub use the CSLA-BEC adder_unit.
 //
 
 // =====================================================================
@@ -114,7 +114,6 @@ assign external_irq_pending = external_irq;
     wire [31:0] opr_b;
     reg  [31:0] opr_res_IF;
     wire [31:0] opr_res_DE;
-    wire [31:0] control_target_DE;
     reg  [31:0] opr_res_MW;
     wire [31:0] imm_val_DE;
     reg  [31:0] wdata_DE;
@@ -284,18 +283,6 @@ always @(posedge clk) begin
             timer_irq_deferred <= 1'b0;
     end
 end
-
-wire [31:0] control_target_a;
-
-assign control_target_a =
-    is_jalr_DE ? forward_opr_a : pc_out_DE;
-
-adder_unit pc_target_adder_i (
-    .a      (control_target_a),
-    .b      (imm_val_DE),
-    .sub    (1'b0),
-    .result (control_target_DE)
-);
 
 wire fetch_stall;
 assign fetch_stall =
@@ -584,14 +571,8 @@ assign rf_en_final =
   always @(*) begin
     if (load_commit_MW && (rs1_DE == rd_MW) && (rs1_DE != 5'b0))
         forward_opr_a = wdata_MW;
-    else if (forward_a && !rd_en_MW) begin
-        // Fast bypass for normal ALU-result forwarding.
-        // Avoid the full 4:1 writeback mux when WB selects opr_res_MW.
-        if (wb_sel_MW == 2'b01)
-            forward_opr_a = opr_res_MW;
-        else
-            forward_opr_a = wdata_MW;
-    end
+    else if (forward_a && !rd_en_MW)
+        forward_opr_a = wdata_MW;
     else
         forward_opr_a = rdata1_DE;
 end
@@ -599,14 +580,8 @@ end
 always @(*) begin
     if (load_commit_MW && (rs2_DE == rd_MW) && (rs2_DE != 5'b0))
         forward_opr_b = wdata_MW;
-    else if (forward_b && !rd_en_MW) begin
-        // Fast bypass for normal ALU-result forwarding.
-        // JAL/JALR and CSR forwarding still use wdata_MW.
-        if (wb_sel_MW == 2'b01)
-            forward_opr_b = opr_res_MW;
-        else
-            forward_opr_b = wdata_MW;
-    end
+    else if (forward_b && !rd_en_MW)
+        forward_opr_b = wdata_MW;
     else
         forward_opr_b = rdata2_DE;
 end
@@ -646,9 +621,9 @@ always @(*) begin
     br_take_IF = br_take_DE;
 
     if (is_jalr_DE)
-        opr_res_IF = control_target_DE & 32'hFFFF_FFFE;
+        opr_res_IF = opr_res_DE & 32'hFFFF_FFFE;
     else
-        opr_res_IF = control_target_DE;
+        opr_res_IF = opr_res_DE;
 end
 
 // RV32I without the compressed extension has 4-byte instruction alignment.
@@ -686,7 +661,7 @@ valid_MW <= 1'b0;
     opr_res_MW      <= 32'b0;
     rdata1_MW       <= 32'b0;
     rdata2_MW       <= 32'b0;
-store_wdata_MW  <= 32'b0;
+    store_wdata_MW  <= 32'b0;
     rf_en_MW        <= 1'b0;
     rd_en_MW        <= 1'b0;
     wr_en_MW        <= 1'b0;
@@ -951,6 +926,7 @@ assign exception_value_MW =
     .clk             (clk),
     .rst             (rst),
 
+    .addr            (opr_res_MW),
     .wdata           (rdata1_MW),
     .pc              (csr_trap_pc),
 
@@ -1002,6 +978,7 @@ assign exception_value_MW =
         .rs2_DE    (rs2_DE),
         .rd_MW     (rd_MW),
         .rf_en_MW  (rf_en_MW),
+        .load_valid_WB(load_valid_WB),
         .forward_a (forward_a),
         .forward_b (forward_b),
         .inst_IF   (inst_IF),

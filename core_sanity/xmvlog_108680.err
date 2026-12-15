@@ -1,0 +1,80 @@
+csi-xmvlog - CSI: Command line:
+xmvlog
+    -f /home/pavi/Pavithra/core_sanity_final/core_sanity_final/core_sanity/xcelium.d/run.lnx8664.22.09.d/xmvlog.args
+        -XLMODE ./xcelium.d/run.lnx8664.22.09.d
+        -RUNMODE
+        /home/pavi/Pavithra/core_sanity_final/core_sanity_final/core_sanity/adder_unit.v
+        /home/pavi/Pavithra/core_sanity_final/core_sanity_final/core_sanity/mux_4x1.v
+        /home/pavi/Pavithra/core_sanity_final/core_sanity_final/core_sanity/alu.v
+        /home/pavi/Pavithra/core_sanity_final/core_sanity_final/core_sanity/pc.v
+        /home/pavi/Pavithra/core_sanity_final/core_sanity_final/core_sanity/br_cond.v
+        /home/pavi/Pavithra/core_sanity_final/core_sanity_final/core_sanity/processor_soc.v
+        /home/pavi/Pavithra/core_sanity_final/core_sanity_final/core_sanity/controller.v
+        /home/pavi/Pavithra/core_sanity_final/core_sanity_final/core_sanity/reg_file.v
+        /home/pavi/Pavithra/core_sanity_final/core_sanity_final/core_sanity/tb_hazard.sv
+        /home/pavi/Pavithra/core_sanity_final/core_sanity_final/core_sanity/rv32i_csla_bec_32_.v
+        /home/pavi/Pavithra/core_sanity_final/core_sanity_final/core_sanity/csla_bec_block.v
+        /home/pavi/Pavithra/core_sanity_final/core_sanity_final/core_sanity/csr_reg.v
+        /home/pavi/Pavithra/core_sanity_final/core_sanity_final/core_sanity/hazard_unit.v
+        /home/pavi/Pavithra/core_sanity_final/core_sanity_final/core_sanity/imm_gen.v
+        /home/pavi/Pavithra/core_sanity_final/core_sanity_final/core_sanity/inst_dec.v
+        /home/pavi/Pavithra/core_sanity_final/core_sanity_final/core_sanity/mux_2x1.v
+        -CDSLIB ./xcelium.d/run.lnx8664.22.09.d/cdsrun.lib
+        -HDLVAR ./xcelium.d/run.lnx8664.22.09.d/hdlrun.var
+        -no_analogsolver
+        -MESSAGES
+        -UPDATE
+        -XLLIBSTORE ./xcelium.d/run.lnx8664.22.09.d/xllibs
+        -ALLOWUNBOUND
+    -CHECK_VERSION TOOL:	xrun(64)	22.09-s003
+    -LOG_FD 4
+
+csi-xmvlog - CSI: *F,INTERR: INTERNAL EXCEPTION
+-----------------------------------------------------------------
+The tool has encountered an unexpected condition and must exit.
+Contact Cadence Design Systems customer support about this
+problem and provide enough information to help us reproduce it,
+including the logfile that contains this error message.
+  TOOL:	xmvlog(64)	22.09-s003
+  HOSTNAME: seceece45.sece.ac.in
+  OPERATING SYSTEM: Linux 4.18.0-425.3.1.el8.x86_64 #1 SMP Fri Sep 30 11:45:06 EDT 2022 x86_64
+  MESSAGE: xal_p4_5_preprocessing: xal_abv_decls_top has additional items and cannot be freed
+-----------------------------------------------------------------
+
+csi-xmvlog - CSI: Cadence Support Investigation, recording details
+Verilog Syntax Tree: root (VST_ROOT) in compilation_unit worklib.\$unit_0x78f050dc :compilation_unit (VST)
+	Decompile: $unit_0x78f050dc
+Verilog Syntax Tree: compilation unit declaration (VST_D_COMP_UNIT) in compilation_unit worklib.\$unit_0x78f050dc :compilation_unit (VST)
+	Scope: $unit_0x78f050dc
+	Decompile: $unit_0x78f050dc
+Verilog Syntax Tree: module declaration (VST_D_MODULE) in module worklib.mux_2x1:v (VST)
+	Scope: mux_2x1
+	Decompile: mux_2x1
+Verilog Syntax Tree: case statement (VST_S_CASE) in module worklib.mux_2x1:v (VST)
+	Scope: mux_2x1
+	Decompile: select_line
+Verilog Syntax Tree: item case (VST_CASE_ITEM) in module worklib.mux_2x1:v (VST)
+	Decompile: unable to decompile type 675
+Verilog Syntax Tree: range const value (VST_VALUE_RANGE_CONST) in module worklib.mux_2x1:v (VST)
+	Decompile: unable to decompile type 761
+Verilog Syntax Tree: indexed vector type (VST_T_INDEXED_VEC) in module worklib.mux_2x1:v (VST)
+	Scope: mux_2x1
+	Decompile: reg
+Verilog Syntax Tree: wire declaration (VST_D_WIRE) in module worklib.mux_2x1:v (VST)
+	Scope: mux_2x1
+	Decompile: logic in_0
+Verilog Syntax Tree: identifier expression (VST_E_IDENTIFIER) in module worklib.mux_2x1:v (VST)
+	Scope: mux_2x1
+	Decompile: in_0
+Verilog Syntax Tree: indexed vector type (VST_T_INDEXED_VEC) in module worklib.mux_2x1:v (VST)
+	Scope: mux_2x1
+	Decompile: logic
+Verilog Syntax Tree: logic type (VST_T_LOGIC) in module worklib.mux_2x1:v (VST)
+	Decompile: logic
+Verilog Syntax Tree: identifier expression (VST_E_IDENTIFIER) in module worklib.mux_2x1:v (VST)
+	Scope: mux_2x1
+	Decompile: out
+Verilog Syntax Tree: root (VST_ROOT) in module worklib.mux_2x1:v (VST)
+	Decompile: mux_2x1
+Intermediate File: data block (IF_BLK) in module worklib.mux_2x1:v (VST)
+csi-xmvlog - CSI: investigation complete took 0.004 secs, send this file to Cadence Support
