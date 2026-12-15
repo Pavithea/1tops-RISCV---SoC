@@ -1,0 +1,260 @@
+TOOL:	xrun	22.09-s003: Started on Aug 05, 2026 at 15:19:56 IST
+TOOL:	xrun(64)	22.09-s003: Started on Aug 05, 2026 at 15:19:56 IST
+xrun(64): 22.09-s003: (c) Copyright 1995-2022 Cadence Design Systems, Inc.
+Recompiling... reason: unable to stat '/./home/priya/Downloads/core_sanity/adder_unit.v'.
+file: /home/pavi/Pavithra/core_sanity_final/core_sanity_final/core_sanity/tb_hazard.sv
+        opcode_cov.sample();
+                        |
+xmvlog: *W,ECSSDM (/home/pavi/Pavithra/core_sanity_final/core_sanity_final/core_sanity/tb_hazard.sv,162|24): The 'sample' method is called upon a covergroup instance whose declaration has a default sampling condition associated with it.
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		tb_hazard
+xmelab: *W,DSEMEL: This SystemVerilog design will be simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+	Building instance overlay tables: .................... Done
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                25      16
+		Registers:             155     152
+		Scalar wires:          245       -
+		Expanded wires:         96      10
+		Vectored wires:         90       -
+		Always blocks:          36      33
+		Initial blocks:          9       9
+		Cont. assignments:      67     142
+		Pseudo assignments:     56      56
+		Covergroup Instances:    0       1
+		Simulation timescale:  1fs
+	Writing initial simulation snapshot: worklib.tb_hazard:sv
+Loading snapshot worklib.tb_hazard:sv .................... Done
+xmsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+xcelium> source /home/install/XCELIUM2209/tools/xcelium/files/xmsimrc
+xcelium> run
+
+============================================
+      RV32I HAZARD VERIFICATION TEST
+============================================
+[45000000] RESET RELEASED
+============================================
+
+[DMEM] req=0 wr=0 ready=0 write_done=0 addr=00000000
+==========================================================
+TIME        : 55000000
+PC          : 00000000
+INST        : 00000013
+[IMEM] PC=00000000 INDEX=0 INST=00500093
+[DMEM] req=0 wr=0 ready=0 write_done=0 addr=00000000
+==========================================================
+TIME        : 65000000
+PC          : 00000000
+INST        : 00000013
+[DMEM] req=0 wr=0 ready=0 write_done=0 addr=00000000
+==========================================================
+TIME        : 75000000
+PC          : 00000000
+INST        : 00000013
+[IMEM] PC=00000004 INDEX=1 INST=00a00113
+[DMEM] req=0 wr=0 ready=0 write_done=0 addr=00000005
+==========================================================
+TIME        : 85000000
+PC          : 00000000
+INST        : 00500093
+RF WRITE    : x1 <= 00000005
+[PASS] x1 = 5
+[DMEM] req=0 wr=0 ready=0 write_done=0 addr=00000000
+==========================================================
+TIME        : 95000000
+PC          : 00000000
+INST        : 00000013
+[IMEM] PC=00000008 INDEX=2 INST=002081b3
+[DMEM] req=0 wr=0 ready=0 write_done=0 addr=0000000a
+==========================================================
+TIME        : 105000000
+PC          : 00000004
+INST        : 00a00113
+RF WRITE    : x2 <= 0000000a
+[PASS] x2 = 10
+[DMEM] req=0 wr=0 ready=0 write_done=0 addr=00000000
+==========================================================
+TIME        : 115000000
+PC          : 00000000
+INST        : 00000013
+[IMEM] PC=0000000c INDEX=3 INST=40118233
+[DMEM] req=0 wr=0 ready=0 write_done=0 addr=0000000f
+==========================================================
+TIME        : 125000000
+PC          : 00000008
+INST        : 002081b3
+RF WRITE    : x3 <= 0000000f
+[PASS] RAW Hazard (x3=15)
+[DMEM] req=0 wr=0 ready=0 write_done=0 addr=00000000
+==========================================================
+TIME        : 135000000
+PC          : 00000000
+INST        : 00000013
+[IMEM] PC=00000010 INDEX=4 INST=004202b3
+[DMEM] req=0 wr=0 ready=0 write_done=0 addr=0000000a
+==========================================================
+TIME        : 145000000
+PC          : 0000000c
+INST        : 40118233
+RF WRITE    : x4 <= 0000000a
+[PASS] RAW Hazard (x4=10)
+[DMEM] req=0 wr=0 ready=0 write_done=0 addr=00000000
+==========================================================
+TIME        : 155000000
+PC          : 00000000
+INST        : 00000013
+[IMEM] PC=00000014 INDEX=5 INST=00528333
+[DMEM] req=0 wr=0 ready=0 write_done=0 addr=00000014
+==========================================================
+TIME        : 165000000
+PC          : 00000010
+INST        : 004202b3
+RF WRITE    : x5 <= 00000014
+[PASS] Forwarding (x5=20)
+[DMEM] req=0 wr=0 ready=0 write_done=0 addr=00000000
+==========================================================
+TIME        : 175000000
+PC          : 00000000
+INST        : 00000013
+[IMEM] PC=00000018 INDEX=6 INST=00602023
+[DMEM] req=0 wr=0 ready=0 write_done=0 addr=00000028
+==========================================================
+TIME        : 185000000
+PC          : 00000014
+INST        : 00528333
+RF WRITE    : x6 <= 00000028
+[PASS] Forwarding (x6=40)
+[DMEM] req=0 wr=0 ready=0 write_done=0 addr=00000000
+==========================================================
+TIME        : 195000000
+PC          : 00000000
+INST        : 00000013
+[IMEM] PC=0000001c INDEX=7 INST=00002383
+[DMEM] req=1 wr=1 ready=0 write_done=0 addr=00000000
+[MEM WRITE] ADDR=00000000 DATA=00000028
+==========================================================
+TIME        : 205000000
+PC          : 00000018
+INST        : 00602023
+MEM WRITE   : ADDR=00000000 DATA=00000028
+[DMEM] req=1 wr=1 ready=1 write_done=1 addr=00000000
+==========================================================
+TIME        : 215000000
+PC          : 00000018
+INST        : 00602023
+[DMEM] req=0 wr=0 ready=0 write_done=1 addr=00000000
+==========================================================
+TIME        : 225000000
+PC          : 00000000
+INST        : 00000013
+[IMEM] PC=0000001c INDEX=7 INST=00002383
+[DMEM] req=0 wr=0 ready=0 write_done=0 addr=00000000
+==========================================================
+TIME        : 235000000
+PC          : 00000000
+INST        : 00000013
+[DMEM] req=0 wr=0 ready=0 write_done=0 addr=00000000
+==========================================================
+TIME        : 245000000
+PC          : 00000000
+INST        : 00000013
+[IMEM] PC=00000020 INDEX=8 INST=00738433
+[DMEM] req=1 wr=0 ready=0 write_done=0 addr=00000000
+==========================================================
+TIME        : 255000000
+PC          : 0000001c
+INST        : 00002383
+MEM READ    : ADDR=00000000 DATA=00000028
+[DMEM] req=1 wr=0 ready=1 write_done=0 addr=00000000
+==========================================================
+TIME        : 265000000
+PC          : 0000001c
+INST        : 00002383
+RF WRITE    : x7 <= 00000028
+MEM READ    : ADDR=00000000 DATA=00000028
+[PASS] Load (x7=40)
+[DMEM] req=0 wr=0 ready=1 write_done=0 addr=00000000
+==========================================================
+TIME        : 275000000
+PC          : 00000000
+INST        : 00000013
+[IMEM] PC=00000020 INDEX=8 INST=00738433
+[DMEM] req=0 wr=0 ready=0 write_done=0 addr=00000000
+==========================================================
+TIME        : 285000000
+PC          : 00000000
+INST        : 00000013
+[DMEM] req=0 wr=0 ready=0 write_done=0 addr=00000000
+==========================================================
+TIME        : 295000000
+PC          : 00000000
+INST        : 00000013
+[IMEM] PC=00000024 INDEX=9 INST=008404b3
+[DMEM] req=0 wr=0 ready=0 write_done=0 addr=00000050
+==========================================================
+TIME        : 305000000
+PC          : 00000020
+INST        : 00738433
+RF WRITE    : x8 <= 00000050
+[PASS] Load-Use Hazard (x8=80)
+[DMEM] req=0 wr=0 ready=0 write_done=0 addr=00000000
+==========================================================
+TIME        : 315000000
+PC          : 00000000
+INST        : 00000013
+[IMEM] PC=00000028 INDEX=10 INST=00948533
+[DMEM] req=0 wr=0 ready=0 write_done=0 addr=000000a0
+==========================================================
+TIME        : 325000000
+PC          : 00000024
+INST        : 008404b3
+RF WRITE    : x9 <= 000000a0
+[PASS] Forwarding Chain (x9=160)
+[DMEM] req=0 wr=0 ready=0 write_done=0 addr=00000000
+==========================================================
+TIME        : 335000000
+PC          : 00000000
+INST        : 00000013
+[IMEM] PC=0000002c INDEX=11 INST=00a505b3
+[DMEM] req=0 wr=0 ready=0 write_done=0 addr=00000140
+==========================================================
+TIME        : 345000000
+PC          : 00000028
+INST        : 00948533
+RF WRITE    : x10 <= 00000140
+[PASS] Forwarding Chain (x10=320)
+[DMEM] req=0 wr=0 ready=0 write_done=0 addr=00000000
+==========================================================
+TIME        : 355000000
+PC          : 00000000
+INST        : 00000013
+[IMEM] PC=00000030 INDEX=12 INST=00000013
+[DMEM] req=0 wr=0 ready=0 write_done=0 addr=00000280
+==========================================================
+TIME        : 365000000
+PC          : 0000002c
+INST        : 00a505b3
+RF WRITE    : x11 <= 00000280
+[PASS] Hazard Verification Complete
+[DMEM] req=0 wr=0 ready=0 write_done=0 addr=00000000
+==========================================================
+TIME        : 375000000
+PC          : 00000000
+INST        : 00000013
+[IMEM] PC=00000034 INDEX=13 INST=00000013
+
+========================================
+HAZARD TEST SUMMARY
+========================================
+TOTAL TESTS : 11
+PASS        : 11
+FAIL        : 0
+========================================
+Simulation complete via $finish(1) at time 385 NS + 0
+./tb_hazard.sv:925     $finish;
+xcelium> exit
+TOOL:	xrun(64)	22.09-s003: Exiting on Aug 05, 2026 at 15:19:58 IST  (total: 00:00:02)
