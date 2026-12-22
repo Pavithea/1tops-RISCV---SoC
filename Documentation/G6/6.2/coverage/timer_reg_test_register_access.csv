@@ -1,0 +1,5 @@
+address,register,checked_read,checked_write_attempt
+10000000,TIMER CTRL,1,1
+10000004,TIMER COUNT,1,1
+10000008,TIMER COMPARE,1,1
+1000000c,TIMER STATUS,1,1

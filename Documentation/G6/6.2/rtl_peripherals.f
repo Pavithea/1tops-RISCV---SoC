@@ -1,0 +1,16 @@
+rtl/sync_fifo.v
+rtl/uart_baud_gen_dyn.v
+rtl/uart_rx_engine.v
+rtl/uart_tx_engine.v
+rtl/uart16550_core.v
+rtl/uart16550_apb.v
+rtl/apb_uart_soc_wrapper.v
+rtl/spi_master.v
+rtl/apb_spi_slave.v
+rtl/apb_gpio.v
+rtl/apb_timer.v
+rtl/apb_clint.v
+rtl/apb_plic.v
+rtl/apb_peripheral_decoder.v
+rtl/axi4lite_to_apb_bridge.v
+rtl/axi_apb_peripheral_subsystem.v

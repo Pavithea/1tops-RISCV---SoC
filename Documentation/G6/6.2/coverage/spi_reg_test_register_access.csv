@@ -1,0 +1,6 @@
+address,register,checked_read,checked_write_attempt
+10002000,SPI CTRL,1,1
+10002004,SPI STATUS,1,1
+10002008,SPI TX,1,1
+1000200c,SPI RX,1,1
+10002010,SPI CLKDIV,1,1

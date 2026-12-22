@@ -1,0 +1,31 @@
+UVM_INFO uvm_tb/g6_reg_sequences.svh(100) @ 0: uvm_test_top.env.agent.seqr@@seq [G6_SUITE] SPI: reset/RW/RO/transfer side effect
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 450000000: uvm_test_top.env.scb [G6_PASS] SPI CTRL reset addr=10002000  READ data=00000000 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 570000000: uvm_test_top.env.scb [G6_PASS] SPI STATUS reset addr=10002004  READ data=00000000 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 690000000: uvm_test_top.env.scb [G6_PASS] SPI TX reset addr=10002008  READ data=00000000 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 810000000: uvm_test_top.env.scb [G6_PASS] SPI RX reset addr=1000200c  READ data=00000000 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 930000000: uvm_test_top.env.scb [G6_PASS] SPI CLKDIV reset addr=10002010  READ data=0000000a resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 1050000000: uvm_test_top.env.scb [G6_PASS] SPI CTRL non-start bits write addr=10002000 WRITE data=a5a50000 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 1170000000: uvm_test_top.env.scb [G6_PASS] SPI CTRL non-start bits readback addr=10002000  READ data=a5a50000 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 1290000000: uvm_test_top.env.scb [G6_PASS] SPI TX write addr=10002008 WRITE data=123456a5 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 1410000000: uvm_test_top.env.scb [G6_PASS] SPI TX readback addr=10002008  READ data=123456a5 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 1530000000: uvm_test_top.env.scb [G6_PASS] SPI CLKDIV write addr=10002010 WRITE data=00000002 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 1650000000: uvm_test_top.env.scb [G6_PASS] SPI CLKDIV readback addr=10002010  READ data=00000002 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 1770000000: uvm_test_top.env.scb [G6_PASS] SPI START addr=10002000 WRITE data=00000001 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 5090000000: uvm_test_top.env.scb [G6_PASS] SPI DONE asserted, BUSY clear addr=10002004  READ data=00000002 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 5210000000: uvm_test_top.env.scb [G6_PASS] SPI RX all ones from MISO=1 addr=1000200c  READ data=000000ff resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 5330000000: uvm_test_top.env.scb [G6_PASS] SPI STATUS RO rejected addr=10002004 WRITE data=ffffffff resp=10
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 5450000000: uvm_test_top.env.scb [G6_PASS] SPI STATUS unchanged addr=10002004  READ data=00000002 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 5570000000: uvm_test_top.env.scb [G6_PASS] SPI RX RO rejected addr=1000200c WRITE data=00000000 resp=10
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 5690000000: uvm_test_top.env.scb [G6_PASS] SPI RX unchanged addr=1000200c  READ data=000000ff resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 5810000000: uvm_test_top.env.scb [G6_PASS] SPI CTRL clear write addr=10002000 WRITE data=00000000 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 5930000000: uvm_test_top.env.scb [G6_PASS] SPI CTRL clear readback addr=10002000  READ data=00000000 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 6050000000: uvm_test_top.env.scb [G6_PASS] SPI DONE cleared by CTRL addr=10002004  READ data=00000000 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(114) @ 6060000000: uvm_test_top.env.scb [G6_COUNT] Checked bus operations=21 pass=21 fail=0; both read/write addresses=5/5
+UVM_INFO uvm_tb/g6_scoreboard.svh(127) @ 6060000000: uvm_test_top.env.scb [G6_COVERAGE] Read=5/5 Write attempts=5/5 Both=5/5; see coverage/g6_register_access.csv
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+[G6_COUNT]     1
+[G6_COVERAGE]     1
+[G6_PASS]    21
+[G6_SUITE]     1

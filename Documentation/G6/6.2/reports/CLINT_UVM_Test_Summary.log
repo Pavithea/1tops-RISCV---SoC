@@ -1,0 +1,31 @@
+UVM_INFO uvm_tb/g6_reg_sequences.svh(165) @ 0: uvm_test_top.env.agent.seqr@@seq [G6_SUITE] CLINT: masked/RW/dynamic MTIME/RO frequency
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 450000000: uvm_test_top.env.scb [G6_PASS] CLINT MSIP reset addr=10005000  READ data=00000000 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 570000000: uvm_test_top.env.scb [G6_PASS] CLINT MTIMECMP_LO reset addr=10005008  READ data=ffffffff resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 690000000: uvm_test_top.env.scb [G6_PASS] CLINT MTIMECMP_HI reset addr=1000500c  READ data=ffffffff resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 810000000: uvm_test_top.env.scb [G6_PASS] CLINT MTIME_LO increments after reset addr=10005010  READ data=0000001e resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 930000000: uvm_test_top.env.scb [G6_PASS] CLINT MTIME_HI reset addr=10005014  READ data=00000000 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 1050000000: uvm_test_top.env.scb [G6_PASS] CLINT MTIME_FREQ 50 MHz addr=10005018  READ data=02faf080 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 1170000000: uvm_test_top.env.scb [G6_PASS] CLINT MSIP mask write addr=10005000 WRITE data=ffffffff resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 1290000000: uvm_test_top.env.scb [G6_PASS] CLINT MSIP mask readback addr=10005000  READ data=00000001 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 1410000000: uvm_test_top.env.scb [G6_PASS] CLINT MSIP clear write addr=10005000 WRITE data=00000000 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 1530000000: uvm_test_top.env.scb [G6_PASS] CLINT MSIP clear readback addr=10005000  READ data=00000000 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 1650000000: uvm_test_top.env.scb [G6_PASS] CLINT MTIMECMP_LO write addr=10005008 WRITE data=89abcdef resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 1770000000: uvm_test_top.env.scb [G6_PASS] CLINT MTIMECMP_LO readback addr=10005008  READ data=89abcdef resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 1890000000: uvm_test_top.env.scb [G6_PASS] CLINT MTIMECMP_HI write addr=1000500c WRITE data=12345678 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 2010000000: uvm_test_top.env.scb [G6_PASS] CLINT MTIMECMP_HI readback addr=1000500c  READ data=12345678 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 2130000000: uvm_test_top.env.scb [G6_PASS] CLINT MTIME_HI write addr=10005014 WRITE data=00001234 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 2250000000: uvm_test_top.env.scb [G6_PASS] CLINT MTIME_HI readback addr=10005014  READ data=00001234 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 2370000000: uvm_test_top.env.scb [G6_PASS] CLINT MTIME_LO write addr=10005010 WRITE data=12340000 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 2490000000: uvm_test_top.env.scb [G6_PASS] CLINT MTIME_LO advancing addr=10005010  READ data=12340005 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 2610000000: uvm_test_top.env.scb [G6_PASS] CLINT MTIME_HI retained addr=10005014  READ data=00001234 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 2730000000: uvm_test_top.env.scb [G6_PASS] CLINT MTIME_FREQ RO write ignored addr=10005018 WRITE data=00000000 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 2850000000: uvm_test_top.env.scb [G6_PASS] CLINT MTIME_FREQ unchanged addr=10005018  READ data=02faf080 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(114) @ 2860000000: uvm_test_top.env.scb [G6_COUNT] Checked bus operations=21 pass=21 fail=0; both read/write addresses=6/6
+UVM_INFO uvm_tb/g6_scoreboard.svh(127) @ 2860000000: uvm_test_top.env.scb [G6_COVERAGE] Read=6/6 Write attempts=6/6 Both=6/6; see coverage/g6_register_access.csv
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+[G6_COUNT]     1
+[G6_COVERAGE]     1
+[G6_PASS]    21
+[G6_SUITE]     1

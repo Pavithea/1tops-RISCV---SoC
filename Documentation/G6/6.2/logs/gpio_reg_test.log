@@ -1,0 +1,104 @@
+Command: /home/user/G6_6_2/./simv_g6_uvm -no_save +UVM_TESTNAME=gpio_reg_test +UVM_VERBOSITY=UVM_LOW +WAVES -l logs/gpio_reg_test.log
+Chronologic VCS simulator copyright 1991-2023
+Contains Synopsys proprietary information.
+Compiler version U-2023.03_Full64; Runtime version U-2023.03_Full64;  Dec 22 11:55 2026
+UVM_INFO /home/sysn/vcs/U-2023.03/etc/uvm-1.2/base/uvm_root.svh(402) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2.Synopsys
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO @ 0: reporter [RNTST] Running test gpio_reg_test...
+UVM_INFO uvm_tb/g6_reg_sequences.svh(52) @ 0: uvm_test_top.env.agent.seqr@@seq [G6_SUITE] GPIO: reset/RW/RO/W1C/byte strobes/isolation
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 450000000: uvm_test_top.env.scb [G6_PASS] GPIO reset addr=10001000  READ data=00000000 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 570000000: uvm_test_top.env.scb [G6_PASS] GPIO reset addr=10001004  READ data=00000000 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 690000000: uvm_test_top.env.scb [G6_PASS] GPIO reset addr=10001008  READ data=00000000 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 810000000: uvm_test_top.env.scb [G6_PASS] GPIO reset addr=1000100c  READ data=00000000 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 930000000: uvm_test_top.env.scb [G6_PASS] GPIO reset addr=10001010  READ data=00000000 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 1050000000: uvm_test_top.env.scb [G6_PASS] GPIO reset addr=10001014  READ data=00000000 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 1170000000: uvm_test_top.env.scb [G6_PASS] GPIO reset addr=10001018  READ data=00000000 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 1290000000: uvm_test_top.env.scb [G6_PASS] GPIO reset addr=1000101c  READ data=00000000 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 1410000000: uvm_test_top.env.scb [G6_PASS] GPIO_OUT write addr=10001000 WRITE data=aaaaaaaa resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 1530000000: uvm_test_top.env.scb [G6_PASS] GPIO_OUT readback addr=10001000  READ data=aaaaaaaa resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 1650000000: uvm_test_top.env.scb [G6_PASS] GPIO_OE write addr=10001004 WRITE data=55555555 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 1770000000: uvm_test_top.env.scb [G6_PASS] GPIO_OE readback addr=10001004  READ data=55555555 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 1890000000: uvm_test_top.env.scb [G6_PASS] DEBUG_OUT write addr=1000100c WRITE data=12345678 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 2010000000: uvm_test_top.env.scb [G6_PASS] DEBUG_OUT readback addr=1000100c  READ data=12345678 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 2130000000: uvm_test_top.env.scb [G6_PASS] IRQ_ENABLE write addr=10001010 WRITE data=00000003 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 2250000000: uvm_test_top.env.scb [G6_PASS] IRQ_ENABLE readback addr=10001010  READ data=00000003 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 2370000000: uvm_test_top.env.scb [G6_PASS] IRQ_RISE_ENABLE write addr=10001018 WRITE data=00000003 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 2490000000: uvm_test_top.env.scb [G6_PASS] IRQ_RISE_ENABLE readback addr=10001018  READ data=00000003 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 2610000000: uvm_test_top.env.scb [G6_PASS] IRQ_FALL_ENABLE write addr=1000101c WRITE data=0000000c resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 2730000000: uvm_test_top.env.scb [G6_PASS] IRQ_FALL_ENABLE readback addr=1000101c  READ data=0000000c resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 2990000000: uvm_test_top.env.scb [G6_PASS] GPIO_IN external stimulus addr=10001008  READ data=00000003 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 3110000000: uvm_test_top.env.scb [G6_PASS] GPIO_IN RO write ignored addr=10001008 WRITE data=ffffffff resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 3230000000: uvm_test_top.env.scb [G6_PASS] GPIO_IN unchanged addr=10001008  READ data=00000003 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 3350000000: uvm_test_top.env.scb [G6_PASS] IRQ_STATUS two rising events addr=10001014  READ data=00000003 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 3470000000: uvm_test_top.env.scb [G6_PASS] IRQ_STATUS W1C bit0 write addr=10001014 WRITE data=00000001 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 3590000000: uvm_test_top.env.scb [G6_PASS] IRQ_STATUS W1C bit0 readback addr=10001014  READ data=00000002 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 3710000000: uvm_test_top.env.scb [G6_PASS] IRQ_STATUS W1C zero no action write addr=10001014 WRITE data=00000000 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 3830000000: uvm_test_top.env.scb [G6_PASS] IRQ_STATUS W1C zero no action readback addr=10001014  READ data=00000002 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 3950000000: uvm_test_top.env.scb [G6_PASS] IRQ_STATUS W1C bit1 write addr=10001014 WRITE data=00000002 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 4070000000: uvm_test_top.env.scb [G6_PASS] IRQ_STATUS W1C bit1 readback addr=10001014  READ data=00000000 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 4470000000: uvm_test_top.env.scb [G6_PASS] IRQ_STATUS falling event addr=10001014  READ data=00000004 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 4590000000: uvm_test_top.env.scb [G6_PASS] IRQ_STATUS W1C falling event write addr=10001014 WRITE data=00000004 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 4710000000: uvm_test_top.env.scb [G6_PASS] IRQ_STATUS W1C falling event readback addr=10001014  READ data=00000000 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 4830000000: uvm_test_top.env.scb [G6_PASS] GPIO_OUT full write addr=10001000 WRITE data=12345678 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 4950000000: uvm_test_top.env.scb [G6_PASS] GPIO_OUT lane0 only addr=10001000 WRITE data=000000aa resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 5070000000: uvm_test_top.env.scb [G6_PASS] GPIO_OUT byte merge addr=10001000  READ data=123456aa resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 5190000000: uvm_test_top.env.scb [G6_PASS] GPIO_OE isolation addr=10001004  READ data=55555555 resp=00
+UVM_INFO uvm_tb/g6_scoreboard.svh(97) @ 5310000000: uvm_test_top.env.scb [G6_PASS] DEBUG_OUT isolation addr=1000100c  READ data=12345678 resp=00
+UVM_INFO /home/sysn/vcs/U-2023.03/etc/uvm-1.2/base/uvm_objection.svh(1276) @ 5320000000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO uvm_tb/g6_scoreboard.svh(114) @ 5320000000: uvm_test_top.env.scb [G6_COUNT] Checked bus operations=38 pass=38 fail=0; both read/write addresses=8/8
+UVM_INFO uvm_tb/g6_scoreboard.svh(127) @ 5320000000: uvm_test_top.env.scb [G6_COVERAGE] Read=8/8 Write attempts=8/8 Both=8/8; see coverage/g6_register_access.csv
+UVM_INFO /home/sysn/vcs/U-2023.03/etc/uvm-1.2/base/uvm_report_catcher.svh(705) @ 5320000000: reporter [UVM/REPORT/CATCHER] 
+--- UVM Report catcher Summary ---
+
+
+Number of demoted UVM_FATAL reports  :    0
+Number of demoted UVM_ERROR reports  :    0
+Number of demoted UVM_WARNING reports:    0
+Number of caught UVM_FATAL reports   :    0
+Number of caught UVM_ERROR reports   :    0
+Number of caught UVM_WARNING reports :    0
+
+UVM_INFO /home/sysn/vcs/U-2023.03/etc/uvm-1.2/base/uvm_report_server.svh(904) @ 5320000000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   45
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[G6_COUNT]     1
+[G6_COVERAGE]     1
+[G6_PASS]    38
+[G6_SUITE]     1
+[RNTST]     1
+[TEST_DONE]     1
+[UVM/RELNOTES]     1
+[UVM/REPORT/CATCHER]     1
+
+$finish called from file "/home/sysn/vcs/U-2023.03/etc/uvm-1.2/base/uvm_root.svh", line 527.
+$finish at simulation time           5320000000
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 5320000000 fs
+CPU Time:      0.330 seconds;       Data structure size:   0.7Mb
+Tue Dec 22 11:55:26 2026
