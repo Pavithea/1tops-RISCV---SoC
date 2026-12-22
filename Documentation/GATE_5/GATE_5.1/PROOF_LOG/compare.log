@@ -1,0 +1,23 @@
+========================================================================================
+ 1-TOPS RV32I CORE (Synopsys VCS) vs. GOLDEN REFERENCE (Spike ISS) COMPARISON REPORT
+========================================================================================
+ Timestamp          : 2026-12-21 17:12:10
+ Spike Clean Log    : /home/user/Documents/pravin_work/1tops-RISCV---SoC-main/verification/core_iss_vcs/logs/manual/test/spike_clean.log
+ VCS Core Log       : /home/user/Documents/pravin_work/1tops-RISCV---SoC-main/verification/core_iss_vcs/logs/manual/test/vcs_core.log
+ Spike Instructions : 9
+ VCS Instructions   : 9
+----------------------------------------------------------------------------------------
+#     | SPIKE ISS (Golden)                     | VCS CORE RTL                           | STATUS
+----------------------------------------------------------------------------------------
+1     | 0x80000000 (0x00a00093) x1 0x0000000a  | 0x80000000 (0x00a00093) x1 0x0000000a  | MATCH
+2     | 0x80000004 (0x01400113) x2 0x00000014  | 0x80000004 (0x01400113) x2 0x00000014  | MATCH
+3     | 0x80000008 (0x002081b3) x3 0x0000001e  | 0x80000008 (0x002081b3) x3 0x0000001e  | MATCH
+4     | 0x8000000c (0x40110233) x4 0x0000000a  | 0x8000000c (0x40110233) x4 0x0000000a  | MATCH
+5     | 0x80000010 (0x0041c2b3) x5 0x00000014  | 0x80000010 (0x0041c2b3) x5 0x00000014  | MATCH
+6     | 0x80000014 (0x00001317) x6 0x80001014  | 0x80000014 (0x00001317) x6 0x80001014  | MATCH
+7     | 0x80000018 (0xfec30313) x6 0x80001000  | 0x80000018 (0xfec30313) x6 0x80001000  | MATCH
+8     | 0x8000001c (0x00100393) x7 0x00000001  | 0x8000001c (0x00100393) x7 0x00000001  | MATCH
+9     | 0x80000020 (0x00732023) mem 0x80001000 0x00000001 | 0x80000020 (0x00732023) mem 0x80001000 0x00000001 | MATCH
+========================================================================================
+RESULT: PASS — All 9 retired instructions matched Spike ISS!
+========================================================================================

@@ -1,0 +1,11 @@
+Command: /home/user/Documents/pravin_work/1tops-RISCV---SoC-main/verification/core_iss_vcs/simv_core -no_save +HEX=/home/user/Documents/pravin_work/1tops-RISCV---SoC-main/verification/core_iss_vcs/logs/random/rand_instr_n1000_s301/rand_instr_n1000_s301.hex +LOG=/home/user/Documents/pravin_work/1tops-RISCV---SoC-main/verification/core_iss_vcs/logs/random/rand_instr_n1000_s301/vcs_core.log +TOHOST=80002000 +MAX_CYCLES=1000000 -l /home/user/Documents/pravin_work/1tops-RISCV---SoC-main/verification/core_iss_vcs/logs/random/rand_instr_n1000_s301/vcs_sim.log
+Chronologic VCS simulator copyright 1991-2023
+Contains Synopsys proprietary information.
+Compiler version U-2023.03_Full64; Runtime version U-2023.03_Full64;  Dec 18 17:20 2026
+[TB] tohost write: addr=0x80002000 data=0x00000001 (retired=824 cycles=4388)
+$finish called from file "tb_core_dv.sv", line 163.
+$finish at simulation time          87870000000
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 87870000000 fs
+CPU Time:      0.210 seconds;       Data structure size:   0.0Mb
+Fri Dec 18 17:20:35 2026
