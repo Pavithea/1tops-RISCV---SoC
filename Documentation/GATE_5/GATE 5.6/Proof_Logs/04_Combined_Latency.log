@@ -1,0 +1,64 @@
+Command: /home/user/Downloads/1tops-RISCV---SoC-main/memory_latency_random/build/./simv_memory_latency -no_save +MAX_GRANT=15 +MAX_RESP=30 +ntb_random_seed=101 -l /home/user/Downloads/1tops-RISCV---SoC-main/memory_latency_random/logs/combined_seed101.log
+Chronologic VCS simulator copyright 1991-2023
+Contains Synopsys proprietary information.
+Compiler version U-2023.03_Full64; Runtime version U-2023.03_Full64;  Dec 16 20:21 2026
+[MEM] MAX_GRANT = 15
+[MEM] MAX_RESP  = 30
+==================================
+TASK 5.6 MEMORY LATENCY TEST
+Clock frequency: 50 MHz
+==================================
+[100000000] Reset released
+[230000000] AR handshake: 00000000
+[430000000] R handshake: 00020537
+[WB] PC=00000000 x10=00020000
+[530000000] AR handshake: 00000004
+[690000000] R handshake: 00a00093
+[WB] PC=00000004 x1=0000000a
+[970000000] AR handshake: 00000008
+[1010000000] R handshake: 01400113
+[WB] PC=00000008 x2=00000014
+[1350000000] AR handshake: 0000000c
+[1590000000] R handshake: 00152023
+[1850000000] AR handshake: 00000010
+[2110000000] R handshake: 00052183
+[2250000000] AW handshake: 00020000
+[2410000000] W handshake: 0000000a
+[2430000000] WRITE: addr=00020000 data=0000000a strb=1111
+[3010000000] B handshake
+[3270000000] AR handshake: 00000010
+[3910000000] R handshake: 00052183
+[4050000000] AR handshake: 00000014
+[4430000000] R handshake: 00218233
+[4590000000] AR handshake: 00020000
+[4930000000] R handshake: 0000000a
+[WB] PC=00000010 x3=0000000a
+[5150000000] AR handshake: 00000014
+[5430000000] R handshake: 00218233
+[WB] PC=00000014 x4=0000001e
+[5750000000] AR handshake: 00000018
+[5970000000] R handshake: 00452223
+[6370000000] AR handshake: 0000001c
+[6510000000] R handshake: 0000006f
+[6750000000] AW handshake: 00020004
+[6770000000] W handshake: 0000001e
+[6790000000] WRITE: addr=00020004 data=0000001e strb=1111
+[7410000000] B handshake
+==================================
+TEST PASSED
+x1  = 10
+x2  = 20
+x3  = 10
+x4  = 30
+x10 = 00020000
+MEM[0x20000] = 10
+MEM[0x20004] = 30
+Completed stores = 2
+Total cycles = 385
+==================================
+$finish called from file "/home/user/Downloads/1tops-RISCV---SoC-main/memory_latency_random/tb/tb_memory_latency_random.sv", line 374.
+$finish at simulation time           7800000000
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 7800000000 fs
+CPU Time:      0.110 seconds;       Data structure size:   0.5Mb
+Wed Dec 16 20:21:07 2026

@@ -1,0 +1,435 @@
+Command: /home/user/Downloads/1tops-RISCV---SoC-main/memory_latency_random/sram_backpressure/build/./simv_sram_backpressure -no_save +MAX_BP=100 +RANDOM_TESTS=100 +ntb_random_seed=416 -l /home/user/Downloads/1tops-RISCV---SoC-main/memory_latency_random/sram_backpressure/logs/regression/sram_bp100_seed416.log
+Chronologic VCS simulator copyright 1991-2023
+Contains Synopsys proprietary information.
+Compiler version U-2023.03_Full64; Runtime version U-2023.03_Full64;  Dec 16 21:02 2026
+==============================
+ACTUAL SRAM BACKPRESSURE TEST
+Clock = 50 MHz
+MAX_BP = 100
+RANDOM_TESTS = 100
+==============================
+[TEST 1] AW before W
+[WRITE PASS] addr=00000000 data=11223344 strb=1111 expected=11223344 BP=100
+[READ PASS] addr=00000000 expected=11223344 actual=11223344 BP=100
+[TEST 2] W before AW
+[WRITE PASS] addr=00000004 data=aabbccdd strb=1111 expected=aabbccdd BP=100
+[READ PASS] addr=00000004 expected=aabbccdd actual=aabbccdd BP=100
+[TEST 3] Simultaneous AW/W
+[WRITE PASS] addr=00000008 data=12345678 strb=1111 expected=12345678 BP=13
+[READ PASS] addr=00000008 expected=12345678 actual=12345678 BP=13
+[TEST 4] Bank boundaries
+[WRITE PASS] addr=00000000 data=a5000000 strb=1111 expected=a5000000 BP=56
+[WRITE PASS] addr=00000ffc data=5a000000 strb=1111 expected=5a000000 BP=47
+[WRITE PASS] addr=00001000 data=a5000001 strb=1111 expected=a5000001 BP=8
+[WRITE PASS] addr=00001ffc data=5a000001 strb=1111 expected=5a000001 BP=34
+[WRITE PASS] addr=00002000 data=a5000002 strb=1111 expected=a5000002 BP=30
+[WRITE PASS] addr=00002ffc data=5a000002 strb=1111 expected=5a000002 BP=41
+[WRITE PASS] addr=00003000 data=a5000003 strb=1111 expected=a5000003 BP=64
+[WRITE PASS] addr=00003ffc data=5a000003 strb=1111 expected=5a000003 BP=53
+[READ PASS] addr=00000000 expected=a5000000 actual=a5000000 BP=0
+[READ PASS] addr=00000ffc expected=5a000000 actual=5a000000 BP=47
+[READ PASS] addr=00001000 expected=a5000001 actual=a5000001 BP=1
+[READ PASS] addr=00001ffc expected=5a000001 actual=5a000001 BP=90
+[READ PASS] addr=00002000 expected=a5000002 actual=a5000002 BP=41
+[READ PASS] addr=00002ffc expected=5a000002 actual=5a000002 BP=21
+[READ PASS] addr=00003000 expected=a5000003 actual=a5000003 BP=43
+[READ PASS] addr=00003ffc expected=5a000003 actual=5a000003 BP=17
+[TEST 5] All WSTRB values
+[WRITE PASS] addr=00000100 data=11223344 strb=1111 expected=11223344 BP=90
+[WRITE PASS] addr=00000100 data=aabbccdd strb=0000 expected=11223344 BP=58
+[READ PASS] addr=00000100 expected=11223344 actual=11223344 BP=100
+[WRITE PASS] addr=00000100 data=11223344 strb=1111 expected=11223344 BP=100
+[WRITE PASS] addr=00000100 data=aabbccdd strb=0001 expected=112233dd BP=90
+[READ PASS] addr=00000100 expected=112233dd actual=112233dd BP=33
+[WRITE PASS] addr=00000100 data=11223344 strb=1111 expected=11223344 BP=82
+[WRITE PASS] addr=00000100 data=aabbccdd strb=0010 expected=1122cc44 BP=60
+[READ PASS] addr=00000100 expected=1122cc44 actual=1122cc44 BP=6
+[WRITE PASS] addr=00000100 data=11223344 strb=1111 expected=11223344 BP=54
+[WRITE PASS] addr=00000100 data=aabbccdd strb=0011 expected=1122ccdd BP=61
+[READ PASS] addr=00000100 expected=1122ccdd actual=1122ccdd BP=25
+[WRITE PASS] addr=00000100 data=11223344 strb=1111 expected=11223344 BP=20
+[WRITE PASS] addr=00000100 data=aabbccdd strb=0100 expected=11bb3344 BP=90
+[READ PASS] addr=00000100 expected=11bb3344 actual=11bb3344 BP=52
+[WRITE PASS] addr=00000100 data=11223344 strb=1111 expected=11223344 BP=51
+[WRITE PASS] addr=00000100 data=aabbccdd strb=0101 expected=11bb33dd BP=13
+[READ PASS] addr=00000100 expected=11bb33dd actual=11bb33dd BP=30
+[WRITE PASS] addr=00000100 data=11223344 strb=1111 expected=11223344 BP=75
+[WRITE PASS] addr=00000100 data=aabbccdd strb=0110 expected=11bbcc44 BP=0
+[READ PASS] addr=00000100 expected=11bbcc44 actual=11bbcc44 BP=1
+[WRITE PASS] addr=00000100 data=11223344 strb=1111 expected=11223344 BP=68
+[WRITE PASS] addr=00000100 data=aabbccdd strb=0111 expected=11bbccdd BP=29
+[READ PASS] addr=00000100 expected=11bbccdd actual=11bbccdd BP=1
+[WRITE PASS] addr=00000100 data=11223344 strb=1111 expected=11223344 BP=70
+[WRITE PASS] addr=00000100 data=aabbccdd strb=1000 expected=aa223344 BP=71
+[READ PASS] addr=00000100 expected=aa223344 actual=aa223344 BP=4
+[WRITE PASS] addr=00000100 data=11223344 strb=1111 expected=11223344 BP=21
+[WRITE PASS] addr=00000100 data=aabbccdd strb=1001 expected=aa2233dd BP=13
+[READ PASS] addr=00000100 expected=aa2233dd actual=aa2233dd BP=14
+[WRITE PASS] addr=00000100 data=11223344 strb=1111 expected=11223344 BP=89
+[WRITE PASS] addr=00000100 data=aabbccdd strb=1010 expected=aa22cc44 BP=5
+[READ PASS] addr=00000100 expected=aa22cc44 actual=aa22cc44 BP=51
+[WRITE PASS] addr=00000100 data=11223344 strb=1111 expected=11223344 BP=32
+[WRITE PASS] addr=00000100 data=aabbccdd strb=1011 expected=aa22ccdd BP=10
+[READ PASS] addr=00000100 expected=aa22ccdd actual=aa22ccdd BP=95
+[WRITE PASS] addr=00000100 data=11223344 strb=1111 expected=11223344 BP=0
+[WRITE PASS] addr=00000100 data=aabbccdd strb=1100 expected=aabb3344 BP=40
+[READ PASS] addr=00000100 expected=aabb3344 actual=aabb3344 BP=55
+[WRITE PASS] addr=00000100 data=11223344 strb=1111 expected=11223344 BP=3
+[WRITE PASS] addr=00000100 data=aabbccdd strb=1101 expected=aabb33dd BP=81
+[READ PASS] addr=00000100 expected=aabb33dd actual=aabb33dd BP=96
+[WRITE PASS] addr=00000100 data=11223344 strb=1111 expected=11223344 BP=12
+[WRITE PASS] addr=00000100 data=aabbccdd strb=1110 expected=aabbcc44 BP=98
+[READ PASS] addr=00000100 expected=aabbcc44 actual=aabbcc44 BP=68
+[WRITE PASS] addr=00000100 data=11223344 strb=1111 expected=11223344 BP=4
+[WRITE PASS] addr=00000100 data=aabbccdd strb=1111 expected=aabbccdd BP=14
+[READ PASS] addr=00000100 expected=aabbccdd actual=aabbccdd BP=2
+[TEST 6] Random transactions
+[WRITE PASS] addr=00000c90 data=952c472e strb=1111 expected=952c472e BP=44
+[READ PASS] addr=00000c90 expected=952c472e actual=952c472e BP=0
+[WRITE PASS] addr=00003578 data=9c5ef366 strb=1111 expected=9c5ef366 BP=57
+[READ PASS] addr=00003578 expected=9c5ef366 actual=9c5ef366 BP=67
+[WRITE PASS] addr=000017a0 data=fbfff76d strb=1111 expected=fbfff76d BP=15
+[READ PASS] addr=000017a0 expected=fbfff76d actual=fbfff76d BP=14
+[WRITE PASS] addr=000039a8 data=ba9ccbab strb=1111 expected=ba9ccbab BP=73
+[READ PASS] addr=000039a8 expected=ba9ccbab actual=ba9ccbab BP=41
+[WRITE PASS] addr=0000375c data=f293707d strb=1111 expected=f293707d BP=88
+[READ PASS] addr=0000375c expected=f293707d actual=f293707d BP=27
+[WRITE PASS] addr=00000edc data=dd554576 strb=1111 expected=dd554576 BP=22
+[READ PASS] addr=00000edc expected=dd554576 actual=dd554576 BP=9
+[WRITE PASS] addr=00003674 data=85922738 strb=1111 expected=85922738 BP=11
+[READ PASS] addr=00003674 expected=85922738 actual=85922738 BP=47
+[WRITE PASS] addr=00000c74 data=c41f9f85 strb=1111 expected=c41f9f85 BP=90
+[READ PASS] addr=00000c74 expected=c41f9f85 actual=c41f9f85 BP=11
+[WRITE PASS] addr=00001120 data=b1b1c29c strb=1111 expected=b1b1c29c BP=28
+[READ PASS] addr=00001120 expected=b1b1c29c actual=b1b1c29c BP=42
+[WRITE PASS] addr=00003368 data=20908ff3 strb=1111 expected=20908ff3 BP=100
+[READ PASS] addr=00003368 expected=20908ff3 actual=20908ff3 BP=93
+[WRITE PASS] addr=00000124 data=a7b0c5df strb=1111 expected=a7b0c5df BP=1
+[READ PASS] addr=00000124 expected=a7b0c5df actual=a7b0c5df BP=43
+[WRITE PASS] addr=00001284 data=0dad82d4 strb=1111 expected=0dad82d4 BP=32
+[READ PASS] addr=00001284 expected=0dad82d4 actual=0dad82d4 BP=96
+[WRITE PASS] addr=0000341c data=db2c72d1 strb=1111 expected=db2c72d1 BP=80
+[READ PASS] addr=0000341c expected=db2c72d1 actual=db2c72d1 BP=92
+[WRITE PASS] addr=00002edc data=6232eab7 strb=1111 expected=6232eab7 BP=75
+[READ PASS] addr=00002edc expected=6232eab7 actual=6232eab7 BP=44
+[WRITE PASS] addr=0000015c data=4fce9b46 strb=1111 expected=4fce9b46 BP=38
+[READ PASS] addr=0000015c expected=4fce9b46 actual=4fce9b46 BP=28
+[WRITE PASS] addr=000032a0 data=3554cb51 strb=1111 expected=3554cb51 BP=97
+[READ PASS] addr=000032a0 expected=3554cb51 actual=3554cb51 BP=3
+[WRITE PASS] addr=00003edc data=6ff5e125 strb=1111 expected=6ff5e125 BP=49
+[READ PASS] addr=00003edc expected=6ff5e125 actual=6ff5e125 BP=3
+[WRITE PASS] addr=00002630 data=d5ed7cb9 strb=1111 expected=d5ed7cb9 BP=79
+[READ PASS] addr=00002630 expected=d5ed7cb9 actual=d5ed7cb9 BP=95
+[WRITE PASS] addr=000021b4 data=ce7a688e strb=1111 expected=ce7a688e BP=63
+[READ PASS] addr=000021b4 expected=ce7a688e actual=ce7a688e BP=93
+[WRITE PASS] addr=000013f8 data=6c2cf50b strb=1111 expected=6c2cf50b BP=42
+[READ PASS] addr=000013f8 expected=6c2cf50b actual=6c2cf50b BP=34
+[WRITE PASS] addr=00002118 data=935b0603 strb=1111 expected=935b0603 BP=98
+[READ PASS] addr=00002118 expected=935b0603 actual=935b0603 BP=31
+[WRITE PASS] addr=000011e4 data=fe58fda7 strb=1111 expected=fe58fda7 BP=37
+[READ PASS] addr=000011e4 expected=fe58fda7 actual=fe58fda7 BP=12
+[WRITE PASS] addr=00001174 data=a6a98c95 strb=1111 expected=a6a98c95 BP=28
+[READ PASS] addr=00001174 expected=a6a98c95 actual=a6a98c95 BP=87
+[WRITE PASS] addr=00002f5c data=85909fd2 strb=1111 expected=85909fd2 BP=14
+[READ PASS] addr=00002f5c expected=85909fd2 actual=85909fd2 BP=45
+[WRITE PASS] addr=00001440 data=b61e8adb strb=1111 expected=b61e8adb BP=68
+[READ PASS] addr=00001440 expected=b61e8adb actual=b61e8adb BP=65
+[WRITE PASS] addr=000024c0 data=8df1fbdf strb=1111 expected=8df1fbdf BP=11
+[READ PASS] addr=000024c0 expected=8df1fbdf actual=8df1fbdf BP=30
+[WRITE PASS] addr=00002244 data=207e4e16 strb=1111 expected=207e4e16 BP=16
+[READ PASS] addr=00002244 expected=207e4e16 actual=207e4e16 BP=81
+[WRITE PASS] addr=00002eac data=e52d4554 strb=1111 expected=e52d4554 BP=39
+[READ PASS] addr=00002eac expected=e52d4554 actual=e52d4554 BP=95
+[WRITE PASS] addr=0000192c data=1f104aaa strb=1111 expected=1f104aaa BP=7
+[READ PASS] addr=0000192c expected=1f104aaa actual=1f104aaa BP=74
+[WRITE PASS] addr=00000de4 data=1b8c09cc strb=1111 expected=1b8c09cc BP=16
+[READ PASS] addr=00000de4 expected=1b8c09cc actual=1b8c09cc BP=62
+[WRITE PASS] addr=00002ac8 data=5a26a9e6 strb=1111 expected=5a26a9e6 BP=2
+[READ PASS] addr=00002ac8 expected=5a26a9e6 actual=5a26a9e6 BP=41
+[WRITE PASS] addr=00001748 data=c6f33fdb strb=1111 expected=c6f33fdb BP=60
+[READ PASS] addr=00001748 expected=c6f33fdb actual=c6f33fdb BP=45
+[WRITE PASS] addr=000030b4 data=2fc2b2c0 strb=1111 expected=2fc2b2c0 BP=39
+[READ PASS] addr=000030b4 expected=2fc2b2c0 actual=2fc2b2c0 BP=95
+[WRITE PASS] addr=000023f0 data=3fae6edc strb=1111 expected=3fae6edc BP=62
+[READ PASS] addr=000023f0 expected=3fae6edc actual=3fae6edc BP=27
+[WRITE PASS] addr=00003b50 data=b61d46f4 strb=1111 expected=b61d46f4 BP=71
+[READ PASS] addr=00003b50 expected=b61d46f4 actual=b61d46f4 BP=68
+[WRITE PASS] addr=000034ac data=631966a9 strb=1111 expected=631966a9 BP=51
+[READ PASS] addr=000034ac expected=631966a9 actual=631966a9 BP=90
+[WRITE PASS] addr=000003c0 data=20edadfc strb=1111 expected=20edadfc BP=37
+[READ PASS] addr=000003c0 expected=20edadfc actual=20edadfc BP=8
+[WRITE PASS] addr=00001128 data=eb1d4a1d strb=1111 expected=eb1d4a1d BP=68
+[READ PASS] addr=00001128 expected=eb1d4a1d actual=eb1d4a1d BP=63
+[WRITE PASS] addr=0000012c data=d0ef4203 strb=1111 expected=d0ef4203 BP=55
+[READ PASS] addr=0000012c expected=d0ef4203 actual=d0ef4203 BP=45
+[WRITE PASS] addr=00000984 data=04e66a14 strb=1111 expected=04e66a14 BP=35
+[READ PASS] addr=00000984 expected=04e66a14 actual=04e66a14 BP=46
+[WRITE PASS] addr=00003330 data=9ad1115a strb=1111 expected=9ad1115a BP=91
+[READ PASS] addr=00003330 expected=9ad1115a actual=9ad1115a BP=5
+[WRITE PASS] addr=00000f4c data=bd7816b3 strb=1111 expected=bd7816b3 BP=98
+[READ PASS] addr=00000f4c expected=bd7816b3 actual=bd7816b3 BP=32
+[WRITE PASS] addr=0000049c data=f52aa875 strb=1111 expected=f52aa875 BP=13
+[READ PASS] addr=0000049c expected=f52aa875 actual=f52aa875 BP=8
+[WRITE PASS] addr=00000868 data=e4cb2e64 strb=1111 expected=e4cb2e64 BP=99
+[READ PASS] addr=00000868 expected=e4cb2e64 actual=e4cb2e64 BP=56
+[WRITE PASS] addr=000015a0 data=ffc28a00 strb=1111 expected=ffc28a00 BP=9
+[READ PASS] addr=000015a0 expected=ffc28a00 actual=ffc28a00 BP=67
+[WRITE PASS] addr=0000315c data=c23ca6f6 strb=1111 expected=c23ca6f6 BP=23
+[READ PASS] addr=0000315c expected=c23ca6f6 actual=c23ca6f6 BP=93
+[WRITE PASS] addr=00002e5c data=f0d20dd2 strb=1111 expected=f0d20dd2 BP=95
+[READ PASS] addr=00002e5c expected=f0d20dd2 actual=f0d20dd2 BP=53
+[WRITE PASS] addr=00003ef4 data=c55681d8 strb=1111 expected=c55681d8 BP=37
+[READ PASS] addr=00003ef4 expected=c55681d8 actual=c55681d8 BP=92
+[WRITE PASS] addr=00003710 data=eda8f73c strb=1111 expected=eda8f73c BP=50
+[READ PASS] addr=00003710 expected=eda8f73c actual=eda8f73c BP=22
+[WRITE PASS] addr=00000f30 data=2725aa73 strb=1111 expected=2725aa73 BP=8
+[READ PASS] addr=00000f30 expected=2725aa73 actual=2725aa73 BP=48
+[WRITE PASS] addr=00002ddc data=07b76734 strb=1111 expected=07b76734 BP=1
+[READ PASS] addr=00002ddc expected=07b76734 actual=07b76734 BP=61
+[WRITE PASS] addr=000014c8 data=c1d5119f strb=1111 expected=c1d5119f BP=86
+[READ PASS] addr=000014c8 expected=c1d5119f actual=c1d5119f BP=44
+[WRITE PASS] addr=00003d68 data=13caa451 strb=1111 expected=13caa451 BP=90
+[READ PASS] addr=00003d68 expected=13caa451 actual=13caa451 BP=88
+[WRITE PASS] addr=00000b40 data=ae2579b0 strb=1111 expected=ae2579b0 BP=4
+[READ PASS] addr=00000b40 expected=ae2579b0 actual=ae2579b0 BP=41
+[WRITE PASS] addr=000019b8 data=3aa95747 strb=1111 expected=3aa95747 BP=80
+[READ PASS] addr=000019b8 expected=3aa95747 actual=3aa95747 BP=14
+[WRITE PASS] addr=00001730 data=343c984c strb=1111 expected=343c984c BP=88
+[READ PASS] addr=00001730 expected=343c984c actual=343c984c BP=80
+[WRITE PASS] addr=00003a3c data=be222ecb strb=1111 expected=be222ecb BP=64
+[READ PASS] addr=00003a3c expected=be222ecb actual=be222ecb BP=6
+[WRITE PASS] addr=00002b64 data=e2f2fee4 strb=1111 expected=e2f2fee4 BP=75
+[READ PASS] addr=00002b64 expected=e2f2fee4 actual=e2f2fee4 BP=27
+[WRITE PASS] addr=00002900 data=34b02f08 strb=1111 expected=34b02f08 BP=32
+[READ PASS] addr=00002900 expected=34b02f08 actual=34b02f08 BP=67
+[WRITE PASS] addr=00001d84 data=ba030453 strb=1111 expected=ba030453 BP=66
+[READ PASS] addr=00001d84 expected=ba030453 actual=ba030453 BP=97
+[WRITE PASS] addr=00002db4 data=7b173fbc strb=1111 expected=7b173fbc BP=99
+[READ PASS] addr=00002db4 expected=7b173fbc actual=7b173fbc BP=27
+[WRITE PASS] addr=00001ae0 data=b1b689b1 strb=1111 expected=b1b689b1 BP=93
+[READ PASS] addr=00001ae0 expected=b1b689b1 actual=b1b689b1 BP=0
+[WRITE PASS] addr=0000234c data=34ed372e strb=1111 expected=34ed372e BP=48
+[READ PASS] addr=0000234c expected=34ed372e actual=34ed372e BP=13
+[WRITE PASS] addr=000024bc data=f5bd881d strb=1111 expected=f5bd881d BP=84
+[READ PASS] addr=000024bc expected=f5bd881d actual=f5bd881d BP=43
+[WRITE PASS] addr=0000115c data=9fbb8812 strb=1111 expected=9fbb8812 BP=87
+[READ PASS] addr=0000115c expected=9fbb8812 actual=9fbb8812 BP=71
+[WRITE PASS] addr=00003498 data=75355d73 strb=1111 expected=75355d73 BP=52
+[READ PASS] addr=00003498 expected=75355d73 actual=75355d73 BP=62
+[WRITE PASS] addr=00002578 data=dfde5ebb strb=1111 expected=dfde5ebb BP=57
+[READ PASS] addr=00002578 expected=dfde5ebb actual=dfde5ebb BP=8
+[WRITE PASS] addr=00000c7c data=ffee3ac7 strb=1111 expected=ffee3ac7 BP=44
+[READ PASS] addr=00000c7c expected=ffee3ac7 actual=ffee3ac7 BP=37
+[WRITE PASS] addr=00002cc0 data=3ab72757 strb=1111 expected=3ab72757 BP=8
+[READ PASS] addr=00002cc0 expected=3ab72757 actual=3ab72757 BP=37
+[WRITE PASS] addr=00001f8c data=691bd41e strb=1111 expected=691bd41e BP=14
+[READ PASS] addr=00001f8c expected=691bd41e actual=691bd41e BP=61
+[WRITE PASS] addr=00001f38 data=ae831cab strb=1111 expected=ae831cab BP=7
+[READ PASS] addr=00001f38 expected=ae831cab actual=ae831cab BP=75
+[WRITE PASS] addr=00002e1c data=13720d2e strb=1111 expected=13720d2e BP=8
+[READ PASS] addr=00002e1c expected=13720d2e actual=13720d2e BP=72
+[WRITE PASS] addr=00002f5c data=42c2e98f strb=1011 expected=4290e98f BP=6
+[READ PASS] addr=00002f5c expected=4290e98f actual=4290e98f BP=45
+[WRITE PASS] addr=00003c94 data=6a0678ee strb=1111 expected=6a0678ee BP=10
+[READ PASS] addr=00003c94 expected=6a0678ee actual=6a0678ee BP=78
+[WRITE PASS] addr=00000730 data=20280d4f strb=1111 expected=20280d4f BP=27
+[READ PASS] addr=00000730 expected=20280d4f actual=20280d4f BP=70
+[WRITE PASS] addr=00000a90 data=f5aed6d2 strb=1111 expected=f5aed6d2 BP=54
+[READ PASS] addr=00000a90 expected=f5aed6d2 actual=f5aed6d2 BP=0
+[WRITE PASS] addr=000027c0 data=f82a65a7 strb=1111 expected=f82a65a7 BP=8
+[READ PASS] addr=000027c0 expected=f82a65a7 actual=f82a65a7 BP=0
+[WRITE PASS] addr=00001818 data=46fdbb29 strb=1111 expected=46fdbb29 BP=95
+[READ PASS] addr=00001818 expected=46fdbb29 actual=46fdbb29 BP=60
+[WRITE PASS] addr=00002c7c data=3e05984b strb=1111 expected=3e05984b BP=71
+[READ PASS] addr=00002c7c expected=3e05984b actual=3e05984b BP=70
+[WRITE PASS] addr=00000618 data=54550bea strb=1111 expected=54550bea BP=60
+[READ PASS] addr=00000618 expected=54550bea actual=54550bea BP=92
+[WRITE PASS] addr=00003534 data=db1311e8 strb=1111 expected=db1311e8 BP=69
+[READ PASS] addr=00003534 expected=db1311e8 actual=db1311e8 BP=78
+[WRITE PASS] addr=0000312c data=e3f31c59 strb=1111 expected=e3f31c59 BP=54
+[READ PASS] addr=0000312c expected=e3f31c59 actual=e3f31c59 BP=91
+[WRITE PASS] addr=00003630 data=f3dff27f strb=1111 expected=f3dff27f BP=93
+[READ PASS] addr=00003630 expected=f3dff27f actual=f3dff27f BP=81
+[WRITE PASS] addr=000031b4 data=5ed7db24 strb=1111 expected=5ed7db24 BP=61
+[READ PASS] addr=000031b4 expected=5ed7db24 actual=5ed7db24 BP=36
+[WRITE PASS] addr=00003f5c data=0fcc8701 strb=1111 expected=0fcc8701 BP=1
+[READ PASS] addr=00003f5c expected=0fcc8701 actual=0fcc8701 BP=3
+[WRITE PASS] addr=00003970 data=90319d86 strb=1111 expected=90319d86 BP=90
+[READ PASS] addr=00003970 expected=90319d86 actual=90319d86 BP=11
+[WRITE PASS] addr=00001a0c data=e4d1d797 strb=1111 expected=e4d1d797 BP=17
+[READ PASS] addr=00001a0c expected=e4d1d797 actual=e4d1d797 BP=34
+[WRITE PASS] addr=0000114c data=c5e47c4b strb=1111 expected=c5e47c4b BP=68
+[READ PASS] addr=0000114c expected=c5e47c4b actual=c5e47c4b BP=65
+[WRITE PASS] addr=00000c18 data=76cd497b strb=1111 expected=76cd497b BP=5
+[READ PASS] addr=00000c18 expected=76cd497b actual=76cd497b BP=4
+[WRITE PASS] addr=000035a0 data=e809cd8c strb=1111 expected=e809cd8c BP=48
+[READ PASS] addr=000035a0 expected=e809cd8c actual=e809cd8c BP=29
+[WRITE PASS] addr=00003348 data=66720873 strb=1111 expected=66720873 BP=77
+[READ PASS] addr=00003348 expected=66720873 actual=66720873 BP=34
+[WRITE PASS] addr=00002810 data=a0278aac strb=1111 expected=a0278aac BP=55
+[READ PASS] addr=00002810 expected=a0278aac actual=a0278aac BP=89
+[WRITE PASS] addr=00001220 data=5d876260 strb=1111 expected=5d876260 BP=21
+[READ PASS] addr=00001220 expected=5d876260 actual=5d876260 BP=86
+[WRITE PASS] addr=00001f3c data=a6b4d092 strb=1111 expected=a6b4d092 BP=20
+[READ PASS] addr=00001f3c expected=a6b4d092 actual=a6b4d092 BP=39
+[WRITE PASS] addr=00000160 data=44e687f1 strb=1111 expected=44e687f1 BP=27
+[READ PASS] addr=00000160 expected=44e687f1 actual=44e687f1 BP=98
+[WRITE PASS] addr=00000aa0 data=e9740e6a strb=1111 expected=e9740e6a BP=59
+[READ PASS] addr=00000aa0 expected=e9740e6a actual=e9740e6a BP=93
+[WRITE PASS] addr=00002694 data=c2d131fd strb=1111 expected=c2d131fd BP=34
+[READ PASS] addr=00002694 expected=c2d131fd actual=c2d131fd BP=71
+[WRITE PASS] addr=000028a4 data=70b4f3d0 strb=1111 expected=70b4f3d0 BP=96
+[READ PASS] addr=000028a4 expected=70b4f3d0 actual=70b4f3d0 BP=85
+[WRITE PASS] addr=000023e4 data=92ffa6c1 strb=1111 expected=92ffa6c1 BP=21
+[READ PASS] addr=000023e4 expected=92ffa6c1 actual=92ffa6c1 BP=91
+[WRITE PASS] addr=000023dc data=fe242c41 strb=1111 expected=fe242c41 BP=8
+[READ PASS] addr=000023dc expected=fe242c41 actual=fe242c41 BP=33
+[TEST 7] Final readback sweep
+[READ PASS] addr=00000000 expected=a5000000 actual=a5000000 BP=43
+[READ PASS] addr=00000004 expected=aabbccdd actual=aabbccdd BP=5
+[READ PASS] addr=00000008 expected=12345678 actual=12345678 BP=77
+[READ PASS] addr=00000100 expected=aabbccdd actual=aabbccdd BP=64
+[READ PASS] addr=00000124 expected=a7b0c5df actual=a7b0c5df BP=53
+[READ PASS] addr=0000012c expected=d0ef4203 actual=d0ef4203 BP=49
+[READ PASS] addr=0000015c expected=4fce9b46 actual=4fce9b46 BP=68
+[READ PASS] addr=00000160 expected=44e687f1 actual=44e687f1 BP=75
+[READ PASS] addr=000003c0 expected=20edadfc actual=20edadfc BP=37
+[READ PASS] addr=0000049c expected=f52aa875 actual=f52aa875 BP=65
+[READ PASS] addr=00000618 expected=54550bea actual=54550bea BP=80
+[READ PASS] addr=00000730 expected=20280d4f actual=20280d4f BP=88
+[READ PASS] addr=00000868 expected=e4cb2e64 actual=e4cb2e64 BP=64
+[READ PASS] addr=00000984 expected=04e66a14 actual=04e66a14 BP=73
+[READ PASS] addr=00000a90 expected=f5aed6d2 actual=f5aed6d2 BP=99
+[READ PASS] addr=00000aa0 expected=e9740e6a actual=e9740e6a BP=96
+[READ PASS] addr=00000b40 expected=ae2579b0 actual=ae2579b0 BP=40
+[READ PASS] addr=00000c18 expected=76cd497b actual=76cd497b BP=94
+[READ PASS] addr=00000c74 expected=c41f9f85 actual=c41f9f85 BP=66
+[READ PASS] addr=00000c7c expected=ffee3ac7 actual=ffee3ac7 BP=57
+[READ PASS] addr=00000c90 expected=952c472e actual=952c472e BP=46
+[READ PASS] addr=00000de4 expected=1b8c09cc actual=1b8c09cc BP=72
+[READ PASS] addr=00000edc expected=dd554576 actual=dd554576 BP=63
+[READ PASS] addr=00000f30 expected=2725aa73 actual=2725aa73 BP=48
+[READ PASS] addr=00000f4c expected=bd7816b3 actual=bd7816b3 BP=85
+[READ PASS] addr=00000ffc expected=5a000000 actual=5a000000 BP=22
+[READ PASS] addr=00001000 expected=a5000001 actual=a5000001 BP=23
+[READ PASS] addr=00001120 expected=b1b1c29c actual=b1b1c29c BP=4
+[READ PASS] addr=00001128 expected=eb1d4a1d actual=eb1d4a1d BP=2
+[READ PASS] addr=0000114c expected=c5e47c4b actual=c5e47c4b BP=42
+[READ PASS] addr=0000115c expected=9fbb8812 actual=9fbb8812 BP=42
+[READ PASS] addr=00001174 expected=a6a98c95 actual=a6a98c95 BP=20
+[READ PASS] addr=000011e4 expected=fe58fda7 actual=fe58fda7 BP=93
+[READ PASS] addr=00001220 expected=5d876260 actual=5d876260 BP=38
+[READ PASS] addr=00001284 expected=0dad82d4 actual=0dad82d4 BP=56
+[READ PASS] addr=000013f8 expected=6c2cf50b actual=6c2cf50b BP=22
+[READ PASS] addr=00001440 expected=b61e8adb actual=b61e8adb BP=14
+[READ PASS] addr=000014c8 expected=c1d5119f actual=c1d5119f BP=97
+[READ PASS] addr=000015a0 expected=ffc28a00 actual=ffc28a00 BP=8
+[READ PASS] addr=00001730 expected=343c984c actual=343c984c BP=82
+[READ PASS] addr=00001748 expected=c6f33fdb actual=c6f33fdb BP=8
+[READ PASS] addr=000017a0 expected=fbfff76d actual=fbfff76d BP=56
+[READ PASS] addr=00001818 expected=46fdbb29 actual=46fdbb29 BP=64
+[READ PASS] addr=0000192c expected=1f104aaa actual=1f104aaa BP=20
+[READ PASS] addr=000019b8 expected=3aa95747 actual=3aa95747 BP=15
+[READ PASS] addr=00001a0c expected=e4d1d797 actual=e4d1d797 BP=100
+[READ PASS] addr=00001ae0 expected=b1b689b1 actual=b1b689b1 BP=4
+[READ PASS] addr=00001d84 expected=ba030453 actual=ba030453 BP=43
+[READ PASS] addr=00001f38 expected=ae831cab actual=ae831cab BP=34
+[READ PASS] addr=00001f3c expected=a6b4d092 actual=a6b4d092 BP=6
+[READ PASS] addr=00001f8c expected=691bd41e actual=691bd41e BP=34
+[READ PASS] addr=00001ffc expected=5a000001 actual=5a000001 BP=54
+[READ PASS] addr=00002000 expected=a5000002 actual=a5000002 BP=28
+[READ PASS] addr=00002118 expected=935b0603 actual=935b0603 BP=40
+[READ PASS] addr=000021b4 expected=ce7a688e actual=ce7a688e BP=35
+[READ PASS] addr=00002244 expected=207e4e16 actual=207e4e16 BP=56
+[READ PASS] addr=0000234c expected=34ed372e actual=34ed372e BP=59
+[READ PASS] addr=000023dc expected=fe242c41 actual=fe242c41 BP=87
+[READ PASS] addr=000023e4 expected=92ffa6c1 actual=92ffa6c1 BP=97
+[READ PASS] addr=000023f0 expected=3fae6edc actual=3fae6edc BP=96
+[READ PASS] addr=000024bc expected=f5bd881d actual=f5bd881d BP=78
+[READ PASS] addr=000024c0 expected=8df1fbdf actual=8df1fbdf BP=83
+[READ PASS] addr=00002578 expected=dfde5ebb actual=dfde5ebb BP=55
+[READ PASS] addr=00002630 expected=d5ed7cb9 actual=d5ed7cb9 BP=7
+[READ PASS] addr=00002694 expected=c2d131fd actual=c2d131fd BP=77
+[READ PASS] addr=000027c0 expected=f82a65a7 actual=f82a65a7 BP=19
+[READ PASS] addr=00002810 expected=a0278aac actual=a0278aac BP=47
+[READ PASS] addr=000028a4 expected=70b4f3d0 actual=70b4f3d0 BP=44
+[READ PASS] addr=00002900 expected=34b02f08 actual=34b02f08 BP=71
+[READ PASS] addr=00002ac8 expected=5a26a9e6 actual=5a26a9e6 BP=72
+[READ PASS] addr=00002b64 expected=e2f2fee4 actual=e2f2fee4 BP=84
+[READ PASS] addr=00002c7c expected=3e05984b actual=3e05984b BP=35
+[READ PASS] addr=00002cc0 expected=3ab72757 actual=3ab72757 BP=85
+[READ PASS] addr=00002db4 expected=7b173fbc actual=7b173fbc BP=1
+[READ PASS] addr=00002ddc expected=07b76734 actual=07b76734 BP=45
+[READ PASS] addr=00002e1c expected=13720d2e actual=13720d2e BP=97
+[READ PASS] addr=00002e5c expected=f0d20dd2 actual=f0d20dd2 BP=16
+[READ PASS] addr=00002eac expected=e52d4554 actual=e52d4554 BP=53
+[READ PASS] addr=00002edc expected=6232eab7 actual=6232eab7 BP=34
+[READ PASS] addr=00002f5c expected=4290e98f actual=4290e98f BP=21
+[READ PASS] addr=00002ffc expected=5a000002 actual=5a000002 BP=73
+[READ PASS] addr=00003000 expected=a5000003 actual=a5000003 BP=89
+[READ PASS] addr=000030b4 expected=2fc2b2c0 actual=2fc2b2c0 BP=67
+[READ PASS] addr=0000312c expected=e3f31c59 actual=e3f31c59 BP=57
+[READ PASS] addr=0000315c expected=c23ca6f6 actual=c23ca6f6 BP=31
+[READ PASS] addr=000031b4 expected=5ed7db24 actual=5ed7db24 BP=73
+[READ PASS] addr=000032a0 expected=3554cb51 actual=3554cb51 BP=64
+[READ PASS] addr=00003330 expected=9ad1115a actual=9ad1115a BP=97
+[READ PASS] addr=00003348 expected=66720873 actual=66720873 BP=12
+[READ PASS] addr=00003368 expected=20908ff3 actual=20908ff3 BP=68
+[READ PASS] addr=0000341c expected=db2c72d1 actual=db2c72d1 BP=68
+[READ PASS] addr=00003498 expected=75355d73 actual=75355d73 BP=63
+[READ PASS] addr=000034ac expected=631966a9 actual=631966a9 BP=51
+[READ PASS] addr=00003534 expected=db1311e8 actual=db1311e8 BP=15
+[READ PASS] addr=00003578 expected=9c5ef366 actual=9c5ef366 BP=51
+[READ PASS] addr=000035a0 expected=e809cd8c actual=e809cd8c BP=55
+[READ PASS] addr=00003630 expected=f3dff27f actual=f3dff27f BP=52
+[READ PASS] addr=00003674 expected=85922738 actual=85922738 BP=13
+[READ PASS] addr=00003710 expected=eda8f73c actual=eda8f73c BP=11
+[READ PASS] addr=0000375c expected=f293707d actual=f293707d BP=47
+[READ PASS] addr=00003970 expected=90319d86 actual=90319d86 BP=39
+[READ PASS] addr=000039a8 expected=ba9ccbab actual=ba9ccbab BP=19
+[READ PASS] addr=00003a3c expected=be222ecb actual=be222ecb BP=25
+[READ PASS] addr=00003b50 expected=b61d46f4 actual=b61d46f4 BP=23
+[READ PASS] addr=00003c94 expected=6a0678ee actual=6a0678ee BP=23
+[READ PASS] addr=00003d68 expected=13caa451 actual=13caa451 BP=94
+[READ PASS] addr=00003edc expected=6ff5e125 actual=6ff5e125 BP=8
+[READ PASS] addr=00003ef4 expected=c55681d8 actual=c55681d8 BP=18
+[READ PASS] addr=00003f5c expected=0fcc8701 actual=0fcc8701 BP=28
+[READ PASS] addr=00003ffc expected=5a000003 actual=5a000003 BP=30
+==============================
+SRAM VERIFICATION SUMMARY
+==============================
+AW handshakes = 143
+W handshakes  = 143
+B handshakes  = 143
+AR handshakes = 237
+R handshakes  = 237
+Write checks = 143
+Read checks = 237
+AW before W = 39
+W before AW = 45
+Simultaneous AW/W = 59
+WSTRB coverage = ffff
+Bank coverage = 1111
+Read backpressure cycles = 11667
+Write backpressure cycles = 6913
+Total cycles = 20982
+TEST PASSED
+==============================
+$finish called from file "/home/user/Downloads/1tops-RISCV---SoC-main/memory_latency_random/sram_backpressure/tb/tb_sram_backpressure.sv", line 795.
+================================
+AXI ASSERTION STALL COVERAGE
+================================
+AR stall cycles = 0
+AW stall cycles = 0
+W  stall cycles = 0
+R  stall cycles = 11667
+B  stall cycles = 6913
+================================
+$finish at simulation time         419740000000
+"/home/user/Downloads/1tops-RISCV---SoC-main/memory_latency_random/tb/memory_assertions.sv", 41: tb_sram_backpressure.u_assertions.A_AR_STABLE: Antecedent of the implication never satisfied.
+"/home/user/Downloads/1tops-RISCV---SoC-main/memory_latency_random/tb/memory_assertions.sv", 52: tb_sram_backpressure.u_assertions.A_AW_STABLE: Antecedent of the implication never satisfied.
+"/home/user/Downloads/1tops-RISCV---SoC-main/memory_latency_random/tb/memory_assertions.sv", 63: tb_sram_backpressure.u_assertions.A_W_STABLE: Antecedent of the implication never satisfied.
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 419740000000 fs
+CPU Time:      0.120 seconds;       Data structure size:   0.1Mb
+Wed Dec 16 21:02:51 2026

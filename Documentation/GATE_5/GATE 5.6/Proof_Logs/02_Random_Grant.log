@@ -1,0 +1,66 @@
+Command: /home/user/Downloads/1tops-RISCV---SoC-main/memory_latency_random/build/./simv_memory_latency +MAX_GRANT=15 +MAX_RESP=0 +ntb_random_seed=101 -l /home/user/Downloads/1tops-RISCV---SoC-main/memory_latency_random/logs/grant_seed101.log
+Chronologic VCS simulator copyright 1991-2023
+Contains Synopsys proprietary information.
+Compiler version U-2023.03_Full64; Runtime version U-2023.03_Full64;  Dec 16 20:15 2026
+[MEM] MAX_GRANT = 15
+[MEM] MAX_RESP  = 0
+==================================
+TASK 5.6 MEMORY LATENCY TEST
+Clock frequency: 50 MHz
+==================================
+[100000000] Reset released
+[230000000] AR handshake: 00000000
+[270000000] R handshake: 00020537
+[WB] PC=00000000 x10=00020000
+[530000000] AR handshake: 00000004
+[570000000] R handshake: 00a00093
+[WB] PC=00000004 x1=0000000a
+[670000000] AR handshake: 00000008
+[710000000] R handshake: 01400113
+[WB] PC=00000008 x2=00000014
+[830000000] AR handshake: 0000000c
+[870000000] R handshake: 00152023
+[1150000000] AR handshake: 00000010
+[1190000000] R handshake: 00052183
+[1330000000] AW handshake: 00020000
+[1490000000] W handshake: 0000000a
+[1510000000] WRITE: addr=00020000 data=0000000a strb=1111
+[1550000000] B handshake
+[1670000000] AR handshake: 00000010
+[1710000000] R handshake: 00052183
+[2050000000] AR handshake: 00000014
+[2090000000] R handshake: 00218233
+[2170000000] AR handshake: 00020000
+[2210000000] R handshake: 0000000a
+[WB] PC=00000010 x3=0000000a
+[2470000000] AR handshake: 00000014
+[2510000000] R handshake: 00218233
+[WB] PC=00000014 x4=0000001e
+[2830000000] AR handshake: 00000018
+[2870000000] R handshake: 00452223
+[3130000000] AR handshake: 0000001c
+[3170000000] R handshake: 0000006f
+[3350000000] AW handshake: 00020004
+[3410000000] W handshake: 0000001e
+[3430000000] WRITE: addr=00020004 data=0000001e strb=1111
+[3470000000] B handshake
+[3690000000] AR handshake: 0000001c
+[3730000000] R handshake: 0000006f
+==================================
+TEST PASSED
+x1  = 10
+x2  = 20
+x3  = 10
+x4  = 30
+x10 = 00020000
+MEM[0x20000] = 10
+MEM[0x20004] = 30
+Completed stores = 2
+Total cycles = 188
+==================================
+$finish called from file "/home/user/Downloads/1tops-RISCV---SoC-main/memory_latency_random/tb/tb_memory_latency_random.sv", line 374.
+$finish at simulation time           3860000000
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 3860000000 fs
+CPU Time:      0.160 seconds;       Data structure size:   0.5Mb
+Wed Dec 16 20:15:10 2026

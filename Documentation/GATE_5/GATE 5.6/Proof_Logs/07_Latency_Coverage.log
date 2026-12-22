@@ -1,0 +1,96 @@
+Command: /home/user/Downloads/1tops-RISCV---SoC-main/memory_latency_random/coverage_closure/build/./simv_flush -no_save +MAX_GRANT=15 +MAX_RESP=30 +ntb_random_seed=501 -l /home/user/Downloads/1tops-RISCV---SoC-main/memory_latency_random/coverage_closure/logs/flush_seed501.log
+Chronologic VCS simulator copyright 1991-2023
+Contains Synopsys proprietary information.
+Compiler version U-2023.03_Full64; Runtime version U-2023.03_Full64;  Dec 16 21:19 2026
+[MEM] MAX_GRANT = 15
+[MEM] MAX_RESP  = 30
+[270000000] AR handshake: 00000000
+[DELAY_DONE] AR 5
+[730000000] R handshake: 00020537
+[DELAY_DONE] R 21
+[WB] PC=00000000 x10=00020000
+[950000000] AR handshake: 00000004
+[DELAY_DONE] AR 6
+[1210000000] R handshake: 00a00093
+[DELAY_DONE] R 11
+[WB] PC=00000004 x1=0000000a
+[1530000000] AR handshake: 00000008
+[DELAY_DONE] AR 11
+[1750000000] R handshake: 00a00113
+[DELAY_DONE] R 9
+[WB] PC=00000008 x2=0000000a
+[1890000000] AR handshake: 0000000c
+[DELAY_DONE] AR 2
+[2410000000] R handshake: 00208663
+[DELAY_DONE] R 24
+[BRANCH] taken at PC 0x0c
+[2590000000] AR handshake: 00000010
+[DELAY_DONE] AR 4
+[2810000000] R handshake: 06300293
+[DELAY_DONE] R 9
+[STALE] wrong-path response addr=00000010 current PC=00000018
+[3130000000] AR handshake: 00000018
+[DELAY_DONE] AR 11
+[3670000000] R handshake: 02a00313
+[DELAY_DONE] R 25
+[3810000000] AR handshake: 00000018
+[DELAY_DONE] AR 2
+[3930000000] R handshake: 02a00313
+[DELAY_DONE] R 4
+[WB] PC=00000018 x6=0000002a
+[4210000000] AR handshake: 0000001c
+[DELAY_DONE] AR 9
+[4430000000] R handshake: 00652223
+[DELAY_DONE] R 9
+[4530000000] AR handshake: 00000020
+[DELAY_DONE] AR 0
+[4830000000] R handshake: 0000006f
+[DELAY_DONE] R 13
+[5070000000] W handshake: 0000002a
+[DELAY_DONE] W 8
+[5090000000] AW handshake: 00020004
+[DELAY_DONE] AW 9
+[5110000000] WRITE: addr=00020004 data=0000002a strb=1111
+[5550000000] B handshake
+[DELAY_DONE] B 20
+[5870000000] AR handshake: 00000020
+[DELAY_DONE] AR 11
+[6410000000] R handshake: 0000006f
+[DELAY_DONE] R 25
+[6690000000] AR handshake: 00000024
+[DELAY_DONE] AR 9
+[7030000000] R handshake: 00000013
+[DELAY_DONE] R 15
+[7290000000] AR handshake: 00000020
+[DELAY_DONE] AR 8
+[7670000000] R handshake: 0000006f
+[DELAY_DONE] R 17
+[7970000000] AR handshake: 00000020
+[DELAY_DONE] AR 10
+[8110000000] R handshake: 0000006f
+[DELAY_DONE] R 5
+Branch events = 1
+Flush cycles = 2
+Wrong-path responses = 1
+Target drop cycles = 1
+Completed stores = 1
+Total cycles = 403
+STALE COVERAGE HIT
+TEST PASSED
+$finish called from file "/home/user/Downloads/1tops-RISCV---SoC-main/memory_latency_random/coverage_closure/tb_memory_flush_closure.sv", line 321.
+================================
+AXI ASSERTION STALL COVERAGE
+================================
+AR stall cycles = 114
+AW stall cycles = 11
+W  stall cycles = 10
+R  stall cycles = 0
+B  stall cycles = 0
+================================
+$finish at simulation time           8160000000
+"/home/user/Downloads/1tops-RISCV---SoC-main/memory_latency_random/tb/memory_assertions.sv", 74: tb_memory_flush_closure.axi_master.u_memory_assertions.A_R_STABLE: Antecedent of the implication never satisfied.
+"/home/user/Downloads/1tops-RISCV---SoC-main/memory_latency_random/tb/memory_assertions.sv", 85: tb_memory_flush_closure.axi_master.u_memory_assertions.A_B_STABLE: Antecedent of the implication never satisfied.
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 8160000000 fs
+CPU Time:      0.100 seconds;       Data structure size:   0.5Mb
+Wed Dec 16 21:19:57 2026

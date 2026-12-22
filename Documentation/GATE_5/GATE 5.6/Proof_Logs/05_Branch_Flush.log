@@ -1,0 +1,56 @@
+Command: /home/user/Downloads/1tops-RISCV---SoC-main/memory_latency_random/build/./simv_memory_flush -no_save +MAX_GRANT=15 +MAX_RESP=30 +ntb_random_seed=101 -l /home/user/Downloads/1tops-RISCV---SoC-main/memory_latency_random/logs/flush_combined_seed101.log
+Chronologic VCS simulator copyright 1991-2023
+Contains Synopsys proprietary information.
+Compiler version U-2023.03_Full64; Runtime version U-2023.03_Full64;  Dec 16 20:32 2026
+[MEM] MAX_GRANT = 15
+[MEM] MAX_RESP  = 30
+[230000000] AR handshake: 00000000
+[430000000] R handshake: 00020537
+[WB] PC=00000000 x10=00020000
+[530000000] AR handshake: 00000004
+[690000000] R handshake: 00a00093
+[WB] PC=00000004 x1=0000000a
+[970000000] AR handshake: 00000008
+[1010000000] R handshake: 00a00113
+[WB] PC=00000008 x2=0000000a
+[1350000000] AR handshake: 0000000c
+[1590000000] R handshake: 00208663
+[BRANCH] taken at PC 0x0c
+[1850000000] AR handshake: 00000010
+[2110000000] R handshake: 06300293
+[STALE] wrong-path response addr=00000010 current PC=00000018
+[2370000000] AR handshake: 00000018
+[3010000000] R handshake: 02a00313
+[3150000000] AR handshake: 00000018
+[3530000000] R handshake: 02a00313
+[WB] PC=00000018 x6=0000002a
+[3710000000] AR handshake: 0000001c
+[4050000000] R handshake: 00652223
+[4270000000] AR handshake: 00000020
+[4550000000] R handshake: 0000006f
+[4690000000] AW handshake: 00020004
+[4850000000] W handshake: 0000002a
+[4870000000] WRITE: addr=00020004 data=0000002a strb=1111
+[5450000000] B handshake
+[5770000000] AR handshake: 00000020
+[5990000000] R handshake: 0000006f
+[6390000000] AR handshake: 00000024
+[6530000000] R handshake: 00000013
+[6930000000] AR handshake: 00000020
+[7570000000] R handshake: 0000006f
+[7770000000] AR handshake: 00000020
+[7810000000] R handshake: 0000006f
+Branch events = 1
+Flush cycles = 2
+Wrong-path responses = 1
+Target drop cycles = 1
+Completed stores = 1
+Total cycles = 388
+STALE COVERAGE HIT
+TEST PASSED
+$finish called from file "/home/user/Downloads/1tops-RISCV---SoC-main/memory_latency_random/tb/tb_memory_flush_random.sv", line 310.
+$finish at simulation time           7860000000
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 7860000000 fs
+CPU Time:      0.120 seconds;       Data structure size:   0.5Mb
+Wed Dec 16 20:32:36 2026
