@@ -1,0 +1,2 @@
+cd ~/Documents/pravin_work/1tops-RISCV---SoC-main/verification/g0_03_riscv_toolchain
+./run_g0_03.sh

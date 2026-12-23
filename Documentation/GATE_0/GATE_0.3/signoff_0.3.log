@@ -1,0 +1,17 @@
+=== Gate 0 - Item 0.3: RISC-V GNU Toolchain Signoff ===
+Compiler : /home/user/1tops_dv/toolchain/bin/riscv-none-elf-gcc
+riscv-none-elf-gcc (xPack GNU RISC-V Embedded GCC x86_64) 13.2.0
+
+[1/4] Compiling and linking bare-metal hello-world (rv32i / ilp32)...
+[2/4] Generating disassembly (hello.dump) and Verilog HEX (hello.hex)...
+[3/4] Verifying ELF32 RISC-V binary & hello-world string...
+  Class:                             ELF32
+  Machine:                           RISC-V
+  Entry point address:               0x80000000
+   text	   data	    bss	    dec	    hex	filename
+    182	     72	     64	    318	    13e	hello.elf
+[4/4] Running bare-metal hello.elf on Spike ISS...
+Hello, RISC-V World!
+Spike exit status: PASS (tohost=1)
+
+RESULT: PASS - Bare-metal hello-world compiled and linked cleanly.
