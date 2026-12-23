@@ -1,0 +1,15 @@
+Date Created     : 01-12-2026 10:15:25
+SpyGlass Version : SpyGlass_vU-2023.03-SP2
+Project Name     : rv32i_rdc
+Goal Name        : rdc/rdc_verify_struct
+Scenario Name    : default_scenario
+Top              : rv32i_soc_top_bootrom_spiflash
+
+Message Summary
+Severity   Non-Waived  Waived
+FATAL           0         0
+ERROR        2238         0
+WARNING         1         0
+INFO           43         0
+
+-dashboard_data sync_crossings 0

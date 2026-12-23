@@ -1,0 +1,15 @@
+RV32I 32-BIT CSLA-BEC UNIT VERIFICATION
+Date          : 2026-07-24
+Simulator     : Xcelium 22.09-s003
+RTL Top       : rtl/rv32i_csla_bec_32_.v
+RTL Sub-block : rtl/csla_bec_block.v
+Testbench     : tb/tb_rv32i_csla_bec_32.v
+
+Directed tests : 32
+Random tests   : 100000
+Total tests    : 100032
+Pass count     : 100032
+Fail count     : 0
+Initial seed   : 1
+[PASS] RV32I_CSLA_BEC_32 UNIT SIGNOFF
+* TEST PASS *

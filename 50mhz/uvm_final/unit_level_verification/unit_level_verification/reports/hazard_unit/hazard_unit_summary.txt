@@ -1,0 +1,14 @@
+RV32I HAZARD UNIT VERIFICATION
+Date          : 2026-07-24
+Simulator     : Xcelium 22.09-s003
+RTL           : rtl/hazard_unit.v
+Testbench     : tb/tb_hazard_unit.v
+
+Directed tests : 36
+Random tests   : 100000
+Total tests    : 100036
+Pass count     : 100036
+Fail count     : 0
+Initial seed   : 1
+[PASS] HAZARD UNIT SIGNOFF
+* TEST PASS *

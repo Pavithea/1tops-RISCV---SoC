@@ -1,0 +1,14 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-64bit
+-f
+verification/scripts/rtl_sim.f
+-top
+rv32i_chip_top_bootrom_spiflash
+-elaborate
+-xmlibdirname
+verification/out/xcelium_chip_elab.d
+-logfile
+verification/logs/step6_chip_elaboration.log

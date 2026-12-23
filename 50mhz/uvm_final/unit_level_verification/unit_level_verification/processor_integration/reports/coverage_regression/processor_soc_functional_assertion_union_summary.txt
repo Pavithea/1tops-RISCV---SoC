@@ -1,0 +1,39 @@
+========================================================================
+ PROCESSOR_SOC FUNCTIONAL/ASSERTION UNION COVERAGE
+========================================================================
+UCIS REPORTS       : 24
+ASSERTIONS         : 25/25 (100.00%)
+ASSERTION FAILURES : 0
+COVER PROPERTIES   : 12/16 (75.00%)
+FUNCTIONAL BINS    : 59/75 (78.67%)
+
+UNHIT ASSERTIONS
+------------------------------------------------------------------------
+NONE
+
+UNHIT COVER PROPERTIES
+------------------------------------------------------------------------
+c_forward_a
+c_forward_b
+c_held_instruction
+c_load_use_stall
+
+UNHIT FUNCTIONAL BINS
+------------------------------------------------------------------------
+cp_external_deferred/1-
+cp_fetch_stall/exercised
+cp_forward_a/exercised
+cp_forward_b/exercised
+cp_held_instruction/exercised
+cp_memory_state/imem_accept
+cp_nonzero_destination/nonzero_register[23]
+cp_nonzero_destination/nonzero_register[24]
+cp_nonzero_destination/nonzero_register[25]
+cp_nonzero_destination/nonzero_register[26]
+cp_nonzero_destination/nonzero_register[27]
+cp_nonzero_destination/nonzero_register[28]
+cp_nonzero_destination/nonzero_register[29]
+cp_nonzero_destination/nonzero_register[30]
+cp_nonzero_destination/nonzero_register[31]
+cp_pipeline_valid/de_mw
+========================================================================

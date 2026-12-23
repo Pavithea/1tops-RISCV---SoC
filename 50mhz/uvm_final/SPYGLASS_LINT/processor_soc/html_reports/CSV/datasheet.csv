@@ -1,0 +1,96 @@
+IO Definitions
+Pin,Direction,Range,Type,Reference Clock,Registered,Internally Synchronized,IO Delay,Mode,Description
+br_taken_dbg,OUTPUT,,-,-,No,-,,,-
+clk,INPUT,,-,-,Yes,-,,,-
+dmem_acc_mode,OUTPUT,[2:0],-,-,Yes,-,,,-
+dmem_addr,OUTPUT,[31:0],-,-,Yes,-,,,-
+dmem_error,INPUT,,-,-,No,-,,,-
+dmem_rdata,INPUT,[31:0],-,-,No,-,,,-
+dmem_ready,INPUT,,-,-,No,-,,,-
+dmem_req,OUTPUT,,-,-,No,-,,,---------------- data-memory int...
+dmem_wdata,OUTPUT,[31:0],-,-,Yes,-,,,-
+dmem_wr,OUTPUT,,-,-,No,-,,,-
+epc_debug,OUTPUT,[31:0],-,-,Yes,-,,,-
+external_irq,INPUT,,-,-,No,-,,,PLIC machine external interrupt ...
+illegal_inst_dbg,OUTPUT,,-,-,No,-,,,-
+imem_addr,OUTPUT,[31:0],-,-,Yes,-,,,-
+imem_error,INPUT,,-,-,No,-,,,-
+imem_rdata,INPUT,[31:0],-,-,No,-,,,-
+imem_ready,INPUT,,-,-,No,-,,,-
+imem_req,OUTPUT,,-,-,No,-,,,---------------- instruction-mem...
+imem_resp_addr,INPUT,[31:0],-,-,No,-,,,-
+inst_debug,OUTPUT,[31:0],-,-,Yes,-,,,-
+mem_addr,OUTPUT,[31:0],-,-,Yes,-,,,-
+mem_rdata,OUTPUT,[31:0],-,-,No,-,,,-
+mem_re,OUTPUT,,-,-,No,-,,,-
+mem_wdata,OUTPUT,[31:0],-,-,Yes,-,,,-
+mem_we,OUTPUT,,-,-,No,-,,,-
+pc_debug,OUTPUT,[31:0],-,-,Yes,-,,,---------------- retire-stage mo...
+rf_waddr,OUTPUT,[4:0],-,-,No,-,,,-
+rf_wdata,OUTPUT,[31:0],-,-,No,-,,,-
+rf_we,OUTPUT,,-,-,No,-,,,-
+rst,INPUT,,-,-,Yes,-,,,-
+software_irq,INPUT,,-,-,No,-,,,CLINT machine software interrupt...
+timer_irq,INPUT,,-,-,No,-,,,CLINT machine timer interrupt (M...
+timer_irq_dbg,OUTPUT,,-,-,No,-,,,-
+trap_taken,OUTPUT,,-,-,Yes,-,,,-
+*** Port clock info not available. Please refer to documentation for help
+*** Input/Output delay information unavailable. Please refer to documentation for help
+
+ Clock Trees
+
+Power 
+Technology - 
+Register bit width threshold for clock gating - 
+Registers enabled with clock gating -  (Total -) 
+Number of non gated registers - 
+Clock Gating percentage -% 
+Clock Gating efficiency -% 
+Annotation percentage -% 
+Inferred clock gating percentage -% 
+Number of registers with new enable(ODC) - 
+Number of registers with new enable(STC) - 
+Number of registers with stronger enable(ODC) - 
+Number of registers with stronger enable(STC) - 
+Leakage Power,Internal Power,Switching Power,Total Power,Power Savings
+-,-,-,-,-
+
+Power Clocks
+
+Potential Table
+
+Number of Registers (CGE v/s ROADF table)
+
+ VCLP Power Domain Statistics 
+Current Scope,Element Count,Level Shifter Strategies,Repeater Strategies,Isolation Strategies,Retention Strategies,Power Switch Strategies,Power,Ground,Pwell,Nwell
+*** VCLP PowerDomainStats data not available. Please refer to documentation for help
+
+ VCLP UPF Statistics 
+Statistics,Value
+*** VCLP UPFStats data not available. Please refer to documentation for help
+
+Constraints
+Ports constrained -% 
+Registers constrained -% 
+Exception Type,Total Number of exceptions
+*** Constraints data not available. Please refer to documentation for help
+*** FP/MCP data not available.Please refer to documentation for help
+
+Testability 
+*** Undetected Faults data not available.
+*** Transition Faults data not available. Please refer to documentation for help
+Testability,Fault Coverage,Test Coverage
+Stuck-at Test,-%,-% 
+Transition Fault,-%,-% 
+
+Design Statistics
+*** Gate counts not available. Please refer to documentation for help
+*** Audit counts not available. Please refer to documentation for help
+Statistic,Count
+Synthesizable gates (NAND2 equivalent),-
+Registers,-
+Latches,-
+Tristates,-
+
+Black Boxes (Analog, Mixed-Signal, Memory, Custom IP)
+Name,Number of Ports

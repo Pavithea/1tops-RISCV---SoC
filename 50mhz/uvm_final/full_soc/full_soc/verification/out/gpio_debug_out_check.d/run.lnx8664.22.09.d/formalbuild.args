@@ -1,0 +1,14 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++NoArgsToLog
+-64bit
+-COVERAGE
+all
+-COVTEST
+gpio_functional_boot
+-COVWORKDIR
+verification/out/cov_work_gpio_debug_out_check
+-COVOVERWRITE
+-UPDATE

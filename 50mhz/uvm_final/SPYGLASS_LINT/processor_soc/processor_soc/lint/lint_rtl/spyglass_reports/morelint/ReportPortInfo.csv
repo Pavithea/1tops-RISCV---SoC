@@ -1,0 +1,35 @@
+Module Name,Module Type,Port Name,Direction,Width,Index,Comment Source,Comment 
+processor_soc,Top_Level,clk,INPUT,1,-,-,-
+processor_soc,Top_Level,rst,INPUT,1,-,-,-
+processor_soc,Top_Level,timer_irq,INPUT,1,-,module port,CLINT machine timer interrupt (M...
+processor_soc,Top_Level,software_irq,INPUT,1,-,module port,CLINT machine software interrupt...
+processor_soc,Top_Level,external_irq,INPUT,1,-,module port,PLIC machine external interrupt ...
+processor_soc,Top_Level,imem_req,OUTPUT,1,-,module port,---------------- instruction-mem...
+processor_soc,Top_Level,imem_addr,OUTPUT,32,[31:0],-,-
+processor_soc,Top_Level,imem_ready,INPUT,1,-,-,-
+processor_soc,Top_Level,imem_rdata,INPUT,32,[31:0],-,-
+processor_soc,Top_Level,imem_resp_addr,INPUT,32,[31:0],-,-
+processor_soc,Top_Level,imem_error,INPUT,1,-,-,-
+processor_soc,Top_Level,dmem_req,OUTPUT,1,-,module port,---------------- data-memory int...
+processor_soc,Top_Level,dmem_wr,OUTPUT,1,-,-,-
+processor_soc,Top_Level,dmem_addr,OUTPUT,32,[31:0],-,-
+processor_soc,Top_Level,dmem_acc_mode,OUTPUT,3,[2:0],-,-
+processor_soc,Top_Level,dmem_wdata,OUTPUT,32,[31:0],-,-
+processor_soc,Top_Level,dmem_ready,INPUT,1,-,-,-
+processor_soc,Top_Level,dmem_rdata,INPUT,32,[31:0],-,-
+processor_soc,Top_Level,dmem_error,INPUT,1,-,-,-
+processor_soc,Top_Level,pc_debug,OUTPUT,32,[31:0],module port,---------------- retire-stage mo...
+processor_soc,Top_Level,inst_debug,OUTPUT,32,[31:0],-,-
+processor_soc,Top_Level,rf_we,OUTPUT,1,-,-,-
+processor_soc,Top_Level,rf_waddr,OUTPUT,5,[4:0],-,-
+processor_soc,Top_Level,rf_wdata,OUTPUT,32,[31:0],-,-
+processor_soc,Top_Level,mem_we,OUTPUT,1,-,-,-
+processor_soc,Top_Level,mem_re,OUTPUT,1,-,-,-
+processor_soc,Top_Level,mem_addr,OUTPUT,32,[31:0],-,-
+processor_soc,Top_Level,mem_wdata,OUTPUT,32,[31:0],-,-
+processor_soc,Top_Level,mem_rdata,OUTPUT,32,[31:0],-,-
+processor_soc,Top_Level,br_taken_dbg,OUTPUT,1,-,-,-
+processor_soc,Top_Level,trap_taken,OUTPUT,1,-,-,-
+processor_soc,Top_Level,epc_debug,OUTPUT,32,[31:0],-,-
+processor_soc,Top_Level,timer_irq_dbg,OUTPUT,1,-,-,-
+processor_soc,Top_Level,illegal_inst_dbg,OUTPUT,1,-,-,-

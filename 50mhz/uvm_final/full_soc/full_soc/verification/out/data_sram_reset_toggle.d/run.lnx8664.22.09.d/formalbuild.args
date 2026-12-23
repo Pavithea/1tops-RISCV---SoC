@@ -1,0 +1,14 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++NoArgsToLog
+-64bit
+-COVERAGE
+all
+-COVTEST
+data_sram_reset_toggle
+-COVWORKDIR
+verification/out/cov_work_data_sram_reset_toggle
+-COVOVERWRITE
+-UPDATE

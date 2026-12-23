@@ -1,0 +1,99 @@
+============================================================
+ PROCESSOR_SOC INTEGRATION VERIFICATION SIGNOFF
+============================================================
+
+DESIGN
+------------------------------------------------------------
+Module              : processor_soc
+Architecture        : 3-stage RV32I pipeline
+Pipeline stages     : IF | DE | MW
+Verification level  : Processor integration level
+Simulator           : Cadence Xcelium
+
+CURRENT RTL REGRESSION RESULT
+------------------------------------------------------------
+Total tests         : 21
+Passed tests        : 21
+Failed tests        : 0
+Final status        : PASS
+
+VERIFIED TEST SCENARIOS
+------------------------------------------------------------
+P01   Reset, instruction fetch and fetch backpressure
+P02   ALU execution and register writeback
+P03   Back-to-back forwarding dependencies
+P04   Load/store operation with memory backpressure
+P05   Load-use hazard detection and recovery
+P06   Taken/not-taken branch and wrong-path flush
+P07   JAL and JALR control-flow behavior
+
+P08A  Illegal-instruction exception
+P08B  Load-address-misaligned exception
+P08C  Store-address-misaligned exception
+P08D  Load access-fault exception
+P08E  Store access-fault exception
+P08F  Instruction-address-misaligned exception
+P08G  Instruction access-fault exception
+P08H  EBREAK exception
+P08I  Machine-mode ECALL exception
+P08J  Illegal CSR-access exception
+
+P09   MRET trap return and execution resume
+
+P10A  Machine timer interrupt and MRET
+P10B  Machine software interrupt and MRET
+P10C  Machine external interrupt and MRET
+
+FUNCTIONAL AREAS VERIFIED
+------------------------------------------------------------
+Synchronous reset behavior was verified.
+Instruction request and response handshaking was verified.
+Instruction-memory backpressure was verified.
+Data-memory request and response handshaking was verified.
+Data-memory backpressure was verified.
+
+RV32I ALU execution and register writeback were verified.
+Back-to-back result forwarding was verified.
+Load-use pipeline stalling and held-instruction release were verified.
+Load and store retirement behavior was verified.
+
+Taken and not-taken branch behavior was verified.
+Wrong-path instruction flushing was verified.
+JAL and JALR redirection and link-register writeback were verified.
+
+Precise exception redirection was verified.
+Faulting instruction PC capture in mepc was verified.
+Exception cause generation in mcause was verified.
+Exception detail generation in mtval was verified.
+Faulting register and memory side effects were blocked.
+
+CSR trap-handler interaction was verified.
+MRET redirection and execution continuation were verified.
+mstatus MIE/MPIE trap-entry and return behavior was verified.
+
+Timer, software and external interrupt handling were verified.
+Interrupt cause values and source selection were verified.
+Interrupt-source clearing before MRET was verified.
+Execution continuation after interrupt return was verified.
+
+SIGNOFF CRITERIA
+------------------------------------------------------------
+All active processor integration tests must pass.
+No active regression test may report a functional failure.
+Current processor_soc RTL and active submodule RTL must compile.
+Current regression result must contain zero failed tests.
+
+All signoff criteria were satisfied.
+
+RTL MODIFICATION
+------------------------------------------------------------
+No additional processor_soc RTL modification was required during
+this final current-RTL regression.
+
+FINAL STATUS
+------------------------------------------------------------
+PROCESSOR_SOC INTEGRATION VERIFICATION SIGNOFF: PASS
+
+The current processor_soc RTL passed all 21 active processor
+integration tests with zero failures.
+============================================================

@@ -1,0 +1,450 @@
+================================================================================
+Elaborated Name: 'reset_sync'
+    (RTL Design Unit name: 'reset_sync', /home/user/Documents/1tops/Spyglass_RDC/rtl/reset_sync.v:10)
+     Parameters (Total: 0)
+     Instances (Total: 1): rv32i_soc_top_bootrom_spiflash.reset_sync_i 
+
+================================================================================
+
+Elaborated Name: 'spi_flash_boot_loader_axi'
+    (RTL Design Unit name: 'spi_flash_boot_loader_axi', /home/user/Documents/1tops/Spyglass_RDC/rtl/spi_flash_boot_loader_axi.v:30)
+     Parameters (Total: 26)
+         PROG_SRAM_BASE      = 65536 (default: 32'h00010000)
+         FLASH_BASE_ADDR     = 0 (default: 32'h00000000)
+         SPI_CLK_DIV         = 1 (default: 16'd1)
+         BOOT_MAGIC          = 842225234 (default: 32'h32335652)
+         MAX_WORDS           = 4096 (default: 13'd4096)
+         SYS_CLK_HZ          = 25000000 (default: 25000000)
+         BOOT_TIMEOUT_MS     = 100 (default: 100)
+         BOOT_TIMEOUT_CYCLES = 2500000 (default: ((SYS_CLK_HZ / 1000) * BOOT_TIMEOUT_MS))
+         CMD_READ            = 3 (default: 8'h03)
+         ST_IDLE             = 0 (default: 5'd0)
+         ST_CMD              = 1 (default: 5'd1)
+         ST_ADDR2            = 2 (default: 5'd2)
+         ST_ADDR1            = 3 (default: 5'd3)
+         ST_ADDR0            = 4 (default: 5'd4)
+         ST_HEADER           = 5 (default: 5'd5)
+         ST_CHECK_HDR        = 6 (default: 5'd6)
+         ST_DATA             = 7 (default: 5'd7)
+         ST_AXI              = 8 (default: 5'd8)
+         ST_DONE             = 9 (default: 5'd9)
+         ST_ERROR            = 10 (default: 5'd10)
+         ERR_NONE            = 0 (default: 4'd0)
+         ERR_TIMEOUT         = 1 (default: 4'd1)
+         ERR_HEADER          = 2 (default: 4'd2)
+         ERR_AXI             = 3 (default: 4'd3)
+         ERR_CRC             = 4 (default: 4'd4)
+         ERR_INTERNAL        = 15 (default: 4'hF)
+     Instances (Total: 1): rv32i_soc_top_bootrom_spiflash.spi_flash_boot_loader_i 
+
+================================================================================
+
+Elaborated Name: 'spi_byte_master_cont'
+    (RTL Design Unit name: 'spi_byte_master_cont', /home/user/Documents/1tops/Spyglass_RDC/rtl/spi_byte_master_cont.v:120)
+     Parameters (Total: 3)
+         ST_IDLE  = 0 (default: 2'd0)
+         ST_TRANS = 1 (default: 2'd1)
+         ST_DONE  = 2 (default: 2'd2)
+     Instances (Total: 1): rv32i_soc_top_bootrom_spiflash.spi_flash_boot_loader_i.byte_engine_i 
+
+================================================================================
+
+Elaborated Name: 'processor_soc'
+    (RTL Design Unit name: 'processor_soc', /home/user/Documents/1tops/Spyglass_RDC/rtl/processor_soc.v:10)
+     Parameters (Total: 0)
+     Instances (Total: 1): rv32i_soc_top_bootrom_spiflash.core 
+
+================================================================================
+
+Elaborated Name: 'adder_unit'
+    (RTL Design Unit name: 'adder_unit', /home/user/Documents/1tops/Spyglass_RDC/rtl/adder_unit.v:5)
+     Parameters (Total: 0)
+     Instances (Total: 2): rv32i_soc_top_bootrom_spiflash.core.alu_i.u_adder, rv32i_soc_top_bootrom_spiflash.core.pc_target_adder_i 
+
+================================================================================
+
+Elaborated Name: 'mux_2x1'
+    (RTL Design Unit name: 'mux_2x1', /home/user/Documents/1tops/Spyglass_RDC/rtl/mux_2x1.v:2)
+     Parameters (Total: 0)
+     Instances (Total: 4): rv32i_soc_top_bootrom_spiflash.core.mux_2x1_alu_opr_b, rv32i_soc_top_bootrom_spiflash.core.mux_2x1_alu_opr_a, rv32i_soc_top_bootrom_spiflash.core.mux_2x1_epc, rv32i_soc_top_bootrom_spiflash.core.mux_2x1_pc 
+
+================================================================================
+
+Elaborated Name: 'pc'
+    (RTL Design Unit name: 'pc', /home/user/Documents/1tops/Spyglass_RDC/rtl/pc.v:3)
+     Parameters (Total: 0)
+     Instances (Total: 1): rv32i_soc_top_bootrom_spiflash.core.pc_i 
+
+================================================================================
+
+Elaborated Name: 'inst_dec'
+    (RTL Design Unit name: 'inst_dec', /home/user/Documents/1tops/Spyglass_RDC/rtl/inst_dec.v:2)
+     Parameters (Total: 0)
+     Instances (Total: 1): rv32i_soc_top_bootrom_spiflash.core.inst_dec_i 
+
+================================================================================
+
+Elaborated Name: 'reg_file'
+    (RTL Design Unit name: 'reg_file', /home/user/Documents/1tops/Spyglass_RDC/rtl/reg_file.v:2)
+     Parameters (Total: 0)
+     Instances (Total: 1): rv32i_soc_top_bootrom_spiflash.core.reg_file_i 
+
+================================================================================
+
+Elaborated Name: 'controller'
+    (RTL Design Unit name: 'controller', /home/user/Documents/1tops/Spyglass_RDC/rtl/controller.v:4)
+     Parameters (Total: 0)
+     Instances (Total: 1): rv32i_soc_top_bootrom_spiflash.core.controller_i 
+
+================================================================================
+
+Elaborated Name: 'imm_gen'
+    (RTL Design Unit name: 'imm_gen', /home/user/Documents/1tops/Spyglass_RDC/rtl/imm_gen.v:5)
+     Parameters (Total: 0)
+     Instances (Total: 1): rv32i_soc_top_bootrom_spiflash.core.imm_gen_i 
+
+================================================================================
+
+Elaborated Name: 'alu'
+    (RTL Design Unit name: 'alu', /home/user/Documents/1tops/Spyglass_RDC/rtl/alu.v:45)
+     Parameters (Total: 0)
+     Instances (Total: 1): rv32i_soc_top_bootrom_spiflash.core.alu_i 
+
+================================================================================
+
+Elaborated Name: 'br_cond'
+    (RTL Design Unit name: 'br_cond', /home/user/Documents/1tops/Spyglass_RDC/rtl/br_cond.v:22)
+     Parameters (Total: 0)
+     Instances (Total: 1): rv32i_soc_top_bootrom_spiflash.core.br_cond_i 
+
+================================================================================
+
+Elaborated Name: 'csr_reg'
+    (RTL Design Unit name: 'csr_reg', /home/user/Documents/1tops/Spyglass_RDC/rtl/csr_reg.v:16)
+     Parameters (Total: 7)
+         MISA_VALUE       = 0 (default: 32'h00000000)
+         MSTATUSH_VALUE   = 0 (default: 32'h00000000)
+         MVENDORID_VALUE  = 0 (default: 32'h00000000)
+         MARCHID_VALUE    = 0 (default: 32'h00000000)
+         MIMPID_VALUE     = 0 (default: 32'h00000000)
+         MHARTID_VALUE    = 0 (default: 32'h00000000)
+         MCONFIGPTR_VALUE = 0 (default: 32'h00000000)
+     Instances (Total: 1): rv32i_soc_top_bootrom_spiflash.core.csr_reg_i 
+
+================================================================================
+
+Elaborated Name: 'mux_4x1'
+    (RTL Design Unit name: 'mux_4x1', /home/user/Documents/1tops/Spyglass_RDC/rtl/mux_4x1.v:2)
+     Parameters (Total: 0)
+     Instances (Total: 1): rv32i_soc_top_bootrom_spiflash.core.wb_mux 
+
+================================================================================
+
+Elaborated Name: 'hazard_unit'
+    (RTL Design Unit name: 'hazard_unit', /home/user/Documents/1tops/Spyglass_RDC/rtl/hazard_unit.v:2)
+     Parameters (Total: 0)
+     Instances (Total: 1): rv32i_soc_top_bootrom_spiflash.core.hazard_unit_i 
+
+================================================================================
+
+Elaborated Name: 'rv32i_axi_master_wrapper'
+    (RTL Design Unit name: 'rv32i_axi_master_wrapper', /home/user/Documents/1tops/Spyglass_RDC/rtl/rv32i_axi_master_wrapper.v:26)
+     Parameters (Total: 10)
+         IMEM_BASE = 0 (default: 32'h00000000)
+         DMEM_BASE = 0 (default: 32'h00000000)
+         IDLE      = 0 (default: 3'd0)
+         IMEM_AR   = 1 (default: 3'd1)
+         IMEM_R    = 2 (default: 3'd2)
+         DMEM_AR   = 3 (default: 3'd3)
+         DMEM_R    = 4 (default: 3'd4)
+         DMEM_AW_W = 5 (default: 3'd5)
+         DMEM_B    = 6 (default: 3'd6)
+         DMEM_DONE = 7 (default: 3'd7)
+     Instances (Total: 1): rv32i_soc_top_bootrom_spiflash.axi_master_i 
+
+================================================================================
+
+Elaborated Name: 'axi4lite_soc_interconnect'
+    (RTL Design Unit name: 'axi4lite_soc_interconnect', /home/user/Documents/1tops/Spyglass_RDC/rtl/axi4lite_soc_interconnect.v:37)
+     Parameters (Total: 11)
+         TGT_S0     = 0 (default: 3'd0)
+         TGT_S1     = 1 (default: 3'd1)
+         TGT_S2     = 2 (default: 3'd2)
+         TGT_S3     = 3 (default: 3'd3)
+         TGT_ERR    = 4 (default: 3'd4)
+         WR_COLLECT = 0 (default: 2'd0)
+         WR_SEND    = 1 (default: 2'd1)
+         WR_RESP    = 2 (default: 2'd2)
+         RD_IDLE    = 0 (default: 2'd0)
+         RD_SEND    = 1 (default: 2'd1)
+         RD_RESP    = 2 (default: 2'd2)
+     Instances (Total: 1): rv32i_soc_top_bootrom_spiflash.axi_ic_i 
+
+================================================================================
+
+Elaborated Name: 'axi4lite_boot_rom'
+    (RTL Design Unit name: 'axi4lite_boot_rom', /home/user/Documents/1tops/Spyglass_RDC/rtl/axi4lite_boot_rom.v:15)
+     Parameters (Total: 3)
+         ST_IDLE       = 0 (default: 2'd0)
+         ST_READ_RESP  = 1 (default: 2'd1)
+         ST_WRITE_RESP = 2 (default: 2'd2)
+     Instances (Total: 1): rv32i_soc_top_bootrom_spiflash.boot_rom_i 
+
+================================================================================
+
+Elaborated Name: 'axi4lite_sram_slave'
+    (RTL Design Unit name: 'axi4lite_sram_slave', /home/user/Documents/1tops/Spyglass_RDC/rtl/axi4lite_sram_slave.v:19)
+     Parameters (Total: 8)
+         ST_IDLE               = 0 (default: 3'd0)
+         ST_READ_ISSUE         = 1 (default: 3'd1)
+         ST_READ_CAPTURE       = 2 (default: 3'd2)
+         ST_READ_RESP          = 3 (default: 3'd3)
+         ST_WRITE_READ_ISSUE   = 4 (default: 3'd4)
+         ST_WRITE_READ_CAPTURE = 5 (default: 3'd5)
+         ST_WRITE_ISSUE        = 6 (default: 3'd6)
+         ST_WRITE_RESP         = 7 (default: 3'd7)
+     Instances (Total: 2): rv32i_soc_top_bootrom_spiflash.data_sram_i, rv32i_soc_top_bootrom_spiflash.program_sram_i 
+
+================================================================================
+
+Elaborated Name: 'sram_16kb_collar'
+    (RTL Design Unit name: 'sram_16kb_collar', /home/user/Documents/1tops/Spyglass_RDC/rtl/sram_16kb_collar.v:15)
+     Parameters (Total: 0)
+     Instances (Total: 2): rv32i_soc_top_bootrom_spiflash.data_sram_i.u_sram_16kb_collar, rv32i_soc_top_bootrom_spiflash.program_sram_i.u_sram_16kb_collar 
+
+================================================================================
+
+Elaborated Name: 'SPRAM_1024x36'
+    (RTL Design Unit name: 'SPRAM_1024x36', /home/user/Documents/1tops/Spyglass_RDC/rtl/sram_macro_blackbox.v:1)
+     Parameters (Total: 0)
+     Instances (Total: 8): rv32i_soc_top_bootrom_spiflash.data_sram_i.u_sram_16kb_collar.sram_bank1, rv32i_soc_top_bootrom_spiflash.data_sram_i.u_sram_16kb_collar.sram_bank0, rv32i_soc_top_bootrom_spiflash.program_sram_i.u_sram_16kb_collar.sram_bank3, rv32i_soc_top_bootrom_spiflash.program_sram_i.u_sram_16kb_collar.sram_bank2, rv32i_soc_top_bootrom_spiflash.program_sram_i.u_sram_16kb_collar.sram_bank1  ... more
+
+================================================================================
+
+Elaborated Name: 'axi_apb_peripheral_subsystem'
+    (RTL Design Unit name: 'axi_apb_peripheral_subsystem', /home/user/Documents/1tops/Spyglass_RDC/rtl/axi_apb_peripheral_subsystem.v:13)
+     Parameters (Total: 1)
+         SYS_CLK_HZ = 25000000 (default: 25000000)
+     Instances (Total: 1): rv32i_soc_top_bootrom_spiflash.apb_subsystem_i 
+
+================================================================================
+
+Elaborated Name: 'axi4lite_to_apb_bridge'
+    (RTL Design Unit name: 'axi4lite_to_apb_bridge', /home/user/Documents/1tops/Spyglass_RDC/rtl/axi4lite_to_apb_bridge.v:24)
+     Parameters (Total: 5)
+         ST_IDLE       = 0 (default: 3'd0)
+         ST_APB_SETUP  = 1 (default: 3'd1)
+         ST_APB_ACCESS = 2 (default: 3'd2)
+         ST_AXI_BRESP  = 3 (default: 3'd3)
+         ST_AXI_RRESP  = 4 (default: 3'd4)
+     Instances (Total: 1): rv32i_soc_top_bootrom_spiflash.apb_subsystem_i.bridge_i 
+
+================================================================================
+
+Elaborated Name: 'apb_peripheral_decoder'
+    (RTL Design Unit name: 'apb_peripheral_decoder', /home/user/Documents/1tops/Spyglass_RDC/rtl/apb_peripheral_decoder.v:40)
+     Parameters (Total: 16)
+         TIMER_BASE        = 268435456 (default: 32'h10000000)
+         TIMER_SIZE        = 4096 (default: 32'h00001000)
+         GPIO_BASE         = 268439552 (default: 32'h10001000)
+         GPIO_SIZE         = 4096 (default: 32'h00001000)
+         SPI_BASE          = 268443648 (default: 32'h10002000)
+         SPI_SIZE          = 4096 (default: 32'h00001000)
+         UART0_BASE        = 268447744 (default: 32'h10003000)
+         UART0_SIZE        = 4096 (default: 32'h00001000)
+         UART1_BASE        = 268451840 (default: 32'h10004000)
+         UART1_SIZE        = 4096 (default: 32'h00001000)
+         CLINT_BASE        = 268455936 (default: 32'h10005000)
+         CLINT_SIZE        = 4096 (default: 32'h00001000)
+         PLIC_BASE         = 268460032 (default: 32'h10006000)
+         PLIC_LOW_SIZE     = 12288 (default: 32'h00003000)
+         PLIC_CONTEXT_OFF  = 2097152 (default: 32'h00200000)
+         PLIC_CONTEXT_SIZE = 8 (default: 32'h00000008)
+     Instances (Total: 1): rv32i_soc_top_bootrom_spiflash.apb_subsystem_i.decoder_i 
+
+================================================================================
+
+Elaborated Name: 'apb_timer'
+    (RTL Design Unit name: 'apb_timer', /home/user/Documents/1tops/Spyglass_RDC/rtl/apb_timer.v:18)
+     Parameters (Total: 6)
+         BASE_ADDR      = 268435456 (default: 32'h10000000)
+         CTRL_OFFSET    = 0 (default: 32'h00000000)
+         COUNT_OFFSET   = 4 (default: 32'h00000004)
+         COMPARE_OFFSET = 8 (default: 32'h00000008)
+         STATUS_OFFSET  = 12 (default: 32'h0000000C)
+         APB_SIZE       = 4096 (default: 32'h00001000)
+     Instances (Total: 1): rv32i_soc_top_bootrom_spiflash.apb_subsystem_i.timer_i 
+
+================================================================================
+
+Elaborated Name: 'apb_gpio'
+    (RTL Design Unit name: 'apb_gpio', /home/user/Documents/1tops/Spyglass_RDC/rtl/apb_gpio.v:22)
+     Parameters (Total: 11)
+         GPIO_WIDTH        = 32 (default: 32)
+         BASE_ADDR         = 268439552 (default: 32'h10001000)
+         GPIO_OUT_OFFSET   = 0 (default: 32'h00000000)
+         GPIO_OE_OFFSET    = 4 (default: 32'h00000004)
+         GPIO_IN_OFFSET    = 8 (default: 32'h00000008)
+         DEBUG_OUT_OFFSET  = 12 (default: 32'h0000000C)
+         IRQ_ENABLE_OFFSET = 16 (default: 32'h00000010)
+         IRQ_STATUS_OFFSET = 20 (default: 32'h00000014)
+         IRQ_RISE_OFFSET   = 24 (default: 32'h00000018)
+         IRQ_FALL_OFFSET   = 28 (default: 32'h0000001C)
+         APB_SIZE          = 4096 (default: 32'h00001000)
+     Instances (Total: 1): rv32i_soc_top_bootrom_spiflash.apb_subsystem_i.gpio_i 
+
+================================================================================
+
+Elaborated Name: 'apb_spi_slave'
+    (RTL Design Unit name: 'apb_spi_slave', /home/user/Documents/1tops/Spyglass_RDC/rtl/apb_spi_slave.v:22)
+     Parameters (Total: 7)
+         BASE_ADDR  = 268443648 (default: 32'h10002000)
+         CTRL_REG   = 0 (default: 8'h00)
+         STATUS_REG = 4 (default: 8'h04)
+         TX_REG     = 8 (default: 8'h08)
+         RX_REG     = 12 (default: 8'h0C)
+         CLKDIV_REG = 16 (default: 8'h10)
+         APB_SIZE   = 4096 (default: 32'h00001000)
+     Instances (Total: 1): rv32i_soc_top_bootrom_spiflash.apb_subsystem_i.spi_i 
+
+================================================================================
+
+Elaborated Name: 'spi_master'
+    (RTL Design Unit name: 'spi_master', /home/user/Documents/1tops/Spyglass_RDC/rtl/spi_master.v:3)
+     Parameters (Total: 3)
+         IDLE    = 0 (default: 2'd0)
+         TRANS   = 1 (default: 2'd1)
+         DONE_ST = 2 (default: 2'd2)
+     Instances (Total: 1): rv32i_soc_top_bootrom_spiflash.apb_subsystem_i.spi_i.spi_master_i 
+
+================================================================================
+
+Elaborated Name: 'WORK_apb_uart_soc_wrapper_268447744'
+    (RTL Design Unit name: 'apb_uart_soc_wrapper', /home/user/Documents/1tops/Spyglass_RDC/rtl/apb_uart_soc_wrapper.v:22)
+     Parameters (Total: 2)
+         BASE_ADDR = 268447744 (default: 32'h10003000)
+         APB_SIZE  = 4096 (default: 32'h00001000)
+     Instances (Total: 1): rv32i_soc_top_bootrom_spiflash.apb_subsystem_i.uart_i0 
+
+================================================================================
+
+Elaborated Name: 'uart16550_apb'
+    (RTL Design Unit name: 'uart16550_apb', /home/user/Documents/1tops/Spyglass_RDC/rtl/uart16550_apb.v:28)
+     Parameters (Total: 10)
+         ADDR_WIDTH       = 8 (default: 8)
+         FIFO_DEPTH       = 16 (default: 16)
+         ADDR_RBR_THR_DLL = 0 (default: 8'h00)
+         ADDR_IER_DLM     = 4 (default: 8'h04)
+         ADDR_IIR_FCR     = 8 (default: 8'h08)
+         ADDR_LCR         = 12 (default: 8'h0C)
+         ADDR_MCR         = 16 (default: 8'h10)
+         ADDR_LSR         = 20 (default: 8'h14)
+         ADDR_MSR         = 24 (default: 8'h18)
+         ADDR_SCR         = 28 (default: 8'h1C)
+     Instances (Total: 2): rv32i_soc_top_bootrom_spiflash.apb_subsystem_i.uart_i1.uart16550_apb_i, rv32i_soc_top_bootrom_spiflash.apb_subsystem_i.uart_i0.uart16550_apb_i 
+
+================================================================================
+
+Elaborated Name: 'uart16550_core'
+    (RTL Design Unit name: 'uart16550_core', /home/user/Documents/1tops/Spyglass_RDC/rtl/uart16550_core.v:10)
+     Parameters (Total: 1)
+         FIFO_DEPTH = 16 (default: 16)
+     Instances (Total: 2): rv32i_soc_top_bootrom_spiflash.apb_subsystem_i.uart_i1.uart16550_apb_i.u_core, rv32i_soc_top_bootrom_spiflash.apb_subsystem_i.uart_i0.uart16550_apb_i.u_core 
+
+================================================================================
+
+Elaborated Name: 'uart_baud_gen_dyn'
+    (RTL Design Unit name: 'uart_baud_gen_dyn', /home/user/Documents/1tops/Spyglass_RDC/rtl/uart_baud_gen_dyn.v:9)
+     Parameters (Total: 0)
+     Instances (Total: 2): rv32i_soc_top_bootrom_spiflash.apb_subsystem_i.uart_i1.uart16550_apb_i.u_core.u_baud, rv32i_soc_top_bootrom_spiflash.apb_subsystem_i.uart_i0.uart16550_apb_i.u_core.u_baud 
+
+================================================================================
+
+Elaborated Name: 'sync_fifo'
+    (RTL Design Unit name: 'sync_fifo', /home/user/Documents/1tops/Spyglass_RDC/rtl/sync_fifo.v:8)
+     Parameters (Total: 3)
+         WIDTH = 8 (default: 8)
+         DEPTH = 16 (default: 16)
+         PTR_W = 4 (default: $clog2(DEPTH))
+     Instances (Total: 4): rv32i_soc_top_bootrom_spiflash.apb_subsystem_i.uart_i1.uart16550_apb_i.u_core.u_rx_fifo, rv32i_soc_top_bootrom_spiflash.apb_subsystem_i.uart_i1.uart16550_apb_i.u_core.u_tx_fifo, rv32i_soc_top_bootrom_spiflash.apb_subsystem_i.uart_i0.uart16550_apb_i.u_core.u_rx_fifo, rv32i_soc_top_bootrom_spiflash.apb_subsystem_i.uart_i0.uart16550_apb_i.u_core.u_tx_fifo 
+
+================================================================================
+
+Elaborated Name: 'uart_tx_engine'
+    (RTL Design Unit name: 'uart_tx_engine', /home/user/Documents/1tops/Spyglass_RDC/rtl/uart_tx_engine.v:8)
+     Parameters (Total: 6)
+         ST_IDLE   = 0 (default: 3'd0)
+         ST_START  = 1 (default: 3'd1)
+         ST_DATA   = 2 (default: 3'd2)
+         ST_PARITY = 3 (default: 3'd3)
+         ST_STOP1  = 4 (default: 3'd4)
+         ST_STOP2  = 5 (default: 3'd5)
+     Instances (Total: 2): rv32i_soc_top_bootrom_spiflash.apb_subsystem_i.uart_i1.uart16550_apb_i.u_core.u_tx_engine, rv32i_soc_top_bootrom_spiflash.apb_subsystem_i.uart_i0.uart16550_apb_i.u_core.u_tx_engine 
+
+================================================================================
+
+Elaborated Name: 'uart_rx_engine'
+    (RTL Design Unit name: 'uart_rx_engine', /home/user/Documents/1tops/Spyglass_RDC/rtl/uart_rx_engine.v:11)
+     Parameters (Total: 6)
+         ST_IDLE   = 0 (default: 3'd0)
+         ST_START  = 1 (default: 3'd1)
+         ST_DATA   = 2 (default: 3'd2)
+         ST_PARITY = 3 (default: 3'd3)
+         ST_STOP1  = 4 (default: 3'd4)
+         ST_STOP2  = 5 (default: 3'd5)
+     Instances (Total: 2): rv32i_soc_top_bootrom_spiflash.apb_subsystem_i.uart_i1.uart16550_apb_i.u_core.u_rx_engine, rv32i_soc_top_bootrom_spiflash.apb_subsystem_i.uart_i0.uart16550_apb_i.u_core.u_rx_engine 
+
+================================================================================
+
+Elaborated Name: 'WORK_apb_uart_soc_wrapper_268451840'
+    (RTL Design Unit name: 'apb_uart_soc_wrapper', /home/user/Documents/1tops/Spyglass_RDC/rtl/apb_uart_soc_wrapper.v:22)
+     Parameters (Total: 2)
+         BASE_ADDR = 268451840 (default: 32'h10003000)
+         APB_SIZE  = 4096 (default: 32'h00001000)
+     Instances (Total: 1): rv32i_soc_top_bootrom_spiflash.apb_subsystem_i.uart_i1 
+
+================================================================================
+
+Elaborated Name: 'apb_clint'
+    (RTL Design Unit name: 'apb_clint', /home/user/Documents/1tops/Spyglass_RDC/rtl/apb_clint.v:22)
+     Parameters (Total: 9)
+         BASE_ADDR          = 268455936 (default: 32'h10005000)
+         SYS_CLK_HZ         = 25000000 (default: 25000000)
+         MSIP_OFFSET        = 0 (default: 32'h00000000)
+         MTIMECMP_LO_OFFSET = 8 (default: 32'h00000008)
+         MTIMECMP_HI_OFFSET = 12 (default: 32'h0000000C)
+         MTIME_LO_OFFSET    = 16 (default: 32'h00000010)
+         MTIME_HI_OFFSET    = 20 (default: 32'h00000014)
+         MTIME_FREQ_OFFSET  = 24 (default: 32'h00000018)
+         APB_SIZE           = 4096 (default: 32'h00001000)
+     Instances (Total: 1): rv32i_soc_top_bootrom_spiflash.apb_subsystem_i.clint_i 
+
+================================================================================
+
+Elaborated Name: 'apb_plic'
+    (RTL Design Unit name: 'apb_plic', /home/user/Documents/1tops/Spyglass_RDC/rtl/apb_plic.v:56)
+     Parameters (Total: 12)
+         BASE_ADDR        = 268460032 (default: 32'h10006000)
+         PRIORITY0_OFFSET = 0 (default: 32'h00000000)
+         PRIORITY1_OFFSET = 4 (default: 32'h00000004)
+         PRIORITY2_OFFSET = 8 (default: 32'h00000008)
+         PRIORITY3_OFFSET = 12 (default: 32'h0000000C)
+         PRIORITY4_OFFSET = 16 (default: 32'h00000010)
+         PRIORITY5_OFFSET = 20 (default: 32'h00000014)
+         PENDING_OFFSET   = 4096 (default: 32'h00001000)
+         ENABLE_OFFSET    = 8192 (default: 32'h00002000)
+         THRESHOLD_OFFSET = 2097152 (default: 32'h00200000)
+         CLAIM_OFFSET     = 2097156 (default: 32'h00200004)
+         SOURCE_MASK      = 62 (default: 32'h0000003E)
+     Instances (Total: 1): rv32i_soc_top_bootrom_spiflash.apb_subsystem_i.plic_i 
+
+================================================================================
+
+Elaborated Name: 'rv32i_soc_top_bootrom_spiflash'
+    (RTL Design Unit name: 'rv32i_soc_top_bootrom_spiflash', /home/user/Documents/1tops/Spyglass_RDC/rtl/rv32i_soc_top_bootrom_spiflash.v:22)
+     Parameters (Total: 4)
+         SYS_CLK_HZ          = 25000000 (default: 25000000)
+         FLASH_CLK_DIV       = 1 (default: 16'd1)
+         BOOT_TIMEOUT_MS     = 100 (default: 100)
+         BOOT_TIMEOUT_CYCLES = 2500000 (default: ((SYS_CLK_HZ / 1000) * BOOT_TIMEOUT_MS))
+================================================================================

@@ -1,0 +1,61 @@
+============================================================
+ INST_DEC UNIT COVERAGE SIGNOFF
+============================================================
+
+TEST RESULTS
+------------------------------------------------------------
+Directed tests       : 47/47 PASS
+Random tests         : 10000/10000 PASS
+Total tests          : 10047/10047 PASS
+Test failures        : 0
+
+COVERAGE RESULTS
+------------------------------------------------------------
+Block coverage       : N/A     (0 coverable blocks)
+Expression coverage  : N/A     (0 coverable expressions)
+Toggle coverage      : 128/128 (100.00%)
+Functional coverage  : 509/509 (100.00%)
+Assertions covered   : 7/7     (100.00%)
+Assertion failures   : 0
+
+BLOCK AND EXPRESSION JUSTIFICATION
+------------------------------------------------------------
+The inst_dec module is implemented entirely using continuous
+assignments that extract fixed instruction bit fields:
+
+    rs1    = inst[19:15]
+    rs2    = inst[24:20]
+    rd     = inst[11:7]
+    opcode = inst[6:0]
+    funct3 = inst[14:12]
+    funct7 = inst[31:25]
+
+The module contains no procedural always, if, case, or compound
+logical expression statements. Therefore, Xcelium reports zero
+coverable blocks and expressions. These metrics are not applicable
+and do not represent coverage gaps.
+
+VERIFIED FUNCTIONALITY
+------------------------------------------------------------
+All decoded instruction fields were checked independently.
+All possible rs1, rs2, rd and funct3 values were covered.
+All possible opcode and funct7 values were covered.
+RV32I opcode classes were covered.
+Register-field relationships were covered.
+Zero, all-one and alternating instruction patterns were covered.
+Random instruction extraction was verified.
+All field-extraction assertions passed.
+
+COVERAGE EXCLUSIONS
+------------------------------------------------------------
+None.
+
+FINAL STATUS
+------------------------------------------------------------
+INST_DEC UNIT COVERAGE SIGNOFF: PASS
+
+All applicable toggle, functional and assertion coverage metrics
+achieved 100 percent coverage.
+
+No RTL modification is required.
+============================================================

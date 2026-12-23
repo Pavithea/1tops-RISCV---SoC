@@ -1,0 +1,24 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-XLMODE
+/home/ragesh/Documents/full_soc/verification/out/full_soc_regression/apb_decoder.d/run.lnx8664.22.09.d
+-RUNMODE
+-amsdlibdir
+/home/ragesh/Documents/full_soc/verification/out/full_soc_regression/apb_decoder.d/AMSD
+rtl/apb_peripheral_decoder.v
+verification/tb/tb_apb_peripheral_decoder.v
+-XMLIBDIRNAME
+/home/ragesh/Documents/full_soc/verification/out/full_soc_regression/apb_decoder.d
+-CDSLIB
+/home/ragesh/Documents/full_soc/verification/out/full_soc_regression/apb_decoder.d/run.lnx8664.22.09.d/cdsrun.lib
+-HDLVAR
+/home/ragesh/Documents/full_soc/verification/out/full_soc_regression/apb_decoder.d/run.lnx8664.22.09.d/hdlrun.var
+-no_analogsolver
+-MESSAGES
+-UPDATE
+-XLLIBSTORE
+/home/ragesh/Documents/full_soc/verification/out/full_soc_regression/apb_decoder.d/run.lnx8664.22.09.d/xllibs
+-ALLOWUNBOUND
+-hastop

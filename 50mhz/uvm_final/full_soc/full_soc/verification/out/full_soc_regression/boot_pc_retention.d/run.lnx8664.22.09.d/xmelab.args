@@ -1,0 +1,23 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++FLASH_HEX=verification/models/valid_boot.hex
+-amsdlibdir
+/home/ragesh/Documents/full_soc/verification/out/full_soc_regression/boot_pc_retention.d/AMSD
+-XMLIBDIRNAME
+/home/ragesh/Documents/full_soc/verification/out/full_soc_regression/boot_pc_retention.d
+-no_analogsolver
+-MESSAGES
+tb_full_soc_boot_pc_retention
+-XLMODE
+/home/ragesh/Documents/full_soc/verification/out/full_soc_regression/boot_pc_retention.d/run.lnx8664.22.09.d
+-RUNMODE
+-CDSLIB
+/home/ragesh/Documents/full_soc/verification/out/full_soc_regression/boot_pc_retention.d/run.lnx8664.22.09.d/cds.lib
+-HDLVAR
+/home/ragesh/Documents/full_soc/verification/out/full_soc_regression/boot_pc_retention.d/run.lnx8664.22.09.d/hdl.var
+-WORK
+worklib
+-IRUNHASTOP
+-HASXLMODE

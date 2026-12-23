@@ -1,0 +1,31 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++FLASH_HEX=verification/models/rv32i_illegal_instruction_test_boot.hex
+-amsdlibdir
+verification/out/pc_high_bits_check.d/AMSD
+-COVTEST
+rv32i_illegal_instruction_boot
+-COVWORKDIR
+verification/out/cov_work_pc_high_bits_check
+-COVOVERWRITE
+-MESSAGES
++EMGRLOG
+verification/logs/pc_high_bits_check.log
+-XLSTIME
+1785992021
+-XLKEEP
+-XLMODE
+verification/out/pc_high_bits_check.d/run.lnx8664.22.09.d
+-RUNMODE
+-CDSLIB
+verification/out/pc_high_bits_check.d/run.lnx8664.22.09.d/cds.lib
+-HDLVAR
+verification/out/pc_high_bits_check.d/run.lnx8664.22.09.d/hdl.var
+-XLNAME
+xrun
+-XLVERSION
+"TOOL:	xrun(64)	22.09-s003"
+-XLNAME
+./verification/out/pc_high_bits_check.d/run.lnx8664.22.09.d/seceece27.sece.ac.in_1048212

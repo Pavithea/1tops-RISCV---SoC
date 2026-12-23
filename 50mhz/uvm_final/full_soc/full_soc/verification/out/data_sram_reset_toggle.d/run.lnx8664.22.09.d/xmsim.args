@@ -1,0 +1,29 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++FLASH_HEX=verification/models/data_sram_test_boot.hex
+-amsdlibdir
+verification/out/data_sram_reset_toggle.d/AMSD
+-COVTEST
+data_sram_reset_toggle
+-COVWORKDIR
+verification/out/cov_work_data_sram_reset_toggle
+-COVOVERWRITE
+-MESSAGES
++EMGRLOG
+verification/logs/data_sram_reset_toggle.log
+-XLSTIME
+1786084620
+-XLKEEP
+-XLMODE
+verification/out/data_sram_reset_toggle.d/run.lnx8664.22.09.d
+-RUNMODE
+-CDSLIB
+verification/out/data_sram_reset_toggle.d/run.lnx8664.22.09.d/cds.lib
+-HDLVAR
+verification/out/data_sram_reset_toggle.d/run.lnx8664.22.09.d/hdl.var
+-XLNAME
+xrun
+-XLVERSION
+"TOOL:	xrun(64)	22.09-s003"

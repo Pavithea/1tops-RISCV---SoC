@@ -1,0 +1,5 @@
+//
+// File created by:  xrun
+// Do not modify this file
+
+s1::(01Aug2026:20:07:11):( xrun -64bit -f verification/scripts/rtl_sim.f rtl/spi_flash_model.v verification/tb/tb_full_soc_zero_word_count_boot.v -top tb_full_soc_zero_word_count_boot +FLASH_HEX=verification/models/zero_word_count_boot.hex -xmlibdirname verification/out/xcelium_zero_word_count_boot.d -logfile verification/logs/tb_full_soc_zero_word_count_boot.log )

@@ -1,0 +1,137 @@
+================================================================================
+BR_COND MODULE-LEVEL COVERAGE SIGNOFF
+================================================================================
+
+MODULE
+--------------------------------------------------------------------------------
+RTL MODULE             : br_cond
+TESTBENCH               : tb_br_cond
+SIMULATOR               : Cadence Xcelium 22.09-s003
+VERIFICATION TYPE       : Directed plus random
+
+TEST RESULTS
+--------------------------------------------------------------------------------
+DIRECTED_TESTS          : 38
+RANDOM_TESTS            : 100000
+TOTAL_TESTS             : 100038
+PASS_COUNT              : 100038
+FAIL_COUNT              : 0
+INITIAL_SEED            : 1
+TEST_STATUS             : PASS
+
+DUT CODE COVERAGE
+--------------------------------------------------------------------------------
+BLOCK_ITEMS_TOTAL       : 8
+BLOCK_ITEMS_HIT         : 8
+BLOCK_PERCENT           : 100.00
+BLOCK_STATUS            : PASS
+
+EXPRESSION_ITEMS_TOTAL  : 24
+EXPRESSION_ITEMS_HIT    : 24
+EXPRESSION_PERCENT      : 100.00
+EXPRESSION_STATUS       : PASS
+
+TOGGLE_ITEMS_TOTAL      : 136
+TOGGLE_ITEMS_HIT        : 136
+TOGGLE_PERCENT          : 100.00
+TOGGLE_STATUS           : PASS
+
+FSM_STATUS              : NOT_APPLICABLE
+FSM_COUNT               : 0
+FSM_REASON              : DUT is purely combinational
+
+FUNCTIONAL COVERAGE
+--------------------------------------------------------------------------------
+FUNCTIONAL_ITEMS_TOTAL  : 66
+FUNCTIONAL_ITEMS_HIT    : 66
+FUNCTIONAL_PERCENT      : 100.00
+FUNCTIONAL_STATUS       : PASS
+
+COVERED SCENARIOS
+--------------------------------------------------------------------------------
+BRANCH_TYPES            : BEQ, BNE, BLT, BGE, BLTU, BGEU
+RESERVED_TYPES          : 010 and 011
+TAKEN_OUTCOMES          : Taken and not taken for all reachable combinations
+SIGNED_RELATIONS        : Equal, less than and greater than
+UNSIGNED_RELATIONS      : Equal, less than and greater than
+SIGN_COMBINATIONS       : Positive-positive, positive-negative,
+                          negative-positive and negative-negative
+TYPE_TAKEN_CROSS        : Fully covered for all reachable combinations
+TYPE_SIGN_CROSS         : Fully covered
+
+UNREACHABLE COVERAGE
+--------------------------------------------------------------------------------
+IGNORED_BINS            : reserved[010],taken and reserved[011],taken
+JUSTIFICATION           : Reserved branch types always execute the default case
+                          and force br_taken=0 by architectural design
+EXCLUSION_STATUS        : VALID
+
+ASSERTION COVERAGE
+--------------------------------------------------------------------------------
+ASSERTIONS_TOTAL        : 11
+ASSERTIONS_EXERCISED    : 11
+ASSERTION_FAILURES      : 0
+
+a_branch_result_correct
+  PASS_COUNT            : 100038
+  FAIL_COUNT            : 0
+
+a_beq_correct
+  PASS_COUNT            : 12519
+  FAIL_COUNT            : 0
+
+a_bne_correct
+  PASS_COUNT            : 12771
+  FAIL_COUNT            : 0
+
+a_blt_signed
+  PASS_COUNT            : 12486
+  FAIL_COUNT            : 0
+
+a_bge_signed
+  PASS_COUNT            : 12292
+  FAIL_COUNT            : 0
+
+a_bltu_unsigned
+  PASS_COUNT            : 12266
+  FAIL_COUNT            : 0
+
+a_bgeu_unsigned
+  PASS_COUNT            : 12512
+  FAIL_COUNT            : 0
+
+a_reserved_branch_not_taken
+  PASS_COUNT            : 25192
+  FAIL_COUNT            : 0
+
+__assert_1
+  PASS_COUNT            : 3
+  FAIL_COUNT            : 0
+
+__assert_2
+  PASS_COUNT            : 2
+  FAIL_COUNT            : 0
+
+__assert_3
+  PASS_COUNT            : 2
+  FAIL_COUNT            : 0
+
+ASSERTION_STATUS        : PASS
+
+ARTIFACTS
+--------------------------------------------------------------------------------
+SIMULATION_LOG          : module_coverage/br_cond/logs/compile_sim_seed_1.log
+UCIS_TEXT_DUMP          : module_coverage/br_cond/logs/ucis_traverse_seed_1.txt
+COVERAGE_DATABASE       : module_coverage/br_cond/cov_work
+COVERAGE_MODEL          : coverage_models/br_cond_coverage.sv
+COVERAGE_CONFIGURATION  : module_coverage/br_cond/config/br_cond.ccf
+
+FINAL SIGNOFF
+--------------------------------------------------------------------------------
+RTL_MODIFIED            : NO
+TESTBENCH_MODIFIED      : NO
+COVERAGE_MODEL_ADDED    : YES
+UNREACHABLE_BINS_IGNORED: YES - architecturally justified
+OVERALL_STATUS          : PASS
+BR_COND_SIGNOFF         : CLOSED
+================================================================================

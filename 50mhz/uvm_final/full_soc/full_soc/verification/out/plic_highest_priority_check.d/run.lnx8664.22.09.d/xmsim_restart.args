@@ -1,0 +1,31 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++FLASH_HEX=verification/models/plic_coverage_test_boot.hex
+-amsdlibdir
+verification/out/plic_highest_priority_check.d/AMSD
+-COVTEST
+plic_coverage_boot
+-COVWORKDIR
+verification/out/cov_work_plic_highest_priority_check
+-COVOVERWRITE
+-MESSAGES
++EMGRLOG
+verification/logs/plic_highest_priority_check.log
+-XLSTIME
+1785943217
+-XLKEEP
+-XLMODE
+verification/out/plic_highest_priority_check.d/run.lnx8664.22.09.d
+-RUNMODE
+-CDSLIB
+verification/out/plic_highest_priority_check.d/run.lnx8664.22.09.d/cds.lib
+-HDLVAR
+verification/out/plic_highest_priority_check.d/run.lnx8664.22.09.d/hdl.var
+-XLNAME
+xrun
+-XLVERSION
+"TOOL:	xrun(64)	22.09-s003"
+-XLNAME
+./verification/out/plic_highest_priority_check.d/run.lnx8664.22.09.d/seceece27.sece.ac.in_1011792

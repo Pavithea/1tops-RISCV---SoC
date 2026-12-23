@@ -1,0 +1,5 @@
+//
+// File created by:  xrun
+// Do not modify this file
+
+s1::(07Aug2026:15:27:07):( xrun -64bit -f verification/scripts/rtl_sim.f rtl/spi_flash_model.v verification/tb/tb_full_soc_software_interrupt_boot.v -top tb_full_soc_software_interrupt_boot -coverage all -covdut rv32i_soc_top_bootrom_spiflash -covtest software_interrupt_boot -covworkdir /home/ragesh/Documents/full_soc/verification/out/cov_work_full_soc -covoverwrite -xmlibdirname /home/ragesh/Documents/full_soc/verification/out/full_soc_coverage/software_interrupt_boot.d -logfile /home/ragesh/Documents/full_soc/verification/logs/full_soc_coverage/software_interrupt_boot.log +FLASH_HEX=verification/models/software_interrupt_test_boot.hex )

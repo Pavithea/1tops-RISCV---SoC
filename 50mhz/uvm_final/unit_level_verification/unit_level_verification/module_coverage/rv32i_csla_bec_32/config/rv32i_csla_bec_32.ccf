@@ -1,0 +1,5 @@
+select_coverage -block -expr -toggle -instance tb_rv32i_csla_bec_32.dut
+select_fsm
+set_expr_scoring -all
+select_functional
+set_covergroup -new_instance_reporting

@@ -1,0 +1,25 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-64bit
+-f
+verification/scripts/rtl_sim.f
+rtl/spi_flash_model.v
+verification/tb/tb_full_soc_axi_backpressure_coverage_boot.v
+-top
+tb_full_soc_axi_backpressure_coverage_boot
+-coverage
+all
+-covdut
+rv32i_soc_top_bootrom_spiflash
+-covtest
+axi_backpressure_coverage_boot
+-covworkdir
+verification/out/cov_work_axi_high_address_check
+-covoverwrite
+-xmlibdirname
+verification/out/axi_high_address_check.d
+-logfile
+verification/logs/axi_high_address_check.log
++FLASH_HEX=verification/models/axi_lane_access_coverage_test_boot.hex

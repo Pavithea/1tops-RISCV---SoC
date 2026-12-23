@@ -1,0 +1,162 @@
+Cadence Genus(TM) Synthesis Solution.
+Copyright 2022 Cadence Design Systems, Inc. All rights reserved worldwide.
+Cadence and the Cadence logo are registered trademarks and Genus is a trademark
+of Cadence Design Systems, Inc. in the United States and other countries.
+
+[15:15:05.275849] Configured Lic search path (21.01-s002): 5280@14.139.1.126
+
+Version: 21.14-s082_1, built Thu Jun 23 02:02:08 PDT 2022
+Options: 
+Date:    Fri Dec 18 15:15:05 2026
+Host:    seceece45.sece.ac.in (x86_64 w/Linux 7.1.3-1.el8.elrepo.x86_64) (20cores*20cpus*1physical cpu*Intel(R) Core(TM) Ultra 7 265 30720KB) (32320272KB)
+PID:     2278538
+OS:      Red Hat Enterprise Linux release 8.10 (Ootpa)
+
+
+[15:15:08.049457] Periodic Lic check successful
+[15:15:08.049464] Feature usage summary:
+[15:15:08.049464] Genus_Synthesis
+Checking out license: Genus_Synthesis (3 seconds elapsed).
+
+
+***********************************************************************************************************
+***********************************************************************************************************
+
+
+
+Loading tool scripts...
+Finished loading tool scripts (4 seconds elapsed).
+
+WARNING: This version of the tool is 1639 days old.
+@genus:root: 1> 
+@genus:root: 1> 
+@genus:root: 1> read_db ../outputs_cio250_final_dftpad_synth_20260824_v6/db/rv32i_chip_top_bootrom_spiflash_cio250_syn_opt.db
+Reading database file '../outputs_cio250_final_dftpad_synth_20260824_v6/db/rv32i_chip_top_bootrom_spiflash_cio250_syn_opt.db'.
+
+Threads Configured:8
+Warning : Missing clock pin in the sequential cell. [LBR-525]
+        : Clock pin absent in sequential cell(s) 'srlab4' (File /home/install/sclpdkv3/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/liberty/lib_flow_ss/tsl18fs120_scl_ss.lib, Line 88858)
+        : Sequential timing checks, such as 'setup_rising' or 'hold_rising', on flop and latch cells require a clock pin. Verify that the 'clock' attribute of the clock pin is set to 'true' or that the clock pin has a 'clocked_on' attribute.
+Warning : Missing clock pin in the sequential cell. [LBR-525]
+        : Clock pin absent in sequential cell(s) 'srlab2' (File /home/install/sclpdkv3/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/liberty/lib_flow_ss/tsl18fs120_scl_ss.lib, Line 128076)
+Warning : Missing clock pin in the sequential cell. [LBR-525]
+        : Clock pin absent in sequential cell(s) 'srlab1' (File /home/install/sclpdkv3/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/liberty/lib_flow_ss/tsl18fs120_scl_ss.lib, Line 211354)
+
+  Message Summary for Library all 3 libraries:
+  ********************************************
+  Missing clock pin in the sequential cell. [LBR-525]: 3
+  Missing a function attribute in the output pin definition. [LBR-518]: 1
+  An unsupported construct was detected in this library. [LBR-40]: 98
+  ********************************************
+ 
+Warning : Libraries have inconsistent nominal operating conditions. In the Liberty library, there are attributes called nom_voltage, nom_process and nom_temperature. Genus reports the message, if the respective values of the 2 given .libs differ. [LBR-38]
+        : The libraries are 'tsl18fs120_scl_ss' and 'SPRAM_1024x36_max_SP'.
+        : This is a common source of delay calculation confusion and should be avoided.
+Warning : Libraries have inconsistent nominal operating conditions. In the Liberty library, there are attributes called nom_voltage, nom_process and nom_temperature. Genus reports the message, if the respective values of the 2 given .libs differ. [LBR-38]
+        : The libraries are 'tsl18fs120_scl_ss' and 'tsl18cio250_max'.
+Info    : Created nominal operating condition. [LBR-412]
+        : Operating condition '_nominal_' was created for the PVT values (1.000000, 1.620000, 125.000000) in library 'tsl18fs120_scl_ss.lib'.
+        : The nominal operating condition is represented, either by the nominal PVT values specified in the library source (via nom_process,nom_voltage and nom_temperature respectively), or by the default PVT values (1.0,1.0,1.0).
+Info    : Created nominal operating condition. [LBR-412]
+        : Operating condition '_nominal_' was created for the PVT values (1.200000, 1.620000, 125.000000) in library 'SPRAM_1024x36_max_SP.lib'.
+Info    : Created nominal operating condition. [LBR-412]
+        : Operating condition '_nominal_' was created for the PVT values (1.200000, 1.620000, 125.000000) in library 'tsl18cio250_max.lib'.
+Warning : Found libraries with and without pg_pin construct. [LBR-12]
+        : Libraries with and without pg_pin construct have been loaded.
+        : This can lead to issues later in the flow.
+Cell 'slbhb2' is avoided.
+Warning : Library cell only has usable test_cell function. [LBR-66]
+        : Cell 'slbhb2' can be used as a regular flop/latch by tying off its test pins, or as a scan flop/latch in 'muxed_scan' style.
+        : This library has a valid test_cell function, but its regular cell function is either missing or not completely understood (for example, cell has a state_table construct). Consult your library vendor about why this cell is either missing or has an incorrectly specified cell non-test function. Comparing this cell to the other cells that do not display this Warning, can be helpful to debug the issue.
+Cell 'slbhb1' is avoided.
+Warning : Library cell only has usable test_cell function. [LBR-66]
+        : Cell 'slbhb1' can be used as a regular flop/latch by tying off its test pins, or as a scan flop/latch in 'muxed_scan' style.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'adiode' must have an output pin.
+        : Add the missing output pin(s), then reload the library. Else the library cell will be marked as timing model i.e. unusable. Timing_model means that the cell does not have any defined function. If there is no output pin, Genus will mark library cell as unusable i.e. the attribute 'usable' will be marked to 'false' on the libcell. Therefore, the cell is not used for mapping and it will not be picked up from the library for synthesis. If you query the attribute 'unusable_reason' on the libcell; result will be: 'Library cell has no output pins.'Note: The message LBR-9 is only for the logical pins and not for the power_ground pins. Genus will depend upon the output function defined in the pin group (output pin) of the cell, to use it for mapping. The pg_pin will not have any function defined.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'adiode' must have an output pin.
+Cell 'slbhb4' is avoided.
+Warning : Library cell only has usable test_cell function. [LBR-66]
+        : Cell 'slbhb4' can be used as a regular flop/latch by tying off its test pins, or as a scan flop/latch in 'muxed_scan' style.
+Warning : Library cell only has usable test_cell function. [LBR-66]
+        : Cell 'slnln4' can be used as a regular flop/latch by tying off its test pins, or as a scan flop/latch in 'muxed_scan' style.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'cload1' must have an output pin.
+Warning : Library cell has no output pins defined. [LBR-9]
+        : Library cell 'cload1' must have an output pin.
+Warning : The specified pin is invalid. [LBR-146]
+        : Pin 'Z_reg' is used in data_in function, but does not exist in cell 'slnht4'
+        : Specify the pin name which is an input pin and exist in the cell.
+Warning : Library cell only has usable test_cell function. [LBR-66]
+        : Cell 'slnln2' can be used as a regular flop/latch by tying off its test pins, or as a scan flop/latch in 'muxed_scan' style.
+Warning : Library cell only has usable test_cell function. [LBR-66]
+        : Cell 'slnhn2' can be used as a regular flop/latch by tying off its test pins, or as a scan flop/latch in 'muxed_scan' style.
+Warning : Library cell only has usable test_cell function. [LBR-66]
+        : Cell 'slnln1' can be used as a regular flop/latch by tying off its test pins, or as a scan flop/latch in 'muxed_scan' style.
+Warning : Library cell only has usable test_cell function. [LBR-66]
+        : Cell 'slnhn4' can be used as a regular flop/latch by tying off its test pins, or as a scan flop/latch in 'muxed_scan' style.
+Warning : The specified pin is invalid. [LBR-146]
+        : Pin 'Z_reg' is used in data_in function, but does not exist in cell 'slnht1'
+Warning : Library cell only has usable test_cell function. [LBR-66]
+        : Cell 'slnhn1' can be used as a regular flop/latch by tying off its test pins, or as a scan flop/latch in 'muxed_scan' style.
+Warning : The specified pin is invalid. [LBR-146]
+        : Pin 'Z_reg' is used in data_in function, but does not exist in cell 'slnht2'
+Info    : Set default library domain. [LBR-109]
+        : The default library domain is 'library_domain:TC_slow'.
+==================================
+Stage : incr_opt 
+==================================
+  =================
+   Message Summary
+  =================
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+|   Id    |  Sev   |Count |                                                                                     Message Text                                                                                      |
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| LBR-9   |Warning |    4 |Library cell has no output pins defined.                                                                                                                                               |
+|         |        |      |Add the missing output pin(s)                                                                                                                                                          |
+|         |        |      | , then reload the library. Else the library cell will be marked as timing model i.e. unusable. Timing_model means that the cell does not have any defined function. If there is no    |
+|         |        |      | output pin, Genus will mark library cell as unusable i.e. the attribute 'usable' will be marked to 'false' on the libcell. Therefore, the cell is not used for mapping and it will    |
+|         |        |      | not be picked up from the library for synthesis. If you query the attribute 'unusable_reason' on the libcell; result will be: 'Library cell has no output pins.'Note: The message     |
+|         |        |      | LBR-9 is only for the logical pins and not for the power_ground pins. Genus will depend upon the output function defined in the pin group (output pin)                                |
+|         |        |      | of the cell, to use it for mapping. The pg_pin will not have any function defined.                                                                                                    |
+| LBR-12  |Warning |    1 |Found libraries with and without pg_pin construct.                                                                                                                                     |
+|         |        |      |This can lead to issues later in the flow.                                                                                                                                             |
+| LBR-38  |Warning |    2 |Libraries have inconsistent nominal operating conditions. In the Liberty library, there are attributes called nom_voltage, nom_process and nom_temperature. Genus reports the message, |
+|         |        |      | if the respective values of the 2 given .libs differ.                                                                                                                                 |
+|         |        |      |This is a common source of delay calculation confusion and should be avoided.                                                                                                          |
+| LBR-40  |Info    |   98 |An unsupported construct was detected in this library.                                                                                                                                 |
+|         |        |      |Check to see if this construct is really needed for synthesis. Many liberty constructs are not actually required.                                                                      |
+| LBR-41  |Info    |   46 |An output library pin lacks a function attribute.                                                                                                                                      |
+|         |        |      |If the remainder of this library cell's semantic checks are successful, it will be considered as a timing-model (because one of its outputs does not have a valid function.            |
+| LBR-66  |Warning |    9 |Library cell only has usable test_cell function.                                                                                                                                       |
+|         |        |      |This library has a valid test_cell function, but its regular cell function is either missing or not completely understood (for example, cell has a state_table construct)              |
+|         |        |      | . Consult your library vendor about why this cell is either missing or has an incorrectly specified cell non-test function. Comparing this cell to the other cells that do not        |
+|         |        |      | display this Warning, can be helpful to debug the issue.                                                                                                                              |
+| LBR-109 |Info    |    1 |Set default library domain.                                                                                                                                                            |
+| LBR-146 |Warning |    3 |The specified pin is invalid.                                                                                                                                                          |
+|         |        |      |Specify the pin name which is an input pin and exist in the cell.                                                                                                                      |
+| LBR-412 |Info    |    3 |Created nominal operating condition.                                                                                                                                                   |
+|         |        |      |The nominal operating condition is represented, either by the nominal PVT values specified in the library source (via nom_process,nom_voltage and nom_temperature respectively)        |
+|         |        |      | , or by the default PVT values (1.0,1.0,1.0).                                                                                                                                         |
+| LBR-518 |Info    |    1 |Missing a function attribute in the output pin definition.                                                                                                                             |
+| LBR-525 |Warning |    3 |Missing clock pin in the sequential cell.                                                                                                                                              |
+|         |        |      |Sequential timing checks, such as 'setup_rising' or 'hold_rising', on flop and latch cells require a clock pin. Verify that the 'clock' attribute of the clock pin is set to 'true' or |
+|         |        |      | that the clock pin has a 'clocked_on' attribute.                                                                                                                                      |
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Warning : Libcell will be treated as a timing model. [LBR-158]
+        : Lib_pin 'bh01d1/I' has no incoming arcs.
+        : Ensure that the relevant timing arcs are defined in the Liberty model of the libcell.
+Error   : File error. [FILE-100] [read_db]
+        : Cannot open file '/home/ragesh/Documents/captable/SCL_NEW_26092019_basic.CapTbl'. File not found.
+        : Make sure that the file is a readable regular file and has the specified name.
+Error   : File error. [FILE-100] [read_db]
+        : Cannot open file '/home/ragesh/Documents/captable/SCL_NEW_26092019_basic.CapTbl'. File not found.
+@genus:root: 2> report_timing_summary
+Error   : Invalid SDC command option combination. [SDC-204] [set_interactive_constraint_modes]
+        : The 'set_interactive_constraint_modes' command does not work for inactive constraint mode 'constraint_mode:rv32i_chip_top_bootrom_spiflash_cio250/default_emulate_constraint_mode'.
+        : This option is not valid for the indicated SDC command. Check the SDC command and contact Cadence customer support if you believe this option combination should be supported.
+
+[18:30:16.050841] periodic Lic check successful
+[18:30:16.050841] Feature usage summary:
+[18:30:16.050842]   Genus_Synthesis

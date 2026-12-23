@@ -1,0 +1,14 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++NoArgsToLog
+-64bit
+-COVERAGE
+all
+-COVTEST
+uart_rx_rdptr_toggle
+-COVWORKDIR
+verification/out/cov_work_uart_rx_rdptr_toggle
+-COVOVERWRITE
+-UPDATE

@@ -1,0 +1,5 @@
+//
+// File created by:  xrun
+// Do not modify this file
+
+s1::(02Aug2026:18:21:53):( xrun -64bit -f verification/scripts/rtl_sim.f rtl/spi_flash_model.v verification/tb/tb_full_soc_bad_crc_spi_boot.v -top tb_full_soc_bad_crc_spi_boot -xmlibdirname /home/ragesh/Documents/full_soc/verification/out/full_soc_regression/bad_crc_spi_boot.d -logfile /home/ragesh/Documents/full_soc/verification/logs/full_soc_regression/bad_crc_spi_boot.log +FLASH_HEX=verification/models/bad_crc_boot.hex )

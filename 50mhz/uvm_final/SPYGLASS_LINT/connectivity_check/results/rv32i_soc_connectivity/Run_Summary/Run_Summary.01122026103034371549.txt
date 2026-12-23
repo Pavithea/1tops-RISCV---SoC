@@ -1,0 +1,15 @@
+Date Created     : 01-12-2026 10:30:34
+SpyGlass Version : SpyGlass_vU-2023.03-SP2
+Project Name     : rv32i_soc_connectivity
+Goal Name        : lint/lint_rtl
+Scenario Name    : default_scenario
+Top              : rv32i_soc_top_bootrom_spiflash
+
+Message Summary
+Severity   Non-Waived  Waived
+FATAL           0         0
+ERROR           0         0
+WARNING        89         0
+INFO            4         0
+
+-dashboard_data sync_crossings 

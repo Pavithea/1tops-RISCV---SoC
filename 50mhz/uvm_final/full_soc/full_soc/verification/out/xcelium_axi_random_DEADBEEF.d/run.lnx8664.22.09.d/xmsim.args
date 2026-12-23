@@ -1,0 +1,24 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++SEED=DEADBEEF
+-amsdlibdir
+verification/out/xcelium_axi_random_DEADBEEF.d/AMSD
+-MESSAGES
++EMGRLOG
+verification/logs/tb_axi4lite_soc_interconnect_random_DEADBEEF.log
+-XLSTIME
+1785661470
+-XLKEEP
+-XLMODE
+verification/out/xcelium_axi_random_DEADBEEF.d/run.lnx8664.22.09.d
+-RUNMODE
+-CDSLIB
+verification/out/xcelium_axi_random_DEADBEEF.d/run.lnx8664.22.09.d/cds.lib
+-HDLVAR
+verification/out/xcelium_axi_random_DEADBEEF.d/run.lnx8664.22.09.d/hdl.var
+-XLNAME
+xrun
+-XLVERSION
+"TOOL:	xrun(64)	22.09-s003"

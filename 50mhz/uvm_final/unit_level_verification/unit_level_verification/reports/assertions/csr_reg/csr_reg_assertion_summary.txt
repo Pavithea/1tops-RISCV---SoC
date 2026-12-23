@@ -1,0 +1,9 @@
+RV32I CSR ASSERTION VERIFICATION
+Date               : 2026-07-25
+Simulator          : Xcelium 22.09-s003
+Directed checks    : 114
+Random operations  : 10000
+Total checks       : 20114
+Functional failures: 0
+Assertion failures : 0
+Result             : PASS

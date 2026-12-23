@@ -1,0 +1,28 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-amsdlibdir
+verification/out/spi_boot_timeout_check.d/AMSD
+-COVTEST
+spi_boot_timeout
+-COVWORKDIR
+verification/out/cov_work_spi_boot_timeout_check
+-COVOVERWRITE
+-MESSAGES
++EMGRLOG
+verification/logs/spi_boot_timeout_check.log
+-XLSTIME
+1786009808
+-XLKEEP
+-XLMODE
+verification/out/spi_boot_timeout_check.d/run.lnx8664.22.09.d
+-RUNMODE
+-CDSLIB
+verification/out/spi_boot_timeout_check.d/run.lnx8664.22.09.d/cds.lib
+-HDLVAR
+verification/out/spi_boot_timeout_check.d/run.lnx8664.22.09.d/hdl.var
+-XLNAME
+xrun
+-XLVERSION
+"TOOL:	xrun(64)	22.09-s003"

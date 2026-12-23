@@ -1,0 +1,14 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++NoArgsToLog
+-64bit
+-COVERAGE
+all
+-COVOVERWRITE
+-COVWORKDIR
+processor_integration/coverage_runs_final/p11c_external_interrupt_deferred
+-COVTEST
+p11c_external_interrupt_deferred
+-UPDATE

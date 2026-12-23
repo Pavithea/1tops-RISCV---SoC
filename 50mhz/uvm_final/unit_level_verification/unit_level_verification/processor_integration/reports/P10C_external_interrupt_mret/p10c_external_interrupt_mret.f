@@ -1,0 +1,2 @@
+-f processor_integration/filelists/processor_soc_rtl.f
+processor_integration/tb/tb_p10c_external_interrupt_mret.sv

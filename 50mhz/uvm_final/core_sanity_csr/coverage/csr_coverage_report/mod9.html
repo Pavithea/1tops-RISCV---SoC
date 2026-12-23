@@ -1,0 +1,3449 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="Author" content="<username>"> <meta name="GENERATOR" content="urg/version [en] (platform name) [urg]">
+<title>Unified Coverage Report :: Module :: controller</title>
+<link type="text/css" rel="stylesheet" href="css/.urg.css">
+<link type="text/css" rel="stylesheet" href="css/.layout.css">
+<link type="text/css" rel="stylesheet" href="css/.breadcrumb.css">
+<script type="text/javascript" src="js/.jquery.js"></script>
+<script type="text/javascript" src="js/.jquery-ui.js"></script>
+<script type="text/javascript" src="js/.sortable.js"></script>
+<script type="text/javascript" src="js/.layout.js"></script>
+<script type="text/javascript" src="js/.breadcrumb.js"></script>
+<script type="text/javascript">
+var layout, westLayout, centerLayout;
+$(document).ready(function () {
+  if ($("#north-bread-crumb")) {
+    $("#north-bread-crumb").jBreadCrumb({easing:'swing'})
+  }
+  layout = $("body").layout({ 
+    resizable: true,
+    spacing_open: 4,
+    spacing_closed: 4,
+    north: {
+      size: 76
+    },
+    south: {
+      size: 45,
+      initClosed: true
+    },
+    west: {
+      size: 500,
+      resizable: true,
+      initClosed: false
+    }
+  });
+  centerLayout = $('div.ui-layout-center').layout({
+    north__paneSelector: ".ui-layout-center-inner-north",
+    center__paneSelector: ".ui-layout-center-inner-center", 
+    north__size: 50,
+    spacing_open: 4,
+    spacing_closed: 4
+  });
+});
+</script>
+</head>
+<body onLoad="initPage();"><div class="ui-layout-north">
+<div class="logo"></div>
+<center class="pagetitle">Module Definition</center>
+<div align="center"><a href="dashboard.html" ><b>dashboard</b></a> | <a href="hierarchy.html" ><b>hierarchy</b></a> | <a href="modlist.html" ><b>modlist</b></a> | groups | <a href="tests.html" ><b>tests</b></a> | asserts</div>
+
+</div>
+<div class="ui-layout-west">
+<div name='tag_controller'>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module : <a href="#"  onclick="showContent('tag_controller')">controller</a></span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s6 cl rt"> 60.58</td>
+<td class="s6 cl rt"><a href="mod9.html#Line" > 67.31</a></td>
+<td class="s2 cl rt"><a href="mod9.html#Cond" > 27.27</a></td>
+<td class="s9 cl rt"><a href="mod9.html#Toggle" > 92.19</a></td>
+<td class="wht cl rt"></td>
+<td class="s5 cl rt"><a href="mod9.html#Branch" > 55.56</a></td>
+</tr></table><br clear=all>
+<span class=repname>Source File(s) : </span>
+<br clear=all>
+<a href="javascript:void(0);"  onclick="openSrcFile('/home/user/Documents/1tops/core_sanity_csr/controller.v')">/home/user/Documents/1tops/core_sanity_csr/controller.v</a><br clear=all>
+<br clear=all>
+<span class=repname>Module self-instances :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="wht cl wordwrap"><a href="mod9.html#inst_tag_10"  onclick="showContent('inst_tag_10')">tb_core_sanity.dut.controller_i</a></td>
+<td class="s6 cl rt"> 60.58</td>
+<td class="s6 cl rt"><a href="mod9.html#Line" > 67.31</a></td>
+<td class="s2 cl rt"><a href="mod9.html#Cond" > 27.27</a></td>
+<td class="s9 cl rt"><a href="mod9.html#Toggle" > 92.19</a></td>
+<td class="wht cl rt"></td>
+<td class="s5 cl rt"><a href="mod9.html#Branch" > 55.56</a></td>
+</tr></table></div>
+</div>
+<br clear=all>
+<div name='tag_controller'>
+<hr>
+<a name="inst_tag_10"></a>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module Instance : <a href="hierarchy.html#tag_urg_inst_10" >tb_core_sanity.dut.controller_i</a></span>
+<br clear=all>
+<br clear=all>
+<span class=repname>Instance :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s6 cl rt"> 60.58</td>
+<td class="s6 cl rt"><a href="mod9.html#Line" > 67.31</a></td>
+<td class="s2 cl rt"><a href="mod9.html#Cond" > 27.27</a></td>
+<td class="s9 cl rt"><a href="mod9.html#Toggle" > 92.19</a></td>
+<td class="wht cl rt"></td>
+<td class="s5 cl rt"><a href="mod9.html#Branch" > 55.56</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Instance's subtree :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s6 cl rt"> 60.58</td>
+<td class="s6 cl rt"> 67.31</td>
+<td class="s2 cl rt"> 27.27</td>
+<td class="s9 cl rt"> 92.19</td>
+<td class="wht cl rt"></td>
+<td class="s5 cl rt"> 55.56</td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Parent : </span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td class="alfsrt">NAME</td></tr><tr>
+<td class="s6 cl rt"> 64.06</td>
+<td class="s8 cl rt"> 87.78</td>
+<td class="s7 cl rt"> 73.09</td>
+<td class="s5 cl rt"> 56.22</td>
+<td class="s3 cl rt"> 33.33</td>
+<td class="s6 cl rt"> 69.89</td>
+<td><a href="mod8.html#inst_tag_9" >dut</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Subtrees :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td colspan=7>no children</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<hr>
+Since this is the module's only instance, the coverage report is the same as for the module.</div>
+<div class="ui-layout-center">
+<div class="ui-layout-center-inner-center">
+<div name='tag_controller'>
+<a name="Line"></a>
+Line Coverage for Module : <a href="mod9.html" >controller</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="4" width="82">
+<tr><th></th><th>Line No.</th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s6"><td class="lf">TOTAL</td><td></td><td>309</td><td>208</td><td>67.31</td></tr>
+<tr class="s6"><td class="lf">ALWAYS</td><td>33</td><td>309</td><td>208</td><td>67.31</td></tr>
+</table>
+<pre class="code"><br clear=all>
+32                              // ---------------- Global safe defaults ----------------
+33         1/1                  aluop        = 4'b0000;
+34         1/1                  rf_en        = 1'b0;
+35         1/1                  sel_a        = 1'b1;
+36         1/1                  sel_b        = 1'b0;
+37         1/1                  rd_en        = 1'b0;
+38         1/1                  wr_en        = 1'b0;
+39         1/1                  wb_sel       = 2'b01;
+40         1/1                  br_take      = 1'b0;
+41         1/1                  mem_acc_mode = 3'b111;
+42         1/1                  br_type      = 3'b011;
+43         1/1                  csr_rd       = 1'b0;
+44         1/1                  csr_wr       = 1'b0;
+45         1/1                  is_mret      = 1'b0;
+46         1/1                  is_ecall     = 1'b0;
+47         1/1                  is_ebreak    = 1'b0;
+48         1/1                  illegal_inst = 1'b0;
+49                        
+50         1/1                  case (opcode)
+51                      
+52                                  // =====================================================
+53                                  // R-TYPE
+54                                  // =====================================================
+55                                  7'b0110011: begin
+56         1/1                          rf_en        = 1'b1;
+57         1/1                          sel_a        = 1'b1;
+58         1/1                          sel_b        = 1'b0;
+59         1/1                          rd_en        = 1'b0;
+60         1/1                          wb_sel       = 2'b01;
+61         1/1                          wr_en        = 1'b0;
+62         1/1                          br_take      = 1'b0;
+63         1/1                          mem_acc_mode = 3'b111;
+64         1/1                          br_type      = 3'b011;
+65         1/1                          csr_rd       = 1'b0;
+66         1/1                          csr_wr       = 1'b0;
+67         1/1                          is_mret      = 1'b0;
+68                      
+69         1/1                          case (funct3)
+70                                          3'b000: begin
+71         1/1                                  case (funct7)
+72         1/1                                      7'b0000000: aluop = 4'b0000; // ADD
+73         1/1                                      7'b0100000: aluop = 4'b0001; // SUB
+74                                                  default: begin
+75         <font color = "red">0/1     ==>                                  aluop        = 4'b0000;</font>
+76         <font color = "red">0/1     ==>                                  rf_en        = 1'b0;</font>
+77         <font color = "red">0/1     ==>                                  illegal_inst = 1'b1;</font>
+78                                                  end
+79                                              endcase
+80                                          end
+81                      
+82                                          3'b001: begin
+83         1/1                                  if (funct7 == 7'b0000000)
+84         1/1                                      aluop = 4'b0010; // SLL
+85                                              else begin
+86         <font color = "red">0/1     ==>                              aluop        = 4'b0000;</font>
+87         <font color = "red">0/1     ==>                              rf_en        = 1'b0;</font>
+88         <font color = "red">0/1     ==>                              illegal_inst = 1'b1;</font>
+89                                              end
+90                                          end
+91                      
+92                                          3'b010: begin
+93         1/1                                  if (funct7 == 7'b0000000)
+94         1/1                                      aluop = 4'b0011; // SLT
+95                                              else begin
+96         <font color = "red">0/1     ==>                              aluop        = 4'b0000;</font>
+97         <font color = "red">0/1     ==>                              rf_en        = 1'b0;</font>
+98         <font color = "red">0/1     ==>                              illegal_inst = 1'b1;</font>
+99                                              end
+100                                         end
+101                     
+102                                         3'b011: begin
+103        1/1                                  if (funct7 == 7'b0000000)
+104        1/1                                      aluop = 4'b0100; // SLTU
+105                                             else begin
+106        <font color = "red">0/1     ==>                              aluop        = 4'b0000;</font>
+107        <font color = "red">0/1     ==>                              rf_en        = 1'b0;</font>
+108        <font color = "red">0/1     ==>                              illegal_inst = 1'b1;</font>
+109                                             end
+110                                         end
+111                     
+112                                         3'b100: begin
+113        1/1                                  if (funct7 == 7'b0000000)
+114        1/1                                      aluop = 4'b0101; // XOR
+115                                             else begin
+116        <font color = "red">0/1     ==>                              aluop        = 4'b0000;</font>
+117        <font color = "red">0/1     ==>                              rf_en        = 1'b0;</font>
+118        <font color = "red">0/1     ==>                              illegal_inst = 1'b1;</font>
+119                                             end
+120                                         end
+121                     
+122                                         3'b101: begin
+123        1/1                                  case (funct7)
+124        1/1                                      7'b0000000: aluop = 4'b0110; // SRL
+125        1/1                                      7'b0100000: aluop = 4'b0111; // SRA
+126                                                 default: begin
+127        <font color = "red">0/1     ==>                                  aluop        = 4'b0000;</font>
+128        <font color = "red">0/1     ==>                                  rf_en        = 1'b0;</font>
+129        <font color = "red">0/1     ==>                                  illegal_inst = 1'b1;</font>
+130                                                 end
+131                                             endcase
+132                                         end
+133                     
+134                                         3'b110: begin
+135        1/1                                  if (funct7 == 7'b0000000)
+136        1/1                                      aluop = 4'b1000; // OR
+137                                             else begin
+138        <font color = "red">0/1     ==>                              aluop        = 4'b0000;</font>
+139        <font color = "red">0/1     ==>                              rf_en        = 1'b0;</font>
+140        <font color = "red">0/1     ==>                              illegal_inst = 1'b1;</font>
+141                                             end
+142                                         end
+143                     
+144                                         3'b111: begin
+145        1/1                                  if (funct7 == 7'b0000000)
+146        1/1                                      aluop = 4'b1001; // AND
+147                                             else begin
+148        <font color = "red">0/1     ==>                              aluop        = 4'b0000;</font>
+149        <font color = "red">0/1     ==>                              rf_en        = 1'b0;</font>
+150        <font color = "red">0/1     ==>                              illegal_inst = 1'b1;</font>
+151                                             end
+152                                         end
+153                     
+154                                         default: begin
+155        <font color = "red">0/1     ==>                          aluop        = 4'b0000;</font>
+156        <font color = "red">0/1     ==>                          rf_en        = 1'b0;</font>
+157        <font color = "red">0/1     ==>                          illegal_inst = 1'b1;</font>
+158                                         end
+159                                     endcase
+160                                 end
+161                     
+162                                 // =====================================================
+163                                 // I-TYPE ALU
+164                                 // =====================================================
+165                                 7'b0010011: begin
+166        1/1                          rf_en        = 1'b1;
+167        1/1                          sel_a        = 1'b1;
+168        1/1                          sel_b        = 1'b1;
+169        1/1                          rd_en        = 1'b0;
+170        1/1                          wb_sel       = 2'b01;
+171        1/1                          wr_en        = 1'b0;
+172        1/1                          br_take      = 1'b0;
+173        1/1                          mem_acc_mode = 3'b111;
+174        1/1                          br_type      = 3'b011;
+175        1/1                          csr_rd       = 1'b0;
+176        1/1                          csr_wr       = 1'b0;
+177        1/1                          is_mret      = 1'b0;
+178                     
+179        1/1                          case (funct3)
+180        1/1                              3'b000: aluop = 4'b0000; // ADDI
+181        1/1                              3'b010: aluop = 4'b0011; // SLTI
+182        1/1                              3'b011: aluop = 4'b0100; // SLTIU
+183        1/1                              3'b100: aluop = 4'b0101; // XORI
+184        1/1                              3'b110: aluop = 4'b1000; // ORI
+185        1/1                              3'b111: aluop = 4'b1001; // ANDI
+186                     
+187                                         3'b001: begin
+188        1/1                                  if (funct7 == 7'b0000000)
+189        1/1                                      aluop = 4'b0010; // SLLI
+190                                             else begin
+191        <font color = "red">0/1     ==>                              aluop        = 4'b0000;</font>
+192        <font color = "red">0/1     ==>                              rf_en        = 1'b0;</font>
+193        <font color = "red">0/1     ==>                              illegal_inst = 1'b1;</font>
+194                                             end
+195                                         end
+196                     
+197                                         3'b101: begin
+198        1/1                                  case (funct7)
+199        1/1                                      7'b0000000: aluop = 4'b0110; // SRLI
+200        1/1                                      7'b0100000: aluop = 4'b0111; // SRAI
+201                                                 default: begin
+202        <font color = "red">0/1     ==>                                  aluop        = 4'b0000;</font>
+203        <font color = "red">0/1     ==>                                  rf_en        = 1'b0;</font>
+204        <font color = "red">0/1     ==>                                  illegal_inst = 1'b1;</font>
+205                                                 end
+206                                             endcase
+207                                         end
+208                     
+209                                         default: begin
+210        <font color = "red">0/1     ==>                          aluop        = 4'b0000;</font>
+211        <font color = "red">0/1     ==>                          rf_en        = 1'b0;</font>
+212        <font color = "red">0/1     ==>                          illegal_inst = 1'b1;</font>
+213                                         end
+214                                     endcase
+215                                 end
+216                     
+217                                 // =====================================================
+218                                 // LOAD
+219                                 // =====================================================
+220                                 7'b0000011: begin
+221        1/1                          rf_en        = 1'b1;
+222        1/1                          sel_a        = 1'b1;
+223        1/1                          sel_b        = 1'b1;
+224        1/1                          rd_en        = 1'b1;
+225        1/1                          wb_sel       = 2'b10;
+226        1/1                          wr_en        = 1'b0;
+227        1/1                          br_take      = 1'b0;
+228        1/1                          aluop        = 4'b0000;
+229        1/1                          br_type      = 3'b011;
+230        1/1                          csr_rd       = 1'b0;
+231        1/1                          csr_wr       = 1'b0;
+232        1/1                          is_mret      = 1'b0;
+233                     
+234        1/1                          case (funct3)
+235        1/1                              3'b000: mem_acc_mode = 3'b000; // LB
+236        1/1                              3'b001: mem_acc_mode = 3'b001; // LH
+237        1/1                              3'b010: mem_acc_mode = 3'b010; // LW
+238        1/1                              3'b100: mem_acc_mode = 3'b011; // LBU
+239        1/1                              3'b101: mem_acc_mode = 3'b100; // LHU
+240                                         default: begin
+241        <font color = "red">0/1     ==>                          mem_acc_mode = 3'b111;</font>
+242        <font color = "red">0/1     ==>                          rf_en        = 1'b0;</font>
+243        <font color = "red">0/1     ==>                          rd_en        = 1'b0;</font>
+244        <font color = "red">0/1     ==>                          illegal_inst = 1'b1;</font>
+245                                         end
+246                                     endcase
+247                                 end
+248                     
+249                                 // =====================================================
+250                                 // STORE
+251                                 // =====================================================
+252                                 7'b0100011: begin
+253        1/1                          rf_en        = 1'b0;
+254        1/1                          sel_a        = 1'b1;
+255        1/1                          sel_b        = 1'b1;
+256        1/1                          rd_en        = 1'b0;
+257        1/1                          wb_sel       = 2'b01;
+258        1/1                          wr_en        = 1'b1;
+259        1/1                          br_take      = 1'b0;
+260        1/1                          aluop        = 4'b0000;
+261        1/1                          br_type      = 3'b011;
+262        1/1                          csr_rd       = 1'b0;
+263        1/1                          csr_wr       = 1'b0;
+264        1/1                          is_mret      = 1'b0;
+265                     
+266        1/1                          case (funct3)
+267        1/1                              3'b000: mem_acc_mode = 3'b000; // SB
+268        1/1                              3'b001: mem_acc_mode = 3'b001; // SH
+269        1/1                              3'b010: mem_acc_mode = 3'b010; // SW
+270                                         default: begin
+271        <font color = "red">0/1     ==>                          mem_acc_mode = 3'b111;</font>
+272        <font color = "red">0/1     ==>                          wr_en        = 1'b0;</font>
+273        <font color = "red">0/1     ==>                          illegal_inst = 1'b1;</font>
+274                                         end
+275                                     endcase
+276                                 end
+277                     
+278                                 // =====================================================
+279                                 // BRANCH
+280                                 // =====================================================
+281                                 7'b1100011: begin
+282        1/1                          rf_en        = 1'b0;
+283        1/1                          sel_a        = 1'b0;
+284        1/1                          sel_b        = 1'b1;
+285        1/1                          rd_en        = 1'b0;
+286        1/1                          wb_sel       = 2'b01;
+287        1/1                          wr_en        = 1'b0;
+288        1/1                          aluop        = 4'b0000;
+289        1/1                          br_type      = funct3;
+290        1/1                          br_take      = br_taken;
+291        1/1                          csr_rd       = 1'b0;
+292        1/1                          csr_wr       = 1'b0;
+293        1/1                          is_mret      = 1'b0;
+294                     
+295        1/1                          if ((funct3 == 3'b010) || (funct3 == 3'b011)) begin
+296        <font color = "red">0/1     ==>                      br_take      = 1'b0;</font>
+297        <font color = "red">0/1     ==>                      illegal_inst = 1'b1;</font>
+298                                     end
+                        MISSING_ELSE
+299                                 end
+300                     
+301                                 // =====================================================
+302                                 // LUI
+303                                 // =====================================================
+304                                 7'b0110111: begin
+305        1/1                          rf_en        = 1'b1;
+306        1/1                          sel_a        = 1'b0;
+307        1/1                          sel_b        = 1'b1;
+308        1/1                          rd_en        = 1'b0;
+309        1/1                          wb_sel       = 2'b01;
+310        1/1                          wr_en        = 1'b0;
+311        1/1                          aluop        = 4'b1010;
+312        1/1                          br_type      = 3'b011;
+313        1/1                          br_take      = 1'b0;
+314        1/1                          csr_rd       = 1'b0;
+315        1/1                          csr_wr       = 1'b0;
+316        1/1                          is_mret      = 1'b0;
+317                                 end
+318                     
+319                                 // =====================================================
+320                                 // AUIPC
+321                                 // =====================================================
+322                                 7'b0010111: begin
+323        1/1                          rf_en        = 1'b1;
+324        1/1                          sel_a        = 1'b0;
+325        1/1                          sel_b        = 1'b1;
+326        1/1                          rd_en        = 1'b0;
+327        1/1                          wb_sel       = 2'b01;
+328        1/1                          wr_en        = 1'b0;
+329        1/1                          aluop        = 4'b0000;
+330        1/1                          br_type      = 3'b011;
+331        1/1                          br_take      = 1'b0;
+332        1/1                          csr_rd       = 1'b0;
+333        1/1                          csr_wr       = 1'b0;
+334        1/1                          is_mret      = 1'b0;
+335                                 end
+336                     
+337                                 // =====================================================
+338                                 // JAL
+339                                 // =====================================================
+340                                 7'b1101111: begin
+341        1/1                          rf_en        = 1'b1;
+342        1/1                          sel_a        = 1'b0;
+343        1/1                          sel_b        = 1'b1;
+344        1/1                          rd_en        = 1'b0;
+345        1/1                          wb_sel       = 2'b00;
+346        1/1                          wr_en        = 1'b0;
+347        1/1                          aluop        = 4'b0000;
+348        1/1                          br_type      = 3'b011;
+349        1/1                          br_take      = 1'b1;
+350        1/1                          csr_rd       = 1'b0;
+351        1/1                          csr_wr       = 1'b0;
+352        1/1                          is_mret      = 1'b0;
+353                                 end
+354                     
+355                                 // =====================================================
+356                                 // JALR
+357                                 // =====================================================
+358                                 7'b1100111: begin
+359        1/1                          rf_en        = 1'b1;
+360        1/1                          sel_a        = 1'b1;
+361        1/1                          sel_b        = 1'b1;
+362        1/1                          rd_en        = 1'b0;
+363        1/1                          wb_sel       = 2'b00;
+364        1/1                          wr_en        = 1'b0;
+365        1/1                          aluop        = 4'b0000;
+366        1/1                          br_type      = 3'b011;
+367        1/1                          br_take      = 1'b1;
+368        1/1                          csr_rd       = 1'b0;
+369        1/1                          csr_wr       = 1'b0;
+370        1/1                          is_mret      = 1'b0;
+371                     
+372        1/1                          if (funct3 != 3'b000) begin
+373        <font color = "red">0/1     ==>                      rf_en        = 1'b0;</font>
+374        <font color = "red">0/1     ==>                      br_take      = 1'b0;</font>
+375        <font color = "red">0/1     ==>                      illegal_inst = 1'b1;</font>
+376                                     end
+                        MISSING_ELSE
+377                                 end
+378                     
+379                                 // =====================================================
+380                                 // FENCE
+381                                 // =====================================================
+382                                 7'b0001111: begin
+383        <font color = "red">0/1     ==>                  aluop        = 4'b0000;</font>
+384        <font color = "red">0/1     ==>                  rf_en        = 1'b0;</font>
+385        <font color = "red">0/1     ==>                  sel_a        = 1'b1;</font>
+386        <font color = "red">0/1     ==>                  sel_b        = 1'b0;</font>
+387        <font color = "red">0/1     ==>                  rd_en        = 1'b0;</font>
+388        <font color = "red">0/1     ==>                  wr_en        = 1'b0;</font>
+389        <font color = "red">0/1     ==>                  wb_sel       = 2'b01;</font>
+390        <font color = "red">0/1     ==>                  br_take      = 1'b0;</font>
+391        <font color = "red">0/1     ==>                  mem_acc_mode = 3'b111;</font>
+392        <font color = "red">0/1     ==>                  br_type      = 3'b011;</font>
+393        <font color = "red">0/1     ==>                  csr_rd       = 1'b0;</font>
+394        <font color = "red">0/1     ==>                  csr_wr       = 1'b0;</font>
+395        <font color = "red">0/1     ==>                  is_mret      = 1'b0;</font>
+396                     
+397                                    /*
+398                      * Base RV32I FENCE, funct3=000, is legal.
+399                      * It is implemented as a conservative NOP because this core has
+400                      * no instruction cache, data cache, store buffer, or speculative
+401                      * memory request mechanism.
+402                      *
+403                      * FENCE.I, funct3=001, belongs to Zifencei and is unsupported.
+404                      * Other nonzero funct3 encodings are also unsupported.
+405                      */
+406        <font color = "red">0/1     ==>  if (funct3 != 3'b000) begin</font>
+407        <font color = "red">0/1     ==>      illegal_inst = 1'b1;</font>
+408                     end
+                   <font color = "red">==>  MISSING_ELSE</font>
+409                                 end
+410                     
+411                                 // =====================================================
+412                                 // SYSTEM / CSR
+413                                 // =====================================================
+414                                 7'b1110011: begin
+415        1/1                          case (funct3)
+416                     
+417                                         3'b000: begin
+418        1/1                                  rf_en        = 1'b0;
+419        1/1                                  sel_a        = 1'b1;
+420        1/1                                  sel_b        = 1'b0;
+421        1/1                                  rd_en        = 1'b0;
+422        1/1                                  wb_sel       = 2'b01;
+423        1/1                                  wr_en        = 1'b0;
+424        1/1                                  br_take      = 1'b0;
+425        1/1                                  mem_acc_mode = 3'b111;
+426        1/1                                  br_type      = 3'b011;
+427        1/1                                  csr_rd       = 1'b0;
+428        1/1                                  csr_wr       = 1'b0;
+429        1/1                                  is_mret      = 1'b0;
+430                     
+431        1/1          case (funct12)
+432                         12'h000: begin
+433                             // Exact ECALL encoding: 0x00000073
+434        <font color = "red">0/1     ==>          if ((rs1 == 5'd0) &amp;&amp; (rd == 5'd0))</font>
+435        <font color = "red">0/1     ==>              is_ecall = 1'b1;</font>
+436                             else
+437        <font color = "red">0/1     ==>              illegal_inst = 1'b1;</font>
+438                         end
+439                     
+440                         12'h001: begin
+441                             // Exact EBREAK encoding: 0x00100073
+442        <font color = "red">0/1     ==>          if ((rs1 == 5'd0) &amp;&amp; (rd == 5'd0))</font>
+443        <font color = "red">0/1     ==>              is_ebreak = 1'b1;</font>
+444                             else
+445        <font color = "red">0/1     ==>              illegal_inst = 1'b1;</font>
+446                         end
+447                     
+448                         12'h105: begin
+449                             // Exact WFI encoding: 0x10500073.
+450                             // This simple core legally implements WFI as a NOP.
+451        <font color = "red">0/1     ==>          if ((rs1 == 5'd0) &amp;&amp; (rd == 5'd0)) begin</font>
+452        <font color = "red">0/1     ==>              illegal_inst = 1'b0;</font>
+453                             end
+454                             else begin
+455        <font color = "red">0/1     ==>              illegal_inst = 1'b1;</font>
+456                             end
+457                         end
+458                     
+459                         12'h302: begin
+460                             // Exact MRET encoding: 0x30200073
+461        1/1                  if ((rs1 == 5'd0) &amp;&amp; (rd == 5'd0))
+462        1/1                      is_mret = 1'b1;
+463                             else
+464        <font color = "red">0/1     ==>              illegal_inst = 1'b1;</font>
+465                         end
+466                     
+467                         default: begin
+468        <font color = "red">0/1     ==>          illegal_inst = 1'b1;</font>
+469                         end
+470                     endcase
+471                                         end
+472                     
+473                      3'b001, // CSRRW
+474                     3'b101: begin // CSRRWI
+475        1/1              rf_en        = 1'b1;
+476        1/1              sel_a        = 1'b1;
+477        1/1              sel_b        = 1'b0;
+478        1/1              rd_en        = 1'b0;
+479        1/1              wb_sel       = 2'b11;
+480        1/1              wr_en        = 1'b0;
+481        1/1              br_take      = 1'b0;
+482        1/1              mem_acc_mode = 3'b111;
+483        1/1              br_type      = 3'b011;
+484                     
+485                         // rd=x0 suppresses the CSR read, but not the write.
+486        1/1              csr_rd       = (rd != 5'd0);
+487        1/1              csr_wr       = 1'b1;
+488        1/1              is_mret      = 1'b0;
+489                     end
+490                     
+491                     3'b010, // CSRRS
+492                     3'b011, // CSRRC
+493                     3'b110, // CSRRSI
+494                     3'b111: begin // CSRRCI
+495        1/1              rf_en        = 1'b1;
+496        1/1              sel_a        = 1'b1;
+497        1/1              sel_b        = 1'b0;
+498        1/1              rd_en        = 1'b0;
+499        1/1              wb_sel       = 2'b11;
+500        1/1              wr_en        = 1'b0;
+501        1/1              br_take      = 1'b0;
+502        1/1              mem_acc_mode = 3'b111;
+503        1/1              br_type      = 3'b011;
+504                     
+505                         // These instructions always read the CSR.
+506                         // csr_reg suppresses writes when rs1/uimm is zero.
+507        1/1              csr_rd       = 1'b1;
+508        1/1              csr_wr       = 1'b1;
+509        1/1              is_mret      = 1'b0;
+510                     end
+511                                         default: begin
+512                                             // funct3=100 is reserved/illegal for SYSTEM in RV32I/Zicsr.
+513        <font color = "red">0/1     ==>                          rf_en        = 1'b0;</font>
+514        <font color = "red">0/1     ==>                          sel_a        = 1'b1;</font>
+515        <font color = "red">0/1     ==>                          sel_b        = 1'b0;</font>
+516        <font color = "red">0/1     ==>                          rd_en        = 1'b0;</font>
+517        <font color = "red">0/1     ==>                          wb_sel       = 2'b01;</font>
+518        <font color = "red">0/1     ==>                          wr_en        = 1'b0;</font>
+519        <font color = "red">0/1     ==>                          br_take      = 1'b0;</font>
+520        <font color = "red">0/1     ==>                          mem_acc_mode = 3'b111;</font>
+521        <font color = "red">0/1     ==>                          br_type      = 3'b011;</font>
+522        <font color = "red">0/1     ==>                          csr_rd       = 1'b0;</font>
+523        <font color = "red">0/1     ==>                          csr_wr       = 1'b0;</font>
+524        <font color = "red">0/1     ==>                          is_mret      = 1'b0;</font>
+525        <font color = "red">0/1     ==>                          illegal_inst = 1'b1;</font>
+526                                         end
+527                                     endcase
+528                                 end
+529                     
+530                                 // =====================================================
+531                                 // UNKNOWN OPCODE
+532                                 // =====================================================
+533                                 default: begin
+534        <font color = "red">0/1     ==>                  aluop        = 4'b0000;</font>
+535        <font color = "red">0/1     ==>                  rf_en        = 1'b0;</font>
+536        <font color = "red">0/1     ==>                  sel_a        = 1'b1;</font>
+537        <font color = "red">0/1     ==>                  sel_b        = 1'b0;</font>
+538        <font color = "red">0/1     ==>                  rd_en        = 1'b0;</font>
+539        <font color = "red">0/1     ==>                  wr_en        = 1'b0;</font>
+540        <font color = "red">0/1     ==>                  wb_sel       = 2'b01;</font>
+541        <font color = "red">0/1     ==>                  br_take      = 1'b0;</font>
+542        <font color = "red">0/1     ==>                  mem_acc_mode = 3'b111;</font>
+543        <font color = "red">0/1     ==>                  br_type      = 3'b011;</font>
+544        <font color = "red">0/1     ==>                  csr_rd       = 1'b0;</font>
+545        <font color = "red">0/1     ==>                  csr_wr       = 1'b0;</font>
+546        <font color = "red">0/1     ==>                  is_mret      = 1'b0;</font>
+547        <font color = "red">0/1     ==>                  illegal_inst = 1'b1;</font>
+</pre>
+<hr>
+<a name="Cond"></a>
+Cond Coverage for Module : <a href="mod9.html" >controller</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="3" width="82">
+<tr><th></th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s2"><td class="lf">Conditions</td><td>55</td><td>15</td><td>27.27</td></tr>
+<tr class="s2"><td class="lf">Logical</td><td>55</td><td>15</td><td>27.27</td></tr>
+<tr class="wht"><td class="lf">Non-Logical</td><td>0</td><td>0</td><td></td></tr>
+<tr class="wht"><td class="lf">Event</td><td>0</td><td>0</td><td></td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       83
+ EXPRESSION (funct7 == 7'b0)
+            --------1-------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       93
+ EXPRESSION (funct7 == 7'b0)
+            --------1-------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       103
+ EXPRESSION (funct7 == 7'b0)
+            --------1-------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       113
+ EXPRESSION (funct7 == 7'b0)
+            --------1-------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       135
+ EXPRESSION (funct7 == 7'b0)
+            --------1-------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       145
+ EXPRESSION (funct7 == 7'b0)
+            --------1-------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       188
+ EXPRESSION (funct7 == 7'b0)
+            --------1-------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       295
+ EXPRESSION ((funct3 == 3'b010) || (funct3 == 3'b011))
+             ---------1--------    ---------2--------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       295
+ SUB-EXPRESSION (funct3 == 3'b010)
+                ---------1--------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       295
+ SUB-EXPRESSION (funct3 == 3'b011)
+                ---------1--------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       372
+ EXPRESSION (funct3 != 3'b0)
+            --------1-------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       406
+ EXPRESSION (funct3 != 3'b0)
+            --------1-------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       434
+ EXPRESSION ((rs1 == 5'b0) &amp;&amp; (rd == 5'b0))
+             ------1------    ------2-----
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       434
+ SUB-EXPRESSION (rs1 == 5'b0)
+                ------1------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       434
+ SUB-EXPRESSION (rd == 5'b0)
+                ------1-----
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       442
+ EXPRESSION ((rs1 == 5'b0) &amp;&amp; (rd == 5'b0))
+             ------1------    ------2-----
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       442
+ SUB-EXPRESSION (rs1 == 5'b0)
+                ------1------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       442
+ SUB-EXPRESSION (rd == 5'b0)
+                ------1-----
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       451
+ EXPRESSION ((rs1 == 5'b0) &amp;&amp; (rd == 5'b0))
+             ------1------    ------2-----
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       451
+ SUB-EXPRESSION (rs1 == 5'b0)
+                ------1------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       451
+ SUB-EXPRESSION (rd == 5'b0)
+                ------1-----
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td class="lf">Not Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       461
+ EXPRESSION ((rs1 == 5'b0) &amp;&amp; (rd == 5'b0))
+             ------1------    ------2-----
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       461
+ SUB-EXPRESSION (rs1 == 5'b0)
+                ------1------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       461
+ SUB-EXPRESSION (rd == 5'b0)
+                ------1-----
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       486
+ EXPRESSION (rd != 5'b0)
+            ------1-----
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<hr>
+<a name="Toggle"></a>
+Toggle Coverage for Module : <a href="mod9.html" >controller</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s8">
+<td>Totals</td>
+<td class="rt">23</td>
+<td class="rt">19</td>
+<td class="rt">82.61 </td>
+</tr><tr class="s9">
+<td>Total Bits</td>
+<td class="rt">128</td>
+<td class="rt">118</td>
+<td class="rt">92.19 </td>
+</tr><tr class="s9">
+<td nowrap>Total Bits 0->1</td>
+<td class="rt">64</td>
+<td class="rt">59</td>
+<td class="rt">92.19 </td>
+</tr><tr class="s9">
+<td nowrap>Total Bits 1->0</td>
+<td class="rt">64</td>
+<td class="rt">59</td>
+<td class="rt">92.19 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s8">
+<td>Ports</td>
+<td class="rt">23</td>
+<td class="rt">19</td>
+<td class="rt">82.61 </td>
+</tr><tr class="s9">
+<td>Port Bits</td>
+<td class="rt">128</td>
+<td class="rt">118</td>
+<td class="rt">92.19 </td>
+</tr><tr class="s9">
+<td nowrap>Port Bits 0->1</td>
+<td class="rt">64</td>
+<td class="rt">59</td>
+<td class="rt">92.19 </td>
+</tr><tr class="s9">
+<td nowrap>Port Bits 1->0</td>
+<td class="rt">64</td>
+<td class="rt">59</td>
+<td class="rt">92.19 </td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Port Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td><td class="alfsrt">Direction</td></tr><tr>
+<td>opcode[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>opcode[6:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>funct3[2:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>funct7[6:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>funct12[11:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>rs1[4:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>rd[4:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>br_taken</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>aluop[3:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>rf_en</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>sel_a</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>sel_b</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>rd_en</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>wr_en</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>wb_sel[1:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>mem_acc_mode[2:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>br_type[2:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>br_take</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>csr_rd</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>csr_wr</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>is_mret</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>is_ecall</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>is_ebreak</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>illegal_inst</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr></table><br clear=all>
+<hr>
+<a name="Branch"></a>
+Branch Coverage for Module : <a href="mod9.html" >controller</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Line No.</th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s5">
+<td>Branches</td>
+<td></td>
+<td class="rt">63</td>
+<td class="rt">35</td>
+<td class="rt">55.56 </td>
+</tr><tr class="s5">
+<td>CASE</td>
+<td class="rt">50</td>
+<td class="rt">63</td>
+<td class="rt">35</td>
+<td class="rt">55.56 </td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+50                 case (opcode)
+                   <font color = "red">-1-</font>  
+51         
+52                     // =====================================================
+53                     // R-TYPE
+54                     // =====================================================
+55                     7'b0110011: begin
+56                         rf_en        = 1'b1;
+57                         sel_a        = 1'b1;
+58                         sel_b        = 1'b0;
+59                         rd_en        = 1'b0;
+60                         wb_sel       = 2'b01;
+61                         wr_en        = 1'b0;
+62                         br_take      = 1'b0;
+63                         mem_acc_mode = 3'b111;
+64                         br_type      = 3'b011;
+65                         csr_rd       = 1'b0;
+66                         csr_wr       = 1'b0;
+67                         is_mret      = 1'b0;
+68         
+69                         case (funct3)
+                           <font color = "red">-2-</font>  
+70                             3'b000: begin
+71                                 case (funct7)
+                                   <font color = "red">-3-</font>  
+72                                     7'b0000000: aluop = 4'b0000; // ADD
+           <font color = "green">                            ==></font>
+73                                     7'b0100000: aluop = 4'b0001; // SUB
+           <font color = "green">                            ==></font>
+74                                     default: begin
+75                                         aluop        = 4'b0000;
+           <font color = "red">                                ==></font>
+76                                         rf_en        = 1'b0;
+77                                         illegal_inst = 1'b1;
+78                                     end
+79                                 endcase
+80                             end
+81         
+82                             3'b001: begin
+83                                 if (funct7 == 7'b0000000)
+                                   <font color = "red">-4-</font>  
+84                                     aluop = 4'b0010; // SLL
+           <font color = "green">                            ==></font>
+85                                 else begin
+86                                     aluop        = 4'b0000;
+           <font color = "red">                            ==></font>
+87                                     rf_en        = 1'b0;
+88                                     illegal_inst = 1'b1;
+89                                 end
+90                             end
+91         
+92                             3'b010: begin
+93                                 if (funct7 == 7'b0000000)
+                                   <font color = "red">-5-</font>  
+94                                     aluop = 4'b0011; // SLT
+           <font color = "green">                            ==></font>
+95                                 else begin
+96                                     aluop        = 4'b0000;
+           <font color = "red">                            ==></font>
+97                                     rf_en        = 1'b0;
+98                                     illegal_inst = 1'b1;
+99                                 end
+100                            end
+101        
+102                            3'b011: begin
+103                                if (funct7 == 7'b0000000)
+                                   <font color = "red">-6-</font>  
+104                                    aluop = 4'b0100; // SLTU
+           <font color = "green">                            ==></font>
+105                                else begin
+106                                    aluop        = 4'b0000;
+           <font color = "red">                            ==></font>
+107                                    rf_en        = 1'b0;
+108                                    illegal_inst = 1'b1;
+109                                end
+110                            end
+111        
+112                            3'b100: begin
+113                                if (funct7 == 7'b0000000)
+                                   <font color = "red">-7-</font>  
+114                                    aluop = 4'b0101; // XOR
+           <font color = "green">                            ==></font>
+115                                else begin
+116                                    aluop        = 4'b0000;
+           <font color = "red">                            ==></font>
+117                                    rf_en        = 1'b0;
+118                                    illegal_inst = 1'b1;
+119                                end
+120                            end
+121        
+122                            3'b101: begin
+123                                case (funct7)
+                                   <font color = "red">-8-</font>  
+124                                    7'b0000000: aluop = 4'b0110; // SRL
+           <font color = "green">                            ==></font>
+125                                    7'b0100000: aluop = 4'b0111; // SRA
+           <font color = "green">                            ==></font>
+126                                    default: begin
+127                                        aluop        = 4'b0000;
+           <font color = "red">                                ==></font>
+128                                        rf_en        = 1'b0;
+129                                        illegal_inst = 1'b1;
+130                                    end
+131                                endcase
+132                            end
+133        
+134                            3'b110: begin
+135                                if (funct7 == 7'b0000000)
+                                   <font color = "red">-9-</font>  
+136                                    aluop = 4'b1000; // OR
+           <font color = "green">                            ==></font>
+137                                else begin
+138                                    aluop        = 4'b0000;
+           <font color = "red">                            ==></font>
+139                                    rf_en        = 1'b0;
+140                                    illegal_inst = 1'b1;
+141                                end
+142                            end
+143        
+144                            3'b111: begin
+145                                if (funct7 == 7'b0000000)
+                                   <font color = "red">-10-</font>  
+146                                    aluop = 4'b1001; // AND
+           <font color = "green">                            ==></font>
+147                                else begin
+148                                    aluop        = 4'b0000;
+           <font color = "red">                            ==></font>
+149                                    rf_en        = 1'b0;
+150                                    illegal_inst = 1'b1;
+151                                end
+152                            end
+153        
+154                            default: begin
+155                                aluop        = 4'b0000;
+           <font color = "red">                        ==></font>
+156                                rf_en        = 1'b0;
+157                                illegal_inst = 1'b1;
+158                            end
+159                        endcase
+160                    end
+161        
+162                    // =====================================================
+163                    // I-TYPE ALU
+164                    // =====================================================
+165                    7'b0010011: begin
+166                        rf_en        = 1'b1;
+167                        sel_a        = 1'b1;
+168                        sel_b        = 1'b1;
+169                        rd_en        = 1'b0;
+170                        wb_sel       = 2'b01;
+171                        wr_en        = 1'b0;
+172                        br_take      = 1'b0;
+173                        mem_acc_mode = 3'b111;
+174                        br_type      = 3'b011;
+175                        csr_rd       = 1'b0;
+176                        csr_wr       = 1'b0;
+177                        is_mret      = 1'b0;
+178        
+179                        case (funct3)
+                           <font color = "red">-11-</font>  
+180                            3'b000: aluop = 4'b0000; // ADDI
+           <font color = "green">                    ==></font>
+181                            3'b010: aluop = 4'b0011; // SLTI
+           <font color = "green">                    ==></font>
+182                            3'b011: aluop = 4'b0100; // SLTIU
+           <font color = "green">                    ==></font>
+183                            3'b100: aluop = 4'b0101; // XORI
+           <font color = "green">                    ==></font>
+184                            3'b110: aluop = 4'b1000; // ORI
+           <font color = "green">                    ==></font>
+185                            3'b111: aluop = 4'b1001; // ANDI
+           <font color = "green">                    ==></font>
+186        
+187                            3'b001: begin
+188                                if (funct7 == 7'b0000000)
+                                   <font color = "red">-12-</font>  
+189                                    aluop = 4'b0010; // SLLI
+           <font color = "green">                            ==></font>
+190                                else begin
+191                                    aluop        = 4'b0000;
+           <font color = "red">                            ==></font>
+192                                    rf_en        = 1'b0;
+193                                    illegal_inst = 1'b1;
+194                                end
+195                            end
+196        
+197                            3'b101: begin
+198                                case (funct7)
+                                   <font color = "red">-13-</font>  
+199                                    7'b0000000: aluop = 4'b0110; // SRLI
+           <font color = "green">                            ==></font>
+200                                    7'b0100000: aluop = 4'b0111; // SRAI
+           <font color = "green">                            ==></font>
+201                                    default: begin
+202                                        aluop        = 4'b0000;
+           <font color = "red">                                ==></font>
+203                                        rf_en        = 1'b0;
+204                                        illegal_inst = 1'b1;
+205                                    end
+206                                endcase
+207                            end
+208        
+209                            default: begin
+210                                aluop        = 4'b0000;
+           <font color = "red">                        ==></font>
+211                                rf_en        = 1'b0;
+212                                illegal_inst = 1'b1;
+213                            end
+214                        endcase
+215                    end
+216        
+217                    // =====================================================
+218                    // LOAD
+219                    // =====================================================
+220                    7'b0000011: begin
+221                        rf_en        = 1'b1;
+222                        sel_a        = 1'b1;
+223                        sel_b        = 1'b1;
+224                        rd_en        = 1'b1;
+225                        wb_sel       = 2'b10;
+226                        wr_en        = 1'b0;
+227                        br_take      = 1'b0;
+228                        aluop        = 4'b0000;
+229                        br_type      = 3'b011;
+230                        csr_rd       = 1'b0;
+231                        csr_wr       = 1'b0;
+232                        is_mret      = 1'b0;
+233        
+234                        case (funct3)
+                           <font color = "red">-14-</font>  
+235                            3'b000: mem_acc_mode = 3'b000; // LB
+           <font color = "green">                    ==></font>
+236                            3'b001: mem_acc_mode = 3'b001; // LH
+           <font color = "green">                    ==></font>
+237                            3'b010: mem_acc_mode = 3'b010; // LW
+           <font color = "green">                    ==></font>
+238                            3'b100: mem_acc_mode = 3'b011; // LBU
+           <font color = "green">                    ==></font>
+239                            3'b101: mem_acc_mode = 3'b100; // LHU
+           <font color = "green">                    ==></font>
+240                            default: begin
+241                                mem_acc_mode = 3'b111;
+           <font color = "red">                        ==></font>
+242                                rf_en        = 1'b0;
+243                                rd_en        = 1'b0;
+244                                illegal_inst = 1'b1;
+245                            end
+246                        endcase
+247                    end
+248        
+249                    // =====================================================
+250                    // STORE
+251                    // =====================================================
+252                    7'b0100011: begin
+253                        rf_en        = 1'b0;
+254                        sel_a        = 1'b1;
+255                        sel_b        = 1'b1;
+256                        rd_en        = 1'b0;
+257                        wb_sel       = 2'b01;
+258                        wr_en        = 1'b1;
+259                        br_take      = 1'b0;
+260                        aluop        = 4'b0000;
+261                        br_type      = 3'b011;
+262                        csr_rd       = 1'b0;
+263                        csr_wr       = 1'b0;
+264                        is_mret      = 1'b0;
+265        
+266                        case (funct3)
+                           <font color = "red">-15-</font>  
+267                            3'b000: mem_acc_mode = 3'b000; // SB
+           <font color = "green">                    ==></font>
+268                            3'b001: mem_acc_mode = 3'b001; // SH
+           <font color = "green">                    ==></font>
+269                            3'b010: mem_acc_mode = 3'b010; // SW
+           <font color = "green">                    ==></font>
+270                            default: begin
+271                                mem_acc_mode = 3'b111;
+           <font color = "red">                        ==></font>
+272                                wr_en        = 1'b0;
+273                                illegal_inst = 1'b1;
+274                            end
+275                        endcase
+276                    end
+277        
+278                    // =====================================================
+279                    // BRANCH
+280                    // =====================================================
+281                    7'b1100011: begin
+282                        rf_en        = 1'b0;
+283                        sel_a        = 1'b0;
+284                        sel_b        = 1'b1;
+285                        rd_en        = 1'b0;
+286                        wb_sel       = 2'b01;
+287                        wr_en        = 1'b0;
+288                        aluop        = 4'b0000;
+289                        br_type      = funct3;
+290                        br_take      = br_taken;
+291                        csr_rd       = 1'b0;
+292                        csr_wr       = 1'b0;
+293                        is_mret      = 1'b0;
+294        
+295                        if ((funct3 == 3'b010) || (funct3 == 3'b011)) begin
+                           <font color = "red">-16-</font>  
+296                            br_take      = 1'b0;
+           <font color = "red">                    ==></font>
+297                            illegal_inst = 1'b1;
+298                        end
+                           MISSING_ELSE
+           <font color = "green">                ==></font>
+299                    end
+300        
+301                    // =====================================================
+302                    // LUI
+303                    // =====================================================
+304                    7'b0110111: begin
+305                        rf_en        = 1'b1;
+           <font color = "green">                ==></font>
+306                        sel_a        = 1'b0;
+307                        sel_b        = 1'b1;
+308                        rd_en        = 1'b0;
+309                        wb_sel       = 2'b01;
+310                        wr_en        = 1'b0;
+311                        aluop        = 4'b1010;
+312                        br_type      = 3'b011;
+313                        br_take      = 1'b0;
+314                        csr_rd       = 1'b0;
+315                        csr_wr       = 1'b0;
+316                        is_mret      = 1'b0;
+317                    end
+318        
+319                    // =====================================================
+320                    // AUIPC
+321                    // =====================================================
+322                    7'b0010111: begin
+323                        rf_en        = 1'b1;
+           <font color = "green">                ==></font>
+324                        sel_a        = 1'b0;
+325                        sel_b        = 1'b1;
+326                        rd_en        = 1'b0;
+327                        wb_sel       = 2'b01;
+328                        wr_en        = 1'b0;
+329                        aluop        = 4'b0000;
+330                        br_type      = 3'b011;
+331                        br_take      = 1'b0;
+332                        csr_rd       = 1'b0;
+333                        csr_wr       = 1'b0;
+334                        is_mret      = 1'b0;
+335                    end
+336        
+337                    // =====================================================
+338                    // JAL
+339                    // =====================================================
+340                    7'b1101111: begin
+341                        rf_en        = 1'b1;
+           <font color = "green">                ==></font>
+342                        sel_a        = 1'b0;
+343                        sel_b        = 1'b1;
+344                        rd_en        = 1'b0;
+345                        wb_sel       = 2'b00;
+346                        wr_en        = 1'b0;
+347                        aluop        = 4'b0000;
+348                        br_type      = 3'b011;
+349                        br_take      = 1'b1;
+350                        csr_rd       = 1'b0;
+351                        csr_wr       = 1'b0;
+352                        is_mret      = 1'b0;
+353                    end
+354        
+355                    // =====================================================
+356                    // JALR
+357                    // =====================================================
+358                    7'b1100111: begin
+359                        rf_en        = 1'b1;
+360                        sel_a        = 1'b1;
+361                        sel_b        = 1'b1;
+362                        rd_en        = 1'b0;
+363                        wb_sel       = 2'b00;
+364                        wr_en        = 1'b0;
+365                        aluop        = 4'b0000;
+366                        br_type      = 3'b011;
+367                        br_take      = 1'b1;
+368                        csr_rd       = 1'b0;
+369                        csr_wr       = 1'b0;
+370                        is_mret      = 1'b0;
+371        
+372                        if (funct3 != 3'b000) begin
+                           <font color = "red">-17-</font>  
+373                            rf_en        = 1'b0;
+           <font color = "red">                    ==></font>
+374                            br_take      = 1'b0;
+375                            illegal_inst = 1'b1;
+376                        end
+                           MISSING_ELSE
+           <font color = "green">                ==></font>
+377                    end
+378        
+379                    // =====================================================
+380                    // FENCE
+381                    // =====================================================
+382                    7'b0001111: begin
+383                        aluop        = 4'b0000;
+384                        rf_en        = 1'b0;
+385                        sel_a        = 1'b1;
+386                        sel_b        = 1'b0;
+387                        rd_en        = 1'b0;
+388                        wr_en        = 1'b0;
+389                        wb_sel       = 2'b01;
+390                        br_take      = 1'b0;
+391                        mem_acc_mode = 3'b111;
+392                        br_type      = 3'b011;
+393                        csr_rd       = 1'b0;
+394                        csr_wr       = 1'b0;
+395                        is_mret      = 1'b0;
+396        
+397                       /*
+398         * Base RV32I FENCE, funct3=000, is legal.
+399         * It is implemented as a conservative NOP because this core has
+400         * no instruction cache, data cache, store buffer, or speculative
+401         * memory request mechanism.
+402         *
+403         * FENCE.I, funct3=001, belongs to Zifencei and is unsupported.
+404         * Other nonzero funct3 encodings are also unsupported.
+405         */
+406        if (funct3 != 3'b000) begin
+           <font color = "red">-18-</font>  
+407            illegal_inst = 1'b1;
+           <font color = "red">    ==></font>
+408        end
+           MISSING_ELSE
+           <font color = "red">==></font>
+409                    end
+410        
+411                    // =====================================================
+412                    // SYSTEM / CSR
+413                    // =====================================================
+414                    7'b1110011: begin
+415                        case (funct3)
+                           <font color = "red">-19-</font>  
+416        
+417                            3'b000: begin
+418                                rf_en        = 1'b0;
+419                                sel_a        = 1'b1;
+420                                sel_b        = 1'b0;
+421                                rd_en        = 1'b0;
+422                                wb_sel       = 2'b01;
+423                                wr_en        = 1'b0;
+424                                br_take      = 1'b0;
+425                                mem_acc_mode = 3'b111;
+426                                br_type      = 3'b011;
+427                                csr_rd       = 1'b0;
+428                                csr_wr       = 1'b0;
+429                                is_mret      = 1'b0;
+430        
+431        case (funct12)
+           <font color = "red">-20-</font>  
+432            12'h000: begin
+433                // Exact ECALL encoding: 0x00000073
+434                if ((rs1 == 5'd0) && (rd == 5'd0))
+                   <font color = "red">-21-</font>  
+435                    is_ecall = 1'b1;
+           <font color = "red">            ==></font>
+436                else
+437                    illegal_inst = 1'b1;
+           <font color = "red">            ==></font>
+438            end
+439        
+440            12'h001: begin
+441                // Exact EBREAK encoding: 0x00100073
+442                if ((rs1 == 5'd0) && (rd == 5'd0))
+                   <font color = "red">-22-</font>  
+443                    is_ebreak = 1'b1;
+           <font color = "red">            ==></font>
+444                else
+445                    illegal_inst = 1'b1;
+           <font color = "red">            ==></font>
+446            end
+447        
+448            12'h105: begin
+449                // Exact WFI encoding: 0x10500073.
+450                // This simple core legally implements WFI as a NOP.
+451                if ((rs1 == 5'd0) && (rd == 5'd0)) begin
+                   <font color = "red">-23-</font>  
+452                    illegal_inst = 1'b0;
+           <font color = "red">            ==></font>
+453                end
+454                else begin
+455                    illegal_inst = 1'b1;
+           <font color = "red">            ==></font>
+456                end
+457            end
+458        
+459            12'h302: begin
+460                // Exact MRET encoding: 0x30200073
+461                if ((rs1 == 5'd0) && (rd == 5'd0))
+                   <font color = "red">-24-</font>  
+462                    is_mret = 1'b1;
+           <font color = "green">            ==></font>
+463                else
+464                    illegal_inst = 1'b1;
+           <font color = "red">            ==></font>
+465            end
+466        
+467            default: begin
+468                illegal_inst = 1'b1;
+           <font color = "red">        ==></font>
+469            end
+470        endcase
+471                            end
+472        
+473         3'b001, // CSRRW
+474        3'b101: begin // CSRRWI
+475            rf_en        = 1'b1;
+           <font color = "green">    ==></font>
+476            sel_a        = 1'b1;
+477            sel_b        = 1'b0;
+478            rd_en        = 1'b0;
+479            wb_sel       = 2'b11;
+480            wr_en        = 1'b0;
+481            br_take      = 1'b0;
+482            mem_acc_mode = 3'b111;
+483            br_type      = 3'b011;
+484        
+485            // rd=x0 suppresses the CSR read, but not the write.
+486            csr_rd       = (rd != 5'd0);
+487            csr_wr       = 1'b1;
+488            is_mret      = 1'b0;
+489        end
+490        
+491        3'b010, // CSRRS
+492        3'b011, // CSRRC
+493        3'b110, // CSRRSI
+494        3'b111: begin // CSRRCI
+495            rf_en        = 1'b1;
+           <font color = "green">    ==></font>
+496            sel_a        = 1'b1;
+497            sel_b        = 1'b0;
+498            rd_en        = 1'b0;
+499            wb_sel       = 2'b11;
+500            wr_en        = 1'b0;
+501            br_take      = 1'b0;
+502            mem_acc_mode = 3'b111;
+503            br_type      = 3'b011;
+504        
+505            // These instructions always read the CSR.
+506            // csr_reg suppresses writes when rs1/uimm is zero.
+507            csr_rd       = 1'b1;
+508            csr_wr       = 1'b1;
+509            is_mret      = 1'b0;
+510        end
+511                            default: begin
+512                                // funct3=100 is reserved/illegal for SYSTEM in RV32I/Zicsr.
+513                                rf_en        = 1'b0;
+           <font color = "red">                        ==></font>
+514                                sel_a        = 1'b1;
+515                                sel_b        = 1'b0;
+516                                rd_en        = 1'b0;
+517                                wb_sel       = 2'b01;
+518                                wr_en        = 1'b0;
+519                                br_take      = 1'b0;
+520                                mem_acc_mode = 3'b111;
+521                                br_type      = 3'b011;
+522                                csr_rd       = 1'b0;
+523                                csr_wr       = 1'b0;
+524                                is_mret      = 1'b0;
+525                                illegal_inst = 1'b1;
+526                            end
+527                        endcase
+528                    end
+529        
+530                    // =====================================================
+531                    // UNKNOWN OPCODE
+532                    // =====================================================
+533                    default: begin
+534                        aluop        = 4'b0000;
+           <font color = "red">                ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>-4-</th><th nowrap width=80>-5-</th><th nowrap width=80>-6-</th><th nowrap width=80>-7-</th><th nowrap width=80>-8-</th><th nowrap width=80>-9-</th><th nowrap width=80>-10-</th><th nowrap width=80>-11-</th><th nowrap width=80>-12-</th><th nowrap width=80>-13-</th><th nowrap width=80>-14-</th><th nowrap width=80>-15-</th><th nowrap width=80>-16-</th><th nowrap width=80>-17-</th><th nowrap width=80>-18-</th><th nowrap width=80>-19-</th><th nowrap width=80>-20-</th><th nowrap width=80>-21-</th><th nowrap width=80>-22-</th><th nowrap width=80>-23-</th><th nowrap width=80>-24-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>7'b0110011 </td>
+<td align=center>3'b000 </td>
+<td align=center>7'b0000000 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0110011 </td>
+<td align=center>3'b000 </td>
+<td align=center>7'b0100000 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b0110011 </td>
+<td align=center>3'b000 </td>
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0110011 </td>
+<td align=center>3'b001 </td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b0110011 </td>
+<td align=center>3'b001 </td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0110011 </td>
+<td align=center>3'b010 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b0110011 </td>
+<td align=center>3'b010 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0110011 </td>
+<td align=center>3'b011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b0110011 </td>
+<td align=center>3'b011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0110011 </td>
+<td align=center>3'b100 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b0110011 </td>
+<td align=center>3'b100 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0110011 </td>
+<td align=center>3'b101 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>7'b0000000 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0110011 </td>
+<td align=center>3'b101 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>7'b0100000 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b0110011 </td>
+<td align=center>3'b101 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0110011 </td>
+<td align=center>3'b110 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b0110011 </td>
+<td align=center>3'b110 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0110011 </td>
+<td align=center>3'b111 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b0110011 </td>
+<td align=center>3'b111 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b0110011 </td>
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0010011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b000 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0010011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b010 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0010011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0010011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b100 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0010011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b110 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0010011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b111 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0010011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b001 </td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b0010011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b001 </td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0010011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b101 </td>
+<td align=center nowrap>-</td>
+<td align=center>7'b0000000 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0010011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b101 </td>
+<td align=center nowrap>-</td>
+<td align=center>7'b0100000 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b0010011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b101 </td>
+<td align=center nowrap>-</td>
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b0010011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0000011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b000 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0000011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b001 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0000011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b010 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0000011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b100 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0000011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b101 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b0000011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0100011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b000 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0100011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b001 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0100011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b010 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b0100011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b1100011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b1100011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0110111 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b0010111 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b1101111 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b1100111 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b1100111 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b0001111 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b0001111 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b1110011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b000 </td>
+<td align=center>12'h000 </td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b1110011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b000 </td>
+<td align=center>12'h000 </td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b1110011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b000 </td>
+<td align=center>12'h001 </td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b1110011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b000 </td>
+<td align=center>12'h001 </td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b1110011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b000 </td>
+<td align=center>12'h105 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b1110011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b000 </td>
+<td align=center>12'h105 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b1110011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b000 </td>
+<td align=center>12'h302 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b1110011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b000 </td>
+<td align=center>12'h302 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b1110011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b000 </td>
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b1110011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b1 3'b101 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>7'b1110011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>3'b010 3'b011 3'b110 3'b111 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>7'b1110011 </td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>default</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<div class="ui-layout-center-inner-north">
+<div id="center-bread-crumb" class="breadCrumb module urg-margin-bottom">
+  <ul name="inst_tag_10">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+  <ul name="tag_controller">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+</div>
+</div>
+</div>
+<div class="ui-layout-south">
+<table align=center><tr><td class="s0 cl">0%</td>
+<td class="s1 cl">10%</td>
+<td class="s2 cl">20%</td>
+<td class="s3 cl">30%</td>
+<td class="s4 cl">40%</td>
+<td class="s5 cl">50%</td>
+<td class="s6 cl">60%</td>
+<td class="s7 cl">70%</td>
+<td class="s8 cl">80%</td>
+<td class="s9 cl">90%</td>
+<td class="s10 cl">100%</td></tr></table></div>
+</body>
+</html>

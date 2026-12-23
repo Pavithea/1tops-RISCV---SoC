@@ -1,0 +1,16 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-64bit
+-f
+verification/scripts/rtl_sim.f
+rtl/spi_flash_model.v
+verification/tb/tb_full_soc_software_interrupt_boot.v
+-top
+tb_full_soc_software_interrupt_boot
++FLASH_HEX=verification/models/software_interrupt_test_boot.hex
+-xmlibdirname
+verification/out/xcelium_software_interrupt_boot.d
+-logfile
+verification/logs/tb_full_soc_software_interrupt_boot.log

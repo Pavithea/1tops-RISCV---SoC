@@ -1,0 +1,13 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-64bit
+rtl/axi4lite_soc_interconnect.v
+verification/tb/tb_axi4lite_soc_interconnect.v
+-top
+tb_axi4lite_soc_interconnect
+-xmlibdirname
+verification/out/xcelium_axi_interconnect.d
+-logfile
+verification/logs/tb_axi4lite_soc_interconnect.log

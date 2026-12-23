@@ -1,0 +1,29 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++FLASH_HEX=verification/models/timer_interrupt_test_boot.hex
+-amsdlibdir
+/home/ragesh/Documents/full_soc/verification/out/full_soc_coverage/timer_interrupt_boot.d/AMSD
+-COVTEST
+timer_interrupt_boot
+-COVWORKDIR
+/home/ragesh/Documents/full_soc/verification/out/cov_work_full_soc
+-COVOVERWRITE
+-MESSAGES
++EMGRLOG
+/home/ragesh/Documents/full_soc/verification/logs/full_soc_coverage/timer_interrupt_boot.log
+-XLSTIME
+1786096647
+-XLKEEP
+-XLMODE
+/home/ragesh/Documents/full_soc/verification/out/full_soc_coverage/timer_interrupt_boot.d/run.lnx8664.22.09.d
+-RUNMODE
+-CDSLIB
+/home/ragesh/Documents/full_soc/verification/out/full_soc_coverage/timer_interrupt_boot.d/run.lnx8664.22.09.d/cds.lib
+-HDLVAR
+/home/ragesh/Documents/full_soc/verification/out/full_soc_coverage/timer_interrupt_boot.d/run.lnx8664.22.09.d/hdl.var
+-XLNAME
+xrun
+-XLVERSION
+"TOOL:	xrun(64)	22.09-s003"

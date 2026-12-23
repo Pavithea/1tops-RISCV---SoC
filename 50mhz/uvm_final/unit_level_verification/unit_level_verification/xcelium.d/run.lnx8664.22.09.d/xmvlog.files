@@ -1,0 +1,24 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+/home/ragesh/Documents/unit_level_verification/rtl/csla_bec_block.v
+/home/ragesh/Documents/unit_level_verification/rtl/rv32i_csla_bec_32_.v
+/home/ragesh/Documents/unit_level_verification/rtl/adder_unit.v
+/home/ragesh/Documents/unit_level_verification/rtl/alu.v
+/home/ragesh/Documents/unit_level_verification/rtl/br_cond.v
+/home/ragesh/Documents/unit_level_verification/rtl/controller.v
+/home/ragesh/Documents/unit_level_verification/rtl/csr_reg.v
+/home/ragesh/Documents/unit_level_verification/rtl/hazard_unit.v
+/home/ragesh/Documents/unit_level_verification/rtl/imm_gen.v
+/home/ragesh/Documents/unit_level_verification/rtl/inst_dec.v
+/home/ragesh/Documents/unit_level_verification/rtl/mux_2x1.v
+/home/ragesh/Documents/unit_level_verification/rtl/mux_4x1.v
+/home/ragesh/Documents/unit_level_verification/rtl/pc.v
+/home/ragesh/Documents/unit_level_verification/rtl/reg_file.v
+/home/ragesh/Documents/unit_level_verification/rtl/processor_soc.v
+/home/ragesh/Documents/unit_level_verification/processor_integration/tb/tb_p11c_external_interrupt_deferred.sv
+/home/ragesh/Documents/unit_level_verification/processor_integration/assertions/processor_soc_assertions.sv
+/home/ragesh/Documents/unit_level_verification/processor_integration/assertions/processor_soc_assertions_bind.sv
+/home/ragesh/Documents/unit_level_verification/processor_integration/coverage/processor_soc_coverage.sv
+/home/ragesh/Documents/unit_level_verification/processor_integration/coverage/processor_soc_coverage_bind.sv

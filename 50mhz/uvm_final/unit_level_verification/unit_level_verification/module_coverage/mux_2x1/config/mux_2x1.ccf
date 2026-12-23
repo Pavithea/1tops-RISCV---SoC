@@ -1,0 +1,8 @@
+# Instrument only the mux_2x1 DUT instance.
+select_coverage -block -expr -toggle -instance tb_mux_2x1.dut
+select_fsm
+set_expr_scoring -all
+
+# Enable SystemVerilog covergroups and assertions.
+select_functional
+set_covergroup -new_instance_reporting

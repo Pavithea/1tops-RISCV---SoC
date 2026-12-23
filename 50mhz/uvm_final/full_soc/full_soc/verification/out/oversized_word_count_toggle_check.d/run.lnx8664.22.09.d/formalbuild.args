@@ -1,0 +1,14 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++NoArgsToLog
+-64bit
+-COVERAGE
+all
+-COVTEST
+oversized_word_count_boot
+-COVWORKDIR
+verification/out/cov_work_oversized_word_count_toggle_check
+-COVOVERWRITE
+-UPDATE

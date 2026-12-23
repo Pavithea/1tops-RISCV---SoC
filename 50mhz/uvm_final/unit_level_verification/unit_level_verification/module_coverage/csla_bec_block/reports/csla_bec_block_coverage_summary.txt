@@ -1,0 +1,107 @@
+================================================================================
+CSLA_BEC_BLOCK MODULE-LEVEL COVERAGE SIGNOFF
+================================================================================
+
+MODULE
+--------------------------------------------------------------------------------
+RTL MODULE             : csla_bec_block
+TESTBENCH               : tb_csla_bec_block
+SIMULATOR               : Cadence Xcelium 22.09-s003
+VERIFICATION TYPE       : Exhaustive
+
+TEST RESULTS
+--------------------------------------------------------------------------------
+EXPECTED_TESTS          : 512
+TOTAL_TESTS             : 512
+PASS_COUNT              : 512
+FAIL_COUNT              : 0
+TEST_STATUS             : PASS
+
+DUT CODE COVERAGE
+--------------------------------------------------------------------------------
+BLOCK_STATUS            : NOT_APPLICABLE
+BLOCK_ITEMS_TOTAL       : 0
+BLOCK_REASON            : RTL uses continuous assignments only; no procedural
+                          UCIS_COVBLOCK items were generated
+
+EXPRESSION_ITEMS_TOTAL  : 99
+EXPRESSION_ITEMS_HIT    : 99
+EXPRESSION_PERCENT      : 100.00
+EXPRESSION_STATUS       : PASS
+
+TOGGLE_ITEMS_TOTAL      : 54
+TOGGLE_ITEMS_HIT        : 54
+TOGGLE_PERCENT          : 100.00
+TOGGLE_STATUS           : PASS
+
+FSM_STATUS              : NOT_APPLICABLE
+FSM_COUNT               : 0
+FSM_REASON              : DUT is purely combinational and has no state machine
+
+FUNCTIONAL COVERAGE
+--------------------------------------------------------------------------------
+CP_A_BINS               : 16/16
+CP_B_BINS               : 16/16
+CP_CIN_BINS             : 2/2
+CP_SUM_BINS             : 16/16
+CP_COUT_BINS            : 2/2
+CP_RESULT_CLASS_BINS    : 32/32
+INPUT_CROSS_BINS        : 512/512
+FUNCTIONAL_ITEMS_TOTAL  : 596
+FUNCTIONAL_ITEMS_HIT    : 596
+FUNCTIONAL_PERCENT      : 100.00
+FUNCTIONAL_STATUS       : PASS
+
+ASSERTION COVERAGE
+--------------------------------------------------------------------------------
+ASSERTIONS_TOTAL        : 7
+ASSERTIONS_EXERCISED    : 7
+ASSERTION_FAILURES      : 0
+
+a_full_result_correct
+  PASS_COUNT            : 513
+  FAIL_COUNT            : 0
+
+a_sum_correct
+  PASS_COUNT            : 513
+  FAIL_COUNT            : 0
+
+a_cout_correct
+  PASS_COUNT            : 513
+  FAIL_COUNT            : 0
+
+a_add_zero_identity
+  PASS_COUNT            : 17
+  FAIL_COUNT            : 0
+
+a_zero_add_identity
+  PASS_COUNT            : 17
+  FAIL_COUNT            : 0
+
+a_cin_only
+  PASS_COUNT            : 1
+  FAIL_COUNT            : 0
+
+a_maximum_result
+  PASS_COUNT            : 1
+  FAIL_COUNT            : 0
+
+ASSERTION_STATUS        : PASS
+
+ARTIFACTS
+--------------------------------------------------------------------------------
+SIMULATION_LOG          : module_coverage/csla_bec_block/logs/compile_sim_exhaustive.log
+UCIS_TEXT_DUMP          : module_coverage/csla_bec_block/logs/ucis_traverse_exhaustive.txt
+COVERAGE_DATABASE       : module_coverage/csla_bec_block/cov_work
+COVERAGE_MODEL          : coverage_models/csla_bec_block_coverage.sv
+COVERAGE_CONFIGURATION  : module_coverage/csla_bec_block/config/csla_bec_block.ccf
+
+FINAL SIGNOFF
+--------------------------------------------------------------------------------
+RTL_MODIFIED            : NO
+TESTBENCH_MODIFIED      : YES - one harmless post-exhaustive stimulus added to
+                          close final a[3] 1->0 toggle transition
+COVERAGE_MODEL_ADDED    : YES
+OVERALL_STATUS          : PASS
+CSLA_BEC_BLOCK_SIGNOFF  : CLOSED
+================================================================================

@@ -1,0 +1,38 @@
+Multi-Mode Analysis View Report
+_______________________________
+
++ ACTIVE Views
+   |
+   + Analysis View:  default_emulate_view
+     |
+     + Delay Calc Corner: default_emulate_delay_corner
+     |   |
+     |   + timing_condition: TC_slow
+     |   |    |
+     |   |    + library_sets: LS_slow
+     |   |        |
+     |   |        + timing: /home/install/sclpdkv3/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/liberty/lib_flow_ss/tsl18fs120_scl_ss.lib
+                             /home/install/sclpdkv3/SCLPDK_V3.0_KIT/scl180/memory/spram/4M1L/SPRAM_1024x36/SPRAM_1024x36_max_SP.lib
+                             /home/install/sclpdkv3/SCLPDK_V3.0_KIT/scl180/iopad/cio250/4M1L/liberty/tsl18cio250_max.lib
+     |   |
+     |   |
+     |   |
+     |   + rc_corner: default_emulate_rc_corner
+     |   |    |
+     |   |    + postRoute_res: 1.0 1.0 1.0
+     |   |    |
+     |   |    + postRoute_cap: 1.0 1.0 1.0
+     |   |    |
+     |   |    + postRoute_xcap: 1.0 1.0 1.0
+     |   |    |
+     |   |    + postRoute_clkcap: 1.0 1.0 1.0
+     |   |    |
+     |   |    + postRoute_clkres: 1.0 1.0 1.0
+     |   |    |
+     |   |    + cap_table_file: /home/ragesh/Documents/captable/SCL_NEW_26092019_basic.CapTbl
+     |   |    |
+     |   |    + temperature: 125.0
+     |
+     + Constraint Mode: default_emulate_constraint_mode
+     |   |
+     |   + SDC Constraint Files: /home/ragesh/Documents/tape_out_50mhz/rv32i_chip_top_50MHz.sdc

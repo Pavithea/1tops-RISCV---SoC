@@ -1,0 +1,71 @@
+
+There are no discarded input sections
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+PROG             0x00010000         0x00004000         xr
+DATA             0x00020000         0x00004000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+
+.text           0x00010000      0x3d4
+                0x00010000                        . = ALIGN (0x4)
+ *(.text.start)
+ .text.start    0x00010000       0x60 /tmp/cczF7SHs.o
+                0x00010000                _start
+ *(.text*)
+ .text          0x00010060        0x0 /tmp/cczF7SHs.o
+ .text          0x00010060        0x0 /tmp/cclOB9sD.o
+ .text.startup  0x00010060      0x374 /tmp/cclOB9sD.o
+                0x00010060                main
+ *(.rodata*)
+                0x000103d4                        . = ALIGN (0x4)
+
+.rela.dyn       0x000103d4        0x0
+ .rela.text.start
+                0x000103d4        0x0 /tmp/cczF7SHs.o
+
+.data           0x00020000        0x0 load address 0x000103d4
+                0x00020000                        . = ALIGN (0x4)
+                0x00020000                        _sdata = .
+ *(.data*)
+ .data          0x00020000        0x0 /tmp/cczF7SHs.o
+ .data          0x00020000        0x0 /tmp/cclOB9sD.o
+ *(.sdata*)
+                0x00020000                        . = ALIGN (0x4)
+                0x00020000                        _edata = .
+                0x000103d4                        _sidata = LOADADDR (.data)
+
+.bss            0x00020000        0x0 load address 0x000103d4
+                0x00020000                        . = ALIGN (0x4)
+                0x00020000                        _sbss = .
+ *(.bss*)
+ .bss           0x00020000        0x0 /tmp/cczF7SHs.o
+ .bss           0x00020000        0x0 /tmp/cclOB9sD.o
+ *(.sbss*)
+ *(COMMON)
+                0x00020000                        . = ALIGN (0x4)
+                0x00020000                        _ebss = .
+                0x00023ff0                        _stack_top = ((ORIGIN (DATA) + LENGTH (DATA)) - 0x10)
+LOAD /tmp/cczF7SHs.o
+LOAD /tmp/cclOB9sD.o
+OUTPUT(verification/fw/build/plic_coverage_test/plic_coverage_test.elf elf32-littleriscv)
+
+.riscv.attributes
+                0x00000000       0x29
+ .riscv.attributes
+                0x00000000       0x23 /tmp/cczF7SHs.o
+ .riscv.attributes
+                0x00000023       0x29 /tmp/cclOB9sD.o
+
+.comment        0x00000000       0x33
+ .comment       0x00000000       0x33 /tmp/cclOB9sD.o
+                                 0x34 (size before relaxing)
+
+.note.GNU-stack
+                0x00000000        0x0
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/cclOB9sD.o

@@ -1,0 +1,5 @@
+//
+// File created by:  xrun
+// Do not modify this file
+
+s1::(01Aug2026:14:54:31):( xrun -64bit -f verification/scripts/rtl_sim.f verification/tb/tb_chip_reset_safety.v -top tb_chip_reset_safety -xmlibdirname verification/out/xcelium_reset_safety.d -logfile verification/logs/tb_chip_reset_safety.log )

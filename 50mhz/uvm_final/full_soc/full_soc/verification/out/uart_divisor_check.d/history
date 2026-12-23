@@ -1,0 +1,5 @@
+//
+// File created by:  xrun
+// Do not modify this file
+
+s1::(06Aug2026:17:12:29):( xrun -64bit -f verification/scripts/rtl_sim.f rtl/spi_flash_model.v verification/tb/tb_full_soc_uart_register_irq_coverage_boot.v -top tb_full_soc_uart_register_irq_coverage_boot -coverage all -covdut rv32i_soc_top_bootrom_spiflash -covtest uart_register_irq_coverage_boot -covworkdir verification/out/cov_work_uart_divisor_check -covoverwrite -xmlibdirname verification/out/uart_divisor_check.d -logfile verification/logs/uart_divisor_check.log +FLASH_HEX=verification/models/uart_register_irq_coverage_test_boot.hex )

@@ -1,0 +1,31 @@
+============================================================================
+ PROCESSOR_SOC REACHABILITY-CORRECTED UNION COVERAGE
+============================================================================
+UCIS REPORTS           : 24
+ASSERTIONS             : 25/25 (100.00%)
+ASSERTION FAILURES     : 0
+COVER PROPERTIES       : 12/12 (100.00%)
+COVER PROPERTY FAILURES: 0
+EXPLICIT FUNCTIONAL BINS: 50/60 (83.33%)
+
+UNHIT ASSERTIONS
+----------------------------------------------------------------------------
+NONE
+
+UNHIT COVER PROPERTIES
+----------------------------------------------------------------------------
+NONE
+
+UNHIT EXPLICIT FUNCTIONAL BINS
+----------------------------------------------------------------------------
+cp_memory_state/idle
+cp_nonzero_destination/nonzero_register[23]
+cp_nonzero_destination/nonzero_register[24]
+cp_nonzero_destination/nonzero_register[25]
+cp_nonzero_destination/nonzero_register[26]
+cp_nonzero_destination/nonzero_register[27]
+cp_nonzero_destination/nonzero_register[28]
+cp_nonzero_destination/nonzero_register[29]
+cp_nonzero_destination/nonzero_register[30]
+cp_nonzero_destination/nonzero_register[31]
+============================================================================

@@ -1,0 +1,94 @@
+========================================
+Connectivity Analysis Completed
+RTL files read: 38
+Project directory: /home/user/Documents/1tops/SPYGLASS_LINT/connectivity_check/results
+========================================
+current_goal: warning: design query data not saved for last active goal `lint/lint_rtl'
+                       (use `save_goal' command or enable `auto_save' option to save design query data for subsequent goals)
+current_goal: info: loading goal `connectivity_verify/connectivity_verification' with top `rv32i_soc_top_bootrom_spiflash' (in progress)
+current_goal: info: finished loading goal `connectivity_verify/connectivity_verification' (ok)
+
+INFO:    SpyGlass will run goal(s) 'connectivity_verify/connectivity_verification'.
+
+
+RULE-CHECKING IN MIXED MODE
+Loading spyglass (SpyGlass_vU-2023.03-SP2) ... (picked from /home/sysn/spyglass/U-2023.03-SP2/SPYGLASS_HOME/policies/spyglass)
+Loading dft_dsm (SpyGlass_vU-2023.03-SP2) ... (picked from /home/sysn/spyglass/U-2023.03-SP2/SPYGLASS_HOME/policies/dft_dsm)
+Loading dft (SpyGlass_vU-2023.03-SP2) ... (picked from /home/sysn/spyglass/U-2023.03-SP2/SPYGLASS_HOME/policies/dft)
+
+INFO [76]    Using '/home/user/Documents/1tops/SPYGLASS_LINT/connectivity_check/results/rv32i_soc_connectivity/rv32i_soc_top_bootrom_spiflash/WORK/64' as the Work Directory for 64bit precompiled dump.
+Checking Rule DFT_LP_POWERDATA_CHECK (Rule 1 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PrecompileLibCheck01 (Rule 2 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PrecompileLibCheck02 (Rule 3 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PrecompileLibCheck03 (Rule 4 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule PrecompileLibCheck04 (Rule 5 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule ElabSummary (Rule 6 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule AbstractInterface (Rule 7 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_assume_path01 (Rule 8 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_sdcschema02 (Rule 9 of total 217) .... done (Time = 0.01s, Memory = 40.0K)
+Checking Rule SGDC_clock05 (Rule 10 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_clock09 (Rule 11 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_force_ta05 (Rule 12 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_require_path03 (Rule 13 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_require_value03 (Rule 14 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_voltagedomain05 (Rule 15 of total 217) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_voltagedomain06 (Rule 16 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_voltagedomain07 (Rule 17 of total 217) .... done (Time = 0.00s, Memory = 40.0K)
+Checking Rule SGDC_powerdomainoutputs02 (Rule 18 of total 217) .... done (Time = 0.00s, Memory = 16.0K)
+Checking Rule SGDC_supply01 (Rule 19 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive01 (Rule 20 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive02 (Rule 21 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive03 (Rule 22 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive04 (Rule 23 of total 217) .... done (Time = 0.00s, Memory = -8.0K)
+Checking Rule SGDC_waive05 (Rule 24 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive06 (Rule 25 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive07 (Rule 26 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive08 (Rule 27 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive09 (Rule 28 of total 217) .... done (Time = 0.00s, Memory = -8.0K)
+Checking Rule SGDC_waive10 (Rule 29 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive11 (Rule 30 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive12 (Rule 31 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive13 (Rule 32 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive21 (Rule 33 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive22 (Rule 34 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive30 (Rule 35 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive32 (Rule 36 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive33 (Rule 37 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive36 (Rule 38 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_waive38 (Rule 39 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_fifo01 (Rule 40 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_libgroup01 (Rule 41 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_libgroup02 (Rule 42 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_libgroup04 (Rule 43 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_power_data01 (Rule 44 of total 217) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_ungroup01 (Rule 45 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_abstract_port06 (Rule 46 of total 217) .... done (Time = 0.00s, Memory = 40.0K)
+Checking Rule SGDC_abstract_port14 (Rule 47 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule SGDC_abstract_port15 (Rule 48 of total 217) .... done (Time = 0.00s, Memory = 8.0K)
+Checking Rule SGDC_abstract_port18 (Rule 49 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule sdc_init_rule (Rule 50 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule CMD_ignorelibs01 (Rule 51 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule ReportRuleNotRun (Rule 52 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule dsmParamCheck_00 (Rule 53 of total 217) .... done (Time = 0.00s, Memory = 0.0K)
+Checking Rule dsmSetup (Rule 54 of total 217)
+        ********** LICENSE FAILURE NOTIFICATION **********
+        Some of the required license features could not be checked out.
+
+        Feature name: soc_conn_adv not found
+
+        "soc_conn_adv" is a license token required by SpyGlass Connectivity Verify for connectivity verification
+
+        Please check your license setup, or contact your CAD administrator.
+        SpyGlass is aborting current run
+        ********** END OF LICENSE FAILURE NOTIFICATION **********
+
+run_goal: error: failed running goal `connectivity_verify/connectivity_verification'
+Failed to open /home/user/Documents/1tops/SPYGLASS_LINT/connectivity_check/results/rv32i_soc_connectivity/.tmp_sg_current_goal/spyglass_spysch/constraint/sg_waivers.pl
+Detailed Error Trace
+--------------------
+
+  4 {License failure, rule-checking aborted}
+      while executing
+  "run_goal"
+
+Error: 4 {License failure, rule-checking aborted}

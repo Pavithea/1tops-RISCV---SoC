@@ -1,0 +1,5 @@
+//
+// File created by:  xrun
+// Do not modify this file
+
+s1::(06Aug2026:20:52:12):( xrun -64bit -f verification/scripts/rtl_sim.f rtl/spi_flash_model.v verification/tb/tb_full_soc_general_timer_boot.v -top tb_full_soc_general_timer_boot -coverage all -covdut rv32i_soc_top_bootrom_spiflash -covtest mtimecmp_toggle -covworkdir verification/out/cov_work_mtimecmp_toggle -covoverwrite -xmlibdirname verification/out/mtimecmp_toggle.d -logfile verification/logs/mtimecmp_toggle.log +FLASH_HEX=verification/models/general_timer_test_boot.hex )

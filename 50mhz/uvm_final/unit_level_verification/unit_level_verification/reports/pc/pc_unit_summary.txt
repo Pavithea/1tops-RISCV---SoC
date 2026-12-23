@@ -1,0 +1,14 @@
+RV32I PROGRAM COUNTER UNIT VERIFICATION
+Date          : 2026-07-24
+Simulator     : Xcelium 22.09-s003
+RTL           : rtl/pc.v
+Testbench     : tb/tb_pc.v
+
+Directed tests : 14
+Random cycles  : 10000
+Total tests    : 10014
+Pass count     : 10014
+Fail count     : 0
+Initial seed   : 1
+[PASS] PC UNIT SIGNOFF
+* TEST PASS *

@@ -1,0 +1,5093 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="Author" content="<username>"> <meta name="GENERATOR" content="urg/version [en] (platform name) [urg]">
+<title>Unified Coverage Report :: Module :: csr_reg</title>
+<link type="text/css" rel="stylesheet" href="css/.urg.css">
+<link type="text/css" rel="stylesheet" href="css/.layout.css">
+<link type="text/css" rel="stylesheet" href="css/.breadcrumb.css">
+<script type="text/javascript" src="js/.jquery.js"></script>
+<script type="text/javascript" src="js/.jquery-ui.js"></script>
+<script type="text/javascript" src="js/.sortable.js"></script>
+<script type="text/javascript" src="js/.layout.js"></script>
+<script type="text/javascript" src="js/.breadcrumb.js"></script>
+<script type="text/javascript">
+var layout, westLayout, centerLayout;
+$(document).ready(function () {
+  if ($("#north-bread-crumb")) {
+    $("#north-bread-crumb").jBreadCrumb({easing:'swing'})
+  }
+  layout = $("body").layout({ 
+    resizable: true,
+    spacing_open: 4,
+    spacing_closed: 4,
+    north: {
+      size: 76
+    },
+    south: {
+      size: 45,
+      initClosed: true
+    },
+    west: {
+      size: 500,
+      resizable: true,
+      initClosed: false
+    }
+  });
+  centerLayout = $('div.ui-layout-center').layout({
+    north__paneSelector: ".ui-layout-center-inner-north",
+    center__paneSelector: ".ui-layout-center-inner-center", 
+    north__size: 50,
+    spacing_open: 4,
+    spacing_closed: 4
+  });
+});
+</script>
+</head>
+<body onLoad="initPage();"><div class="ui-layout-north">
+<div class="logo"></div>
+<center class="pagetitle">Module Definition</center>
+<div align="center"><a href="dashboard.html" ><b>dashboard</b></a> | <a href="hierarchy.html" ><b>hierarchy</b></a> | <a href="modlist.html" ><b>modlist</b></a> | groups | <a href="tests.html" ><b>tests</b></a> | asserts</div>
+
+</div>
+<div class="ui-layout-west">
+<div name='tag_csr_reg'>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module : <a href="#"  onclick="showContent('tag_csr_reg')">csr_reg</a></span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s8 cl rt"> 84.10</td>
+<td class="s9 cl rt"><a href="mod7.html#Line" > 97.75</a></td>
+<td class="s8 cl rt"><a href="mod7.html#Cond" > 86.05</a></td>
+<td class="s5 cl rt"><a href="mod7.html#Toggle" > 57.61</a></td>
+<td class="wht cl rt"></td>
+<td class="s9 cl rt"><a href="mod7.html#Branch" > 95.00</a></td>
+</tr></table><br clear=all>
+<span class=repname>Source File(s) : </span>
+<br clear=all>
+<a href="javascript:void(0);"  onclick="openSrcFile('/home/user/Documents/1tops/core_sanity_csr/csr_reg.v')">/home/user/Documents/1tops/core_sanity_csr/csr_reg.v</a><br clear=all>
+<br clear=all>
+<span class=repname>Module self-instances :</span>
+<br clear=all>
+<table align=left class="sortable">
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="wht cl wordwrap"><a href="mod7.html#inst_tag_7"  onclick="showContent('inst_tag_7')">tb_core_sanity.dut.csr_reg_i</a></td>
+<td class="s7 cl rt"> 73.60</td>
+<td class="s8 cl rt"><a href="mod7.html#inst_tag_7_Line" > 87.64</a></td>
+<td class="s6 cl rt"><a href="mod7.html#inst_tag_7_Cond" > 69.77</a></td>
+<td class="s5 cl rt"><a href="mod7.html#inst_tag_7_Toggle" > 52.00</a></td>
+<td class="wht cl rt"></td>
+<td class="s8 cl rt"><a href="mod7.html#inst_tag_7_Branch" > 85.00</a></td>
+</tr><tr>
+<td class="wht cl wordwrap"><a href="mod7.html#inst_tag_8"  onclick="showContent('inst_tag_8')">tb_core_sanity.csr_dut</a></td>
+<td class="s8 cl rt"> 83.68</td>
+<td class="s9 cl rt"><a href="mod7.html#inst_tag_8_Line" > 97.75</a></td>
+<td class="s8 cl rt"><a href="mod7.html#inst_tag_8_Cond" > 86.05</a></td>
+<td class="s5 cl rt"><a href="mod7.html#inst_tag_8_Toggle" > 55.93</a></td>
+<td class="wht cl rt"></td>
+<td class="s9 cl rt"><a href="mod7.html#inst_tag_8_Branch" > 95.00</a></td>
+</tr></table></div>
+</div>
+<br clear=all>
+<div name='inst_tag_7'>
+<hr>
+<a name="inst_tag_7"></a>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module Instance : <a href="hierarchy.html#tag_urg_inst_7" >tb_core_sanity.dut.csr_reg_i</a></span>
+<br clear=all>
+<br clear=all>
+<span class=repname>Instance :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s7 cl rt"> 73.60</td>
+<td class="s8 cl rt"><a href="mod7.html#inst_tag_7_Line" > 87.64</a></td>
+<td class="s6 cl rt"><a href="mod7.html#inst_tag_7_Cond" > 69.77</a></td>
+<td class="s5 cl rt"><a href="mod7.html#inst_tag_7_Toggle" > 52.00</a></td>
+<td class="wht cl rt"></td>
+<td class="s8 cl rt"><a href="mod7.html#inst_tag_7_Branch" > 85.00</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Instance's subtree :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s7 cl rt"> 73.60</td>
+<td class="s8 cl rt"> 87.64</td>
+<td class="s6 cl rt"> 69.77</td>
+<td class="s5 cl rt"> 52.00</td>
+<td class="wht cl rt"></td>
+<td class="s8 cl rt"> 85.00</td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Parent : </span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td class="alfsrt">NAME</td></tr><tr>
+<td class="s6 cl rt"> 64.06</td>
+<td class="s8 cl rt"> 87.78</td>
+<td class="s7 cl rt"> 73.09</td>
+<td class="s5 cl rt"> 56.22</td>
+<td class="s3 cl rt"> 33.33</td>
+<td class="s6 cl rt"> 69.89</td>
+<td><a href="mod8.html#inst_tag_9" >dut</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Subtrees :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td colspan=7>no children</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<div name='inst_tag_8'>
+<hr>
+<a name="inst_tag_8"></a>
+<div class=modhdr>
+<br clear=all>
+<span class=titlename>Module Instance : <a href="hierarchy.html#tag_urg_inst_8" >tb_core_sanity.csr_dut</a></span>
+<br clear=all>
+<br clear=all>
+<span class=repname>Instance :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s8 cl rt"> 83.68</td>
+<td class="s9 cl rt"><a href="mod7.html#inst_tag_8_Line" > 97.75</a></td>
+<td class="s8 cl rt"><a href="mod7.html#inst_tag_8_Cond" > 86.05</a></td>
+<td class="s5 cl rt"><a href="mod7.html#inst_tag_8_Toggle" > 55.93</a></td>
+<td class="wht cl rt"></td>
+<td class="s9 cl rt"><a href="mod7.html#inst_tag_8_Branch" > 95.00</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Instance's subtree :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td class="s8 cl rt"> 83.68</td>
+<td class="s9 cl rt"> 97.75</td>
+<td class="s8 cl rt"> 86.05</td>
+<td class="s5 cl rt"> 55.93</td>
+<td class="wht cl rt"></td>
+<td class="s9 cl rt"> 95.00</td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Parent : </span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td><td class="alfsrt">NAME</td></tr><tr>
+<td class="s7 cl rt"> 72.05</td>
+<td class="s9 cl rt"> 93.50</td>
+<td class="s7 cl rt"> 75.64</td>
+<td class="s4 cl rt"> 49.83</td>
+<td class="wht cl rt"></td>
+<td class="s6 cl rt"> 69.23</td>
+<td><a href="mod10.html#inst_tag_11" >tb_core_sanity</a></td>
+</tr></table><br clear=all>
+<br clear=all>
+<span class=repname>Subtrees :</span>
+<br clear=all>
+<table align=left>
+<tr class="sortablehead">
+<td class="alfsrt">NAME</td><td>SCORE</td><td>LINE</td><td>COND</td><td>TOGGLE</td><td>FSM</td><td>BRANCH</td></tr><tr>
+<td colspan=7>no children</td>
+</tr></table><br clear=all>
+</div>
+</div>
+</div>
+<div class="ui-layout-center">
+<div class="ui-layout-center-inner-center">
+<div name='tag_csr_reg'>
+<a name="Line"></a>
+Line Coverage for Module : <a href="mod7.html" >csr_reg</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="4" width="82">
+<tr><th></th><th>Line No.</th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s9"><td class="lf">TOTAL</td><td></td><td>89</td><td>87</td><td>97.75</td></tr>
+<tr class="s10"><td class="lf">ROUTINE</td><td>221</td><td>17</td><td>17</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ROUTINE</td><td>253</td><td>8</td><td>8</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ROUTINE</td><td>271</td><td>8</td><td>8</td><td>100.00</td></tr>
+<tr class="s7"><td class="lf">ROUTINE</td><td>288</td><td>7</td><td>5</td><td>71.43</td></tr>
+<tr class="s10"><td class="lf">ROUTINE</td><td>304</td><td>8</td><td>8</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>366</td><td>3</td><td>3</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>372</td><td>38</td><td>38</td><td>100.00</td></tr>
+</table>
+<pre class="code"><br clear=all>
+220                             begin
+221        1/1          case (csr_addr_i)
+222                         // Machine trap setup
+223        1/1              12'h300: csr_read_value = csr_mem[0];       // mstatus
+224        1/1              12'h301: csr_read_value = MISA_VALUE;       // misa
+225        1/1              12'h304: csr_read_value = csr_mem[1];       // mie
+226        1/1              12'h305: csr_read_value = csr_mem[2];       // mtvec
+227        1/1              12'h310: csr_read_value = MSTATUSH_VALUE; // mstatush (WARL zero)
+228                     
+229                         // Machine trap handling
+230        1/1              12'h340: csr_read_value = mscratch;         // mscratch
+231        1/1              12'h341: csr_read_value = csr_mem[3];       // mepc
+232        1/1              12'h342: csr_read_value = csr_mem[4];       // mcause
+233        1/1              12'h343: csr_read_value = csr_mem[5];       // mtval
+234        1/1              12'h344: csr_read_value = mip_value;        // mip
+235                     
+236                         // Machine information and configuration
+237        1/1              12'hF11: csr_read_value = MVENDORID_VALUE;  // mvendorid
+238        1/1              12'hF12: csr_read_value = MARCHID_VALUE;    // marchid
+239        1/1              12'hF13: csr_read_value = MIMPID_VALUE;     // mimpid
+240        1/1              12'hF14: csr_read_value = MHARTID_VALUE;    // mhartid
+241        1/1              12'hF15: csr_read_value = MCONFIGPTR_VALUE; // mconfigptr
+242                     
+243        1/1              default: csr_read_value = 32'b0;
+244                     endcase
+245                                 
+246                             end
+247                         endfunction
+248                     
+249                         function csr_write_enable_effective;
+250                             input [2:0] funct3_i;
+251                             input [4:0] rs1_i;
+252                             begin
+253        1/1                      case (funct3_i)
+254        1/1                          3'b001: csr_write_enable_effective = 1'b1;              // CSRRW
+255        1/1                          3'b010: csr_write_enable_effective = (rs1_i != 5'd0);   // CSRRS
+256        1/1                          3'b011: csr_write_enable_effective = (rs1_i != 5'd0);   // CSRRC
+257        1/1                          3'b101: csr_write_enable_effective = 1'b1;              // CSRRWI
+258        1/1                          3'b110: csr_write_enable_effective = (rs1_i != 5'd0);   // CSRRSI, zimm field
+259        1/1                          3'b111: csr_write_enable_effective = (rs1_i != 5'd0);   // CSRRCI, zimm field
+260        1/1                          default: csr_write_enable_effective = 1'b0;
+261                                 endcase
+262                             end
+263                         endfunction
+264                     
+265                         function [31:0] csr_write_value;
+266                             input [2:0]  funct3_i;
+267                             input [31:0] old_value_i;
+268                             input [31:0] rs1_value_i;
+269                             input [31:0] zimm_value_i;
+270                             begin
+271        1/1                      case (funct3_i)
+272        1/1                          3'b001: csr_write_value = rs1_value_i;                  // CSRRW
+273        1/1                          3'b010: csr_write_value = old_value_i | rs1_value_i;    // CSRRS
+274        1/1                          3'b011: csr_write_value = old_value_i &amp; ~rs1_value_i;   // CSRRC
+275        1/1                          3'b101: csr_write_value = zimm_value_i;                 // CSRRWI
+276        1/1                          3'b110: csr_write_value = old_value_i | zimm_value_i;   // CSRRSI
+277        1/1                          3'b111: csr_write_value = old_value_i &amp; ~zimm_value_i;  // CSRRCI
+278        1/1                          default: csr_write_value = old_value_i;
+279                                 endcase
+280                             end
+281                         endfunction
+282                     
+283                         // Machine-only profile: keep only architecturally meaningful bits.
+284                         function [31:0] csr_warl_value;
+285                             input [11:0] csr_addr_i;
+286                             input [31:0] value_i;
+287                             begin
+288        1/1                      case (csr_addr_i)
+289        1/1                          12'h300: csr_warl_value = (value_i &amp; 32'h0000_0888) | 32'h0000_1800; // MPP fixed M
+290        1/1                          12'h304: csr_warl_value = value_i &amp; 32'h0000_0888; // MEIE/MTIE/MSIE
+291        1/1                          12'h305: csr_warl_value = value_i &amp; 32'hffff_fffc; // direct mtvec
+292        <font color = "red">0/1     ==>                  12'h310: csr_warl_value = 32'h0000_0000; // mstatush WARL zero</font>
+293        1/1                          12'h341: csr_warl_value = value_i &amp; 32'hffff_fffc; // aligned mepc
+294                                     
+295        <font color = "red">0/1     ==>                  default: csr_warl_value = value_i;</font>
+296                                 endcase
+297                             end
+298                         endfunction
+299                     
+300                         task csr_write_commit;
+301                             input [11:0] csr_addr_i;
+302                             input [31:0] csr_value_i;
+303                             begin
+304        1/1           case (csr_addr_i)
+305                         12'h300:
+306        1/1                  csr_mem[0] &lt;= csr_warl_value(csr_addr_i, csr_value_i);
+307                     
+308                         /*
+309                          * misa is hardwired to zero. Since misa is a WARL CSR,
+310                          * writes are accepted but have no architectural effect.
+311                          */
+312                         12'h301: begin
+313                         end
+314                     
+315                         12'h304:
+316        1/1                  csr_mem[1] &lt;= csr_warl_value(csr_addr_i, csr_value_i);
+317                     
+318                         12'h305:
+319        1/1                  csr_mem[2] &lt;= csr_warl_value(csr_addr_i, csr_value_i);
+320                     
+321                     
+322                         /*
+323                          * mstatush is implemented as WARL zero. Writes are legal and have
+324                          * no architectural effect.
+325                          */
+326                         12'h310: begin
+327                         end
+328                         12'h340:
+329        1/1                  mscratch &lt;= csr_value_i;
+330                     
+331                         12'h341:
+332        1/1                  csr_mem[3] &lt;= csr_warl_value(csr_addr_i, csr_value_i);
+333                     
+334                         12'h342:
+335        1/1                  csr_mem[4] &lt;= csr_value_i;
+336                     
+337                         12'h343:
+338        1/1                  csr_mem[5] &lt;= csr_value_i;
+339                     
+340                         /*
+341                          * mip.MSIP, mip.MTIP and mip.MEIP are live read-only reflections
+342                          * of the software, timer and external interrupt sources.
+343                          */
+344                         12'h344: begin
+345                         end
+346                     
+347                         /*
+348                          * Writes to F11-F15 are blocked as illegal in processor_soc.
+349                          * Keep defensive no-op branches here as well.
+350                          */
+351                         12'hF11,
+352                         12'hF12,
+353                         12'hF13,
+354                         12'hF14,
+355                         12'hF15: begin
+356                         end
+357                     
+358                         default: begin
+359                         end
+360                     endcase
+361                             end
+362                         endtask
+363                     
+364                         // CSR read. CSR instructions return the old CSR value to rd.
+365                         always @(*) begin
+366        1/1                  rdata = 32'b0;
+367        1/1                  if (csr_rd)
+368        1/1                      rdata = csr_read_value(csr_addr);
+                        MISSING_ELSE
+369                         end
+370                         // CSR write / exception / interrupt / mret
+371                         always @(posedge clk) begin
+372        1/1                  if (rst) begin
+373        1/1                      csr_mem[0] &lt;= 32'h0000_1800; // MPP=Machine, MIE/MPIE clear
+374        1/1                      csr_mem[1] &lt;= 32'b0;
+375        1/1                      csr_mem[2] &lt;= 32'b0;
+376        1/1                      csr_mem[3] &lt;= 32'b0;
+377        1/1                      csr_mem[4] &lt;= 32'b0;
+378        1/1                      csr_mem[5] &lt;= 32'b0;
+379        1/1                      mscratch   &lt;= 32'b0;
+380                                 
+381                     
+382        1/1                      epc        &lt;= 32'b0;
+383        1/1                      epc_taken  &lt;= 1'b0;
+384                             end
+385                             else begin
+386                                 // Default every cycle
+387        1/1                      epc_taken &lt;= 1'b0;
+388        1/1                      epc       &lt;= pc;
+389                     
+390                                 
+391                                 // CSR write. Exception/interrupt/MRET below have priority and may
+392                                 // overwrite trap-related CSRs in the same cycle.
+393        1/1                      if (csr_wr &amp;&amp; csr_write_enable_effective(csr_funct3, csr_rs1)) begin
+394        1/1                          csr_write_commit(
+395                                         csr_addr,
+396                                         csr_write_value(
+397                                             csr_funct3,
+398                                             csr_read_value(csr_addr),
+399                                             wdata,
+400                                             csr_zimm
+401                                         )
+402                                     );
+403                                 end
+                        MISSING_ELSE
+404                     
+405                                 // Priority 1: synchronous exception
+406        1/1                      if (exception) begin
+407        1/1                          csr_mem[3] &lt;= pc;               // mepc = faulting instruction PC
+408        1/1                          csr_mem[4] &lt;= exception_cause;  // mcause = exception cause
+409        1/1                          csr_mem[5] &lt;= exception_value;  // mtval = instruction/address detail
+410                     
+411        1/1                          epc        &lt;= csr_mem[2];       // redirect to mtvec (direct mode)
+412        1/1                          epc_taken  &lt;= 1'b1;
+413                     
+414                                     // Standard Machine-mode trap-entry stack:
+415                                     // MPIE &lt;- MIE, MIE &lt;- 0, MPP &lt;- Machine (2'b11).
+416        1/1                          csr_mem[0][7]     &lt;= csr_mem[0][3];
+417        1/1                          csr_mem[0][3]     &lt;= 1'b0;
+418        1/1                          csr_mem[0][12:11] &lt;= 2'b11;
+419                                 end
+420                     
+421                                 // Priority 2: interrupt
+422        1/1                      else if (interrupt_take) begin
+423        1/1                          csr_mem[3] &lt;= pc;                       // mepc = interrupted PC
+424        1/1                          csr_mem[4] &lt;= 32'h80000000 | selected_irq_cause; // interrupt mcause
+425        1/1                          csr_mem[5] &lt;= 32'b0;                     // mtval is zero for interrupts
+426                     
+427        1/1                          epc        &lt;= csr_mem[2];               // redirect to mtvec
+428        1/1                          epc_taken  &lt;= 1'b1;
+429                     
+430                                     // Standard Machine-mode interrupt-entry stack.
+431        1/1                          csr_mem[0][7]     &lt;= csr_mem[0][3];
+432        1/1                          csr_mem[0][3]     &lt;= 1'b0;
+433        1/1                          csr_mem[0][12:11] &lt;= 2'b11;
+434                                 end
+435                     
+436                                 // Priority 3: MRET
+437        1/1                      else if (is_mret) begin
+438        1/1                          epc_taken &lt;= 1'b1;
+439        1/1                          epc       &lt;= csr_mem[3]; // return to mepc
+440                     
+441                                     // Standard MRET stack restore:
+442                                     // MIE &lt;- MPIE, MPIE &lt;- 1, MPP &lt;- least privilege (2'b00).
+443        1/1                          csr_mem[0][3]     &lt;= csr_mem[0][7];
+444        1/1                          csr_mem[0][7]     &lt;= 1'b1;
+445        1/1                          csr_mem[0][12:11] &lt;= 2'b11;
+446                     
+447                                     
+448                                 end
+                        MISSING_ELSE
+</pre>
+<hr>
+<a name="Cond"></a>
+Cond Coverage for Module : <a href="mod7.html" >csr_reg</a><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="3" width="82">
+<tr><th></th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s8"><td class="lf">Conditions</td><td>43</td><td>37</td><td>86.05</td></tr>
+<tr class="s8"><td class="lf">Logical</td><td>43</td><td>37</td><td>86.05</td></tr>
+<tr class="wht"><td class="lf">Non-Logical</td><td>0</td><td>0</td><td></td></tr>
+<tr class="wht"><td class="lf">Event</td><td>0</td><td>0</td><td></td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       184
+ EXPRESSION (external_irq_pending &amp;&amp; ext_int_en &amp;&amp; global_int_en)
+             ----------1---------    -----2----    ------3------
+</pre>
+<table class="noborder">
+<col span="3" width="40">
+<tr><th>-1-</th><th>-2-</th><th>-3-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       189
+ EXPRESSION (software_irq_pending &amp;&amp; software_int_en &amp;&amp; global_int_en &amp;&amp; ((!ext_irq_take)))
+             ----------1---------    -------2-------    ------3------    --------4--------
+</pre>
+<table class="noborder">
+<col span="4" width="40">
+<tr><th>-1-</th><th>-2-</th><th>-3-</th><th>-4-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td>1</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       195
+ EXPRESSION (timer_irq_pending &amp;&amp; timer_int_en &amp;&amp; global_int_en &amp;&amp; ((!ext_irq_take)) &amp;&amp; ((!software_irq_take)))
+             --------1--------    ------2-----    ------3------    --------4--------    -----------5----------
+</pre>
+<table class="noborder">
+<col span="5" width="40">
+<tr><th>-1-</th><th>-2-</th><th>-3-</th><th>-4-</th><th>-5-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>1</td><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       202
+ EXPRESSION (ext_irq_take | software_irq_take | timer_irq_take)
+             ------1-----   --------2--------   -------3------
+</pre>
+<table class="noborder">
+<col span="3" width="40">
+<tr><th>-1-</th><th>-2-</th><th>-3-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       205
+ EXPRESSION (ext_irq_take ? 32'd11 : (software_irq_take ? 32'd3 : 32'd7))
+             ------1-----
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       205
+ SUB-EXPRESSION (software_irq_take ? 32'd3 : 32'd7)
+                 --------1--------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       214
+ EXPRESSION (interrupt_take &amp;&amp; ((!exception)))
+             -------1------    -------2------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       215
+ EXPRESSION (ext_irq_take &amp;&amp; ((!exception)))
+             ------1-----    -------2------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       216
+ EXPRESSION (software_irq_take &amp;&amp; ((!exception)))
+             --------1--------    -------2------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       217
+ EXPRESSION (timer_irq_take &amp;&amp; ((!exception)))
+             -------1------    -------2------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       255
+ EXPRESSION (rs1_i != 5'b0)
+            -------1-------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       256
+ EXPRESSION (rs1_i != 5'b0)
+            -------1-------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       258
+ EXPRESSION (rs1_i != 5'b0)
+            -------1-------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       259
+ EXPRESSION (rs1_i != 5'b0)
+            -------1-------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<hr>
+<a name="Toggle"></a>
+Toggle Coverage for Module : <a href="mod7.html" >csr_reg</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s7">
+<td>Totals</td>
+<td class="rt">49</td>
+<td class="rt">36</td>
+<td class="rt">73.47 </td>
+</tr><tr class="s5">
+<td>Total Bits</td>
+<td class="rt">1248</td>
+<td class="rt">719</td>
+<td class="rt">57.61 </td>
+</tr><tr class="s5">
+<td nowrap>Total Bits 0->1</td>
+<td class="rt">624</td>
+<td class="rt">359</td>
+<td class="rt">57.53 </td>
+</tr><tr class="s5">
+<td nowrap>Total Bits 1->0</td>
+<td class="rt">624</td>
+<td class="rt">360</td>
+<td class="rt">57.69 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s7">
+<td>Ports</td>
+<td class="rt">22</td>
+<td class="rt">16</td>
+<td class="rt">72.73 </td>
+</tr><tr class="s5">
+<td>Port Bits</td>
+<td class="rt">540</td>
+<td class="rt">309</td>
+<td class="rt">57.22 </td>
+</tr><tr class="s5">
+<td nowrap>Port Bits 0->1</td>
+<td class="rt">270</td>
+<td class="rt">154</td>
+<td class="rt">57.04 </td>
+</tr><tr class="s5">
+<td nowrap>Port Bits 1->0</td>
+<td class="rt">270</td>
+<td class="rt">155</td>
+<td class="rt">57.41 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s7">
+<td>Signals</td>
+<td class="rt">27</td>
+<td class="rt">20</td>
+<td class="rt">74.07 </td>
+</tr><tr class="s5">
+<td>Signal Bits</td>
+<td class="rt">708</td>
+<td class="rt">410</td>
+<td class="rt">57.91 </td>
+</tr><tr class="s5">
+<td nowrap>Signal Bits 0->1</td>
+<td class="rt">354</td>
+<td class="rt">205</td>
+<td class="rt">57.91 </td>
+</tr><tr class="s5">
+<td nowrap>Signal Bits 1->0</td>
+<td class="rt">354</td>
+<td class="rt">205</td>
+<td class="rt">57.91 </td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Port Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td><td class="alfsrt">Direction</td></tr><tr>
+<td>clk</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>rst</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>addr[31:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>wdata[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc[10:1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc[31:11]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>timer_irq_pending</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>software_irq_pending</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>external_irq_pending</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_cause[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_cause[1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_cause[31:2]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_value[3:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_value[4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_value[7:5]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_value[8]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_value[13:9]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_value[14]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_value[16:15]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_value[17]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_value[19:18]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_value[20]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_value[21]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_value[22]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_value[23]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_value[24]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_value[28:25]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_value[29]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_value[31:30]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>csr_rd</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>csr_wr</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>is_mret</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>inst[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>rdata[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>epc[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>epc[10:1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>epc[31:11]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>epc_taken</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>irq_taken</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>timer_irq_taken</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>software_irq_taken</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>external_irq_taken</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Signal Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td></tr><tr>
+<td>mscratch[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>csr_addr[11:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>csr_funct3[2:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>csr_rs1[4:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>csr_zimm[4:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>csr_zimm[31:5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mstatus_csr_write</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mstatus_write_value[2:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mstatus_write_value[3]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mstatus_write_value[6:4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mstatus_write_value[7]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mstatus_write_value[31:8]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mie_csr_write</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mie_write_value[2:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mie_write_value[3]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mie_write_value[6:4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mie_write_value[7]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mie_write_value[10:8]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mie_write_value[11]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mie_write_value[31:12]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mtvec_csr_write</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mtvec_write_value[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mtvec_write_value[31:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mepc_csr_write</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mcause_csr_write</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mtval_csr_write</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mepc_write_value[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mepc_write_value[31:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mcause_write_value[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mtval_write_value[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>global_int_en</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>software_int_en</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>timer_int_en</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>ext_int_en</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>timer_irq_take</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>software_irq_take</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>ext_irq_take</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>interrupt_take</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mip_value[2:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mip_value[3]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mip_value[6:4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mip_value[7]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mip_value[10:8]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mip_value[11]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mip_value[31:12]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>selected_irq_cause[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>selected_irq_cause[3:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>selected_irq_cause[31:4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr></table><br clear=all>
+<hr>
+<a name="Branch"></a>
+Branch Coverage for Module : <a href="mod7.html" >csr_reg</a><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Line No.</th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s9">
+<td>Branches</td>
+<td></td>
+<td class="rt">60</td>
+<td class="rt">57</td>
+<td class="rt">95.00 </td>
+</tr><tr class="s10">
+<td>TERNARY</td>
+<td class="rt">205</td>
+<td class="rt">3</td>
+<td class="rt">3</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td>IF</td>
+<td class="rt">367</td>
+<td class="rt">2</td>
+<td class="rt">2</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td>IF</td>
+<td class="rt">372</td>
+<td class="rt">7</td>
+<td class="rt">7</td>
+<td class="rt">100.00</td>
+</tr><tr class="s9">
+<td>CASE</td>
+<td class="rt">304</td>
+<td class="rt">12</td>
+<td class="rt">11</td>
+<td class="rt">91.67 </td>
+</tr><tr class="s10">
+<td>CASE</td>
+<td class="rt">221</td>
+<td class="rt">16</td>
+<td class="rt">16</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td>CASE</td>
+<td class="rt">253</td>
+<td class="rt">7</td>
+<td class="rt">7</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td>CASE</td>
+<td class="rt">271</td>
+<td class="rt">7</td>
+<td class="rt">7</td>
+<td class="rt">100.00</td>
+</tr><tr class="s6">
+<td>CASE</td>
+<td class="rt">288</td>
+<td class="rt">6</td>
+<td class="rt">4</td>
+<td class="rt">66.67 </td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+205        assign selected_irq_cause =
+                                      
+206            ext_irq_take      ? 32'd11 :
+                                 <font color = "green">-1-</font>  
+                                 <font color = "green">==></font>  
+207            software_irq_take ? 32'd3  :
+                                 <font color = "green">-2-</font>  
+                                 <font color = "green">==></font>  
+                                 <font color = "green">==></font>  
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+367                if (csr_rd)
+                   <font color = "green">-1-</font>  
+368                    rdata = csr_read_value(csr_addr);
+           <font color = "green">            ==></font>
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+372                if (rst) begin
+                   <font color = "green">-1-</font>  
+373                    csr_mem[0] <= 32'h0000_1800; // MPP=Machine, MIE/MPIE clear
+           <font color = "green">            ==></font>
+374                    csr_mem[1] <= 32'b0;
+375                    csr_mem[2] <= 32'b0;
+376                    csr_mem[3] <= 32'b0;
+377                    csr_mem[4] <= 32'b0;
+378                    csr_mem[5] <= 32'b0;
+379                    mscratch   <= 32'b0;
+380                    
+381        
+382                    epc        <= 32'b0;
+383                    epc_taken  <= 1'b0;
+384                end
+385                else begin
+386                    // Default every cycle
+387                    epc_taken <= 1'b0;
+388                    epc       <= pc;
+389        
+390                    
+391                    // CSR write. Exception/interrupt/MRET below have priority and may
+392                    // overwrite trap-related CSRs in the same cycle.
+393                    if (csr_wr && csr_write_enable_effective(csr_funct3, csr_rs1)) begin
+                       <font color = "green">-2-</font>  
+394                        csr_write_commit(
+           <font color = "green">                ==></font>
+395                            csr_addr,
+396                            csr_write_value(
+397                                csr_funct3,
+398                                csr_read_value(csr_addr),
+399                                wdata,
+400                                csr_zimm
+401                            )
+402                        );
+403                    end
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+404        
+405                    // Priority 1: synchronous exception
+406                    if (exception) begin
+                       <font color = "green">-3-</font>  
+407                        csr_mem[3] <= pc;               // mepc = faulting instruction PC
+           <font color = "green">                ==></font>
+408                        csr_mem[4] <= exception_cause;  // mcause = exception cause
+409                        csr_mem[5] <= exception_value;  // mtval = instruction/address detail
+410        
+411                        epc        <= csr_mem[2];       // redirect to mtvec (direct mode)
+412                        epc_taken  <= 1'b1;
+413        
+414                        // Standard Machine-mode trap-entry stack:
+415                        // MPIE <- MIE, MIE <- 0, MPP <- Machine (2'b11).
+416                        csr_mem[0][7]     <= csr_mem[0][3];
+417                        csr_mem[0][3]     <= 1'b0;
+418                        csr_mem[0][12:11] <= 2'b11;
+419                    end
+420        
+421                    // Priority 2: interrupt
+422                    else if (interrupt_take) begin
+                            <font color = "green">-4-</font>  
+423                        csr_mem[3] <= pc;                       // mepc = interrupted PC
+           <font color = "green">                ==></font>
+424                        csr_mem[4] <= 32'h80000000 | selected_irq_cause; // interrupt mcause
+425                        csr_mem[5] <= 32'b0;                     // mtval is zero for interrupts
+426        
+427                        epc        <= csr_mem[2];               // redirect to mtvec
+428                        epc_taken  <= 1'b1;
+429        
+430                        // Standard Machine-mode interrupt-entry stack.
+431                        csr_mem[0][7]     <= csr_mem[0][3];
+432                        csr_mem[0][3]     <= 1'b0;
+433                        csr_mem[0][12:11] <= 2'b11;
+434                    end
+435        
+436                    // Priority 3: MRET
+437                    else if (is_mret) begin
+                            <font color = "green">-5-</font>  
+438                        epc_taken <= 1'b1;
+           <font color = "green">                ==></font>
+439                        epc       <= csr_mem[3]; // return to mepc
+440        
+441                        // Standard MRET stack restore:
+442                        // MIE <- MPIE, MPIE <- 1, MPP <- least privilege (2'b00).
+443                        csr_mem[0][3]     <= csr_mem[0][7];
+444                        csr_mem[0][7]     <= 1'b1;
+445                        csr_mem[0][12:11] <= 2'b11;
+446        
+447                        
+448                    end
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>-4-</th><th nowrap width=80>-5-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+304         case (csr_addr_i)
+            <font color = "red">-1-</font>  
+305            12'h300:
+306                csr_mem[0] <= csr_warl_value(csr_addr_i, csr_value_i);
+           <font color = "green">        ==></font>
+307        
+308            /*
+309             * misa is hardwired to zero. Since misa is a WARL CSR,
+310             * writes are accepted but have no architectural effect.
+311             */
+312            12'h301: begin
+           <font color = "green">    ==></font>
+313            end
+314        
+315            12'h304:
+316                csr_mem[1] <= csr_warl_value(csr_addr_i, csr_value_i);
+           <font color = "green">        ==></font>
+317        
+318            12'h305:
+319                csr_mem[2] <= csr_warl_value(csr_addr_i, csr_value_i);
+           <font color = "green">        ==></font>
+320        
+321        
+322            /*
+323             * mstatush is implemented as WARL zero. Writes are legal and have
+324             * no architectural effect.
+325             */
+326            12'h310: begin
+           <font color = "green">    ==></font>
+327            end
+328            12'h340:
+329                mscratch <= csr_value_i;
+           <font color = "green">        ==></font>
+330        
+331            12'h341:
+332                csr_mem[3] <= csr_warl_value(csr_addr_i, csr_value_i);
+           <font color = "green">        ==></font>
+333        
+334            12'h342:
+335                csr_mem[4] <= csr_value_i;
+           <font color = "green">        ==></font>
+336        
+337            12'h343:
+338                csr_mem[5] <= csr_value_i;
+           <font color = "green">        ==></font>
+339        
+340            /*
+341             * mip.MSIP, mip.MTIP and mip.MEIP are live read-only reflections
+342             * of the software, timer and external interrupt sources.
+343             */
+344            12'h344: begin
+           <font color = "green">    ==></font>
+345            end
+346        
+347            /*
+348             * Writes to F11-F15 are blocked as illegal in processor_soc.
+349             * Keep defensive no-op branches here as well.
+350             */
+351            12'hF11,
+           <font color = "green">    ==></font>
+352            12'hF12,
+353            12'hF13,
+354            12'hF14,
+355            12'hF15: begin
+356            end
+357        
+358            default: begin
+           <font color = "red">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>12'h300 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h301 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h304 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h305 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h310 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h340 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h341 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h342 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h343 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h344 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'hf11 12'hf12 12'hf13 12'hf14 12'hf15 </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>default</td>
+<td>Not Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+221        case (csr_addr_i)
+           <font color = "green">-1-</font>  
+222            // Machine trap setup
+223            12'h300: csr_read_value = csr_mem[0];       // mstatus
+           <font color = "green">    ==></font>
+224            12'h301: csr_read_value = MISA_VALUE;       // misa
+           <font color = "green">    ==></font>
+225            12'h304: csr_read_value = csr_mem[1];       // mie
+           <font color = "green">    ==></font>
+226            12'h305: csr_read_value = csr_mem[2];       // mtvec
+           <font color = "green">    ==></font>
+227            12'h310: csr_read_value = MSTATUSH_VALUE; // mstatush (WARL zero)
+           <font color = "green">    ==></font>
+228        
+229            // Machine trap handling
+230            12'h340: csr_read_value = mscratch;         // mscratch
+           <font color = "green">    ==></font>
+231            12'h341: csr_read_value = csr_mem[3];       // mepc
+           <font color = "green">    ==></font>
+232            12'h342: csr_read_value = csr_mem[4];       // mcause
+           <font color = "green">    ==></font>
+233            12'h343: csr_read_value = csr_mem[5];       // mtval
+           <font color = "green">    ==></font>
+234            12'h344: csr_read_value = mip_value;        // mip
+           <font color = "green">    ==></font>
+235        
+236            // Machine information and configuration
+237            12'hF11: csr_read_value = MVENDORID_VALUE;  // mvendorid
+           <font color = "green">    ==></font>
+238            12'hF12: csr_read_value = MARCHID_VALUE;    // marchid
+           <font color = "green">    ==></font>
+239            12'hF13: csr_read_value = MIMPID_VALUE;     // mimpid
+           <font color = "green">    ==></font>
+240            12'hF14: csr_read_value = MHARTID_VALUE;    // mhartid
+           <font color = "green">    ==></font>
+241            12'hF15: csr_read_value = MCONFIGPTR_VALUE; // mconfigptr
+           <font color = "green">    ==></font>
+242        
+243            default: csr_read_value = 32'b0;
+           <font color = "green">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>12'h300 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h301 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h304 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h305 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h310 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h340 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h341 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h342 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h343 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h344 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'hf11 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'hf12 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'hf13 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'hf14 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'hf15 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>default</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+253                    case (funct3_i)
+                       <font color = "green">-1-</font>  
+254                        3'b001: csr_write_enable_effective = 1'b1;              // CSRRW
+           <font color = "green">                ==></font>
+255                        3'b010: csr_write_enable_effective = (rs1_i != 5'd0);   // CSRRS
+           <font color = "green">                ==></font>
+256                        3'b011: csr_write_enable_effective = (rs1_i != 5'd0);   // CSRRC
+           <font color = "green">                ==></font>
+257                        3'b101: csr_write_enable_effective = 1'b1;              // CSRRWI
+           <font color = "green">                ==></font>
+258                        3'b110: csr_write_enable_effective = (rs1_i != 5'd0);   // CSRRSI, zimm field
+           <font color = "green">                ==></font>
+259                        3'b111: csr_write_enable_effective = (rs1_i != 5'd0);   // CSRRCI, zimm field
+           <font color = "green">                ==></font>
+260                        default: csr_write_enable_effective = 1'b0;
+           <font color = "green">                ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>3'b001 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>3'b010 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>3'b011 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>3'b101 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>3'b110 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>3'b111 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>default</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+271                    case (funct3_i)
+                       <font color = "green">-1-</font>  
+272                        3'b001: csr_write_value = rs1_value_i;                  // CSRRW
+           <font color = "green">                ==></font>
+273                        3'b010: csr_write_value = old_value_i | rs1_value_i;    // CSRRS
+           <font color = "green">                ==></font>
+274                        3'b011: csr_write_value = old_value_i & ~rs1_value_i;   // CSRRC
+           <font color = "green">                ==></font>
+275                        3'b101: csr_write_value = zimm_value_i;                 // CSRRWI
+           <font color = "green">                ==></font>
+276                        3'b110: csr_write_value = old_value_i | zimm_value_i;   // CSRRSI
+           <font color = "green">                ==></font>
+277                        3'b111: csr_write_value = old_value_i & ~zimm_value_i;  // CSRRCI
+           <font color = "green">                ==></font>
+278                        default: csr_write_value = old_value_i;
+           <font color = "green">                ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>3'b001 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>3'b010 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>3'b011 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>3'b101 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>3'b110 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>3'b111 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>default</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+288                    case (csr_addr_i)
+                       <font color = "red">-1-</font>  
+289                        12'h300: csr_warl_value = (value_i & 32'h0000_0888) | 32'h0000_1800; // MPP fixed M
+           <font color = "green">                ==></font>
+290                        12'h304: csr_warl_value = value_i & 32'h0000_0888; // MEIE/MTIE/MSIE
+           <font color = "green">                ==></font>
+291                        12'h305: csr_warl_value = value_i & 32'hffff_fffc; // direct mtvec
+           <font color = "green">                ==></font>
+292                        12'h310: csr_warl_value = 32'h0000_0000; // mstatush WARL zero
+           <font color = "red">                ==></font>
+293                        12'h341: csr_warl_value = value_i & 32'hffff_fffc; // aligned mepc
+           <font color = "green">                ==></font>
+294                        
+295                        default: csr_warl_value = value_i;
+           <font color = "red">                ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>12'h300 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h304 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h305 </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>12'h310 </td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h341 </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>default</td>
+<td>Not Covered</td>
+</tr></table><br clear=all>
+</div>
+<div name='inst_tag_7'>
+<a name="inst_tag_7_Line"></a>
+<b>Line Coverage for Instance : <a href="mod7.html#inst_tag_7" >tb_core_sanity.dut.csr_reg_i</a></b><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="4" width="82">
+<tr><th></th><th>Line No.</th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s8"><td class="lf">TOTAL</td><td></td><td>89</td><td>78</td><td>87.64</td></tr>
+<tr class="s9"><td class="lf">ROUTINE</td><td>221</td><td>17</td><td>16</td><td>94.12</td></tr>
+<tr class="s10"><td class="lf">ROUTINE</td><td>253</td><td>8</td><td>8</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ROUTINE</td><td>271</td><td>8</td><td>8</td><td>100.00</td></tr>
+<tr class="s7"><td class="lf">ROUTINE</td><td>288</td><td>7</td><td>5</td><td>71.43</td></tr>
+<tr class="s10"><td class="lf">ROUTINE</td><td>304</td><td>8</td><td>8</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>366</td><td>3</td><td>3</td><td>100.00</td></tr>
+<tr class="s7"><td class="lf">ALWAYS</td><td>372</td><td>38</td><td>30</td><td>78.95</td></tr>
+</table>
+<pre class="code"><br clear=all>
+220                             begin
+221        1/1          case (csr_addr_i)
+222                         // Machine trap setup
+223        1/1              12'h300: csr_read_value = csr_mem[0];       // mstatus
+224        1/1              12'h301: csr_read_value = MISA_VALUE;       // misa
+225        1/1              12'h304: csr_read_value = csr_mem[1];       // mie
+226        1/1              12'h305: csr_read_value = csr_mem[2];       // mtvec
+227        1/1              12'h310: csr_read_value = MSTATUSH_VALUE; // mstatush (WARL zero)
+228                     
+229                         // Machine trap handling
+230        1/1              12'h340: csr_read_value = mscratch;         // mscratch
+231        1/1              12'h341: csr_read_value = csr_mem[3];       // mepc
+232        1/1              12'h342: csr_read_value = csr_mem[4];       // mcause
+233        1/1              12'h343: csr_read_value = csr_mem[5];       // mtval
+234        1/1              12'h344: csr_read_value = mip_value;        // mip
+235                     
+236                         // Machine information and configuration
+237        1/1              12'hF11: csr_read_value = MVENDORID_VALUE;  // mvendorid
+238        1/1              12'hF12: csr_read_value = MARCHID_VALUE;    // marchid
+239        1/1              12'hF13: csr_read_value = MIMPID_VALUE;     // mimpid
+240        1/1              12'hF14: csr_read_value = MHARTID_VALUE;    // mhartid
+241        1/1              12'hF15: csr_read_value = MCONFIGPTR_VALUE; // mconfigptr
+242                     
+243        <font color = "red">0/1     ==>      default: csr_read_value = 32'b0;</font>
+244                     endcase
+245                                 
+246                             end
+247                         endfunction
+248                     
+249                         function csr_write_enable_effective;
+250                             input [2:0] funct3_i;
+251                             input [4:0] rs1_i;
+252                             begin
+253        1/1                      case (funct3_i)
+254        1/1                          3'b001: csr_write_enable_effective = 1'b1;              // CSRRW
+255        1/1                          3'b010: csr_write_enable_effective = (rs1_i != 5'd0);   // CSRRS
+256        1/1                          3'b011: csr_write_enable_effective = (rs1_i != 5'd0);   // CSRRC
+257        1/1                          3'b101: csr_write_enable_effective = 1'b1;              // CSRRWI
+258        1/1                          3'b110: csr_write_enable_effective = (rs1_i != 5'd0);   // CSRRSI, zimm field
+259        1/1                          3'b111: csr_write_enable_effective = (rs1_i != 5'd0);   // CSRRCI, zimm field
+260        1/1                          default: csr_write_enable_effective = 1'b0;
+261                                 endcase
+262                             end
+263                         endfunction
+264                     
+265                         function [31:0] csr_write_value;
+266                             input [2:0]  funct3_i;
+267                             input [31:0] old_value_i;
+268                             input [31:0] rs1_value_i;
+269                             input [31:0] zimm_value_i;
+270                             begin
+271        1/1                      case (funct3_i)
+272        1/1                          3'b001: csr_write_value = rs1_value_i;                  // CSRRW
+273        1/1                          3'b010: csr_write_value = old_value_i | rs1_value_i;    // CSRRS
+274        1/1                          3'b011: csr_write_value = old_value_i &amp; ~rs1_value_i;   // CSRRC
+275        1/1                          3'b101: csr_write_value = zimm_value_i;                 // CSRRWI
+276        1/1                          3'b110: csr_write_value = old_value_i | zimm_value_i;   // CSRRSI
+277        1/1                          3'b111: csr_write_value = old_value_i &amp; ~zimm_value_i;  // CSRRCI
+278        1/1                          default: csr_write_value = old_value_i;
+279                                 endcase
+280                             end
+281                         endfunction
+282                     
+283                         // Machine-only profile: keep only architecturally meaningful bits.
+284                         function [31:0] csr_warl_value;
+285                             input [11:0] csr_addr_i;
+286                             input [31:0] value_i;
+287                             begin
+288        1/1                      case (csr_addr_i)
+289        1/1                          12'h300: csr_warl_value = (value_i &amp; 32'h0000_0888) | 32'h0000_1800; // MPP fixed M
+290        1/1                          12'h304: csr_warl_value = value_i &amp; 32'h0000_0888; // MEIE/MTIE/MSIE
+291        1/1                          12'h305: csr_warl_value = value_i &amp; 32'hffff_fffc; // direct mtvec
+292        <font color = "red">0/1     ==>                  12'h310: csr_warl_value = 32'h0000_0000; // mstatush WARL zero</font>
+293        1/1                          12'h341: csr_warl_value = value_i &amp; 32'hffff_fffc; // aligned mepc
+294                                     
+295        <font color = "red">0/1     ==>                  default: csr_warl_value = value_i;</font>
+296                                 endcase
+297                             end
+298                         endfunction
+299                     
+300                         task csr_write_commit;
+301                             input [11:0] csr_addr_i;
+302                             input [31:0] csr_value_i;
+303                             begin
+304        1/1           case (csr_addr_i)
+305                         12'h300:
+306        1/1                  csr_mem[0] &lt;= csr_warl_value(csr_addr_i, csr_value_i);
+307                     
+308                         /*
+309                          * misa is hardwired to zero. Since misa is a WARL CSR,
+310                          * writes are accepted but have no architectural effect.
+311                          */
+312                         12'h301: begin
+313                         end
+314                     
+315                         12'h304:
+316        1/1                  csr_mem[1] &lt;= csr_warl_value(csr_addr_i, csr_value_i);
+317                     
+318                         12'h305:
+319        1/1                  csr_mem[2] &lt;= csr_warl_value(csr_addr_i, csr_value_i);
+320                     
+321                     
+322                         /*
+323                          * mstatush is implemented as WARL zero. Writes are legal and have
+324                          * no architectural effect.
+325                          */
+326                         12'h310: begin
+327                         end
+328                         12'h340:
+329        1/1                  mscratch &lt;= csr_value_i;
+330                     
+331                         12'h341:
+332        1/1                  csr_mem[3] &lt;= csr_warl_value(csr_addr_i, csr_value_i);
+333                     
+334                         12'h342:
+335        1/1                  csr_mem[4] &lt;= csr_value_i;
+336                     
+337                         12'h343:
+338        1/1                  csr_mem[5] &lt;= csr_value_i;
+339                     
+340                         /*
+341                          * mip.MSIP, mip.MTIP and mip.MEIP are live read-only reflections
+342                          * of the software, timer and external interrupt sources.
+343                          */
+344                         12'h344: begin
+345                         end
+346                     
+347                         /*
+348                          * Writes to F11-F15 are blocked as illegal in processor_soc.
+349                          * Keep defensive no-op branches here as well.
+350                          */
+351                         12'hF11,
+352                         12'hF12,
+353                         12'hF13,
+354                         12'hF14,
+355                         12'hF15: begin
+356                         end
+357                     
+358                         default: begin
+359                         end
+360                     endcase
+361                             end
+362                         endtask
+363                     
+364                         // CSR read. CSR instructions return the old CSR value to rd.
+365                         always @(*) begin
+366        1/1                  rdata = 32'b0;
+367        1/1                  if (csr_rd)
+368        1/1                      rdata = csr_read_value(csr_addr);
+                        MISSING_ELSE
+369                         end
+370                         // CSR write / exception / interrupt / mret
+371                         always @(posedge clk) begin
+372        1/1                  if (rst) begin
+373        1/1                      csr_mem[0] &lt;= 32'h0000_1800; // MPP=Machine, MIE/MPIE clear
+374        1/1                      csr_mem[1] &lt;= 32'b0;
+375        1/1                      csr_mem[2] &lt;= 32'b0;
+376        1/1                      csr_mem[3] &lt;= 32'b0;
+377        1/1                      csr_mem[4] &lt;= 32'b0;
+378        1/1                      csr_mem[5] &lt;= 32'b0;
+379        1/1                      mscratch   &lt;= 32'b0;
+380                                 
+381                     
+382        1/1                      epc        &lt;= 32'b0;
+383        1/1                      epc_taken  &lt;= 1'b0;
+384                             end
+385                             else begin
+386                                 // Default every cycle
+387        1/1                      epc_taken &lt;= 1'b0;
+388        1/1                      epc       &lt;= pc;
+389                     
+390                                 
+391                                 // CSR write. Exception/interrupt/MRET below have priority and may
+392                                 // overwrite trap-related CSRs in the same cycle.
+393        1/1                      if (csr_wr &amp;&amp; csr_write_enable_effective(csr_funct3, csr_rs1)) begin
+394        1/1                          csr_write_commit(
+395                                         csr_addr,
+396                                         csr_write_value(
+397                                             csr_funct3,
+398                                             csr_read_value(csr_addr),
+399                                             wdata,
+400                                             csr_zimm
+401                                         )
+402                                     );
+403                                 end
+                        MISSING_ELSE
+404                     
+405                                 // Priority 1: synchronous exception
+406        1/1                      if (exception) begin
+407        <font color = "red">0/1     ==>                  csr_mem[3] &lt;= pc;               // mepc = faulting instruction PC</font>
+408        <font color = "red">0/1     ==>                  csr_mem[4] &lt;= exception_cause;  // mcause = exception cause</font>
+409        <font color = "red">0/1     ==>                  csr_mem[5] &lt;= exception_value;  // mtval = instruction/address detail</font>
+410                     
+411        <font color = "red">0/1     ==>                  epc        &lt;= csr_mem[2];       // redirect to mtvec (direct mode)</font>
+412        <font color = "red">0/1     ==>                  epc_taken  &lt;= 1'b1;</font>
+413                     
+414                                     // Standard Machine-mode trap-entry stack:
+415                                     // MPIE &lt;- MIE, MIE &lt;- 0, MPP &lt;- Machine (2'b11).
+416        <font color = "red">0/1     ==>                  csr_mem[0][7]     &lt;= csr_mem[0][3];</font>
+417        <font color = "red">0/1     ==>                  csr_mem[0][3]     &lt;= 1'b0;</font>
+418        <font color = "red">0/1     ==>                  csr_mem[0][12:11] &lt;= 2'b11;</font>
+419                                 end
+420                     
+421                                 // Priority 2: interrupt
+422        1/1                      else if (interrupt_take) begin
+423        1/1                          csr_mem[3] &lt;= pc;                       // mepc = interrupted PC
+424        1/1                          csr_mem[4] &lt;= 32'h80000000 | selected_irq_cause; // interrupt mcause
+425        1/1                          csr_mem[5] &lt;= 32'b0;                     // mtval is zero for interrupts
+426                     
+427        1/1                          epc        &lt;= csr_mem[2];               // redirect to mtvec
+428        1/1                          epc_taken  &lt;= 1'b1;
+429                     
+430                                     // Standard Machine-mode interrupt-entry stack.
+431        1/1                          csr_mem[0][7]     &lt;= csr_mem[0][3];
+432        1/1                          csr_mem[0][3]     &lt;= 1'b0;
+433        1/1                          csr_mem[0][12:11] &lt;= 2'b11;
+434                                 end
+435                     
+436                                 // Priority 3: MRET
+437        1/1                      else if (is_mret) begin
+438        1/1                          epc_taken &lt;= 1'b1;
+439        1/1                          epc       &lt;= csr_mem[3]; // return to mepc
+440                     
+441                                     // Standard MRET stack restore:
+442                                     // MIE &lt;- MPIE, MPIE &lt;- 1, MPP &lt;- least privilege (2'b00).
+443        1/1                          csr_mem[0][3]     &lt;= csr_mem[0][7];
+444        1/1                          csr_mem[0][7]     &lt;= 1'b1;
+445        1/1                          csr_mem[0][12:11] &lt;= 2'b11;
+446                     
+447                                     
+448                                 end
+                        MISSING_ELSE
+</pre>
+<hr>
+<a name="inst_tag_7_Cond"></a>
+<b>Cond Coverage for Instance : <a href="mod7.html#inst_tag_7" >tb_core_sanity.dut.csr_reg_i</a></b><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="3" width="82">
+<tr><th></th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s6"><td class="lf">Conditions</td><td>43</td><td>30</td><td>69.77</td></tr>
+<tr class="s6"><td class="lf">Logical</td><td>43</td><td>30</td><td>69.77</td></tr>
+<tr class="wht"><td class="lf">Non-Logical</td><td>0</td><td>0</td><td></td></tr>
+<tr class="wht"><td class="lf">Event</td><td>0</td><td>0</td><td></td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       184
+ EXPRESSION (external_irq_pending &amp;&amp; ext_int_en &amp;&amp; global_int_en)
+             ----------1---------    -----2----    ------3------
+</pre>
+<table class="noborder">
+<col span="3" width="40">
+<tr><th>-1-</th><th>-2-</th><th>-3-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       189
+ EXPRESSION (software_irq_pending &amp;&amp; software_int_en &amp;&amp; global_int_en &amp;&amp; ((!ext_irq_take)))
+             ----------1---------    -------2-------    ------3------    --------4--------
+</pre>
+<table class="noborder">
+<col span="4" width="40">
+<tr><th>-1-</th><th>-2-</th><th>-3-</th><th>-4-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td>1</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td>1</td><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       195
+ EXPRESSION (timer_irq_pending &amp;&amp; timer_int_en &amp;&amp; global_int_en &amp;&amp; ((!ext_irq_take)) &amp;&amp; ((!software_irq_take)))
+             --------1--------    ------2-----    ------3------    --------4--------    -----------5----------
+</pre>
+<table class="noborder">
+<col span="5" width="40">
+<tr><th>-1-</th><th>-2-</th><th>-3-</th><th>-4-</th><th>-5-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td>1</td><td>1</td><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uRed"><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       202
+ EXPRESSION (ext_irq_take | software_irq_take | timer_irq_take)
+             ------1-----   --------2--------   -------3------
+</pre>
+<table class="noborder">
+<col span="3" width="40">
+<tr><th>-1-</th><th>-2-</th><th>-3-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       205
+ EXPRESSION (ext_irq_take ? 32'd11 : (software_irq_take ? 32'd3 : 32'd7))
+             ------1-----
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       205
+ SUB-EXPRESSION (software_irq_take ? 32'd3 : 32'd7)
+                 --------1--------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       214
+ EXPRESSION (interrupt_take &amp;&amp; ((!exception)))
+             -------1------    -------2------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       215
+ EXPRESSION (ext_irq_take &amp;&amp; ((!exception)))
+             ------1-----    -------2------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       216
+ EXPRESSION (software_irq_take &amp;&amp; ((!exception)))
+             --------1--------    -------2------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       217
+ EXPRESSION (timer_irq_take &amp;&amp; ((!exception)))
+             -------1------    -------2------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       255
+ EXPRESSION (rs1_i != 5'b0)
+            -------1-------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       256
+ EXPRESSION (rs1_i != 5'b0)
+            -------1-------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       258
+ EXPRESSION (rs1_i != 5'b0)
+            -------1-------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       259
+ EXPRESSION (rs1_i != 5'b0)
+            -------1-------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uRed"><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<hr>
+<a name="inst_tag_7_Toggle"></a>
+<b>Toggle Coverage for Instance : <a href="mod7.html#inst_tag_7" >tb_core_sanity.dut.csr_reg_i</a></b><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s6">
+<td>Totals</td>
+<td class="rt">49</td>
+<td class="rt">34</td>
+<td class="rt">69.39 </td>
+</tr><tr class="s5">
+<td>Total Bits</td>
+<td class="rt">1248</td>
+<td class="rt">649</td>
+<td class="rt">52.00 </td>
+</tr><tr class="s5">
+<td nowrap>Total Bits 0->1</td>
+<td class="rt">624</td>
+<td class="rt">325</td>
+<td class="rt">52.08 </td>
+</tr><tr class="s5">
+<td nowrap>Total Bits 1->0</td>
+<td class="rt">624</td>
+<td class="rt">324</td>
+<td class="rt">51.92 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s6">
+<td>Ports</td>
+<td class="rt">22</td>
+<td class="rt">14</td>
+<td class="rt">63.64 </td>
+</tr><tr class="s4">
+<td>Port Bits</td>
+<td class="rt">540</td>
+<td class="rt">239</td>
+<td class="rt">44.26 </td>
+</tr><tr class="s4">
+<td nowrap>Port Bits 0->1</td>
+<td class="rt">270</td>
+<td class="rt">120</td>
+<td class="rt">44.44 </td>
+</tr><tr class="s4">
+<td nowrap>Port Bits 1->0</td>
+<td class="rt">270</td>
+<td class="rt">119</td>
+<td class="rt">44.07 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s7">
+<td>Signals</td>
+<td class="rt">27</td>
+<td class="rt">20</td>
+<td class="rt">74.07 </td>
+</tr><tr class="s5">
+<td>Signal Bits</td>
+<td class="rt">708</td>
+<td class="rt">410</td>
+<td class="rt">57.91 </td>
+</tr><tr class="s5">
+<td nowrap>Signal Bits 0->1</td>
+<td class="rt">354</td>
+<td class="rt">205</td>
+<td class="rt">57.91 </td>
+</tr><tr class="s5">
+<td nowrap>Signal Bits 1->0</td>
+<td class="rt">354</td>
+<td class="rt">205</td>
+<td class="rt">57.91 </td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Port Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td><td class="alfsrt">Direction</td></tr><tr>
+<td>clk</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>rst</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>addr[31:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>wdata[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc[7:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc[8]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc[31:9]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>timer_irq_pending</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>software_irq_pending</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>external_irq_pending</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_cause[31:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_value[31:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>csr_rd</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>csr_wr</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>is_mret</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>inst[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>inst[31:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>rdata[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>epc[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>epc[7:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>epc[8]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>epc[31:9]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>epc_taken</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>irq_taken</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>timer_irq_taken</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>software_irq_taken</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>external_irq_taken</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Signal Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td></tr><tr>
+<td>mscratch[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>csr_addr[11:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>csr_funct3[2:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>csr_rs1[4:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>csr_zimm[4:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>csr_zimm[31:5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mstatus_csr_write</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mstatus_write_value[2:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mstatus_write_value[3]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mstatus_write_value[6:4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mstatus_write_value[7]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mstatus_write_value[31:8]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mie_csr_write</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mie_write_value[2:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mie_write_value[3]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mie_write_value[6:4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mie_write_value[7]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mie_write_value[10:8]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mie_write_value[11]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mie_write_value[31:12]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mtvec_csr_write</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mtvec_write_value[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mtvec_write_value[31:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mepc_csr_write</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mcause_csr_write</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mtval_csr_write</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mepc_write_value[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mepc_write_value[31:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mcause_write_value[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mtval_write_value[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>global_int_en</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>software_int_en</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>timer_int_en</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>ext_int_en</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>timer_irq_take</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>software_irq_take</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>ext_irq_take</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>interrupt_take</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mip_value[2:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mip_value[3]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mip_value[6:4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mip_value[7]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mip_value[10:8]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mip_value[11]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mip_value[31:12]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>selected_irq_cause[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>selected_irq_cause[3:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>selected_irq_cause[31:4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr></table><br clear=all>
+<hr>
+<a name="inst_tag_7_Branch"></a>
+<b>Branch Coverage for Instance : <a href="mod7.html#inst_tag_7" >tb_core_sanity.dut.csr_reg_i</a></b><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Line No.</th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s8">
+<td>Branches</td>
+<td></td>
+<td class="rt">60</td>
+<td class="rt">51</td>
+<td class="rt">85.00 </td>
+</tr><tr class="s10">
+<td>TERNARY</td>
+<td class="rt">205</td>
+<td class="rt">3</td>
+<td class="rt">3</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td>IF</td>
+<td class="rt">367</td>
+<td class="rt">2</td>
+<td class="rt">2</td>
+<td class="rt">100.00</td>
+</tr><tr class="s8">
+<td>IF</td>
+<td class="rt">372</td>
+<td class="rt">7</td>
+<td class="rt">6</td>
+<td class="rt">85.71 </td>
+</tr><tr class="s5">
+<td>CASE</td>
+<td class="rt">304</td>
+<td class="rt">12</td>
+<td class="rt">7</td>
+<td class="rt">58.33 </td>
+</tr><tr class="s9">
+<td>CASE</td>
+<td class="rt">221</td>
+<td class="rt">16</td>
+<td class="rt">15</td>
+<td class="rt">93.75 </td>
+</tr><tr class="s10">
+<td>CASE</td>
+<td class="rt">253</td>
+<td class="rt">7</td>
+<td class="rt">7</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td>CASE</td>
+<td class="rt">271</td>
+<td class="rt">7</td>
+<td class="rt">7</td>
+<td class="rt">100.00</td>
+</tr><tr class="s6">
+<td>CASE</td>
+<td class="rt">288</td>
+<td class="rt">6</td>
+<td class="rt">4</td>
+<td class="rt">66.67 </td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+205        assign selected_irq_cause =
+                                      
+206            ext_irq_take      ? 32'd11 :
+                                 <font color = "green">-1-</font>  
+                                 <font color = "green">==></font>  
+207            software_irq_take ? 32'd3  :
+                                 <font color = "green">-2-</font>  
+                                 <font color = "green">==></font>  
+                                 <font color = "green">==></font>  
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+367                if (csr_rd)
+                   <font color = "green">-1-</font>  
+368                    rdata = csr_read_value(csr_addr);
+           <font color = "green">            ==></font>
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+372                if (rst) begin
+                   <font color = "green">-1-</font>  
+373                    csr_mem[0] <= 32'h0000_1800; // MPP=Machine, MIE/MPIE clear
+           <font color = "green">            ==></font>
+374                    csr_mem[1] <= 32'b0;
+375                    csr_mem[2] <= 32'b0;
+376                    csr_mem[3] <= 32'b0;
+377                    csr_mem[4] <= 32'b0;
+378                    csr_mem[5] <= 32'b0;
+379                    mscratch   <= 32'b0;
+380                    
+381        
+382                    epc        <= 32'b0;
+383                    epc_taken  <= 1'b0;
+384                end
+385                else begin
+386                    // Default every cycle
+387                    epc_taken <= 1'b0;
+388                    epc       <= pc;
+389        
+390                    
+391                    // CSR write. Exception/interrupt/MRET below have priority and may
+392                    // overwrite trap-related CSRs in the same cycle.
+393                    if (csr_wr && csr_write_enable_effective(csr_funct3, csr_rs1)) begin
+                       <font color = "green">-2-</font>  
+394                        csr_write_commit(
+           <font color = "green">                ==></font>
+395                            csr_addr,
+396                            csr_write_value(
+397                                csr_funct3,
+398                                csr_read_value(csr_addr),
+399                                wdata,
+400                                csr_zimm
+401                            )
+402                        );
+403                    end
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+404        
+405                    // Priority 1: synchronous exception
+406                    if (exception) begin
+                       <font color = "red">-3-</font>  
+407                        csr_mem[3] <= pc;               // mepc = faulting instruction PC
+           <font color = "red">                ==></font>
+408                        csr_mem[4] <= exception_cause;  // mcause = exception cause
+409                        csr_mem[5] <= exception_value;  // mtval = instruction/address detail
+410        
+411                        epc        <= csr_mem[2];       // redirect to mtvec (direct mode)
+412                        epc_taken  <= 1'b1;
+413        
+414                        // Standard Machine-mode trap-entry stack:
+415                        // MPIE <- MIE, MIE <- 0, MPP <- Machine (2'b11).
+416                        csr_mem[0][7]     <= csr_mem[0][3];
+417                        csr_mem[0][3]     <= 1'b0;
+418                        csr_mem[0][12:11] <= 2'b11;
+419                    end
+420        
+421                    // Priority 2: interrupt
+422                    else if (interrupt_take) begin
+                            <font color = "green">-4-</font>  
+423                        csr_mem[3] <= pc;                       // mepc = interrupted PC
+           <font color = "green">                ==></font>
+424                        csr_mem[4] <= 32'h80000000 | selected_irq_cause; // interrupt mcause
+425                        csr_mem[5] <= 32'b0;                     // mtval is zero for interrupts
+426        
+427                        epc        <= csr_mem[2];               // redirect to mtvec
+428                        epc_taken  <= 1'b1;
+429        
+430                        // Standard Machine-mode interrupt-entry stack.
+431                        csr_mem[0][7]     <= csr_mem[0][3];
+432                        csr_mem[0][3]     <= 1'b0;
+433                        csr_mem[0][12:11] <= 2'b11;
+434                    end
+435        
+436                    // Priority 3: MRET
+437                    else if (is_mret) begin
+                            <font color = "green">-5-</font>  
+438                        epc_taken <= 1'b1;
+           <font color = "green">                ==></font>
+439                        epc       <= csr_mem[3]; // return to mepc
+440        
+441                        // Standard MRET stack restore:
+442                        // MIE <- MPIE, MPIE <- 1, MPP <- least privilege (2'b00).
+443                        csr_mem[0][3]     <= csr_mem[0][7];
+444                        csr_mem[0][7]     <= 1'b1;
+445                        csr_mem[0][12:11] <= 2'b11;
+446        
+447                        
+448                    end
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>-4-</th><th nowrap width=80>-5-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+304         case (csr_addr_i)
+            <font color = "red">-1-</font>  
+305            12'h300:
+306                csr_mem[0] <= csr_warl_value(csr_addr_i, csr_value_i);
+           <font color = "green">        ==></font>
+307        
+308            /*
+309             * misa is hardwired to zero. Since misa is a WARL CSR,
+310             * writes are accepted but have no architectural effect.
+311             */
+312            12'h301: begin
+           <font color = "red">    ==></font>
+313            end
+314        
+315            12'h304:
+316                csr_mem[1] <= csr_warl_value(csr_addr_i, csr_value_i);
+           <font color = "green">        ==></font>
+317        
+318            12'h305:
+319                csr_mem[2] <= csr_warl_value(csr_addr_i, csr_value_i);
+           <font color = "green">        ==></font>
+320        
+321        
+322            /*
+323             * mstatush is implemented as WARL zero. Writes are legal and have
+324             * no architectural effect.
+325             */
+326            12'h310: begin
+           <font color = "red">    ==></font>
+327            end
+328            12'h340:
+329                mscratch <= csr_value_i;
+           <font color = "green">        ==></font>
+330        
+331            12'h341:
+332                csr_mem[3] <= csr_warl_value(csr_addr_i, csr_value_i);
+           <font color = "green">        ==></font>
+333        
+334            12'h342:
+335                csr_mem[4] <= csr_value_i;
+           <font color = "green">        ==></font>
+336        
+337            12'h343:
+338                csr_mem[5] <= csr_value_i;
+           <font color = "green">        ==></font>
+339        
+340            /*
+341             * mip.MSIP, mip.MTIP and mip.MEIP are live read-only reflections
+342             * of the software, timer and external interrupt sources.
+343             */
+344            12'h344: begin
+           <font color = "red">    ==></font>
+345            end
+346        
+347            /*
+348             * Writes to F11-F15 are blocked as illegal in processor_soc.
+349             * Keep defensive no-op branches here as well.
+350             */
+351            12'hF11,
+           <font color = "red">    ==></font>
+352            12'hF12,
+353            12'hF13,
+354            12'hF14,
+355            12'hF15: begin
+356            end
+357        
+358            default: begin
+           <font color = "red">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>12'h300 </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>12'h301 </td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h304 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h305 </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>12'h310 </td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h340 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h341 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h342 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h343 </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>12'h344 </td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>12'hf11 12'hf12 12'hf13 12'hf14 12'hf15 </td>
+<td>Not Covered</td>
+</tr><tr class="uRed">
+<td align=center>default</td>
+<td>Not Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+221        case (csr_addr_i)
+           <font color = "red">-1-</font>  
+222            // Machine trap setup
+223            12'h300: csr_read_value = csr_mem[0];       // mstatus
+           <font color = "green">    ==></font>
+224            12'h301: csr_read_value = MISA_VALUE;       // misa
+           <font color = "green">    ==></font>
+225            12'h304: csr_read_value = csr_mem[1];       // mie
+           <font color = "green">    ==></font>
+226            12'h305: csr_read_value = csr_mem[2];       // mtvec
+           <font color = "green">    ==></font>
+227            12'h310: csr_read_value = MSTATUSH_VALUE; // mstatush (WARL zero)
+           <font color = "green">    ==></font>
+228        
+229            // Machine trap handling
+230            12'h340: csr_read_value = mscratch;         // mscratch
+           <font color = "green">    ==></font>
+231            12'h341: csr_read_value = csr_mem[3];       // mepc
+           <font color = "green">    ==></font>
+232            12'h342: csr_read_value = csr_mem[4];       // mcause
+           <font color = "green">    ==></font>
+233            12'h343: csr_read_value = csr_mem[5];       // mtval
+           <font color = "green">    ==></font>
+234            12'h344: csr_read_value = mip_value;        // mip
+           <font color = "green">    ==></font>
+235        
+236            // Machine information and configuration
+237            12'hF11: csr_read_value = MVENDORID_VALUE;  // mvendorid
+           <font color = "green">    ==></font>
+238            12'hF12: csr_read_value = MARCHID_VALUE;    // marchid
+           <font color = "green">    ==></font>
+239            12'hF13: csr_read_value = MIMPID_VALUE;     // mimpid
+           <font color = "green">    ==></font>
+240            12'hF14: csr_read_value = MHARTID_VALUE;    // mhartid
+           <font color = "green">    ==></font>
+241            12'hF15: csr_read_value = MCONFIGPTR_VALUE; // mconfigptr
+           <font color = "green">    ==></font>
+242        
+243            default: csr_read_value = 32'b0;
+           <font color = "red">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>12'h300 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h301 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h304 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h305 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h310 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h340 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h341 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h342 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h343 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h344 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'hf11 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'hf12 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'hf13 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'hf14 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'hf15 </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>default</td>
+<td>Not Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+253                    case (funct3_i)
+                       <font color = "green">-1-</font>  
+254                        3'b001: csr_write_enable_effective = 1'b1;              // CSRRW
+           <font color = "green">                ==></font>
+255                        3'b010: csr_write_enable_effective = (rs1_i != 5'd0);   // CSRRS
+           <font color = "green">                ==></font>
+256                        3'b011: csr_write_enable_effective = (rs1_i != 5'd0);   // CSRRC
+           <font color = "green">                ==></font>
+257                        3'b101: csr_write_enable_effective = 1'b1;              // CSRRWI
+           <font color = "green">                ==></font>
+258                        3'b110: csr_write_enable_effective = (rs1_i != 5'd0);   // CSRRSI, zimm field
+           <font color = "green">                ==></font>
+259                        3'b111: csr_write_enable_effective = (rs1_i != 5'd0);   // CSRRCI, zimm field
+           <font color = "green">                ==></font>
+260                        default: csr_write_enable_effective = 1'b0;
+           <font color = "green">                ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>3'b001 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>3'b010 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>3'b011 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>3'b101 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>3'b110 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>3'b111 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>default</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+271                    case (funct3_i)
+                       <font color = "green">-1-</font>  
+272                        3'b001: csr_write_value = rs1_value_i;                  // CSRRW
+           <font color = "green">                ==></font>
+273                        3'b010: csr_write_value = old_value_i | rs1_value_i;    // CSRRS
+           <font color = "green">                ==></font>
+274                        3'b011: csr_write_value = old_value_i & ~rs1_value_i;   // CSRRC
+           <font color = "green">                ==></font>
+275                        3'b101: csr_write_value = zimm_value_i;                 // CSRRWI
+           <font color = "green">                ==></font>
+276                        3'b110: csr_write_value = old_value_i | zimm_value_i;   // CSRRSI
+           <font color = "green">                ==></font>
+277                        3'b111: csr_write_value = old_value_i & ~zimm_value_i;  // CSRRCI
+           <font color = "green">                ==></font>
+278                        default: csr_write_value = old_value_i;
+           <font color = "green">                ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>3'b001 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>3'b010 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>3'b011 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>3'b101 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>3'b110 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>3'b111 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>default</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+288                    case (csr_addr_i)
+                       <font color = "red">-1-</font>  
+289                        12'h300: csr_warl_value = (value_i & 32'h0000_0888) | 32'h0000_1800; // MPP fixed M
+           <font color = "green">                ==></font>
+290                        12'h304: csr_warl_value = value_i & 32'h0000_0888; // MEIE/MTIE/MSIE
+           <font color = "green">                ==></font>
+291                        12'h305: csr_warl_value = value_i & 32'hffff_fffc; // direct mtvec
+           <font color = "green">                ==></font>
+292                        12'h310: csr_warl_value = 32'h0000_0000; // mstatush WARL zero
+           <font color = "red">                ==></font>
+293                        12'h341: csr_warl_value = value_i & 32'hffff_fffc; // aligned mepc
+           <font color = "green">                ==></font>
+294                        
+295                        default: csr_warl_value = value_i;
+           <font color = "red">                ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>12'h300 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h304 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h305 </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>12'h310 </td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h341 </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>default</td>
+<td>Not Covered</td>
+</tr></table><br clear=all>
+</div>
+<div name='inst_tag_8'>
+<a name="inst_tag_8_Line"></a>
+<b>Line Coverage for Instance : <a href="mod7.html#inst_tag_8" >tb_core_sanity.csr_dut</a></b><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="4" width="82">
+<tr><th></th><th>Line No.</th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s9"><td class="lf">TOTAL</td><td></td><td>89</td><td>87</td><td>97.75</td></tr>
+<tr class="s10"><td class="lf">ROUTINE</td><td>221</td><td>17</td><td>17</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ROUTINE</td><td>253</td><td>8</td><td>8</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ROUTINE</td><td>271</td><td>8</td><td>8</td><td>100.00</td></tr>
+<tr class="s7"><td class="lf">ROUTINE</td><td>288</td><td>7</td><td>5</td><td>71.43</td></tr>
+<tr class="s10"><td class="lf">ROUTINE</td><td>304</td><td>8</td><td>8</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>366</td><td>3</td><td>3</td><td>100.00</td></tr>
+<tr class="s10"><td class="lf">ALWAYS</td><td>372</td><td>38</td><td>38</td><td>100.00</td></tr>
+</table>
+<pre class="code"><br clear=all>
+220                             begin
+221        1/1          case (csr_addr_i)
+222                         // Machine trap setup
+223        1/1              12'h300: csr_read_value = csr_mem[0];       // mstatus
+224        1/1              12'h301: csr_read_value = MISA_VALUE;       // misa
+225        1/1              12'h304: csr_read_value = csr_mem[1];       // mie
+226        1/1              12'h305: csr_read_value = csr_mem[2];       // mtvec
+227        1/1              12'h310: csr_read_value = MSTATUSH_VALUE; // mstatush (WARL zero)
+228                     
+229                         // Machine trap handling
+230        1/1              12'h340: csr_read_value = mscratch;         // mscratch
+231        1/1              12'h341: csr_read_value = csr_mem[3];       // mepc
+232        1/1              12'h342: csr_read_value = csr_mem[4];       // mcause
+233        1/1              12'h343: csr_read_value = csr_mem[5];       // mtval
+234        1/1              12'h344: csr_read_value = mip_value;        // mip
+235                     
+236                         // Machine information and configuration
+237        1/1              12'hF11: csr_read_value = MVENDORID_VALUE;  // mvendorid
+238        1/1              12'hF12: csr_read_value = MARCHID_VALUE;    // marchid
+239        1/1              12'hF13: csr_read_value = MIMPID_VALUE;     // mimpid
+240        1/1              12'hF14: csr_read_value = MHARTID_VALUE;    // mhartid
+241        1/1              12'hF15: csr_read_value = MCONFIGPTR_VALUE; // mconfigptr
+242                     
+243        1/1              default: csr_read_value = 32'b0;
+244                     endcase
+245                                 
+246                             end
+247                         endfunction
+248                     
+249                         function csr_write_enable_effective;
+250                             input [2:0] funct3_i;
+251                             input [4:0] rs1_i;
+252                             begin
+253        1/1                      case (funct3_i)
+254        1/1                          3'b001: csr_write_enable_effective = 1'b1;              // CSRRW
+255        1/1                          3'b010: csr_write_enable_effective = (rs1_i != 5'd0);   // CSRRS
+256        1/1                          3'b011: csr_write_enable_effective = (rs1_i != 5'd0);   // CSRRC
+257        1/1                          3'b101: csr_write_enable_effective = 1'b1;              // CSRRWI
+258        1/1                          3'b110: csr_write_enable_effective = (rs1_i != 5'd0);   // CSRRSI, zimm field
+259        1/1                          3'b111: csr_write_enable_effective = (rs1_i != 5'd0);   // CSRRCI, zimm field
+260        1/1                          default: csr_write_enable_effective = 1'b0;
+261                                 endcase
+262                             end
+263                         endfunction
+264                     
+265                         function [31:0] csr_write_value;
+266                             input [2:0]  funct3_i;
+267                             input [31:0] old_value_i;
+268                             input [31:0] rs1_value_i;
+269                             input [31:0] zimm_value_i;
+270                             begin
+271        1/1                      case (funct3_i)
+272        1/1                          3'b001: csr_write_value = rs1_value_i;                  // CSRRW
+273        1/1                          3'b010: csr_write_value = old_value_i | rs1_value_i;    // CSRRS
+274        1/1                          3'b011: csr_write_value = old_value_i &amp; ~rs1_value_i;   // CSRRC
+275        1/1                          3'b101: csr_write_value = zimm_value_i;                 // CSRRWI
+276        1/1                          3'b110: csr_write_value = old_value_i | zimm_value_i;   // CSRRSI
+277        1/1                          3'b111: csr_write_value = old_value_i &amp; ~zimm_value_i;  // CSRRCI
+278        1/1                          default: csr_write_value = old_value_i;
+279                                 endcase
+280                             end
+281                         endfunction
+282                     
+283                         // Machine-only profile: keep only architecturally meaningful bits.
+284                         function [31:0] csr_warl_value;
+285                             input [11:0] csr_addr_i;
+286                             input [31:0] value_i;
+287                             begin
+288        1/1                      case (csr_addr_i)
+289        1/1                          12'h300: csr_warl_value = (value_i &amp; 32'h0000_0888) | 32'h0000_1800; // MPP fixed M
+290        1/1                          12'h304: csr_warl_value = value_i &amp; 32'h0000_0888; // MEIE/MTIE/MSIE
+291        1/1                          12'h305: csr_warl_value = value_i &amp; 32'hffff_fffc; // direct mtvec
+292        <font color = "red">0/1     ==>                  12'h310: csr_warl_value = 32'h0000_0000; // mstatush WARL zero</font>
+293        1/1                          12'h341: csr_warl_value = value_i &amp; 32'hffff_fffc; // aligned mepc
+294                                     
+295        <font color = "red">0/1     ==>                  default: csr_warl_value = value_i;</font>
+296                                 endcase
+297                             end
+298                         endfunction
+299                     
+300                         task csr_write_commit;
+301                             input [11:0] csr_addr_i;
+302                             input [31:0] csr_value_i;
+303                             begin
+304        1/1           case (csr_addr_i)
+305                         12'h300:
+306        1/1                  csr_mem[0] &lt;= csr_warl_value(csr_addr_i, csr_value_i);
+307                     
+308                         /*
+309                          * misa is hardwired to zero. Since misa is a WARL CSR,
+310                          * writes are accepted but have no architectural effect.
+311                          */
+312                         12'h301: begin
+313                         end
+314                     
+315                         12'h304:
+316        1/1                  csr_mem[1] &lt;= csr_warl_value(csr_addr_i, csr_value_i);
+317                     
+318                         12'h305:
+319        1/1                  csr_mem[2] &lt;= csr_warl_value(csr_addr_i, csr_value_i);
+320                     
+321                     
+322                         /*
+323                          * mstatush is implemented as WARL zero. Writes are legal and have
+324                          * no architectural effect.
+325                          */
+326                         12'h310: begin
+327                         end
+328                         12'h340:
+329        1/1                  mscratch &lt;= csr_value_i;
+330                     
+331                         12'h341:
+332        1/1                  csr_mem[3] &lt;= csr_warl_value(csr_addr_i, csr_value_i);
+333                     
+334                         12'h342:
+335        1/1                  csr_mem[4] &lt;= csr_value_i;
+336                     
+337                         12'h343:
+338        1/1                  csr_mem[5] &lt;= csr_value_i;
+339                     
+340                         /*
+341                          * mip.MSIP, mip.MTIP and mip.MEIP are live read-only reflections
+342                          * of the software, timer and external interrupt sources.
+343                          */
+344                         12'h344: begin
+345                         end
+346                     
+347                         /*
+348                          * Writes to F11-F15 are blocked as illegal in processor_soc.
+349                          * Keep defensive no-op branches here as well.
+350                          */
+351                         12'hF11,
+352                         12'hF12,
+353                         12'hF13,
+354                         12'hF14,
+355                         12'hF15: begin
+356                         end
+357                     
+358                         default: begin
+359                         end
+360                     endcase
+361                             end
+362                         endtask
+363                     
+364                         // CSR read. CSR instructions return the old CSR value to rd.
+365                         always @(*) begin
+366        1/1                  rdata = 32'b0;
+367        1/1                  if (csr_rd)
+368        1/1                      rdata = csr_read_value(csr_addr);
+                        MISSING_ELSE
+369                         end
+370                         // CSR write / exception / interrupt / mret
+371                         always @(posedge clk) begin
+372        1/1                  if (rst) begin
+373        1/1                      csr_mem[0] &lt;= 32'h0000_1800; // MPP=Machine, MIE/MPIE clear
+374        1/1                      csr_mem[1] &lt;= 32'b0;
+375        1/1                      csr_mem[2] &lt;= 32'b0;
+376        1/1                      csr_mem[3] &lt;= 32'b0;
+377        1/1                      csr_mem[4] &lt;= 32'b0;
+378        1/1                      csr_mem[5] &lt;= 32'b0;
+379        1/1                      mscratch   &lt;= 32'b0;
+380                                 
+381                     
+382        1/1                      epc        &lt;= 32'b0;
+383        1/1                      epc_taken  &lt;= 1'b0;
+384                             end
+385                             else begin
+386                                 // Default every cycle
+387        1/1                      epc_taken &lt;= 1'b0;
+388        1/1                      epc       &lt;= pc;
+389                     
+390                                 
+391                                 // CSR write. Exception/interrupt/MRET below have priority and may
+392                                 // overwrite trap-related CSRs in the same cycle.
+393        1/1                      if (csr_wr &amp;&amp; csr_write_enable_effective(csr_funct3, csr_rs1)) begin
+394        1/1                          csr_write_commit(
+395                                         csr_addr,
+396                                         csr_write_value(
+397                                             csr_funct3,
+398                                             csr_read_value(csr_addr),
+399                                             wdata,
+400                                             csr_zimm
+401                                         )
+402                                     );
+403                                 end
+                        MISSING_ELSE
+404                     
+405                                 // Priority 1: synchronous exception
+406        1/1                      if (exception) begin
+407        1/1                          csr_mem[3] &lt;= pc;               // mepc = faulting instruction PC
+408        1/1                          csr_mem[4] &lt;= exception_cause;  // mcause = exception cause
+409        1/1                          csr_mem[5] &lt;= exception_value;  // mtval = instruction/address detail
+410                     
+411        1/1                          epc        &lt;= csr_mem[2];       // redirect to mtvec (direct mode)
+412        1/1                          epc_taken  &lt;= 1'b1;
+413                     
+414                                     // Standard Machine-mode trap-entry stack:
+415                                     // MPIE &lt;- MIE, MIE &lt;- 0, MPP &lt;- Machine (2'b11).
+416        1/1                          csr_mem[0][7]     &lt;= csr_mem[0][3];
+417        1/1                          csr_mem[0][3]     &lt;= 1'b0;
+418        1/1                          csr_mem[0][12:11] &lt;= 2'b11;
+419                                 end
+420                     
+421                                 // Priority 2: interrupt
+422        1/1                      else if (interrupt_take) begin
+423        1/1                          csr_mem[3] &lt;= pc;                       // mepc = interrupted PC
+424        1/1                          csr_mem[4] &lt;= 32'h80000000 | selected_irq_cause; // interrupt mcause
+425        1/1                          csr_mem[5] &lt;= 32'b0;                     // mtval is zero for interrupts
+426                     
+427        1/1                          epc        &lt;= csr_mem[2];               // redirect to mtvec
+428        1/1                          epc_taken  &lt;= 1'b1;
+429                     
+430                                     // Standard Machine-mode interrupt-entry stack.
+431        1/1                          csr_mem[0][7]     &lt;= csr_mem[0][3];
+432        1/1                          csr_mem[0][3]     &lt;= 1'b0;
+433        1/1                          csr_mem[0][12:11] &lt;= 2'b11;
+434                                 end
+435                     
+436                                 // Priority 3: MRET
+437        1/1                      else if (is_mret) begin
+438        1/1                          epc_taken &lt;= 1'b1;
+439        1/1                          epc       &lt;= csr_mem[3]; // return to mepc
+440                     
+441                                     // Standard MRET stack restore:
+442                                     // MIE &lt;- MPIE, MPIE &lt;- 1, MPP &lt;- least privilege (2'b00).
+443        1/1                          csr_mem[0][3]     &lt;= csr_mem[0][7];
+444        1/1                          csr_mem[0][7]     &lt;= 1'b1;
+445        1/1                          csr_mem[0][12:11] &lt;= 2'b11;
+446                     
+447                                     
+448                                 end
+                        MISSING_ELSE
+</pre>
+<hr>
+<a name="inst_tag_8_Cond"></a>
+<b>Cond Coverage for Instance : <a href="mod7.html#inst_tag_8" >tb_core_sanity.csr_dut</a></b><br clear=all>
+<table class="noborder">
+<col width="122">
+<col span="3" width="82">
+<tr><th></th><th>Total</th><th>Covered</th><th>Percent</th></tr>
+<tr class="s8"><td class="lf">Conditions</td><td>43</td><td>37</td><td>86.05</td></tr>
+<tr class="s8"><td class="lf">Logical</td><td>43</td><td>37</td><td>86.05</td></tr>
+<tr class="wht"><td class="lf">Non-Logical</td><td>0</td><td>0</td><td></td></tr>
+<tr class="wht"><td class="lf">Event</td><td>0</td><td>0</td><td></td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       184
+ EXPRESSION (external_irq_pending &amp;&amp; ext_int_en &amp;&amp; global_int_en)
+             ----------1---------    -----2----    ------3------
+</pre>
+<table class="noborder">
+<col span="3" width="40">
+<tr><th>-1-</th><th>-2-</th><th>-3-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       189
+ EXPRESSION (software_irq_pending &amp;&amp; software_int_en &amp;&amp; global_int_en &amp;&amp; ((!ext_irq_take)))
+             ----------1---------    -------2-------    ------3------    --------4--------
+</pre>
+<table class="noborder">
+<col span="4" width="40">
+<tr><th>-1-</th><th>-2-</th><th>-3-</th><th>-4-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td>1</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       195
+ EXPRESSION (timer_irq_pending &amp;&amp; timer_int_en &amp;&amp; global_int_en &amp;&amp; ((!ext_irq_take)) &amp;&amp; ((!software_irq_take)))
+             --------1--------    ------2-----    ------3------    --------4--------    -----------5----------
+</pre>
+<table class="noborder">
+<col span="5" width="40">
+<tr><th>-1-</th><th>-2-</th><th>-3-</th><th>-4-</th><th>-5-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>1</td><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       202
+ EXPRESSION (ext_irq_take | software_irq_take | timer_irq_take)
+             ------1-----   --------2--------   -------3------
+</pre>
+<table class="noborder">
+<col span="3" width="40">
+<tr><th>-1-</th><th>-2-</th><th>-3-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>0</td><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td>0</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       205
+ EXPRESSION (ext_irq_take ? 32'd11 : (software_irq_take ? 32'd3 : 32'd7))
+             ------1-----
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       205
+ SUB-EXPRESSION (software_irq_take ? 32'd3 : 32'd7)
+                 --------1--------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       214
+ EXPRESSION (interrupt_take &amp;&amp; ((!exception)))
+             -------1------    -------2------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       215
+ EXPRESSION (ext_irq_take &amp;&amp; ((!exception)))
+             ------1-----    -------2------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       216
+ EXPRESSION (software_irq_take &amp;&amp; ((!exception)))
+             --------1--------    -------2------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       217
+ EXPRESSION (timer_irq_take &amp;&amp; ((!exception)))
+             -------1------    -------2------
+</pre>
+<table class="noborder">
+<col span="2" width="40">
+<tr><th>-1-</th><th>-2-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td>1</td><td class="lf">Covered</td></tr>
+<tr class="uRed"><td>1</td><td>0</td><td class="lf">Not Covered</td></tr>
+<tr class="uGreen"><td>1</td><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       255
+ EXPRESSION (rs1_i != 5'b0)
+            -------1-------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       256
+ EXPRESSION (rs1_i != 5'b0)
+            -------1-------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       258
+ EXPRESSION (rs1_i != 5'b0)
+            -------1-------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<br clear=all>
+<pre class="code"> LINE       259
+ EXPRESSION (rs1_i != 5'b0)
+            -------1-------
+</pre>
+<table class="noborder">
+<col width="40">
+<tr><th>-1-</th><th>Status</th></tr>
+<tr class="uGreen"><td>0</td><td class="lf">Covered</td></tr>
+<tr class="uGreen"><td>1</td><td class="lf">Covered</td></tr>
+</table>
+<hr>
+<a name="inst_tag_8_Toggle"></a>
+<b>Toggle Coverage for Instance : <a href="mod7.html#inst_tag_8" >tb_core_sanity.csr_dut</a></b><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s7">
+<td>Totals</td>
+<td class="rt">49</td>
+<td class="rt">35</td>
+<td class="rt">71.43 </td>
+</tr><tr class="s5">
+<td>Total Bits</td>
+<td class="rt">1248</td>
+<td class="rt">698</td>
+<td class="rt">55.93 </td>
+</tr><tr class="s5">
+<td nowrap>Total Bits 0->1</td>
+<td class="rt">624</td>
+<td class="rt">348</td>
+<td class="rt">55.77 </td>
+</tr><tr class="s5">
+<td nowrap>Total Bits 1->0</td>
+<td class="rt">624</td>
+<td class="rt">350</td>
+<td class="rt">56.09 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s6">
+<td>Ports</td>
+<td class="rt">22</td>
+<td class="rt">15</td>
+<td class="rt">68.18 </td>
+</tr><tr class="s5">
+<td>Port Bits</td>
+<td class="rt">540</td>
+<td class="rt">288</td>
+<td class="rt">53.33 </td>
+</tr><tr class="s5">
+<td nowrap>Port Bits 0->1</td>
+<td class="rt">270</td>
+<td class="rt">143</td>
+<td class="rt">52.96 </td>
+</tr><tr class="s5">
+<td nowrap>Port Bits 1->0</td>
+<td class="rt">270</td>
+<td class="rt">145</td>
+<td class="rt">53.70 </td>
+</tr></table><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80></th><th nowrap width=80></th><th nowrap width=80></th></tr><tr class="s7">
+<td>Signals</td>
+<td class="rt">27</td>
+<td class="rt">20</td>
+<td class="rt">74.07 </td>
+</tr><tr class="s5">
+<td>Signal Bits</td>
+<td class="rt">708</td>
+<td class="rt">410</td>
+<td class="rt">57.91 </td>
+</tr><tr class="s5">
+<td nowrap>Signal Bits 0->1</td>
+<td class="rt">354</td>
+<td class="rt">205</td>
+<td class="rt">57.91 </td>
+</tr><tr class="s5">
+<td nowrap>Signal Bits 1->0</td>
+<td class="rt">354</td>
+<td class="rt">205</td>
+<td class="rt">57.91 </td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Port Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td><td class="alfsrt">Direction</td></tr><tr>
+<td>clk</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>rst</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>addr[31:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>wdata[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc[2:1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc[3]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc[4]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc[5]</td>
+<td class="s3 cl">No</td>
+<td class="s9 cl">Yes</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc[6]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc[7]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc[10:8]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>pc[31:11]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>timer_irq_pending</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>software_irq_pending</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>external_irq_pending</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_cause[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_cause[1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_cause[31:2]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_value[3:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_value[4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_value[7:5]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_value[8]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_value[13:9]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_value[14]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_value[16:15]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_value[17]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_value[19:18]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_value[20]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_value[21]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_value[22]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_value[23]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_value[24]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_value[28:25]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_value[29]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>exception_value[31:30]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>csr_rd</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>csr_wr</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>is_mret</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>inst[1:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>inst[3:2]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>inst[7:4]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>inst[11:8]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>INPUT</td>
+</tr><tr>
+<td>inst[31:12]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>INPUT</td>
+</tr><tr>
+<td>rdata[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>epc[0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>epc[2:1]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>epc[3]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>epc[6:4]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>epc[7]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>epc[10:8]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>epc[31:11]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>epc_taken</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>irq_taken</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>timer_irq_taken</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>software_irq_taken</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr><tr>
+<td>external_irq_taken</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td>OUTPUT</td>
+</tr></table><br clear=all>
+<table align=left class="sortable noborder">
+<caption><b>Signal Details</b></caption>
+<tr class="sortablehead">
+<td class="alfsrt">Name</td><td class="alfsrt">Toggle</td><td class="alfsrt">Toggle 1->0</td><td class="alfsrt">Toggle 0->1</td></tr><tr>
+<td>mscratch[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>csr_addr[11:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>csr_funct3[2:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>csr_rs1[4:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>csr_zimm[4:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>csr_zimm[31:5]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mstatus_csr_write</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mstatus_write_value[2:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mstatus_write_value[3]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mstatus_write_value[6:4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mstatus_write_value[7]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mstatus_write_value[31:8]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mie_csr_write</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mie_write_value[2:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mie_write_value[3]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mie_write_value[6:4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mie_write_value[7]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mie_write_value[10:8]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mie_write_value[11]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mie_write_value[31:12]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mtvec_csr_write</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mtvec_write_value[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mtvec_write_value[31:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mepc_csr_write</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mcause_csr_write</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mtval_csr_write</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mepc_write_value[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mepc_write_value[31:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mcause_write_value[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mtval_write_value[31:0]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>global_int_en</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>software_int_en</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>timer_int_en</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>ext_int_en</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>timer_irq_take</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>software_irq_take</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>ext_irq_take</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>interrupt_take</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mip_value[2:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mip_value[3]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mip_value[6:4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mip_value[7]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mip_value[10:8]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>mip_value[11]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>mip_value[31:12]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>selected_irq_cause[1:0]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr><tr>
+<td>selected_irq_cause[3:2]</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+<td class="s9 cl">Yes</td>
+</tr><tr>
+<td>selected_irq_cause[31:4]</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+<td class="s3 cl">No</td>
+</tr></table><br clear=all>
+<hr>
+<a name="inst_tag_8_Branch"></a>
+<b>Branch Coverage for Instance : <a href="mod7.html#inst_tag_8" >tb_core_sanity.csr_dut</a></b><br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=120></th><th nowrap width=80>Line No.</th><th nowrap width=80>Total</th><th nowrap width=80>Covered</th><th nowrap width=80>Percent</th></tr><tr class="s9">
+<td>Branches</td>
+<td></td>
+<td class="rt">60</td>
+<td class="rt">57</td>
+<td class="rt">95.00 </td>
+</tr><tr class="s10">
+<td>TERNARY</td>
+<td class="rt">205</td>
+<td class="rt">3</td>
+<td class="rt">3</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td>IF</td>
+<td class="rt">367</td>
+<td class="rt">2</td>
+<td class="rt">2</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td>IF</td>
+<td class="rt">372</td>
+<td class="rt">7</td>
+<td class="rt">7</td>
+<td class="rt">100.00</td>
+</tr><tr class="s9">
+<td>CASE</td>
+<td class="rt">304</td>
+<td class="rt">12</td>
+<td class="rt">11</td>
+<td class="rt">91.67 </td>
+</tr><tr class="s10">
+<td>CASE</td>
+<td class="rt">221</td>
+<td class="rt">16</td>
+<td class="rt">16</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td>CASE</td>
+<td class="rt">253</td>
+<td class="rt">7</td>
+<td class="rt">7</td>
+<td class="rt">100.00</td>
+</tr><tr class="s10">
+<td>CASE</td>
+<td class="rt">271</td>
+<td class="rt">7</td>
+<td class="rt">7</td>
+<td class="rt">100.00</td>
+</tr><tr class="s6">
+<td>CASE</td>
+<td class="rt">288</td>
+<td class="rt">6</td>
+<td class="rt">4</td>
+<td class="rt">66.67 </td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+205        assign selected_irq_cause =
+                                      
+206            ext_irq_take      ? 32'd11 :
+                                 <font color = "green">-1-</font>  
+                                 <font color = "green">==></font>  
+207            software_irq_take ? 32'd3  :
+                                 <font color = "green">-2-</font>  
+                                 <font color = "green">==></font>  
+                                 <font color = "green">==></font>  
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+367                if (csr_rd)
+                   <font color = "green">-1-</font>  
+368                    rdata = csr_read_value(csr_addr);
+           <font color = "green">            ==></font>
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+372                if (rst) begin
+                   <font color = "green">-1-</font>  
+373                    csr_mem[0] <= 32'h0000_1800; // MPP=Machine, MIE/MPIE clear
+           <font color = "green">            ==></font>
+374                    csr_mem[1] <= 32'b0;
+375                    csr_mem[2] <= 32'b0;
+376                    csr_mem[3] <= 32'b0;
+377                    csr_mem[4] <= 32'b0;
+378                    csr_mem[5] <= 32'b0;
+379                    mscratch   <= 32'b0;
+380                    
+381        
+382                    epc        <= 32'b0;
+383                    epc_taken  <= 1'b0;
+384                end
+385                else begin
+386                    // Default every cycle
+387                    epc_taken <= 1'b0;
+388                    epc       <= pc;
+389        
+390                    
+391                    // CSR write. Exception/interrupt/MRET below have priority and may
+392                    // overwrite trap-related CSRs in the same cycle.
+393                    if (csr_wr && csr_write_enable_effective(csr_funct3, csr_rs1)) begin
+                       <font color = "green">-2-</font>  
+394                        csr_write_commit(
+           <font color = "green">                ==></font>
+395                            csr_addr,
+396                            csr_write_value(
+397                                csr_funct3,
+398                                csr_read_value(csr_addr),
+399                                wdata,
+400                                csr_zimm
+401                            )
+402                        );
+403                    end
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+404        
+405                    // Priority 1: synchronous exception
+406                    if (exception) begin
+                       <font color = "green">-3-</font>  
+407                        csr_mem[3] <= pc;               // mepc = faulting instruction PC
+           <font color = "green">                ==></font>
+408                        csr_mem[4] <= exception_cause;  // mcause = exception cause
+409                        csr_mem[5] <= exception_value;  // mtval = instruction/address detail
+410        
+411                        epc        <= csr_mem[2];       // redirect to mtvec (direct mode)
+412                        epc_taken  <= 1'b1;
+413        
+414                        // Standard Machine-mode trap-entry stack:
+415                        // MPIE <- MIE, MIE <- 0, MPP <- Machine (2'b11).
+416                        csr_mem[0][7]     <= csr_mem[0][3];
+417                        csr_mem[0][3]     <= 1'b0;
+418                        csr_mem[0][12:11] <= 2'b11;
+419                    end
+420        
+421                    // Priority 2: interrupt
+422                    else if (interrupt_take) begin
+                            <font color = "green">-4-</font>  
+423                        csr_mem[3] <= pc;                       // mepc = interrupted PC
+           <font color = "green">                ==></font>
+424                        csr_mem[4] <= 32'h80000000 | selected_irq_cause; // interrupt mcause
+425                        csr_mem[5] <= 32'b0;                     // mtval is zero for interrupts
+426        
+427                        epc        <= csr_mem[2];               // redirect to mtvec
+428                        epc_taken  <= 1'b1;
+429        
+430                        // Standard Machine-mode interrupt-entry stack.
+431                        csr_mem[0][7]     <= csr_mem[0][3];
+432                        csr_mem[0][3]     <= 1'b0;
+433                        csr_mem[0][12:11] <= 2'b11;
+434                    end
+435        
+436                    // Priority 3: MRET
+437                    else if (is_mret) begin
+                            <font color = "green">-5-</font>  
+438                        epc_taken <= 1'b1;
+           <font color = "green">                ==></font>
+439                        epc       <= csr_mem[3]; // return to mepc
+440        
+441                        // Standard MRET stack restore:
+442                        // MIE <- MPIE, MPIE <- 1, MPP <- least privilege (2'b00).
+443                        csr_mem[0][3]     <= csr_mem[0][7];
+444                        csr_mem[0][7]     <= 1'b1;
+445                        csr_mem[0][12:11] <= 2'b11;
+446        
+447                        
+448                    end
+                       MISSING_ELSE
+           <font color = "green">            ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>-2-</th><th nowrap width=80>-3-</th><th nowrap width=80>-4-</th><th nowrap width=80>-5-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center>1</td>
+<td align=center nowrap>-</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center>1</td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>0</td>
+<td align=center nowrap>-</td>
+<td align=center>0</td>
+<td align=center>0</td>
+<td align=center>0</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+304         case (csr_addr_i)
+            <font color = "red">-1-</font>  
+305            12'h300:
+306                csr_mem[0] <= csr_warl_value(csr_addr_i, csr_value_i);
+           <font color = "green">        ==></font>
+307        
+308            /*
+309             * misa is hardwired to zero. Since misa is a WARL CSR,
+310             * writes are accepted but have no architectural effect.
+311             */
+312            12'h301: begin
+           <font color = "green">    ==></font>
+313            end
+314        
+315            12'h304:
+316                csr_mem[1] <= csr_warl_value(csr_addr_i, csr_value_i);
+           <font color = "green">        ==></font>
+317        
+318            12'h305:
+319                csr_mem[2] <= csr_warl_value(csr_addr_i, csr_value_i);
+           <font color = "green">        ==></font>
+320        
+321        
+322            /*
+323             * mstatush is implemented as WARL zero. Writes are legal and have
+324             * no architectural effect.
+325             */
+326            12'h310: begin
+           <font color = "green">    ==></font>
+327            end
+328            12'h340:
+329                mscratch <= csr_value_i;
+           <font color = "green">        ==></font>
+330        
+331            12'h341:
+332                csr_mem[3] <= csr_warl_value(csr_addr_i, csr_value_i);
+           <font color = "green">        ==></font>
+333        
+334            12'h342:
+335                csr_mem[4] <= csr_value_i;
+           <font color = "green">        ==></font>
+336        
+337            12'h343:
+338                csr_mem[5] <= csr_value_i;
+           <font color = "green">        ==></font>
+339        
+340            /*
+341             * mip.MSIP, mip.MTIP and mip.MEIP are live read-only reflections
+342             * of the software, timer and external interrupt sources.
+343             */
+344            12'h344: begin
+           <font color = "green">    ==></font>
+345            end
+346        
+347            /*
+348             * Writes to F11-F15 are blocked as illegal in processor_soc.
+349             * Keep defensive no-op branches here as well.
+350             */
+351            12'hF11,
+           <font color = "green">    ==></font>
+352            12'hF12,
+353            12'hF13,
+354            12'hF14,
+355            12'hF15: begin
+356            end
+357        
+358            default: begin
+           <font color = "red">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>12'h300 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h301 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h304 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h305 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h310 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h340 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h341 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h342 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h343 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h344 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'hf11 12'hf12 12'hf13 12'hf14 12'hf15 </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>default</td>
+<td>Not Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+221        case (csr_addr_i)
+           <font color = "green">-1-</font>  
+222            // Machine trap setup
+223            12'h300: csr_read_value = csr_mem[0];       // mstatus
+           <font color = "green">    ==></font>
+224            12'h301: csr_read_value = MISA_VALUE;       // misa
+           <font color = "green">    ==></font>
+225            12'h304: csr_read_value = csr_mem[1];       // mie
+           <font color = "green">    ==></font>
+226            12'h305: csr_read_value = csr_mem[2];       // mtvec
+           <font color = "green">    ==></font>
+227            12'h310: csr_read_value = MSTATUSH_VALUE; // mstatush (WARL zero)
+           <font color = "green">    ==></font>
+228        
+229            // Machine trap handling
+230            12'h340: csr_read_value = mscratch;         // mscratch
+           <font color = "green">    ==></font>
+231            12'h341: csr_read_value = csr_mem[3];       // mepc
+           <font color = "green">    ==></font>
+232            12'h342: csr_read_value = csr_mem[4];       // mcause
+           <font color = "green">    ==></font>
+233            12'h343: csr_read_value = csr_mem[5];       // mtval
+           <font color = "green">    ==></font>
+234            12'h344: csr_read_value = mip_value;        // mip
+           <font color = "green">    ==></font>
+235        
+236            // Machine information and configuration
+237            12'hF11: csr_read_value = MVENDORID_VALUE;  // mvendorid
+           <font color = "green">    ==></font>
+238            12'hF12: csr_read_value = MARCHID_VALUE;    // marchid
+           <font color = "green">    ==></font>
+239            12'hF13: csr_read_value = MIMPID_VALUE;     // mimpid
+           <font color = "green">    ==></font>
+240            12'hF14: csr_read_value = MHARTID_VALUE;    // mhartid
+           <font color = "green">    ==></font>
+241            12'hF15: csr_read_value = MCONFIGPTR_VALUE; // mconfigptr
+           <font color = "green">    ==></font>
+242        
+243            default: csr_read_value = 32'b0;
+           <font color = "green">    ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>12'h300 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h301 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h304 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h305 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h310 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h340 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h341 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h342 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h343 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h344 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'hf11 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'hf12 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'hf13 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'hf14 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'hf15 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>default</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+253                    case (funct3_i)
+                       <font color = "green">-1-</font>  
+254                        3'b001: csr_write_enable_effective = 1'b1;              // CSRRW
+           <font color = "green">                ==></font>
+255                        3'b010: csr_write_enable_effective = (rs1_i != 5'd0);   // CSRRS
+           <font color = "green">                ==></font>
+256                        3'b011: csr_write_enable_effective = (rs1_i != 5'd0);   // CSRRC
+           <font color = "green">                ==></font>
+257                        3'b101: csr_write_enable_effective = 1'b1;              // CSRRWI
+           <font color = "green">                ==></font>
+258                        3'b110: csr_write_enable_effective = (rs1_i != 5'd0);   // CSRRSI, zimm field
+           <font color = "green">                ==></font>
+259                        3'b111: csr_write_enable_effective = (rs1_i != 5'd0);   // CSRRCI, zimm field
+           <font color = "green">                ==></font>
+260                        default: csr_write_enable_effective = 1'b0;
+           <font color = "green">                ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>3'b001 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>3'b010 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>3'b011 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>3'b101 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>3'b110 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>3'b111 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>default</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+271                    case (funct3_i)
+                       <font color = "green">-1-</font>  
+272                        3'b001: csr_write_value = rs1_value_i;                  // CSRRW
+           <font color = "green">                ==></font>
+273                        3'b010: csr_write_value = old_value_i | rs1_value_i;    // CSRRS
+           <font color = "green">                ==></font>
+274                        3'b011: csr_write_value = old_value_i & ~rs1_value_i;   // CSRRC
+           <font color = "green">                ==></font>
+275                        3'b101: csr_write_value = zimm_value_i;                 // CSRRWI
+           <font color = "green">                ==></font>
+276                        3'b110: csr_write_value = old_value_i | zimm_value_i;   // CSRRSI
+           <font color = "green">                ==></font>
+277                        3'b111: csr_write_value = old_value_i & ~zimm_value_i;  // CSRRCI
+           <font color = "green">                ==></font>
+278                        default: csr_write_value = old_value_i;
+           <font color = "green">                ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>3'b001 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>3'b010 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>3'b011 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>3'b101 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>3'b110 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>3'b111 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>default</td>
+<td>Covered</td>
+</tr></table><br clear=all>
+<pre class="code"><br clear=all>
+288                    case (csr_addr_i)
+                       <font color = "red">-1-</font>  
+289                        12'h300: csr_warl_value = (value_i & 32'h0000_0888) | 32'h0000_1800; // MPP fixed M
+           <font color = "green">                ==></font>
+290                        12'h304: csr_warl_value = value_i & 32'h0000_0888; // MEIE/MTIE/MSIE
+           <font color = "green">                ==></font>
+291                        12'h305: csr_warl_value = value_i & 32'hffff_fffc; // direct mtvec
+           <font color = "green">                ==></font>
+292                        12'h310: csr_warl_value = 32'h0000_0000; // mstatush WARL zero
+           <font color = "red">                ==></font>
+293                        12'h341: csr_warl_value = value_i & 32'hffff_fffc; // aligned mepc
+           <font color = "green">                ==></font>
+294                        
+295                        default: csr_warl_value = value_i;
+           <font color = "red">                ==></font>
+</pre>
+<br clear=all>
+<span class=repname>Branches:</span>
+<br clear=all>
+<table align=left class="noborder">
+<tr>
+<th nowrap width=80>-1-</th><th nowrap width=80>Status</th></tr><tr class="uGreen">
+<td align=center>12'h300 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h304 </td>
+<td>Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h305 </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>12'h310 </td>
+<td>Not Covered</td>
+</tr><tr class="uGreen">
+<td align=center>12'h341 </td>
+<td>Covered</td>
+</tr><tr class="uRed">
+<td align=center>default</td>
+<td>Not Covered</td>
+</tr></table><br clear=all>
+</div>
+</div>
+<div class="ui-layout-center-inner-north">
+<div id="center-bread-crumb" class="breadCrumb module urg-margin-bottom">
+  <ul name="inst_tag_7">
+    <li>
+      <a href="#inst_tag_7_Line">Line</a>    </li>
+    <li>
+      <a href="#inst_tag_7_Cond">Cond</a>    </li>
+    <li>
+      <a href="#inst_tag_7_Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#inst_tag_7_Branch">Branch</a>    </li>
+  </ul>
+  <ul name="inst_tag_8">
+    <li>
+      <a href="#inst_tag_8_Line">Line</a>    </li>
+    <li>
+      <a href="#inst_tag_8_Cond">Cond</a>    </li>
+    <li>
+      <a href="#inst_tag_8_Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#inst_tag_8_Branch">Branch</a>    </li>
+  </ul>
+  <ul name="tag_csr_reg">
+    <li>
+      <a href="#Line">Line</a>    </li>
+    <li>
+      <a href="#Cond">Cond</a>    </li>
+    <li>
+      <a href="#Toggle">Toggle</a>    </li>
+    <li>
+      <a href="#Branch">Branch</a>    </li>
+  </ul>
+</div>
+</div>
+</div>
+<div class="ui-layout-south">
+<table align=center><tr><td class="s0 cl">0%</td>
+<td class="s1 cl">10%</td>
+<td class="s2 cl">20%</td>
+<td class="s3 cl">30%</td>
+<td class="s4 cl">40%</td>
+<td class="s5 cl">50%</td>
+<td class="s6 cl">60%</td>
+<td class="s7 cl">70%</td>
+<td class="s8 cl">80%</td>
+<td class="s9 cl">90%</td>
+<td class="s10 cl">100%</td></tr></table></div>
+</body>
+</html>

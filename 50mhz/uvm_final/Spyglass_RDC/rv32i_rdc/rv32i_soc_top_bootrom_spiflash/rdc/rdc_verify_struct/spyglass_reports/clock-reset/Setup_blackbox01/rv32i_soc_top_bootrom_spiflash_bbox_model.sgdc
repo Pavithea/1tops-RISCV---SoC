@@ -1,0 +1,8 @@
+###### Add Constraints for Black-Box: SPRAM_1024x36 ######
+###### Clocks in Black-Box: CE ######
+abstract_port -module SPRAM_1024x36 -ports O[0:35] -clock CE
+abstract_port -module SPRAM_1024x36 -ports A[0:9] -clock CE
+abstract_port -module SPRAM_1024x36 -ports WEB -clock CE
+abstract_port -module SPRAM_1024x36 -ports CSB -clock CE
+abstract_port -module SPRAM_1024x36 -ports I[0:31] -clock CE
+

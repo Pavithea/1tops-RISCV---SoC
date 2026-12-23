@@ -1,0 +1,5 @@
+//
+// File created by:  xrun
+// Do not modify this file
+
+s1::(01Aug2026:19:53:13):( xrun -64bit -f verification/scripts/rtl_sim.f rtl/spi_flash_model.v verification/tb/tb_full_soc_bad_magic_spi_boot.v -top tb_full_soc_bad_magic_spi_boot +FLASH_HEX=verification/models/bad_magic_boot.hex -xmlibdirname verification/out/xcelium_bad_magic_boot.d -logfile verification/logs/tb_full_soc_bad_magic_spi_boot.log )

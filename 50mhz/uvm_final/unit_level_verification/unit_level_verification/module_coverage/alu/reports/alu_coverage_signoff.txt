@@ -1,0 +1,29 @@
+============================================================
+ ALU UNIT COVERAGE SIGNOFF
+============================================================
+
+COVERAGE RESULTS
+------------------------------------------------------------
+Block coverage       : 13/13   (100.00%)
+Expression coverage  : 20/20   (100.00%)
+Toggle coverage      : 266/266 (100.00%)
+Functional coverage  : 293/293 (100.00%)
+Assertions covered   : 9/9     (100.00%)
+Assertion failures   : 0
+
+COVERAGE EXCLUSIONS
+------------------------------------------------------------
+None.
+
+VERIFICATION STATUS
+------------------------------------------------------------
+All ALU operations, comparison results, shift operations,
+invalid ALU operation handling, arithmetic datapath activity,
+functional coverage bins and assertion properties were covered.
+
+FINAL STATUS
+------------------------------------------------------------
+ALU UNIT COVERAGE SIGNOFF: PASS
+
+No ALU RTL modification or coverage exclusion is required.
+============================================================

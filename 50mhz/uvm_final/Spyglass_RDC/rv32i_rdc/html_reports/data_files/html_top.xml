@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<html_top xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+   xsi:noNamespaceSchemaLocation="file://Dashboard/html_top.xsd">
+<!-- This file schema is internal to SpyGlass DashBoard and subject to change in future without notice --> 
+<top name="rv32i_soc_top_bootrom_spiflash"/>
+<goals>
+<goal name="rdc/rdc_verify_struct" link="data_files/rv32i_soc_top_bootrom_spiflash_rdc-rdc_verify_struct_summary.xml" />
+</goals>
+</html_top>

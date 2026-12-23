@@ -1,0 +1,5 @@
+INPUT@@/home/user/Documents/1tops/Spyglass_RDC/rv32i_rdc/rv32i_soc_top_bootrom_spiflash/Design_Read/spyglass_reports@@/home/user/Documents/1tops/Spyglass_RDC/rv32i_rdc/html_reports/data_files/@@rv32i_soc_top_bootrom_spiflash@@Design_Read@@
+COPY@@/home/user/Documents/1tops/Spyglass_RDC/rv32i_rdc/rv32i_soc_top_bootrom_spiflash/Design_Read/spyglass_reports/moresimple.rpt@@data_files/rv32i_soc_top_bootrom_spiflash_Design_Read_moresimple.rpt@@
+COPY@@/home/user/Documents/1tops/Spyglass_RDC/rv32i_rdc/rv32i_soc_top_bootrom_spiflash/Design_Read/spyglass_reports/no_msg_reporting_rules.rpt@@data_files/rv32i_soc_top_bootrom_spiflash_Design_Read_no_msg_reporting_rules.rpt@@
+PROCESS@@SpyGlass
+COPY@@/home/user/Documents/1tops/Spyglass_RDC/rv32i_rdc/rv32i_soc_top_bootrom_spiflash/Design_Read/spyglass.log@@data_files/rv32i_soc_top_bootrom_spiflash_Design_Read_spyglass.log@@

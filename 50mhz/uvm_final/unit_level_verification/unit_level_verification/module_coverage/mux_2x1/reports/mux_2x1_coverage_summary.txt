@@ -1,0 +1,77 @@
+MUX_2X1 MODULE-LEVEL COVERAGE SIGNOFF
+================================================================================
+
+MODULE                  : mux_2x1
+DUT INSTANCE            : tb_mux_2x1.dut
+SIMULATOR               : Xcelium 22.09-s003
+TEST SEED               : 1
+
+TEST RESULTS
+--------------------------------------------------------------------------------
+DIRECTED TESTS          : 16
+RANDOM TESTS            : 10000
+TOTAL TESTS             : 10016
+PASSED                  : 10016
+FAILED                  : 0
+TEST STATUS             : PASS
+
+CODE COVERAGE
+--------------------------------------------------------------------------------
+BLOCK COVERED           : 4
+BLOCK TOTAL             : 4
+BLOCK PERCENT           : 100.00%
+BLOCK STATUS            : PASS
+
+EXPRESSION COVERAGE     : NOT APPLICABLE
+REASON                  : No scoreable RTL expression scopes were generated for
+                          the case-based mux implementation.
+
+TOGGLE COVERAGE
+--------------------------------------------------------------------------------
+DUT PORTS CHECKED       : in_0[31:0], in_1[31:0], select_line, out[31:0]
+0-TO-1 TRANSITIONS      : ALL COVERED
+1-TO-0 TRANSITIONS      : ALL COVERED
+TOGGLE PERCENT          : 100.00%
+TOGGLE STATUS           : PASS
+
+FSM COVERAGE
+--------------------------------------------------------------------------------
+FSM COUNT               : 0
+FSM COVERAGE            : NOT APPLICABLE
+REASON                  : mux_2x1 contains no state machine.
+
+FUNCTIONAL COVERAGE
+--------------------------------------------------------------------------------
+cp_select               : 2/2 bins covered
+cp_equal_inputs         : 2/2 bins covered
+cp_selected_class       : 3/3 bins covered
+cp_output_class         : zero, ones and other classes exercised
+cross_select_class      : 6/6 bins covered
+FUNCTIONAL STATUS       : PASS
+
+ASSERTION COVERAGE
+--------------------------------------------------------------------------------
+ASSERTIONS              : 6
+ASSERTIONS EXERCISED    : 6
+ASSERTION FAILURES      : 0
+
+a_mux_output_correct    : PASS, 10016 passes, 0 failures
+a_select_in_0           : PASS, 4959 passes, 0 failures
+a_select_in_1           : PASS, 5055 passes, 0 failures
+a_select_x_defaults_in_0: PASS, 1 pass, 0 failures
+a_select_z_defaults_in_0: PASS, 1 pass, 0 failures
+a_equal_inputs          : PASS, 2 passes, 0 failures
+
+ASSERTION STATUS        : PASS
+
+DATABASE
+--------------------------------------------------------------------------------
+WORK DIRECTORY          : module_coverage/mux_2x1/cov_work
+TEST DATABASE           : mux_2x1_seed_1
+UCIS DETAIL REPORT      : module_coverage/mux_2x1/logs/ucis_traverse_seed_1.txt
+SIMULATION LOG          : module_coverage/mux_2x1/logs/compile_sim_seed_1.log
+
+RTL MODIFIED            : NO
+EXISTING CORE DATABASES : PRESERVED
+OVERALL MODULE SIGNOFF  : PASS
+================================================================================

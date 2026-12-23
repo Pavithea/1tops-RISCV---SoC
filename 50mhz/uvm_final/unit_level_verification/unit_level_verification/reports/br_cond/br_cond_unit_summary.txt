@@ -1,0 +1,14 @@
+RV32I BRANCH CONDITION UNIT VERIFICATION
+Date          : 2026-07-24
+Simulator     : Xcelium 22.09-s003
+RTL           : rtl/br_cond.v
+Testbench     : tb/tb_br_cond.v
+
+Directed tests : 38
+Random tests   : 100000
+Total tests    : 100038
+Pass count     : 100038
+Fail count     : 0
+Initial seed   : 1
+[PASS] BR_COND UNIT SIGNOFF
+* TEST PASS *

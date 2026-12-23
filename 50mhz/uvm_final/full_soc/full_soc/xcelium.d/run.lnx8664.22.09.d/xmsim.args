@@ -1,0 +1,27 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++FLASH_HEX=verification/models/valid_boot.hex
+-COVOVERWRITE
+-COVWORKDIR
+verification/out/full_soc_sva_cov
+-COVTEST
+valid_spi_boot
+-MESSAGES
++EMGRLOG
+xrun.log
+-XLSTIME
+1786100862
+-XLKEEP
+-XLMODE
+./xcelium.d/run.lnx8664.22.09.d
+-RUNMODE
+-CDSLIB
+./xcelium.d/run.lnx8664.22.09.d/cds.lib
+-HDLVAR
+./xcelium.d/run.lnx8664.22.09.d/hdl.var
+-XLNAME
+xrun
+-XLVERSION
+"TOOL:	xrun(64)	22.09-s003"

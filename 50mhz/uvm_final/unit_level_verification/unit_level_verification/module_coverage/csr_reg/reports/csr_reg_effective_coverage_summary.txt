@@ -1,0 +1,18 @@
+============================================================
+ CSR_REG EFFECTIVE COVERAGE SUMMARY
+============================================================
+BLOCK RAW          : 66/68     (97.06%)
+BLOCK EXCLUDED     : 2 structurally unreachable blocks
+BLOCK EFFECTIVE    : 66/66     (100.00%)
+
+EXPRESSION         : 3/3       (100.00%)
+
+TOGGLE RAW         : 1208/1632 (74.02%)
+TOGGLE EXCLUDED    : 424 structurally constant transitions
+TOGGLE EFFECTIVE   : 1208/1208 (100.00%)
+
+FUNCTIONAL         : 68/68     (100.00%)
+ASSERTIONS         : 22/22     (100.00%)
+COVER PROPERTIES   : 6/6       (100.00%)
+ASSERT FAIL        : 0
+============================================================

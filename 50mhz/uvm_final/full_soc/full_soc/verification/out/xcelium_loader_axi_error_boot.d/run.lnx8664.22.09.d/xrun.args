@@ -1,0 +1,16 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-64bit
+-f
+verification/scripts/rtl_sim.f
+rtl/spi_flash_model.v
+verification/tb/tb_full_soc_loader_axi_error_boot.v
+-top
+tb_full_soc_loader_axi_error_boot
++FLASH_HEX=verification/models/valid_boot.hex
+-xmlibdirname
+verification/out/xcelium_loader_axi_error_boot.d
+-logfile
+verification/logs/tb_full_soc_loader_axi_error_boot.log

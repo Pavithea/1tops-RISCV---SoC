@@ -1,0 +1,81 @@
+
+Discarded input sections
+
+ .text          0x00000000        0x0 /tmp/cc8FjB9x.o
+ .data          0x00000000        0x0 /tmp/cc8FjB9x.o
+ .bss           0x00000000        0x0 /tmp/cc8FjB9x.o
+ .data          0x00000000        0x0 /tmp/cckInBEn.o
+ .bss           0x00000000        0x0 /tmp/cckInBEn.o
+ .data          0x00000000        0x0 /tmp/cchtKCmf.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+PROG             0x00010000         0x00004000         xr
+DATA             0x00020000         0x00004000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /tmp/cc8FjB9x.o
+LOAD /tmp/cckInBEn.o
+LOAD /tmp/cchtKCmf.o
+
+.text           0x00010000      0x370
+                0x00010000                        . = ALIGN (0x4)
+ *(.text.start)
+ .text.start    0x00010000       0x64 /tmp/cc8FjB9x.o
+                0x00010000                _start
+ *(.text*)
+ .text          0x00010064      0x144 /tmp/cckInBEn.o
+                0x00010064                external_irq_trap_entry
+ .text          0x000101a8      0x1c8 /tmp/cchtKCmf.o
+                0x000101a8                main
+ *(.rodata*)
+                0x00010370                        . = ALIGN (0x4)
+
+.rela.dyn       0x00010370        0x0
+ .rela.text.start
+                0x00010370        0x0 /tmp/cc8FjB9x.o
+
+.data           0x00020000        0x0 load address 0x00010370
+                0x00020000                        . = ALIGN (0x4)
+                0x00020000                        _sdata = .
+ *(.data*)
+ *(.sdata*)
+                0x00020000                        . = ALIGN (0x4)
+                0x00020000                        _edata = .
+                0x00010370                        _sidata = LOADADDR (.data)
+
+.bss            0x00020000        0xc load address 0x00010370
+                0x00020000                        . = ALIGN (0x4)
+                0x00020000                        _sbss = .
+ *(.bss*)
+ .bss           0x00020000        0xc /tmp/cchtKCmf.o
+                0x00020000                external_irq_seen
+                0x00020004                external_irq_mcause
+                0x00020008                external_irq_claim
+ *(.sbss*)
+ *(COMMON)
+                0x0002000c                        . = ALIGN (0x4)
+                0x0002000c                        _ebss = .
+                0x00023ff0                        _stack_top = ((ORIGIN (DATA) + LENGTH (DATA)) - 0x10)
+OUTPUT(verification/fw/build/external_interrupt_test/external_interrupt_test.elf elf32-littleriscv)
+
+.riscv.attributes
+                0x00000000       0x29
+ .riscv.attributes
+                0x00000000       0x23 /tmp/cc8FjB9x.o
+ .riscv.attributes
+                0x00000023       0x27 /tmp/cckInBEn.o
+ .riscv.attributes
+                0x0000004a       0x29 /tmp/cchtKCmf.o
+
+.comment        0x00000000       0x33
+ .comment       0x00000000       0x33 /tmp/cchtKCmf.o
+                                 0x34 (size before relaxing)
+
+.note.GNU-stack
+                0x00000000        0x0
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/cchtKCmf.o

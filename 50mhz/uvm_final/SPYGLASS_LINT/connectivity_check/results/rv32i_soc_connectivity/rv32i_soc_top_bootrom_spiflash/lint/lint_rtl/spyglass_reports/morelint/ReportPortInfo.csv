@@ -1,0 +1,36 @@
+Module Name,Module Type,Port Name,Direction,Width,Index,Comment Source,Comment 
+rv32i_soc_top_bootrom_spiflash,Top_Level,clk,INPUT,1,-,-,-
+rv32i_soc_top_bootrom_spiflash,Top_Level,rst_n,INPUT,1,-,-,-
+rv32i_soc_top_bootrom_spiflash,Top_Level,spi_flash_sclk,OUTPUT,1,-,module port,active-low chip-select output.
+rv32i_soc_top_bootrom_spiflash,Top_Level,spi_flash_mosi,OUTPUT,1,-,-,-
+rv32i_soc_top_bootrom_spiflash,Top_Level,spi_flash_miso,INPUT,1,-,-,-
+rv32i_soc_top_bootrom_spiflash,Top_Level,spi_flash_cs_n,OUTPUT,1,-,-,-
+rv32i_soc_top_bootrom_spiflash,Top_Level,spi_peripheral_cs_n,OUTPUT,1,-,-,-
+rv32i_soc_top_bootrom_spiflash,Top_Level,gpio_in,INPUT,32,[31:0],-,-
+rv32i_soc_top_bootrom_spiflash,Top_Level,gpio_out,OUTPUT,32,[31:0],-,-
+rv32i_soc_top_bootrom_spiflash,Top_Level,gpio_oe,OUTPUT,32,[31:0],-,-
+rv32i_soc_top_bootrom_spiflash,Top_Level,debug_out,OUTPUT,32,[31:0],-,-
+rv32i_soc_top_bootrom_spiflash,Top_Level,pc_debug,OUTPUT,32,[31:0],-,-
+rv32i_soc_top_bootrom_spiflash,Top_Level,inst_debug,OUTPUT,32,[31:0],-,-
+rv32i_soc_top_bootrom_spiflash,Top_Level,rf_we,OUTPUT,1,-,-,-
+rv32i_soc_top_bootrom_spiflash,Top_Level,rf_waddr,OUTPUT,5,[4:0],-,-
+rv32i_soc_top_bootrom_spiflash,Top_Level,rf_wdata,OUTPUT,32,[31:0],-,-
+rv32i_soc_top_bootrom_spiflash,Top_Level,mem_we,OUTPUT,1,-,-,-
+rv32i_soc_top_bootrom_spiflash,Top_Level,mem_re,OUTPUT,1,-,-,-
+rv32i_soc_top_bootrom_spiflash,Top_Level,mem_addr,OUTPUT,32,[31:0],-,-
+rv32i_soc_top_bootrom_spiflash,Top_Level,mem_wdata,OUTPUT,32,[31:0],-,-
+rv32i_soc_top_bootrom_spiflash,Top_Level,mem_rdata,OUTPUT,32,[31:0],-,-
+rv32i_soc_top_bootrom_spiflash,Top_Level,br_taken_dbg,OUTPUT,1,-,-,-
+rv32i_soc_top_bootrom_spiflash,Top_Level,trap_taken,OUTPUT,1,-,-,-
+rv32i_soc_top_bootrom_spiflash,Top_Level,epc_debug,OUTPUT,32,[31:0],-,-
+rv32i_soc_top_bootrom_spiflash,Top_Level,timer_irq_dbg,OUTPUT,1,-,-,-
+rv32i_soc_top_bootrom_spiflash,Top_Level,loader_done,OUTPUT,1,-,-,-
+rv32i_soc_top_bootrom_spiflash,Top_Level,loader_error,OUTPUT,1,-,-,-
+rv32i_soc_top_bootrom_spiflash,Top_Level,loader_error_code,OUTPUT,4,[3:0],-,-
+rv32i_soc_top_bootrom_spiflash,Top_Level,loader_busy,OUTPUT,1,-,-,-
+rv32i_soc_top_bootrom_spiflash,Top_Level,loader_words_loaded,OUTPUT,13,[12:0],-,-
+rv32i_soc_top_bootrom_spiflash,Top_Level,cpu_rst_dbg,OUTPUT,1,-,-,-
+rv32i_soc_top_bootrom_spiflash,Top_Level,uart0_rx,INPUT,1,-,-,-
+rv32i_soc_top_bootrom_spiflash,Top_Level,uart0_tx,OUTPUT,1,-,-,-
+rv32i_soc_top_bootrom_spiflash,Top_Level,uart1_rx,INPUT,1,-,-,-
+rv32i_soc_top_bootrom_spiflash,Top_Level,uart1_tx,OUTPUT,1,-,-,-

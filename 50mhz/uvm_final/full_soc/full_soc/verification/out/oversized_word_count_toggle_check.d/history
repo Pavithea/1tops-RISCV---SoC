@@ -1,0 +1,5 @@
+//
+// File created by:  xrun
+// Do not modify this file
+
+s1::(05Aug2026:21:17:44):( xrun -64bit -f verification/scripts/rtl_sim.f rtl/spi_flash_model.v verification/tb/tb_full_soc_oversized_word_count_boot.v -top tb_full_soc_oversized_word_count_boot -coverage all -covdut rv32i_soc_top_bootrom_spiflash -covtest oversized_word_count_boot -covworkdir verification/out/cov_work_oversized_word_count_toggle_check -covoverwrite -xmlibdirname verification/out/oversized_word_count_toggle_check.d -logfile verification/logs/oversized_word_count_toggle_check.log +FLASH_HEX=verification/models/oversized_word_count_boot.hex )

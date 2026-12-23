@@ -1,0 +1,26 @@
+=== RUN DATE ===
+Wed Dec 23 01:57:49 IST 2026
+=== SCOREBOARD & UVM SUMMARY ===
+UVM_INFO tb/coverage/axi_functional_coverage.sv(70) @ 1750: uvm_test_top.cov [AXI_COVERAGE_SUMMARY] Transactions sampled=34 Functional coverage=100.00% (op=100.00% strb=100.00% resp=100.00% cross=100.00%)
+UVM_INFO tb/scoreboard/axi_basic_scoreboard.sv(139) @ 1750: uvm_test_top.sb [SB_SUMMARY] Writes=17 Reads=17 PASS=34 ERRORS=0
+UVM_INFO tb/scoreboard/axi_basic_scoreboard.sv(149) @ 1750: uvm_test_top.sb [SB_RESULT] SCOREBOARD TEST PASSED: All 17 WRITE/READ transactions verified
+UVM_ERROR :    0
+UVM_FATAL :    0
+[AXI_COVERAGE_SUMMARY]     1
+[SB_RESULT]     1
+[SB_SUMMARY]     1
+=== WSTRB TESTS EXECUTED ===
+17
+=== SOURCE FILES ===
+tb/axi4lite_if.sv
+tb/axi4lite_slave_model.sv
+tb/axi_basic_driver.sv
+tb/axi_basic_monitor.sv
+tb/axi_basic_scoreboard.sv
+tb/axi_basic_sequence.sv
+tb/axi_sequence_check.sv
+tb/axi_transaction_check.sv
+tb/axi_transaction.sv
+tb/coverage/axi_functional_coverage.sv
+tb/scoreboard/axi_basic_scoreboard_old.sv
+tb/scoreboard/axi_basic_scoreboard.sv

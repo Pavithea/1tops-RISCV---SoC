@@ -1,0 +1,5 @@
+//
+// File created by:  xrun
+// Do not modify this file
+
+s1::(03Aug2026:12:22:10):( xrun -64bit -f verification/scripts/rtl_sim.f rtl/spi_flash_model.v verification/tb/tb_full_soc_rv32i_legal_instruction_boot.v -top tb_full_soc_rv32i_legal_instruction_boot +FLASH_HEX=verification/models/rv32i_legal_instruction_test_boot.hex -xmlibdirname verification/out/xcelium_rv32i_legal_instruction.d -logfile verification/logs/tb_full_soc_rv32i_legal_instruction_boot.log )

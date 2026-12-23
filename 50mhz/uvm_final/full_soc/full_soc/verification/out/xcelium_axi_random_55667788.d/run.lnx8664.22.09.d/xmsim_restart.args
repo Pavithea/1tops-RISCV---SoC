@@ -1,0 +1,26 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++SEED=55667788
+-amsdlibdir
+verification/out/xcelium_axi_random_55667788.d/AMSD
+-MESSAGES
++EMGRLOG
+verification/logs/tb_axi4lite_soc_interconnect_random_55667788.log
+-XLSTIME
+1785661456
+-XLKEEP
+-XLMODE
+verification/out/xcelium_axi_random_55667788.d/run.lnx8664.22.09.d
+-RUNMODE
+-CDSLIB
+verification/out/xcelium_axi_random_55667788.d/run.lnx8664.22.09.d/cds.lib
+-HDLVAR
+verification/out/xcelium_axi_random_55667788.d/run.lnx8664.22.09.d/hdl.var
+-XLNAME
+xrun
+-XLVERSION
+"TOOL:	xrun(64)	22.09-s003"
+-XLNAME
+./verification/out/xcelium_axi_random_55667788.d/run.lnx8664.22.09.d/seceece27.sece.ac.in_759866

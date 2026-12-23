@@ -1,0 +1,12 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-ACCESS
++rwc
+-COVERAGE
+all
+-COVFILE
+processor_integration/config/processor_soc.ccf
+
+tb_p11c_external_interrupt_deferred

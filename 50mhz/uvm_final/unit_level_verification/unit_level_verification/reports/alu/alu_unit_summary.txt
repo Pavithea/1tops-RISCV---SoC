@@ -1,0 +1,14 @@
+RV32I ALU UNIT VERIFICATION
+Date          : 2026-07-24
+Simulator     : Xcelium 22.09-s003
+RTL Top       : rtl/alu.v
+Testbench     : tb/tb_alu.v
+
+Directed tests : 62
+Random tests   : 100000
+Total tests    : 100062
+Pass count     : 100062
+Fail count     : 0
+Initial seed   : 1
+[PASS] ALU UNIT SIGNOFF
+* TEST PASS *

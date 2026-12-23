@@ -1,0 +1,16 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-64bit
+-f
+verification/scripts/rtl_sim.f
+rtl/spi_flash_model.v
+verification/tb/tb_full_soc_axi_lane_access_coverage_boot.v
+-top
+tb_full_soc_axi_lane_access_coverage_boot
++FLASH_HEX=verification/models/axi_lane_access_coverage_test_boot.hex
+-xmlibdirname
+verification/out/xcelium_axi_lane_access_coverage.d
+-logfile
+verification/logs/tb_full_soc_axi_lane_access_coverage_boot.log

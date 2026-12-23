@@ -1,0 +1,74 @@
+
+########################################################################
+# File        : design.sgdc
+# Design      : RV32I Processor SoC
+# Tool        : Synopsys SpyGlass U-2023.03-SP2
+# Purpose     : Clock, Reset and CDC Constraints
+########################################################################
+
+########################################################################
+# 1. DESIGN INFORMATION
+########################################################################
+
+# Update these port names after inspecting the actual RTL top module.
+
+########################################################################
+# 2. PRIMARY CLOCK DEFINITION
+########################################################################
+
+# Example: 50 MHz system clock
+# Period = 1 / 50 MHz = 20 ns
+
+# IMPORTANT:
+# Replace sys_clk with the actual top-level clock port name.
+
+clock -name SYS_CLK -period 20 [get_ports sys_clk]
+
+########################################################################
+# 3. CLOCK WAVEFORM
+########################################################################
+
+# 50% duty cycle example:
+# Rising edge = 0 ns
+# Falling edge = 10 ns
+
+clock -name SYS_CLK -waveform {0 10} [get_ports sys_clk]
+
+########################################################################
+# 4. RESET DEFINITION
+########################################################################
+
+# Example reset signal.
+# Confirm active polarity and asynchronous/synchronous behavior.
+
+reset -name RESET_N -value 0 [get_ports reset_n]
+
+########################################################################
+# 5. CLOCK DOMAIN INFORMATION
+########################################################################
+
+# If the design has only one clock domain, do not create
+# unnecessary additional clocks.
+
+# If SPI, UART or peripheral clocks are independently generated,
+# identify their actual clock sources and relationships first.
+
+########################################################################
+# 6. CDC CONFIGURATION NOTES
+########################################################################
+
+# Identify synchronizers and asynchronous crossings.
+# Do not declare clock domains asynchronous without checking
+# the actual clock-generation architecture.
+
+########################################################################
+# 7. CONSTRAINT REVIEW
+########################################################################
+
+puts "RV32I SGDC constraint template loaded."
+puts "Verify all clock and reset port names before CDC analysis."
+
+########################################################################
+# END OF SGDC
+########################################################################
+

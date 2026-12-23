@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<goal_summary xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+   xsi:noNamespaceSchemaLocation="file://Dashboard/goal_xml.xsd">
+<!-- This file schema is internal to Atrenta DashBoard and subject to change in future without notice --> 
+<goal name="rdc/rdc_verify_struct"/>
+<top name="rv32i_soc_top_bootrom_spiflash"/>
+<dir name="/home/user/Documents/1tops/Spyglass_RDC/rv32i_rdc/consolidated_reports/rv32i_soc_top_bootrom_spiflash_rdc_rdc_verify_struct/"/>
+<log name="/home/user/Documents/1tops/Spyglass_RDC/rv32i_rdc/rv32i_soc_top_bootrom_spiflash/rdc/rdc_verify_struct/spyglass.log" link="data_files/rv32i_soc_top_bootrom_spiflash_rdc-rdc_verify_struct_spyglass.log"/>
+  <std_reports> 
+<report name="moresimple" link="data_files/rv32i_soc_top_bootrom_spiflash_rdc-rdc_verify_struct_moresimple.rpt" tooltip="moresimple.rpt" />
+<report name="no_msg_reporting_rules" link="data_files/rv32i_soc_top_bootrom_spiflash_rdc-rdc_verify_struct_no_msg_reporting_rules.rpt" tooltip="no_msg_reporting_rules.rpt" />
+  </std_reports> 
+<tech_reports> 
+   <technology name="(Not Available)"> 
+<report name="CDC-report" link="data_files/rv32i_soc_top_bootrom_spiflash_rdc-rdc_verify_struct_CDC-report.rpt.html" tooltip="CDC-report.rpt" />
+   </technology> 
+</tech_reports> 
+<statistics fatal="0" error="2238" warning="1" info="43" waived_error="0" waived_warning="0" waived_info="0" /> 
+<tech_summary> 
+</tech_summary> 
+</goal_summary> 

@@ -1,0 +1,22 @@
+##Data Import Section
+
+read_file -type sourcelist /home/user/Documents/1tops/Spyglass_RDC/rtl/filelist.f
+#BackRefFile:/home/user/Documents/1tops/Spyglass_RDC/Scripts/rv32i_rdc.prj #LineNumber:13
+read_file -type sgdc /home/user/Documents/1tops/Spyglass_RDC/Constraints/constraint.sgdc
+
+##Common Options Section
+
+set_option projectwdir /home/user/Documents/1tops/Spyglass_RDC
+set_option language_mode mixed
+set_option designread_enable_synthesis no
+set_option designread_disable_flatten no
+set_option top rv32i_soc_top_bootrom_spiflash
+set_option enableSV yes
+set_option libext { .v .sv .vh }
+set_option active_methodology /home/sysn/spyglass/U-2023.03-SP2/SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff
+
+
+##Goal Setup Section
+
+current_methodology $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff
+

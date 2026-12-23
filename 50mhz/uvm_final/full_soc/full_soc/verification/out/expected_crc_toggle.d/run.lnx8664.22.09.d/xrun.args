@@ -1,0 +1,25 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-64bit
+-f
+verification/scripts/rtl_sim.f
+rtl/spi_flash_model.v
+verification/tb/tb_full_soc_bad_crc_spi_boot.v
+-top
+tb_full_soc_bad_crc_spi_boot
+-coverage
+all
+-covdut
+rv32i_soc_top_bootrom_spiflash
+-covtest
+expected_crc_toggle
+-covworkdir
+verification/out/cov_work_expected_crc_toggle
+-covoverwrite
+-xmlibdirname
+verification/out/expected_crc_toggle.d
+-logfile
+verification/logs/expected_crc_toggle.log
++FLASH_HEX=verification/models/bad_crc_all_ones_expected_crc.hex

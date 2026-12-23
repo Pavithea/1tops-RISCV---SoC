@@ -1,0 +1,27 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++FLASH_HEX=verification/models/gpio_functional_test_boot.hex
+-amsdlibdir
+/home/ragesh/Documents/full_soc/verification/out/full_soc_coverage/gpio_functional_boot.d/AMSD
+-COVERAGE
+all
+-COVDUT
+rv32i_soc_top_bootrom_spiflash
+-XMLIBDIRNAME
+/home/ragesh/Documents/full_soc/verification/out/full_soc_coverage/gpio_functional_boot.d
+-no_analogsolver
+-MESSAGES
+tb_full_soc_gpio_functional_boot
+-XLMODE
+/home/ragesh/Documents/full_soc/verification/out/full_soc_coverage/gpio_functional_boot.d/run.lnx8664.22.09.d
+-RUNMODE
+-CDSLIB
+/home/ragesh/Documents/full_soc/verification/out/full_soc_coverage/gpio_functional_boot.d/run.lnx8664.22.09.d/cds.lib
+-HDLVAR
+/home/ragesh/Documents/full_soc/verification/out/full_soc_coverage/gpio_functional_boot.d/run.lnx8664.22.09.d/hdl.var
+-WORK
+worklib
+-IRUNHASTOP
+-HASXLMODE

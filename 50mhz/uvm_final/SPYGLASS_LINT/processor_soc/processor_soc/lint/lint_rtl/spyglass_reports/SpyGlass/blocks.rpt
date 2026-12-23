@@ -1,0 +1,15 @@
+adder_unit@@@@processor_soc.pc_target_adder_i
+mux_2x1@@@@processor_soc.mux_2x1_pc
+mux_2x1@@@@processor_soc.mux_2x1_epc
+pc@@@@processor_soc.pc_i
+inst_dec@@@@processor_soc.inst_dec_i
+reg_file@@@@processor_soc.reg_file_i
+controller@@@@processor_soc.controller_i
+imm_gen@@@@processor_soc.imm_gen_i
+mux_2x1@@@@processor_soc.mux_2x1_alu_opr_a
+mux_2x1@@@@processor_soc.mux_2x1_alu_opr_b
+alu@@@@processor_soc.alu_i
+br_cond@@@@processor_soc.br_cond_i
+csr_reg@@@@processor_soc.csr_reg_i
+mux_4x1@@@@processor_soc.wb_mux
+hazard_unit@@@@processor_soc.hazard_unit_i

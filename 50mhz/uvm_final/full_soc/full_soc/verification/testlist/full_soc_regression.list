@@ -1,0 +1,45 @@
+# run_name|tb_name|compile_mode|plusargs|expected_summary|checks
+apb_decoder|tb_apb_peripheral_decoder|APB_DECODER|-|APB DECODER SUMMARY: PASS=91 FAIL=0|91
+axi_interconnect|tb_axi4lite_soc_interconnect|AXI_INTERCONNECT|-|AXI4-LITE INTERCONNECT SUMMARY: PASS=128 FAIL=0|128
+axi_apb_bridge|tb_axi4lite_to_apb_bridge|AXI_APB_BRIDGE|-|AXI-APB BRIDGE SUMMARY: PASS=76 FAIL=0|76
+
+axi_random_1A2B3C4D|tb_axi4lite_soc_interconnect_random|AXI_INTERCONNECT|+SEED=1A2B3C4D|AXI4-LITE INTERCONNECT RANDOM SUMMARY: PASS=778 FAIL=0|778
+axi_random_10203040|tb_axi4lite_soc_interconnect_random|AXI_INTERCONNECT|+SEED=10203040|AXI4-LITE INTERCONNECT RANDOM SUMMARY: PASS=778 FAIL=0|778
+axi_random_55667788|tb_axi4lite_soc_interconnect_random|AXI_INTERCONNECT|+SEED=55667788|AXI4-LITE INTERCONNECT RANDOM SUMMARY: PASS=778 FAIL=0|778
+axi_random_A5A55A5A|tb_axi4lite_soc_interconnect_random|AXI_INTERCONNECT|+SEED=A5A55A5A|AXI4-LITE INTERCONNECT RANDOM SUMMARY: PASS=778 FAIL=0|778
+axi_random_C001D00D|tb_axi4lite_soc_interconnect_random|AXI_INTERCONNECT|+SEED=C001D00D|AXI4-LITE INTERCONNECT RANDOM SUMMARY: PASS=778 FAIL=0|778
+axi_random_DEADBEEF|tb_axi4lite_soc_interconnect_random|AXI_INTERCONNECT|+SEED=DEADBEEF|AXI4-LITE INTERCONNECT RANDOM SUMMARY: PASS=778 FAIL=0|778
+
+chip_reset_safety|tb_chip_reset_safety|FULL_SOC|-|RESET SAFETY SUMMARY: PASS=48 FAIL=0|48
+
+bad_crc_spi_boot|tb_full_soc_bad_crc_spi_boot|FULL_SOC|+FLASH_HEX=verification/models/bad_crc_all_ones_expected_crc.hex|BAD-CRC SPI BOOT SUMMARY: PASS=12 FAIL=0|12
+bad_entry_address_boot|tb_full_soc_bad_entry_address_boot|FULL_SOC|+FLASH_HEX=verification/models/bad_entry_address_boot.hex|BAD-ENTRY-ADDRESS BOOT SUMMARY: PASS=12 FAIL=0|12
+bad_load_address_boot|tb_full_soc_bad_load_address_boot|FULL_SOC|+FLASH_HEX=verification/models/bad_load_address_boot.hex|BAD-LOAD-ADDRESS BOOT SUMMARY: PASS=12 FAIL=0|12
+bad_magic_spi_boot|tb_full_soc_bad_magic_spi_boot|FULL_SOC|+FLASH_HEX=verification/models/bad_magic_boot.hex|BAD-MAGIC SPI BOOT SUMMARY: PASS=12 FAIL=0|12
+boot_pc_retention|tb_full_soc_boot_pc_retention|FULL_SOC|+FLASH_HEX=verification/models/valid_boot.hex|POST-BOOT PC RETENTION SUMMARY: PASS=14 FAIL=0|14
+data_sram_test_boot|tb_full_soc_data_sram_test_boot|FULL_SOC|+FLASH_HEX=verification/models/data_sram_test_boot.hex|DATA SRAM SOFTWARE TEST SUMMARY: PASS=12 FAIL=0|12
+external_interrupt_boot|tb_full_soc_external_interrupt_boot|FULL_SOC|+FLASH_HEX=verification/models/external_interrupt_test_boot.hex|EXTERNAL INTERRUPT TEST SUMMARY: PASS=15 FAIL=0|15
+general_timer_boot|tb_full_soc_general_timer_boot|FULL_SOC|+FLASH_HEX=verification/models/general_timer_test_boot.hex|GENERAL TIMER TEST SUMMARY: PASS=23 FAIL=0|23
+gpio_functional_boot|tb_full_soc_gpio_functional_boot|FULL_SOC|+FLASH_HEX=verification/models/gpio_functional_test_boot.hex|GPIO FUNCTIONAL TEST SUMMARY: PASS=28 FAIL=0|28
+reset_during_runtime|tb_full_soc_reset_during_runtime|FULL_SOC|+FLASH_HEX=verification/models/valid_boot.hex|RESET-DURING-RUNTIME SUMMARY: PASS=29 FAIL=0|29
+reset_during_spi_boot|tb_full_soc_reset_during_spi_boot|FULL_SOC|+FLASH_HEX=verification/models/valid_boot.hex|RESET-DURING-BOOT SUMMARY: PASS=21 FAIL=0|21
+software_interrupt_boot|tb_full_soc_software_interrupt_boot|FULL_SOC|+FLASH_HEX=verification/models/software_interrupt_test_boot.hex|SOFTWARE INTERRUPT TEST SUMMARY: PASS=13 FAIL=0|13
+spi_boot_timeout|tb_full_soc_spi_boot_timeout|FULL_SOC|+FLASH_HEX=verification/models/valid_boot.hex|SPI BOOT TIMEOUT SUMMARY: PASS=12 FAIL=0|12
+spi_loopback_boot|tb_full_soc_spi_loopback_boot|FULL_SOC|+FLASH_HEX=verification/models/spi_loopback_test_boot.hex|RUNTIME SPI LOOPBACK TEST SUMMARY: PASS=15 FAIL=0|15
+timer_interrupt_boot|tb_full_soc_timer_interrupt_boot|FULL_SOC|+FLASH_HEX=verification/models/timer_interrupt_test_boot.hex|TIMER INTERRUPT TEST SUMMARY: PASS=13 FAIL=0|13
+uart_loopback_boot|tb_full_soc_uart_loopback_boot|FULL_SOC|+FLASH_HEX=verification/models/uart_loopback_test_boot.hex|UART LOOPBACK TEST SUMMARY: PASS=12 FAIL=0|12
+uart_mode_coverage_boot|tb_full_soc_uart_mode_coverage_boot|FULL_SOC|+FLASH_HEX=verification/models/uart_mode_coverage_test_boot.hex|UART MODE COVERAGE TEST SUMMARY: PASS=14 FAIL=0|14
+uart_rx_error_boot|tb_full_soc_uart_rx_error_boot|FULL_SOC|+FLASH_HEX=verification/models/uart_rx_error_test_boot.hex|UART RX ERROR TEST SUMMARY: PASS=14 FAIL=0|14
+valid_spi_boot|tb_full_soc_valid_spi_boot|FULL_SOC|+FLASH_HEX=verification/models/valid_boot.hex|VALID SPI BOOT SUMMARY: PASS=12 FAIL=0|12
+zero_word_count_boot|tb_full_soc_zero_word_count_boot|FULL_SOC|+FLASH_HEX=verification/models/zero_word_count_boot.hex|ZERO-WORD-COUNT BOOT SUMMARY: PASS=12 FAIL=0|12
+oversized_word_count_boot|tb_full_soc_oversized_word_count_boot|FULL_SOC|+FLASH_HEX=verification/models/oversized_word_count_boot.hex|OVERSIZED-WORD-COUNT BOOT SUMMARY: PASS=12 FAIL=0|12
+axi_error_response_boot|tb_full_soc_axi_error_response_boot|FULL_SOC|+FLASH_HEX=verification/models/axi_error_response_test_boot.hex|AXI ERROR RESPONSE TEST SUMMARY: PASS=14 FAIL=0|14
+rv32i_legal_instruction_boot|tb_full_soc_rv32i_legal_instruction_boot|FULL_SOC|+FLASH_HEX=verification/models/rv32i_legal_instruction_test_boot.hex|RV32I LEGAL INSTRUCTION TEST SUMMARY: PASS=13 FAIL=0|13
+rv32i_illegal_instruction_boot|tb_full_soc_rv32i_illegal_instruction_boot|FULL_SOC|+FLASH_HEX=verification/models/rv32i_illegal_instruction_test_boot.hex|RV32I ILLEGAL INSTRUCTION TEST SUMMARY: PASS=22 FAIL=0|22
+uart_register_irq_coverage_boot|tb_full_soc_uart_register_irq_coverage_boot|FULL_SOC|+FLASH_HEX=verification/models/uart_register_irq_coverage_test_boot.hex|UART REGISTER IRQ COVERAGE TEST SUMMARY: PASS=16 FAIL=0|16
+axi_lane_access_coverage_boot|tb_full_soc_axi_lane_access_coverage_boot|FULL_SOC|+FLASH_HEX=verification/models/axi_lane_access_coverage_test_boot.hex|AXI LANE ACCESS COVERAGE TEST SUMMARY: PASS=12 FAIL=0|12
+axi_backpressure_coverage_boot|tb_full_soc_axi_backpressure_coverage_boot|FULL_SOC|+FLASH_HEX=verification/models/axi_lane_access_coverage_test_boot.hex|AXI BACKPRESSURE COVERAGE TEST SUMMARY: PASS=37 FAIL=0|37
+sram_bank_coverage_boot|tb_full_soc_sram_bank_coverage_boot|FULL_SOC|+FLASH_HEX=verification/models/sram_bank_coverage_test_boot.hex|SRAM BANK COVERAGE TEST SUMMARY: PASS=17 FAIL=0|17
+csr_register_coverage_boot|tb_full_soc_csr_register_coverage_boot|FULL_SOC|+FLASH_HEX=verification/models/csr_register_coverage_test_boot.hex|CSR REGISTER COVERAGE TEST SUMMARY: PASS=12 FAIL=0|12
+plic_coverage_boot|tb_full_soc_plic_coverage_boot|FULL_SOC|+FLASH_HEX=verification/models/plic_coverage_test_boot.hex|PLIC COVERAGE TEST SUMMARY: PASS=17 FAIL=0|17
+loader_axi_error_boot|tb_full_soc_loader_axi_error_boot|FULL_SOC|+FLASH_HEX=verification/models/valid_boot.hex|LOADER AXI ERROR BOOT SUMMARY: PASS=13 FAIL=0|13

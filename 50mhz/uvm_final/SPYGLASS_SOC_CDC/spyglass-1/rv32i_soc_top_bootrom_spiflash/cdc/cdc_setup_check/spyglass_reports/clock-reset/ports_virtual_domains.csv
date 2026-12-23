@@ -1,0 +1,45 @@
+################################################################################
+#
+# Purpose:
+# This file contains the information about the virtual clock domains 
+# inferred for the primary ports according to the "abstract_module" 
+# constraints provided in sgdc file 
+#
+################################################################################
+
+Port, Domain name, Domain id, SGDC file:line
+spi_flash_miso,"clk",0,-
+gpio_in[0],"clk",0,-
+gpio_in[1],"clk",0,-
+gpio_in[2],"clk",0,-
+gpio_in[3],"clk",0,-
+gpio_in[4],"clk",0,-
+gpio_in[5],"clk",0,-
+gpio_in[6],"clk",0,-
+gpio_in[7],"clk",0,-
+gpio_in[8],"clk",0,-
+gpio_in[9],"clk",0,-
+gpio_in[10],"clk",0,-
+gpio_in[11],"clk",0,-
+gpio_in[12],"clk",0,-
+gpio_in[13],"clk",0,-
+gpio_in[14],"clk",0,-
+gpio_in[15],"clk",0,-
+gpio_in[16],"clk",0,-
+gpio_in[17],"clk",0,-
+gpio_in[18],"clk",0,-
+gpio_in[19],"clk",0,-
+gpio_in[20],"clk",0,-
+gpio_in[21],"clk",0,-
+gpio_in[22],"clk",0,-
+gpio_in[23],"clk",0,-
+gpio_in[24],"clk",0,-
+gpio_in[25],"clk",0,-
+gpio_in[26],"clk",0,-
+gpio_in[27],"clk",0,-
+gpio_in[28],"clk",0,-
+gpio_in[29],"clk",0,-
+gpio_in[30],"clk",0,-
+gpio_in[31],"clk",0,-
+uart0_rx,"clk",0,-
+uart1_rx,"clk",0,-

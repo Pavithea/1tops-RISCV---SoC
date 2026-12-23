@@ -1,0 +1,5 @@
+//
+// File created by:  xrun
+// Do not modify this file
+
+s1::(02Aug2026:18:21:35):( xrun -64bit rtl/axi4lite_soc_interconnect.v verification/tb/tb_axi4lite_soc_interconnect_random.v -top tb_axi4lite_soc_interconnect_random -xmlibdirname /home/ragesh/Documents/full_soc/verification/out/full_soc_regression/axi_random_A5A55A5A.d -logfile /home/ragesh/Documents/full_soc/verification/logs/full_soc_regression/axi_random_A5A55A5A.log +SEED=A5A55A5A )

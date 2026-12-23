@@ -1,0 +1,81 @@
+
+Discarded input sections
+
+ .text          0x00000000        0x0 /tmp/ccOtGvoU.o
+ .data          0x00000000        0x0 /tmp/ccOtGvoU.o
+ .bss           0x00000000        0x0 /tmp/ccOtGvoU.o
+ .data          0x00000000        0x0 /tmp/cc8t8X07.o
+ .bss           0x00000000        0x0 /tmp/cc8t8X07.o
+ .data          0x00000000        0x0 /tmp/ccAqOBDu.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+PROG             0x00010000         0x00004000         xr
+DATA             0x00020000         0x00004000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /tmp/ccOtGvoU.o
+LOAD /tmp/cc8t8X07.o
+LOAD /tmp/ccAqOBDu.o
+
+.text           0x00010000      0x4d4
+                0x00010000                        . = ALIGN (0x4)
+ *(.text.start)
+ .text.start    0x00010000       0x64 /tmp/ccOtGvoU.o
+                0x00010000                _start
+ *(.text*)
+ .text          0x00010064      0x148 /tmp/cc8t8X07.o
+                0x00010064                general_timer_trap_entry
+ .text          0x000101ac      0x328 /tmp/ccAqOBDu.o
+                0x000101ac                main
+ *(.rodata*)
+                0x000104d4                        . = ALIGN (0x4)
+
+.rela.dyn       0x000104d4        0x0
+ .rela.text.start
+                0x000104d4        0x0 /tmp/ccOtGvoU.o
+
+.data           0x00020000        0x0 load address 0x000104d4
+                0x00020000                        . = ALIGN (0x4)
+                0x00020000                        _sdata = .
+ *(.data*)
+ *(.sdata*)
+                0x00020000                        . = ALIGN (0x4)
+                0x00020000                        _edata = .
+                0x000104d4                        _sidata = LOADADDR (.data)
+
+.bss            0x00020000        0xc load address 0x000104d4
+                0x00020000                        . = ALIGN (0x4)
+                0x00020000                        _sbss = .
+ *(.bss*)
+ .bss           0x00020000        0xc /tmp/ccAqOBDu.o
+                0x00020000                general_timer_irq_seen
+                0x00020004                general_timer_irq_mcause
+                0x00020008                general_timer_irq_claim
+ *(.sbss*)
+ *(COMMON)
+                0x0002000c                        . = ALIGN (0x4)
+                0x0002000c                        _ebss = .
+                0x00023ff0                        _stack_top = ((ORIGIN (DATA) + LENGTH (DATA)) - 0x10)
+OUTPUT(verification/fw/build/general_timer_test/general_timer_test.elf elf32-littleriscv)
+
+.riscv.attributes
+                0x00000000       0x29
+ .riscv.attributes
+                0x00000000       0x23 /tmp/ccOtGvoU.o
+ .riscv.attributes
+                0x00000023       0x27 /tmp/cc8t8X07.o
+ .riscv.attributes
+                0x0000004a       0x29 /tmp/ccAqOBDu.o
+
+.comment        0x00000000       0x33
+ .comment       0x00000000       0x33 /tmp/ccAqOBDu.o
+                                 0x34 (size before relaxing)
+
+.note.GNU-stack
+                0x00000000        0x0
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/ccAqOBDu.o

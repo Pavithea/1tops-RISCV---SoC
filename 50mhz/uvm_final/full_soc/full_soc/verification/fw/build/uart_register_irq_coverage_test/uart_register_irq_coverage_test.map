@@ -1,0 +1,75 @@
+
+Discarded input sections
+
+ .text          0x00000000        0x0 /tmp/ccfn4u9E.o
+ .data          0x00000000        0x0 /tmp/ccfn4u9E.o
+ .bss           0x00000000        0x0 /tmp/ccfn4u9E.o
+ .text          0x00000000        0x0 /tmp/cc9vuHNz.o
+ .data          0x00000000        0x0 /tmp/cc9vuHNz.o
+ .bss           0x00000000        0x0 /tmp/cc9vuHNz.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+PROG             0x00010000         0x00004000         xr
+DATA             0x00020000         0x00004000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+
+.text           0x00010000      0x3ac
+                0x00010000                        . = ALIGN (0x4)
+ *(.text.start)
+ .text.start    0x00010000       0x64 /tmp/ccfn4u9E.o
+                0x00010000                _start
+ *(.text*)
+ .text.test_uart
+                0x00010064      0x308 /tmp/cc9vuHNz.o
+ .text.startup.main
+                0x0001036c       0x40 /tmp/cc9vuHNz.o
+                0x0001036c                main
+ *(.rodata*)
+                0x000103ac                        . = ALIGN (0x4)
+
+.rela.dyn       0x000103ac        0x0
+ .rela.text.start
+                0x000103ac        0x0 /tmp/ccfn4u9E.o
+
+.data           0x00020000        0x0 load address 0x000103ac
+                0x00020000                        . = ALIGN (0x4)
+                0x00020000                        _sdata = .
+ *(.data*)
+ *(.sdata*)
+                0x00020000                        . = ALIGN (0x4)
+                0x00020000                        _edata = .
+                0x000103ac                        _sidata = LOADADDR (.data)
+
+.bss            0x00020000        0x0 load address 0x000103ac
+                0x00020000                        . = ALIGN (0x4)
+                0x00020000                        _sbss = .
+ *(.bss*)
+ *(.sbss*)
+ *(COMMON)
+                0x00020000                        . = ALIGN (0x4)
+                0x00020000                        _ebss = .
+                0x00023ff0                        _stack_top = ((ORIGIN (DATA) + LENGTH (DATA)) - 0x10)
+LOAD /tmp/ccfn4u9E.o
+LOAD /tmp/cc9vuHNz.o
+OUTPUT(verification/fw/build/uart_register_irq_coverage_test/uart_register_irq_coverage_test.elf elf32-littleriscv)
+
+.riscv.attributes
+                0x00000000       0x25
+ .riscv.attributes
+                0x00000000       0x23 /tmp/ccfn4u9E.o
+ .riscv.attributes
+                0x00000023       0x25 /tmp/cc9vuHNz.o
+
+.comment        0x00000000       0x33
+ .comment       0x00000000       0x33 /tmp/cc9vuHNz.o
+                                 0x34 (size before relaxing)
+
+.note.GNU-stack
+                0x00000000        0x0
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/cc9vuHNz.o

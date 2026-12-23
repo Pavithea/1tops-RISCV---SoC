@@ -1,0 +1,109 @@
+#!SPYGLASS_PROJECT_FILE
+#!VERSION 3.0
+#  -------------------------------------------------------------------
+#  This is a software generated project file. Manual edits to this file could be lost during the next save operation
+#  Copyright Synopsys Inc.
+#  Last Updated By: SpyGlass SpyGlass_vU-2023.03-SP2
+#  Last Updated On Mon Nov 16 09:53:40 2026
+#
+#  -------------------------------------------------------------------
+
+##Data Import Section
+
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/adder_unit.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/alu.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/apb_clint.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/apb_gpio.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/apb_peripheral_decoder.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/apb_plic.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/apb_spi_slave.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/apb_timer.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/apb_uart_soc_wrapper.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/axi4lite_boot_rom.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/axi4lite_soc_interconnect.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/axi4lite_sram_slave.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/axi4lite_to_apb_bridge.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/axi_apb_peripheral_subsystem.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/br_cond.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/controller.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/csla_bec_block.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/csr_reg.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/hazard_unit.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/imm_gen.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/inst_dec.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/mux_2x1.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/mux_4x1.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/pc.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/processor_soc.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/reg_file.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/reset_sync.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/rv32i_axi_master_wrapper.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/rv32i_csla_bec_32_.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/rv32i_soc_top_bootrom_spiflash.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/spi_byte_master_cont.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/spi_flash_boot_loader_axi.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/spi_master.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/sram_16kb_collar.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/sync_fifo.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/uart16550_apb.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/uart16550_core.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/uart_baud_gen_dyn.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/uart_rx_engine.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/rtl/uart_tx_engine.v
+#BackRefFile:/home/user/Documents/1tops/SPYGLASS_LINT/scripts/lint1.tcl #LineNumber:107
+read_file -type verilog /home/user/Documents/1tops/SPYGLASS_LINT/models/blackbox/sram_macro_blackbox.v
+#BackRefFile:lint1.tcl #LineNumber:124
+
+##Common Options Section
+
+set_option projectwdir /home/user/Documents/1tops/SPYGLASS_LINT
+set_option language_mode mixed
+set_option designread_enable_synthesis no
+set_option designread_disable_flatten no
+set_option top rv32i_soc_top_bootrom_spiflash
+set_option active_methodology $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff
+
+
+##Goal Setup Section
+
+current_methodology $SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff
+

@@ -1,0 +1,14 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++NoArgsToLog
+-64bit
+-COVERAGE
+all
+-COVTEST
+csr_register_coverage_boot
+-COVWORKDIR
+/home/ragesh/Documents/full_soc/verification/out/cov_work_full_soc
+-COVOVERWRITE
+-UPDATE

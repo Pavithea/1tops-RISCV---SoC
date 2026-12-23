@@ -1,0 +1,11 @@
+#CELL_FIELDS : COLUMN_X_PROBE_VAL
+#CELL_FIELDS_SEPARATOR : @@
+#CrossProbeTag : SETUP_BBOX01_SS_SCH,,,SETUP_BBOX01_SDC_TAG,,
+64,,,,,
+65,,,,,
+66,,,67,,
+68,,,,,
+69,,,,,
+70,,,,,
+71,,,,,
+72,,,,,

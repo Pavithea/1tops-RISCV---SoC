@@ -1,0 +1,73 @@
+============================================================================
+                PROCESSOR_SOC FINAL COVERAGE SIGNOFF REPORT
+============================================================================
+
+DESIGN
+----------------------------------------------------------------------------
+Module                  : processor_soc
+Verification level      : Processor integration
+Simulator               : Cadence Xcelium 22.09
+Coverage source         : 24 final UCIS databases
+
+REGRESSION STATUS
+----------------------------------------------------------------------------
+Total tests             : 24
+Passed tests            : 24
+Failed tests            : 0
+Regression status       : PASS
+
+ASSERTION COVERAGE
+----------------------------------------------------------------------------
+Assertions exercised    : 25/25
+Assertion coverage      : 100.00%
+Assertion failures      : 0
+Assertion status        : PASS
+
+COVER PROPERTY COVERAGE
+----------------------------------------------------------------------------
+Cover properties hit    : 12/12
+Cover property coverage : 100.00%
+Cover property failures : 0
+Cover property status   : PASS
+
+FUNCTIONAL COVERAGE
+----------------------------------------------------------------------------
+Reachable bins hit      : 59/59
+Functional coverage     : 100.00%
+Unhit reachable bins    : NONE
+Functional status       : PASS
+
+REACHABILITY EXCLUSIONS
+----------------------------------------------------------------------------
+1. MEM_IDLE functional bin
+
+   Excluded because processor_soc asserts imem_req whenever no data-memory
+   request or registered imem_ready completion pulse is active.
+
+2. Simultaneous valid_DE and valid_MW state
+
+   Structurally unreachable with the registered instruction-response
+   interface and the resulting fetch bubble.
+
+3. Processor-level MW-to-DE forwarding, load-use stall and held-instruction
+   coverage points
+
+   Structurally unreachable under this processor instruction interface.
+   These mechanisms were verified independently at hazard_unit unit level.
+
+CODE COVERAGE POLICY
+----------------------------------------------------------------------------
+Block, expression and toggle coverage are informational for this integration
+signoff. Functional coverage, assertion coverage, cover-property coverage and
+test regression results are the mandatory closure criteria.
+
+FINAL SIGNOFF
+----------------------------------------------------------------------------
+Regression              : PASS
+Assertions              : PASS
+Cover properties        : PASS
+Functional coverage     : PASS
+
+PROCESSOR_SOC_FINAL_COVERAGE_SIGNOFF : PASS
+
+============================================================================

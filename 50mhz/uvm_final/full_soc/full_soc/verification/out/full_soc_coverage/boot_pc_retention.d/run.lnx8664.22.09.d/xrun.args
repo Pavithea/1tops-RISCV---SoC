@@ -1,0 +1,25 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-64bit
+-f
+verification/scripts/rtl_sim.f
+rtl/spi_flash_model.v
+verification/tb/tb_full_soc_boot_pc_retention.v
+-top
+tb_full_soc_boot_pc_retention
+-coverage
+all
+-covdut
+rv32i_soc_top_bootrom_spiflash
+-covtest
+boot_pc_retention
+-covworkdir
+/home/ragesh/Documents/full_soc/verification/out/cov_work_full_soc
+-covoverwrite
+-xmlibdirname
+/home/ragesh/Documents/full_soc/verification/out/full_soc_coverage/boot_pc_retention.d
+-logfile
+/home/ragesh/Documents/full_soc/verification/logs/full_soc_coverage/boot_pc_retention.log
++FLASH_HEX=verification/models/valid_boot.hex

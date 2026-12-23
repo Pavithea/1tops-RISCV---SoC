@@ -1,0 +1,10 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+
+tb_chip_reset_safety
+-COVERAGE
+all
+-COVDUT
+rv32i_soc_top_bootrom_spiflash

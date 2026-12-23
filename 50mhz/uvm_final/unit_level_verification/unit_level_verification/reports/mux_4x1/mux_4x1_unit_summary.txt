@@ -1,0 +1,14 @@
+RV32I MUX_4X1 UNIT VERIFICATION
+Date          : 2026-07-24
+Simulator     : Xcelium 22.09-s003
+RTL           : rtl/mux_4x1.v
+Testbench     : tb/tb_mux_4x1.v
+
+Directed tests : 24
+Random tests   : 10000
+Total tests    : 10024
+Pass count     : 10024
+Fail count     : 0
+Initial seed   : 1
+[PASS] MUX_4X1 UNIT SIGNOFF
+* TEST PASS *

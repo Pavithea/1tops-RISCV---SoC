@@ -1,0 +1,4692 @@
+
+Scope UCIS_DU_MODULE: $unit
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_bind.sv:3
+
+Scope UCIS_DU_MODULE: tb_mux_2x1
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:3
+  Scope UCIS_TOGGLE: in_0
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:5
+  Scope UCIS_TOGGLE: 0
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 1
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 2
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 3
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 4
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 5
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 6
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 7
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 8
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 9
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 10
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 11
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 12
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 13
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 14
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 15
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 16
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 17
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 18
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 19
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 20
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 21
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 22
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 23
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 24
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 25
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 26
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 27
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 28
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 29
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 30
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 31
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: in_1
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:6
+  Scope UCIS_TOGGLE: 0
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 1
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 2
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 3
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 4
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 5
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 6
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 7
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 8
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 9
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 10
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 11
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 12
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 13
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 14
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 15
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 16
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 17
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 18
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 19
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 20
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 21
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 22
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 23
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 24
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 25
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 26
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 27
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 28
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 29
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 30
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 31
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: select_line
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:7
+    CoverItem Name: 0->1 Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:7
+    CoverItem Name: 1->0 Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:7
+  Scope UCIS_TOGGLE: out
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:9
+  Scope UCIS_TOGGLE: 0
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 1
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 2
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 3
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 4
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 5
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 6
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 7
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 8
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 9
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 10
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 11
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 12
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 13
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 14
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 15
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 16
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 17
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 18
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 19
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 20
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 21
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 22
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 23
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 24
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 25
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 26
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 27
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 28
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 29
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 30
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 31
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: random_in_0
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:21
+  Scope UCIS_TOGGLE: 0
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 1
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 2
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 3
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 4
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 5
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 6
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 7
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 8
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 9
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 10
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 11
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 12
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 13
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 14
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 15
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 16
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 17
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 18
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 19
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 20
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 21
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 22
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 23
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 24
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 25
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 26
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 27
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 28
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 29
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 30
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 31
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: random_in_1
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:22
+  Scope UCIS_TOGGLE: 0
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 1
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 2
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 3
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 4
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 5
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 6
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 7
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 8
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 9
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 10
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 11
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 12
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 13
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 14
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 15
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 16
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 17
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 18
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 19
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 20
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 21
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 22
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 23
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 24
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 25
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 26
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 27
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 28
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 29
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 30
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 31
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: random_select
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:23
+    CoverItem Name: 0->1 Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:23
+    CoverItem Name: 1->0 Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:23
+  Scope UCIS_TOGGLE: expected_out
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:24
+  Scope UCIS_TOGGLE: 0
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 1
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 2
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 3
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 4
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 5
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 6
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 7
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 8
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 9
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 10
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 11
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 12
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 13
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 14
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 15
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 16
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 17
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 18
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 19
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 20
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 21
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 22
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 23
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 24
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 25
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 26
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 27
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 28
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 29
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 30
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 31
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_COVBLOCK: #block#1#45#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:45
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:45
+  Scope UCIS_COVBLOCK: #block#1#50#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:50
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:50
+  Scope UCIS_COVBLOCK: #true#1#55#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:55
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:55
+  Scope UCIS_COVBLOCK: #false#1#57#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:57
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:57
+  Scope UCIS_COVBLOCK: #block#1#59#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:59
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:59
+  Scope UCIS_COVBLOCK: #true#1#59#2#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:59
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:59
+  Scope UCIS_COVBLOCK: #true#1#62#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:62
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:62
+  Scope UCIS_COVBLOCK: #false#1#62#2#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:62
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:62
+  Scope UCIS_COVBLOCK: #false#1#73#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:73
+    CoverItem Name: #block# Count: 0
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:73
+  Scope UCIS_COVBLOCK: #block#1#103#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:103
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:103
+  Scope UCIS_COVBLOCK: #true#1#108#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:108
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:108
+  Scope UCIS_COVBLOCK: #false#1#110#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:110
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:110
+  Scope UCIS_COVBLOCK: #block#1#112#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:112
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:112
+  Scope UCIS_COVBLOCK: #true#1#124#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:124
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:124
+  Scope UCIS_COVBLOCK: #false#1#135#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:135
+    CoverItem Name: #block# Count: 0
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:135
+  Scope UCIS_COVBLOCK: #block#1#152#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:152
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:152
+  Scope UCIS_COVBLOCK: #true#1#169#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:169
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:169
+  Scope UCIS_COVBLOCK: #false#1#171#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:171
+    CoverItem Name: #block# Count: 0
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:171
+  Scope UCIS_COVBLOCK: #block#1#173#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:173
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:173
+  Scope UCIS_COVBLOCK: #block#1#189#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:189
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:189
+  Scope UCIS_COVBLOCK: #block#1#199#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:199
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:199
+  Scope UCIS_COVBLOCK: #block#1#206#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:206
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:206
+  Scope UCIS_COVBLOCK: #block#1#213#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:213
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:213
+  Scope UCIS_COVBLOCK: #block#1#220#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:220
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:220
+  Scope UCIS_COVBLOCK: #block#1#230#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:230
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:230
+  Scope UCIS_COVBLOCK: #block#1#237#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:237
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:237
+  Scope UCIS_COVBLOCK: #block#1#247#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:247
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:247
+  Scope UCIS_COVBLOCK: #block#1#254#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:254
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:254
+  Scope UCIS_COVBLOCK: #block#1#264#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:264
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:264
+  Scope UCIS_COVBLOCK: #block#1#271#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:271
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:271
+  Scope UCIS_COVBLOCK: #block#1#278#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:278
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:278
+  Scope UCIS_COVBLOCK: #block#1#285#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:285
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:285
+  Scope UCIS_COVBLOCK: #block#1#295#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:295
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:295
+  Scope UCIS_COVBLOCK: #block#1#302#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:302
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:302
+  Scope UCIS_COVBLOCK: #block#1#312#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:312
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:312
+  Scope UCIS_COVBLOCK: #block#1#316#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:316
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:316
+  Scope UCIS_COVBLOCK: #block#1#332#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:332
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:332
+  Scope UCIS_COVBLOCK: #true#1#344#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:344
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:344
+  Scope UCIS_COVBLOCK: #false#1#350#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:350
+    CoverItem Name: #block# Count: 0
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:350
+  Scope UCIS_EXPR: #expr#1#54#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:54
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:54
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:54
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#1#59#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:59
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:59
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:59
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 0
+  Scope UCIS_EXPR: #expr#1#62#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:62
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:62
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:62
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#1#124#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:124
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:124
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:124
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 0
+  Scope UCIS_EXPR: #expr#1#316#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:316
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:316
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:316
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#1#343#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:343
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:342
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:342
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:342
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:342
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:343
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:343
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:343
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 0
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:344
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:344
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:344
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 0
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: 011 Count: 1
+    CoverItem Name: --0 Count: 0
+    CoverItem Name: -0- Count: 0
+    CoverItem Name: 1-- Count: 0
+
+Scope UCIS_DU_MODULE: mux_2x1
+  File: /home/ragesh/Documents/unit_level_verification/rtl/mux_2x1.v:2
+  Scope UCIS_TOGGLE: in_0
+  File: /home/ragesh/Documents/unit_level_verification/rtl/mux_2x1.v:3
+  Scope UCIS_TOGGLE: 0
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 1
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 2
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 3
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 4
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 5
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 6
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 7
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 8
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 9
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 10
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 11
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 12
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 13
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 14
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 15
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 16
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 17
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 18
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 19
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 20
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 21
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 22
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 23
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 24
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 25
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 26
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 27
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 28
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 29
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 30
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 31
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: in_1
+  File: /home/ragesh/Documents/unit_level_verification/rtl/mux_2x1.v:4
+  Scope UCIS_TOGGLE: 0
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 1
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 2
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 3
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 4
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 5
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 6
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 7
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 8
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 9
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 10
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 11
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 12
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 13
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 14
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 15
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 16
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 17
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 18
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 19
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 20
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 21
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 22
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 23
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 24
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 25
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 26
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 27
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 28
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 29
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 30
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 31
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: select_line
+  File: /home/ragesh/Documents/unit_level_verification/rtl/mux_2x1.v:5
+    CoverItem Name: 0->1 Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/rtl/mux_2x1.v:5
+    CoverItem Name: 1->0 Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/rtl/mux_2x1.v:5
+  Scope UCIS_TOGGLE: out
+  File: /home/ragesh/Documents/unit_level_verification/rtl/mux_2x1.v:6
+  Scope UCIS_TOGGLE: 0
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 1
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 2
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 3
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 4
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 5
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 6
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 7
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 8
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 9
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 10
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 11
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 12
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 13
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 14
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 15
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 16
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 17
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 18
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 19
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 20
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 21
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 22
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 23
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 24
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 25
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 26
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 27
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 28
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 29
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 30
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 31
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_COVBLOCK: #block#1#8#1#
+  File: /home/ragesh/Documents/unit_level_verification/rtl/mux_2x1.v:8
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/rtl/mux_2x1.v:8
+  Scope UCIS_COVBLOCK: #case#1#10#1#
+  File: /home/ragesh/Documents/unit_level_verification/rtl/mux_2x1.v:10
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/rtl/mux_2x1.v:10
+  Scope UCIS_COVBLOCK: #case#1#11#1#
+  File: /home/ragesh/Documents/unit_level_verification/rtl/mux_2x1.v:11
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/rtl/mux_2x1.v:11
+  Scope UCIS_COVBLOCK: #case#1#12#1#
+  File: /home/ragesh/Documents/unit_level_verification/rtl/mux_2x1.v:12
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/rtl/mux_2x1.v:12
+
+Scope UCIS_DU_MODULE: mux_2x1_assertions
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:3
+  Scope UCIS_ASSERT: a_mux_output_correct
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:33
+    CoverItem Name: failbin Count: 0
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:33
+    CoverItem Name: passbin Count: 10016
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:33
+  Scope UCIS_ASSERT: a_select_in_0
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:48
+    CoverItem Name: failbin Count: 0
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:48
+    CoverItem Name: passbin Count: 4959
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:48
+  Scope UCIS_ASSERT: a_select_in_1
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:59
+    CoverItem Name: failbin Count: 0
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:59
+    CoverItem Name: passbin Count: 5055
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:59
+  Scope UCIS_ASSERT: a_select_x_defaults_in_0
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:70
+    CoverItem Name: failbin Count: 0
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:70
+    CoverItem Name: passbin Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:70
+  Scope UCIS_ASSERT: a_select_z_defaults_in_0
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:81
+    CoverItem Name: failbin Count: 0
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:81
+    CoverItem Name: passbin Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:81
+  Scope UCIS_ASSERT: a_equal_inputs
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:92
+    CoverItem Name: failbin Count: 0
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:92
+    CoverItem Name: passbin Count: 2
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:92
+  Scope UCIS_TOGGLE: in_0
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:4
+  Scope UCIS_TOGGLE: 0
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 1
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 2
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 3
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 4
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 5
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 6
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 7
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 8
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 9
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 10
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 11
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 12
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 13
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 14
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 15
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 16
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 17
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 18
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 19
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 20
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 21
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 22
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 23
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 24
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 25
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 26
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 27
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 28
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 29
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 30
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 31
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: in_1
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:5
+  Scope UCIS_TOGGLE: 0
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 1
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 2
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 3
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 4
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 5
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 6
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 7
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 8
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 9
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 10
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 11
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 12
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 13
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 14
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 15
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 16
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 17
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 18
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 19
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 20
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 21
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 22
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 23
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 24
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 25
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 26
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 27
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 28
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 29
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 30
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 31
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: select_line
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:6
+    CoverItem Name: 0->1 Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:6
+    CoverItem Name: 1->0 Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:6
+  Scope UCIS_TOGGLE: out
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:7
+  Scope UCIS_TOGGLE: 0
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 1
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 2
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 3
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 4
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 5
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 6
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 7
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 8
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 9
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 10
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 11
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 12
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 13
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 14
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 15
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 16
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 17
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 18
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 19
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 20
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 21
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 22
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 23
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 24
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 25
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 26
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 27
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 28
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 29
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 30
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 31
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: expected_out
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:10
+  Scope UCIS_TOGGLE: 0
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 1
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 2
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 3
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 4
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 5
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 6
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 7
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 8
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 9
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 10
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 11
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 12
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 13
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 14
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 15
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 16
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 17
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 18
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 19
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 20
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 21
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 22
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 23
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 24
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 25
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 26
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 27
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 28
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 29
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 30
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 31
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_COVBLOCK: #block#1#12#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:12
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:12
+  Scope UCIS_COVBLOCK: #case#1#20#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:20
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:20
+  Scope UCIS_COVBLOCK: #case#1#21#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:21
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:21
+  Scope UCIS_COVBLOCK: #block#1#28#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:28
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:28
+  Scope UCIS_COVBLOCK: #true#1#28#2#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:28
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:28
+  Scope UCIS_COVBLOCK: #true#1#47#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:47
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:47
+  Scope UCIS_COVBLOCK: #false#1#47#2#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:47
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:47
+  Scope UCIS_COVBLOCK: #block#1#58#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:58
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:58
+  Scope UCIS_COVBLOCK: #true#1#58#2#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:58
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:58
+  Scope UCIS_COVBLOCK: #false#1#58#3#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:58
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:58
+  Scope UCIS_COVBLOCK: #block#1#69#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:69
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:69
+  Scope UCIS_COVBLOCK: #true#1#69#2#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:69
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:69
+  Scope UCIS_COVBLOCK: #false#1#69#3#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:69
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:69
+  Scope UCIS_COVBLOCK: #block#1#80#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:80
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:80
+  Scope UCIS_COVBLOCK: #true#1#80#2#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:80
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:80
+  Scope UCIS_COVBLOCK: #false#1#80#3#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:80
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:80
+  Scope UCIS_COVBLOCK: #block#1#91#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:91
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:91
+  Scope UCIS_COVBLOCK: #true#1#91#2#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:91
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:91
+  Scope UCIS_COVBLOCK: #false#1#91#3#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:91
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:91
+  Scope UCIS_COVBLOCK: #false#1#28#3#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:28
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:28
+  Scope UCIS_EXPR: #expr#1#28#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:28
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:28
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: 1 Count: 1
+    CoverItem Name: 0 Count: 1
+  Scope UCIS_EXPR: #expr#1#47#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:47
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:47
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:47
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#1#58#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:58
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:58
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:58
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#1#69#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:69
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:69
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:69
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#1#80#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:80
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:80
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:80
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#1#91#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:91
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:91
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:91
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+
+Scope UCIS_DU_MODULE: mux_2x1_coverage
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:3
+  Scope UCIS_COVERGROUP: cg_mux_2x1
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:35
+  Scope UCIS_COVERPOINT: cp_select
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:39
+  Scope UCIS_CVGBINSCOPE: select_in_0
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:40
+    CoverItem Name: select_in_0 Count: 4959
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:40
+  Scope UCIS_CVGBINSCOPE: select_in_1
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:41
+    CoverItem Name: select_in_1 Count: 5055
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:41
+  Scope UCIS_COVERPOINT: cp_equal_inputs
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:44
+  Scope UCIS_CVGBINSCOPE: unequal
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:45
+    CoverItem Name: unequal Count: 10012
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:45
+  Scope UCIS_CVGBINSCOPE: equal
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:46
+    CoverItem Name: equal Count: 2
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:46
+  Scope UCIS_COVERPOINT: cp_selected_class
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:49
+  Scope UCIS_CVGBINSCOPE: selected_zero
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:54
+    CoverItem Name: selected_zero Count: 2
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:54
+  Scope UCIS_CVGBINSCOPE: selected_ones
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:55
+    CoverItem Name: selected_ones Count: 2
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:55
+  Scope UCIS_CVGBINSCOPE: selected_other
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:56
+    CoverItem Name: selected_other Count: 10010
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:56
+  Scope UCIS_COVERPOINT: cp_output_class
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:59
+  Scope UCIS_CVGBINSCOPE: zero
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:60
+    CoverItem Name: zero Count: 2
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:60
+  Scope UCIS_CVGBINSCOPE: ones
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:61
+    CoverItem Name: ones Count: 2
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:61
+  Scope UCIS_CVGBINSCOPE: other
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:62
+  Scope UCIS_CROSS: cross_select_class
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:66
+  Scope UCIS_CVGBINSCOPE: auto
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:66
+    CoverItem Name: select_in_0,selected_zero Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:66
+    CoverItem Name: select_in_0,selected_ones Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:66
+    CoverItem Name: select_in_0,selected_other Count: 4957
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:66
+    CoverItem Name: select_in_1,selected_zero Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:66
+    CoverItem Name: select_in_1,selected_ones Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:66
+    CoverItem Name: select_in_1,selected_other Count: 5053
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:66
+  Scope UCIS_TOGGLE: in_0
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:4
+  Scope UCIS_TOGGLE: 0
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 1
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 2
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 3
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 4
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 5
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 6
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 7
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 8
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 9
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 10
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 11
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 12
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 13
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 14
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 15
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 16
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 17
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 18
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 19
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 20
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 21
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 22
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 23
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 24
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 25
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 26
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 27
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 28
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 29
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 30
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 31
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: in_1
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:5
+  Scope UCIS_TOGGLE: 0
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 1
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 2
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 3
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 4
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 5
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 6
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 7
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 8
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 9
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 10
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 11
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 12
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 13
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 14
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 15
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 16
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 17
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 18
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 19
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 20
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 21
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 22
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 23
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 24
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 25
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 26
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 27
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 28
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 29
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 30
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 31
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: select_line
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:6
+    CoverItem Name: 0->1 Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:6
+    CoverItem Name: 1->0 Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:6
+  Scope UCIS_TOGGLE: out
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:7
+  Scope UCIS_TOGGLE: 0
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 1
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 2
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 3
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 4
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 5
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 6
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 7
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 8
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 9
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 10
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 11
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 12
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 13
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 14
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 15
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 16
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 17
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 18
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 19
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 20
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 21
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 22
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 23
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 24
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 25
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 26
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 27
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 28
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 29
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 30
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 31
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: inputs_equal
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:10
+    CoverItem Name: 0->1 Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:10
+    CoverItem Name: 1->0 Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:10
+  Scope UCIS_TOGGLE: selected_zero
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:11
+    CoverItem Name: 0->1 Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:11
+    CoverItem Name: 1->0 Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:11
+  Scope UCIS_TOGGLE: selected_ones
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:12
+    CoverItem Name: 0->1 Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:12
+    CoverItem Name: 1->0 Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:12
+  Scope UCIS_TOGGLE: selected_other
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:13
+    CoverItem Name: 0->1 Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:13
+    CoverItem Name: 1->0 Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:13
+  Scope UCIS_COVBLOCK: #block#1#15#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:15
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:15
+  Scope UCIS_COVBLOCK: #block#1#71#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:71
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:71
+  Scope UCIS_COVBLOCK: #block#1#72#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:72
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:72
+  Scope UCIS_COVBLOCK: #true#1#74#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:74
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:74
+  Scope UCIS_COVBLOCK: #false#1#73#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:73
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:73
+  Scope UCIS_EXPR: #expr#1#16#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:16
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:16
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:16
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#1#19#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:19
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:19
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:19
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:19
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:19
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:19
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:19
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:19
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:20
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:20
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:20
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:20
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:20
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:20
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:20
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: --11 Count: 1
+    CoverItem Name: 11-- Count: 1
+    CoverItem Name: -0-0 Count: 1
+    CoverItem Name: 0--0 Count: 1
+    CoverItem Name: -00- Count: 1
+    CoverItem Name: 0-0- Count: 1
+  Scope UCIS_EXPR: #expr#1#23#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:23
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:23
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:23
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:23
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:23
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:23
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:23
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:23
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:24
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:24
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:24
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:24
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:24
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:24
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:24
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: --11 Count: 1
+    CoverItem Name: 11-- Count: 1
+    CoverItem Name: -0-0 Count: 1
+    CoverItem Name: 0--0 Count: 1
+    CoverItem Name: -00- Count: 1
+    CoverItem Name: 0-0- Count: 1
+  Scope UCIS_EXPR: #expr#1#29#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:29
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:28
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:27
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:27
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:27
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:27
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:28
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:28
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:28
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:29
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:29
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:29
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:31
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:30
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:30
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:30
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:30
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:31
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:31
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:31
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:32
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:32
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:32
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: ---111 Count: 1
+    CoverItem Name: 111--- Count: 1
+    CoverItem Name: --0--0 Count: 0
+    CoverItem Name: -0---0 Count: 1
+    CoverItem Name: --0-0- Count: 1
+    CoverItem Name: 0----0 Count: 1
+    CoverItem Name: --00-- Count: 1
+    CoverItem Name: -0--0- Count: 0
+    CoverItem Name: 0---0- Count: 1
+    CoverItem Name: -0-0-- Count: 1
+    CoverItem Name: 0--0-- Count: 1
+  Scope UCIS_EXPR: #expr#1#73#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:73
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:73
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:73
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:73
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:73
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:73
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:73
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: 1- Count: 1
+    CoverItem Name: -1 Count: 1
+    CoverItem Name: 00 Count: 1
+
+Scope UCIS_INSTANCE: $unit
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_bind.sv:3
+
+Scope UCIS_INSTANCE: tb_mux_2x1
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:3
+  Scope UCIS_TOGGLE: in_0
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:5
+  Scope UCIS_TOGGLE: 0
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 1
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 2
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 3
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 4
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 5
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 6
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 7
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 8
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 9
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 10
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 11
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 12
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 13
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 14
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 15
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 16
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 17
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 18
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 19
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 20
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 21
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 22
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 23
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 24
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 25
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 26
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 27
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 28
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 29
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 30
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 31
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: in_1
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:6
+  Scope UCIS_TOGGLE: 0
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 1
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 2
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 3
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 4
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 5
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 6
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 7
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 8
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 9
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 10
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 11
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 12
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 13
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 14
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 15
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 16
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 17
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 18
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 19
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 20
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 21
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 22
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 23
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 24
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 25
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 26
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 27
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 28
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 29
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 30
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 31
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: select_line
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:7
+    CoverItem Name: 0->1 Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:7
+    CoverItem Name: 1->0 Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:7
+  Scope UCIS_TOGGLE: out
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:9
+  Scope UCIS_TOGGLE: 0
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 1
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 2
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 3
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 4
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 5
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 6
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 7
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 8
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 9
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 10
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 11
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 12
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 13
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 14
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 15
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 16
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 17
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 18
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 19
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 20
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 21
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 22
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 23
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 24
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 25
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 26
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 27
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 28
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 29
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 30
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 31
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: random_in_0
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:21
+  Scope UCIS_TOGGLE: 0
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 1
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 2
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 3
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 4
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 5
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 6
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 7
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 8
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 9
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 10
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 11
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 12
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 13
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 14
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 15
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 16
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 17
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 18
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 19
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 20
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 21
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 22
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 23
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 24
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 25
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 26
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 27
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 28
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 29
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 30
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 31
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: random_in_1
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:22
+  Scope UCIS_TOGGLE: 0
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 1
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 2
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 3
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 4
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 5
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 6
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 7
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 8
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 9
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 10
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 11
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 12
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 13
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 14
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 15
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 16
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 17
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 18
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 19
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 20
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 21
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 22
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 23
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 24
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 25
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 26
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 27
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 28
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 29
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 30
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 31
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: random_select
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:23
+    CoverItem Name: 0->1 Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:23
+    CoverItem Name: 1->0 Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:23
+  Scope UCIS_TOGGLE: expected_out
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:24
+  Scope UCIS_TOGGLE: 0
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 1
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 2
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 3
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 4
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 5
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 6
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 7
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 8
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 9
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 10
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 11
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 12
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 13
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 14
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 15
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 16
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 17
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 18
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 19
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 20
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 21
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 22
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 23
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 24
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 25
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 26
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 27
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 28
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 29
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 30
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 31
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_COVBLOCK: #block#1#45#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:45
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:45
+  Scope UCIS_COVBLOCK: #block#1#50#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:50
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:50
+  Scope UCIS_COVBLOCK: #true#1#55#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:55
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:55
+  Scope UCIS_COVBLOCK: #false#1#57#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:57
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:57
+  Scope UCIS_COVBLOCK: #block#1#59#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:59
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:59
+  Scope UCIS_COVBLOCK: #true#1#59#2#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:59
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:59
+  Scope UCIS_COVBLOCK: #true#1#62#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:62
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:62
+  Scope UCIS_COVBLOCK: #false#1#62#2#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:62
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:62
+  Scope UCIS_COVBLOCK: #false#1#73#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:73
+    CoverItem Name: #block# Count: 0
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:73
+  Scope UCIS_COVBLOCK: #block#1#103#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:103
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:103
+  Scope UCIS_COVBLOCK: #true#1#108#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:108
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:108
+  Scope UCIS_COVBLOCK: #false#1#110#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:110
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:110
+  Scope UCIS_COVBLOCK: #block#1#112#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:112
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:112
+  Scope UCIS_COVBLOCK: #true#1#124#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:124
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:124
+  Scope UCIS_COVBLOCK: #false#1#135#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:135
+    CoverItem Name: #block# Count: 0
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:135
+  Scope UCIS_COVBLOCK: #block#1#152#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:152
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:152
+  Scope UCIS_COVBLOCK: #true#1#169#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:169
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:169
+  Scope UCIS_COVBLOCK: #false#1#171#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:171
+    CoverItem Name: #block# Count: 0
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:171
+  Scope UCIS_COVBLOCK: #block#1#173#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:173
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:173
+  Scope UCIS_COVBLOCK: #block#1#189#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:189
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:189
+  Scope UCIS_COVBLOCK: #block#1#199#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:199
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:199
+  Scope UCIS_COVBLOCK: #block#1#206#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:206
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:206
+  Scope UCIS_COVBLOCK: #block#1#213#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:213
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:213
+  Scope UCIS_COVBLOCK: #block#1#220#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:220
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:220
+  Scope UCIS_COVBLOCK: #block#1#230#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:230
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:230
+  Scope UCIS_COVBLOCK: #block#1#237#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:237
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:237
+  Scope UCIS_COVBLOCK: #block#1#247#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:247
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:247
+  Scope UCIS_COVBLOCK: #block#1#254#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:254
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:254
+  Scope UCIS_COVBLOCK: #block#1#264#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:264
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:264
+  Scope UCIS_COVBLOCK: #block#1#271#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:271
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:271
+  Scope UCIS_COVBLOCK: #block#1#278#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:278
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:278
+  Scope UCIS_COVBLOCK: #block#1#285#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:285
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:285
+  Scope UCIS_COVBLOCK: #block#1#295#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:295
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:295
+  Scope UCIS_COVBLOCK: #block#1#302#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:302
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:302
+  Scope UCIS_COVBLOCK: #block#1#312#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:312
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:312
+  Scope UCIS_COVBLOCK: #block#1#316#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:316
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:316
+  Scope UCIS_COVBLOCK: #block#1#332#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:332
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:332
+  Scope UCIS_COVBLOCK: #true#1#344#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:344
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:344
+  Scope UCIS_COVBLOCK: #false#1#350#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:350
+    CoverItem Name: #block# Count: 0
+    File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:350
+  Scope UCIS_EXPR: #expr#1#54#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:54
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:54
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:54
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#1#59#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:59
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:59
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:59
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 0
+  Scope UCIS_EXPR: #expr#1#62#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:62
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:62
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:62
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#1#124#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:124
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:124
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:124
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 0
+  Scope UCIS_EXPR: #expr#1#316#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:316
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:316
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:316
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#1#343#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:343
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:342
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:342
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:342
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:342
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:343
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:343
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:343
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 0
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:344
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:344
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:344
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 0
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: 011 Count: 1
+    CoverItem Name: --0 Count: 0
+    CoverItem Name: -0- Count: 0
+    CoverItem Name: 1-- Count: 0
+
+Scope UCIS_INSTANCE: dut
+  File: /home/ragesh/Documents/unit_level_verification/tb/tb_mux_2x1.v:29
+  Scope UCIS_TOGGLE: in_0
+  File: /home/ragesh/Documents/unit_level_verification/rtl/mux_2x1.v:3
+  Scope UCIS_TOGGLE: 0
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 1
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 2
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 3
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 4
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 5
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 6
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 7
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 8
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 9
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 10
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 11
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 12
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 13
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 14
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 15
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 16
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 17
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 18
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 19
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 20
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 21
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 22
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 23
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 24
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 25
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 26
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 27
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 28
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 29
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 30
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 31
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: in_1
+  File: /home/ragesh/Documents/unit_level_verification/rtl/mux_2x1.v:4
+  Scope UCIS_TOGGLE: 0
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 1
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 2
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 3
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 4
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 5
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 6
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 7
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 8
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 9
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 10
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 11
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 12
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 13
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 14
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 15
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 16
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 17
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 18
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 19
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 20
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 21
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 22
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 23
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 24
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 25
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 26
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 27
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 28
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 29
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 30
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 31
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: select_line
+  File: /home/ragesh/Documents/unit_level_verification/rtl/mux_2x1.v:5
+    CoverItem Name: 0->1 Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/rtl/mux_2x1.v:5
+    CoverItem Name: 1->0 Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/rtl/mux_2x1.v:5
+  Scope UCIS_TOGGLE: out
+  File: /home/ragesh/Documents/unit_level_verification/rtl/mux_2x1.v:6
+  Scope UCIS_TOGGLE: 0
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 1
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 2
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 3
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 4
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 5
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 6
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 7
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 8
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 9
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 10
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 11
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 12
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 13
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 14
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 15
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 16
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 17
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 18
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 19
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 20
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 21
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 22
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 23
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 24
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 25
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 26
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 27
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 28
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 29
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 30
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 31
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_COVBLOCK: #block#1#8#1#
+  File: /home/ragesh/Documents/unit_level_verification/rtl/mux_2x1.v:8
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/rtl/mux_2x1.v:8
+  Scope UCIS_COVBLOCK: #case#1#10#1#
+  File: /home/ragesh/Documents/unit_level_verification/rtl/mux_2x1.v:10
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/rtl/mux_2x1.v:10
+  Scope UCIS_COVBLOCK: #case#1#11#1#
+  File: /home/ragesh/Documents/unit_level_verification/rtl/mux_2x1.v:11
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/rtl/mux_2x1.v:11
+  Scope UCIS_COVBLOCK: #case#1#12#1#
+  File: /home/ragesh/Documents/unit_level_verification/rtl/mux_2x1.v:12
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/rtl/mux_2x1.v:12
+
+Scope UCIS_INSTANCE: mux_2x1_assertions_i
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_bind.sv:3
+  Scope UCIS_ASSERT: a_mux_output_correct
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:33
+    CoverItem Name: failbin Count: 0
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:33
+    CoverItem Name: passbin Count: 10016
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:33
+  Scope UCIS_ASSERT: a_select_in_0
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:48
+    CoverItem Name: failbin Count: 0
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:48
+    CoverItem Name: passbin Count: 4959
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:48
+  Scope UCIS_ASSERT: a_select_in_1
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:59
+    CoverItem Name: failbin Count: 0
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:59
+    CoverItem Name: passbin Count: 5055
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:59
+  Scope UCIS_ASSERT: a_select_x_defaults_in_0
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:70
+    CoverItem Name: failbin Count: 0
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:70
+    CoverItem Name: passbin Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:70
+  Scope UCIS_ASSERT: a_select_z_defaults_in_0
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:81
+    CoverItem Name: failbin Count: 0
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:81
+    CoverItem Name: passbin Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:81
+  Scope UCIS_ASSERT: a_equal_inputs
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:92
+    CoverItem Name: failbin Count: 0
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:92
+    CoverItem Name: passbin Count: 2
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:92
+  Scope UCIS_TOGGLE: in_0
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:4
+  Scope UCIS_TOGGLE: 0
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 1
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 2
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 3
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 4
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 5
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 6
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 7
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 8
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 9
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 10
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 11
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 12
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 13
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 14
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 15
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 16
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 17
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 18
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 19
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 20
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 21
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 22
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 23
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 24
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 25
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 26
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 27
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 28
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 29
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 30
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 31
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: in_1
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:5
+  Scope UCIS_TOGGLE: 0
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 1
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 2
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 3
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 4
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 5
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 6
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 7
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 8
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 9
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 10
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 11
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 12
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 13
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 14
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 15
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 16
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 17
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 18
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 19
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 20
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 21
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 22
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 23
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 24
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 25
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 26
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 27
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 28
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 29
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 30
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 31
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: select_line
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:6
+    CoverItem Name: 0->1 Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:6
+    CoverItem Name: 1->0 Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:6
+  Scope UCIS_TOGGLE: out
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:7
+  Scope UCIS_TOGGLE: 0
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 1
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 2
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 3
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 4
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 5
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 6
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 7
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 8
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 9
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 10
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 11
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 12
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 13
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 14
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 15
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 16
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 17
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 18
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 19
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 20
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 21
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 22
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 23
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 24
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 25
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 26
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 27
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 28
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 29
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 30
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 31
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: expected_out
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:10
+  Scope UCIS_TOGGLE: 0
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 1
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 2
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 3
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 4
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 5
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 6
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 7
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 8
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 9
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 10
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 11
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 12
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 13
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 14
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 15
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 16
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 17
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 18
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 19
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 20
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 21
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 22
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 23
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 24
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 25
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 26
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 27
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 28
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 29
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 30
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 31
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_COVBLOCK: #block#1#12#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:12
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:12
+  Scope UCIS_COVBLOCK: #case#1#20#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:20
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:20
+  Scope UCIS_COVBLOCK: #case#1#21#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:21
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:21
+  Scope UCIS_COVBLOCK: #block#1#28#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:28
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:28
+  Scope UCIS_COVBLOCK: #true#1#28#2#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:28
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:28
+  Scope UCIS_COVBLOCK: #true#1#47#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:47
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:47
+  Scope UCIS_COVBLOCK: #false#1#47#2#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:47
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:47
+  Scope UCIS_COVBLOCK: #block#1#58#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:58
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:58
+  Scope UCIS_COVBLOCK: #true#1#58#2#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:58
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:58
+  Scope UCIS_COVBLOCK: #false#1#58#3#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:58
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:58
+  Scope UCIS_COVBLOCK: #block#1#69#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:69
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:69
+  Scope UCIS_COVBLOCK: #true#1#69#2#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:69
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:69
+  Scope UCIS_COVBLOCK: #false#1#69#3#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:69
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:69
+  Scope UCIS_COVBLOCK: #block#1#80#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:80
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:80
+  Scope UCIS_COVBLOCK: #true#1#80#2#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:80
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:80
+  Scope UCIS_COVBLOCK: #false#1#80#3#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:80
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:80
+  Scope UCIS_COVBLOCK: #block#1#91#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:91
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:91
+  Scope UCIS_COVBLOCK: #true#1#91#2#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:91
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:91
+  Scope UCIS_COVBLOCK: #false#1#91#3#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:91
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:91
+  Scope UCIS_COVBLOCK: #false#1#28#3#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:28
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:28
+  Scope UCIS_EXPR: #expr#1#28#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:28
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:28
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: 1 Count: 1
+    CoverItem Name: 0 Count: 1
+  Scope UCIS_EXPR: #expr#1#47#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:47
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:47
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:47
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#1#58#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:58
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:58
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:58
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#1#69#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:69
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:69
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:69
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#1#80#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:80
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:80
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:80
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#1#91#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:91
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:91
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/assertions/mux_2x1_assertions.sv:91
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+
+Scope UCIS_INSTANCE: mux_2x1_coverage_i
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage_bind.sv:3
+  Scope UCIS_COVERINSTANCE: cg_mux_2x1
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:35
+  Scope UCIS_COVERPOINT: cp_select
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:39
+  Scope UCIS_CVGBINSCOPE: select_in_0
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:40
+    CoverItem Name: select_in_0 Count: 4959
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:40
+  Scope UCIS_CVGBINSCOPE: select_in_1
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:41
+    CoverItem Name: select_in_1 Count: 5055
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:41
+  Scope UCIS_COVERPOINT: cp_equal_inputs
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:44
+  Scope UCIS_CVGBINSCOPE: unequal
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:45
+    CoverItem Name: unequal Count: 10012
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:45
+  Scope UCIS_CVGBINSCOPE: equal
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:46
+    CoverItem Name: equal Count: 2
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:46
+  Scope UCIS_COVERPOINT: cp_selected_class
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:49
+  Scope UCIS_CVGBINSCOPE: selected_zero
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:54
+    CoverItem Name: selected_zero Count: 2
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:54
+  Scope UCIS_CVGBINSCOPE: selected_ones
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:55
+    CoverItem Name: selected_ones Count: 2
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:55
+  Scope UCIS_CVGBINSCOPE: selected_other
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:56
+    CoverItem Name: selected_other Count: 10010
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:56
+  Scope UCIS_COVERPOINT: cp_output_class
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:59
+  Scope UCIS_CVGBINSCOPE: zero
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:60
+    CoverItem Name: zero Count: 2
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:60
+  Scope UCIS_CVGBINSCOPE: ones
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:61
+    CoverItem Name: ones Count: 2
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:61
+  Scope UCIS_CVGBINSCOPE: other
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:62
+  Scope UCIS_CROSS: cross_select_class
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:66
+  Scope UCIS_CVGBINSCOPE: auto
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:66
+    CoverItem Name: select_in_0,selected_zero Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:66
+    CoverItem Name: select_in_0,selected_ones Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:66
+    CoverItem Name: select_in_0,selected_other Count: 4957
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:66
+    CoverItem Name: select_in_1,selected_zero Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:66
+    CoverItem Name: select_in_1,selected_ones Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:66
+    CoverItem Name: select_in_1,selected_other Count: 5053
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:66
+  Scope UCIS_TOGGLE: in_0
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:4
+  Scope UCIS_TOGGLE: 0
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 1
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 2
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 3
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 4
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 5
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 6
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 7
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 8
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 9
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 10
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 11
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 12
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 13
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 14
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 15
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 16
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 17
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 18
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 19
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 20
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 21
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 22
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 23
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 24
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 25
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 26
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 27
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 28
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 29
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 30
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 31
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: in_1
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:5
+  Scope UCIS_TOGGLE: 0
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 1
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 2
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 3
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 4
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 5
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 6
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 7
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 8
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 9
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 10
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 11
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 12
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 13
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 14
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 15
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 16
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 17
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 18
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 19
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 20
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 21
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 22
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 23
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 24
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 25
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 26
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 27
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 28
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 29
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 30
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 31
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: select_line
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:6
+    CoverItem Name: 0->1 Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:6
+    CoverItem Name: 1->0 Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:6
+  Scope UCIS_TOGGLE: out
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:7
+  Scope UCIS_TOGGLE: 0
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 1
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 2
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 3
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 4
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 5
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 6
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 7
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 8
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 9
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 10
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 11
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 12
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 13
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 14
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 15
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 16
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 17
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 18
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 19
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 20
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 21
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 22
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 23
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 24
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 25
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 26
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 27
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 28
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 29
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 30
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: 31
+    CoverItem Name: 0->1 Count: 1
+    CoverItem Name: 1->0 Count: 1
+  Scope UCIS_TOGGLE: inputs_equal
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:10
+    CoverItem Name: 0->1 Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:10
+    CoverItem Name: 1->0 Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:10
+  Scope UCIS_TOGGLE: selected_zero
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:11
+    CoverItem Name: 0->1 Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:11
+    CoverItem Name: 1->0 Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:11
+  Scope UCIS_TOGGLE: selected_ones
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:12
+    CoverItem Name: 0->1 Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:12
+    CoverItem Name: 1->0 Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:12
+  Scope UCIS_TOGGLE: selected_other
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:13
+    CoverItem Name: 0->1 Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:13
+    CoverItem Name: 1->0 Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:13
+  Scope UCIS_COVBLOCK: #block#1#15#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:15
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:15
+  Scope UCIS_COVBLOCK: #block#1#71#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:71
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:71
+  Scope UCIS_COVBLOCK: #block#1#72#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:72
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:72
+  Scope UCIS_COVBLOCK: #true#1#74#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:74
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:74
+  Scope UCIS_COVBLOCK: #false#1#73#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:73
+    CoverItem Name: #block# Count: 1
+    File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:73
+  Scope UCIS_EXPR: #expr#1#16#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:16
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:16
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:16
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#1#19#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:19
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:19
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:19
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:19
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:19
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:19
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:19
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:19
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:20
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:20
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:20
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:20
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:20
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:20
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:20
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: --11 Count: 1
+    CoverItem Name: 11-- Count: 1
+    CoverItem Name: -0-0 Count: 1
+    CoverItem Name: 0--0 Count: 1
+    CoverItem Name: -00- Count: 1
+    CoverItem Name: 0-0- Count: 1
+  Scope UCIS_EXPR: #expr#1#23#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:23
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:23
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:23
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:23
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:23
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:23
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:23
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:23
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:24
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:24
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:24
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:24
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:24
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:24
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:24
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: --11 Count: 1
+    CoverItem Name: 11-- Count: 1
+    CoverItem Name: -0-0 Count: 1
+    CoverItem Name: 0--0 Count: 1
+    CoverItem Name: -00- Count: 1
+    CoverItem Name: 0-0- Count: 1
+  Scope UCIS_EXPR: #expr#1#29#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:29
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:28
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:27
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:27
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:27
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:27
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:28
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:28
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:28
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:29
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:29
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:29
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:31
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:30
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:30
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:30
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:30
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:31
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:31
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:31
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:32
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:32
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:32
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: ---111 Count: 1
+    CoverItem Name: 111--- Count: 1
+    CoverItem Name: --0--0 Count: 0
+    CoverItem Name: -0---0 Count: 1
+    CoverItem Name: --0-0- Count: 1
+    CoverItem Name: 0----0 Count: 1
+    CoverItem Name: --00-- Count: 1
+    CoverItem Name: -0--0- Count: 0
+    CoverItem Name: 0---0- Count: 1
+    CoverItem Name: -0-0-- Count: 1
+    CoverItem Name: 0--0-- Count: 1
+  Scope UCIS_EXPR: #expr#1#73#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:73
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:73
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:73
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:73
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:73
+  Scope UCIS_EXPR: #expr#1#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:73
+  Scope UCIS_EXPR: #expr#2#
+  File: /home/ragesh/Documents/unit_level_verification/coverage_models/mux_2x1_coverage.sv:73
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: -- Count: 1
+    CoverItem Name: -- Count: 1
+  Scope UCIS_EXPR: UCIS:UDP_HIER
+    CoverItem Name: 1- Count: 1
+    CoverItem Name: -1 Count: 1
+    CoverItem Name: 00 Count: 1

@@ -1,0 +1,27 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++FLASH_HEX=verification/models/bad_crc_all_ones_expected_crc.hex
+-amsdlibdir
+verification/out/expected_crc_toggle.d/AMSD
+-COVERAGE
+all
+-COVDUT
+rv32i_soc_top_bootrom_spiflash
+-XMLIBDIRNAME
+verification/out/expected_crc_toggle.d
+-no_analogsolver
+-MESSAGES
+tb_full_soc_bad_crc_spi_boot
+-XLMODE
+verification/out/expected_crc_toggle.d/run.lnx8664.22.09.d
+-RUNMODE
+-CDSLIB
+verification/out/expected_crc_toggle.d/run.lnx8664.22.09.d/cds.lib
+-HDLVAR
+verification/out/expected_crc_toggle.d/run.lnx8664.22.09.d/hdl.var
+-WORK
+worklib
+-IRUNHASTOP
+-HASXLMODE

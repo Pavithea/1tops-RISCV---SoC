@@ -1,0 +1,15 @@
+rtl/csla_bec_block.v
+rtl/rv32i_csla_bec_32_.v
+rtl/adder_unit.v
+rtl/alu.v
+rtl/br_cond.v
+rtl/controller.v
+rtl/csr_reg.v
+rtl/hazard_unit.v
+rtl/imm_gen.v
+rtl/inst_dec.v
+rtl/mux_2x1.v
+rtl/mux_4x1.v
+rtl/pc.v
+rtl/reg_file.v
+rtl/processor_soc.v

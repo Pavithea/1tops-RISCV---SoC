@@ -1,0 +1,65 @@
+============================================================
+ HAZARD_UNIT UNIT COVERAGE SIGNOFF
+============================================================
+
+TEST RESULTS
+------------------------------------------------------------
+Directed tests       : 36/36 PASS
+Random tests         : 100000/100000 PASS
+Total tests          : 100036/100036 PASS
+Test failures        : 0
+
+COVERAGE RESULTS
+------------------------------------------------------------
+Block coverage       : 18/18   (100.00%)
+Expression coverage  : 9/9     (100.00%)
+Toggle coverage      : 148/148 (100.00%)
+Functional coverage  : 307/307 (100.00%)
+Assertions covered   : 10/10   (100.00%)
+Assertion failures   : 0
+
+VERIFIED FUNCTIONALITY
+------------------------------------------------------------
+MW-to-DE forwarding for source operands A and B was verified.
+Simultaneous forwarding to both operands was verified.
+Register x0 forwarding dependencies were blocked.
+Forwarding was blocked when register-file write enable was low.
+
+Load-use hazards were verified for:
+    OP instructions
+    OP-IMM instructions
+    LOAD instructions
+    STORE instructions
+    BRANCH instructions
+    JALR instructions
+    CSRRW, CSRRS and CSRRC instructions
+
+False source dependencies were verified for:
+    Immediate operand fields
+    CSR immediate instructions
+    SYSTEM instructions
+    LUI
+    AUIPC
+    JAL
+    FENCE
+
+Load destination x0 was verified not to cause a stall.
+Non-load instructions were verified not to cause a load-use stall.
+Branch-taken flush behavior was verified.
+Combined branch-taken and load-use hazard behavior was verified.
+All forwarding, stall and flush equations were checked independently.
+The retained load_valid_WB interface input was exercised.
+
+COVERAGE EXCLUSIONS
+------------------------------------------------------------
+None.
+
+FINAL STATUS
+------------------------------------------------------------
+HAZARD_UNIT UNIT COVERAGE SIGNOFF: PASS
+
+All applicable code, functional and assertion coverage metrics
+achieved 100 percent coverage.
+
+No RTL modification is required.
+============================================================

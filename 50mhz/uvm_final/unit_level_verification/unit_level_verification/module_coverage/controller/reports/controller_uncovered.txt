@@ -1,0 +1,10 @@
+TYPE  : BLOCK
+SCOPE : #case#1#154#1#
+FILE  :   File: /home/ragesh/Documents/unit_level_verification/rtl/controller.v:154
+ITEM  :     CoverItem Name: #block# Count: 0
+------------------------------------------------------------
+TYPE  : BLOCK
+SCOPE : #case#1#209#1#
+FILE  :   File: /home/ragesh/Documents/unit_level_verification/rtl/controller.v:209
+ITEM  :     CoverItem Name: #block# Count: 0
+------------------------------------------------------------

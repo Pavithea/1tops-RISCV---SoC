@@ -1,0 +1,23 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-amsdlibdir
+/home/ragesh/Documents/full_soc/verification/out/full_soc_regression/chip_reset_safety.d/AMSD
+-MESSAGES
++EMGRLOG
+/home/ragesh/Documents/full_soc/verification/logs/full_soc_regression/chip_reset_safety.log
+-XLSTIME
+1785675108
+-XLKEEP
+-XLMODE
+/home/ragesh/Documents/full_soc/verification/out/full_soc_regression/chip_reset_safety.d/run.lnx8664.22.09.d
+-RUNMODE
+-CDSLIB
+/home/ragesh/Documents/full_soc/verification/out/full_soc_regression/chip_reset_safety.d/run.lnx8664.22.09.d/cds.lib
+-HDLVAR
+/home/ragesh/Documents/full_soc/verification/out/full_soc_regression/chip_reset_safety.d/run.lnx8664.22.09.d/hdl.var
+-XLNAME
+xrun
+-XLVERSION
+"TOOL:	xrun(64)	22.09-s003"

@@ -1,0 +1,13 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-64bit
+rtl/axi4lite_to_apb_bridge.v
+verification/tb/tb_axi4lite_to_apb_bridge.v
+-top
+tb_axi4lite_to_apb_bridge
+-xmlibdirname
+verification/out/xcelium_axi_apb_bridge.d
+-logfile
+verification/logs/tb_axi4lite_to_apb_bridge.log

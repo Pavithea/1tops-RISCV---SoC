@@ -1,0 +1,16 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-64bit
+-f
+verification/scripts/rtl_sim.f
+rtl/spi_flash_model.v
+verification/tb/tb_full_soc_spi_loopback_boot.v
+-top
+tb_full_soc_spi_loopback_boot
+-xmlibdirname
+/home/ragesh/Documents/full_soc/verification/out/full_soc_regression/spi_loopback_boot.d
+-logfile
+/home/ragesh/Documents/full_soc/verification/logs/full_soc_regression/spi_loopback_boot.log
++FLASH_HEX=verification/models/spi_loopback_test_boot.hex

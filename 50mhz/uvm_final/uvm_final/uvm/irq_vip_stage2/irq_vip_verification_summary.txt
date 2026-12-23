@@ -1,0 +1,48 @@
+========================================
+IRQ VIP VERIFICATION SUMMARY
+========================================
+Thu Dec 24 01:37:32 IST 2026
+
+---- UVM REPORT SUMMARY ----
+** Report counts by severity
+UVM_INFO :   64
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[IRQ_COV_SUMMARY]     1
+[IRQ_MON]    15
+[IRQ_SB]    27
+[IRQ_SEQ]     7
+[IRQ_TEST]    12
+[RNTST]     1
+[TEST_DONE]     1
+$finish called from file "/home/sysn/vcs/U-2023.03/etc/uvm/base/uvm_root.svh", line 437.
+$finish at simulation time              1155000
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 1155000 ps
+CPU Time:      0.160 seconds;       Data structure size:   0.2Mb
+Thu Dec 24 01:34:26 2026
+========================================
+ IRQ VIP smoke test completed
+
+---- SCOREBOARD RESULTS ----
+UVM_INFO tb/irq_vip/agent/../scoreboard/irq_scoreboard.sv(173) @ 1155000: uvm_test_top.irq_sb [IRQ_SB] Final counts: GPIO=14 SW=3 TIMER=6 EXT=1 TRAP=1
+UVM_INFO tb/irq_vip/agent/../scoreboard/irq_scoreboard.sv(188) @ 1155000: uvm_test_top.irq_sb [IRQ_SB] SCOREBOARD PASS: All event counts matched
+
+---- RESET TEST ----
+[20000] RESET TEST: Driving timer IRQ HIGH during reset
+[50000] RESET TEST: Timer IRQ returned LOW during reset
+[70000] RESET TEST: Reset released
+
+---- FUNCTIONAL COVERAGE ----
+UVM_INFO tb/irq_vip/agent/../coverage/irq_coverage.sv(67) @ 1155000: uvm_test_top.irq_cov [IRQ_COV_SUMMARY] IRQ samples=25 coverage=92.86%
+[IRQ_COV_SUMMARY]     1
+
+---- IRQ ROBUSTNESS TESTS ----
+UVM_INFO tb/irq_vip/tests/irq_vip_smoke_test.sv(103) @ 550000: uvm_test_top [IRQ_TEST] Timer IRQ Test 1: Single pulse
+UVM_INFO tb/irq_vip/tests/irq_vip_smoke_test.sv(113) @ 600000: uvm_test_top [IRQ_TEST] Timer IRQ Test 2: Held high
+UVM_INFO tb/irq_vip/tests/irq_vip_smoke_test.sv(123) @ 680000: uvm_test_top [IRQ_TEST] Timer IRQ Test 3: Re-trigger
+UVM_INFO tb/irq_vip/tests/irq_vip_smoke_test.sv(134) @ 730000: uvm_test_top [IRQ_TEST] Timer IRQ Test 4: Long HIGH for 10 cycles
+UVM_INFO tb/irq_vip/tests/irq_vip_smoke_test.sv(145) @ 850000: uvm_test_top [IRQ_TEST] Timer IRQ Test 5: Closely spaced pulses
+UVM_INFO tb/irq_vip/tests/irq_vip_smoke_test.sv(164) @ 900000: uvm_test_top [IRQ_TEST] Timer IRQ Test 6: Idle LOW
