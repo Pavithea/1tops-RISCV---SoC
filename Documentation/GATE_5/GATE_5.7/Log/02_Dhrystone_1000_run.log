@@ -1,0 +1,76 @@
+Command: /home/user/Downloads/1tops-RISCV---SoC-main/Task_5.7/build/dhrystone/./simv_dhrystone +HEX=/home/user/Downloads/1tops-RISCV---SoC-main/Task_5.7/build/dhrystone/dhrystone_word.hex +EXPECTED=/home/user/Downloads/1tops-RISCV---SoC-main/Task_5.7/build/dhrystone/expected_signature.hex +WORDS=662 +ITERATIONS=1000 +BSS_START=00000a60 +BSS_END=00003680 +MAX_CYCLES=50000000 +MAX_GRANT=0 +MAX_RESP=0 +ntb_random_seed=101 -l /home/user/Downloads/1tops-RISCV---SoC-main/Task_5.7/logs/dhrystone/run_1000/run.log
+Chronologic VCS simulator copyright 1991-2023
+Contains Synopsys proprietary information.
+Compiler version U-2023.03_Full64; Runtime version U-2023.03_Full64;  Dec 22 21:31 2026
+[MEM] MAX_GRANT = 0
+[MEM] MAX_RESP  = 0
+========================================
+DHRYSTONE 2.1 RTL BENCHMARK
+========================================
+Iterations    = 1000
+Program words = 662
+Clock         = 50 MHz
+Memory        = 256 KiB AXI RAM
+BSS range     = 00000a60 to 00003680
+Reset released
+[PASS] BSS cleared: 2824 words cycle=158157
+[BENCH_START] cycle=164014
+[PROGRESS] cycle=1000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=2000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=3000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=4000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=5000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=6000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=7000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=8000000 PC=00000000 started=1 stopped=0
+[BENCH_STOP] cycle=8387133
+[PASS] SIGNATURE[0] addr=00020000 data=000003e8 cycle=8387229
+[PASS] SIGNATURE[1] addr=00020004 data=00000005 cycle=8387250
+[PASS] SIGNATURE[2] addr=00020008 data=00000001 cycle=8387271
+[PASS] SIGNATURE[3] addr=0002000c data=00000041 cycle=8387352
+[PASS] SIGNATURE[4] addr=00020010 data=00000042 cycle=8387427
+[PASS] SIGNATURE[5] addr=00020014 data=00000007 cycle=8387448
+[PASS] SIGNATURE[6] addr=00020018 data=000003f2 cycle=8387469
+[PASS] SIGNATURE[7] addr=0002001c data=00000000 cycle=8387537
+[PASS] SIGNATURE[8] addr=00020020 data=00000002 cycle=8387592
+[PASS] SIGNATURE[9] addr=00020024 data=00000011 cycle=8387647
+[PASS] SIGNATURE[10] addr=00020028 data=00000000 cycle=8387688
+[PASS] SIGNATURE[11] addr=0002002c data=00000001 cycle=8387729
+[PASS] SIGNATURE[12] addr=00020030 data=00000012 cycle=8387770
+[PASS] SIGNATURE[13] addr=00020034 data=00000005 cycle=8387811
+[PASS] SIGNATURE[14] addr=00020038 data=0000000d cycle=8387832
+[PASS] SIGNATURE[15] addr=0002003c data=00000007 cycle=8387873
+[PASS] SIGNATURE[16] addr=00020040 data=00000001 cycle=8387934
+[PASS] SIGNATURE[17] addr=00020044 data=00000001 cycle=8388045
+[PASS] SIGNATURE[18] addr=00020048 data=00000001 cycle=8390964
+[PASS] SIGNATURE[19] addr=0002004c data=00000001 cycle=8393856
+[PASS] SIGNATURE[20] addr=00020050 data=00000001 cycle=8396734
+[PASS] SIGNATURE[21] addr=00020054 data=00000001 cycle=8399659
+[PASS] SIGNATURE[22] addr=00020058 data=00000001 cycle=8399714
+[PASS] SIGNATURE[23] addr=0002005c data=600d600d cycle=8399769
+
+========================================
+DHRYSTONE FINAL RESULTS
+========================================
+Iterations             = 1000
+Signature checks       = 24/24
+BSS words cleared      = 2824
+Start cycle            = 164014
+Stop cycle             = 8387133
+Benchmark cycles       = 8223119
+Total cycles           = 8399770
+Benchmark MW count     = 598013
+Total MW count         = 610681
+AXI AR handshakes      = 1133367
+AXI R handshakes       = 1133367
+AXI AW handshakes      = 83934
+AXI W handshakes       = 83934
+AXI B handshakes       = 83934
+Benchmark correctness  = PASS
+TEST PASSED
+$finish called from file "/home/user/Downloads/1tops-RISCV---SoC-main/Task_5.7/tb/tb_dhrystone.sv", line 768.
+$finish at simulation time      167995500000000
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 167995500000000 fs
+CPU Time:      6.780 seconds;       Data structure size:   0.5Mb
+Tue Dec 22 21:31:50 2026

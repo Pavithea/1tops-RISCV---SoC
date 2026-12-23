@@ -1,0 +1,870 @@
+Command: /home/user/Downloads/1tops-RISCV---SoC-main/Task_5.7/build/coremark/performance_80/./simv_coremark +HEX=/home/user/Downloads/1tops-RISCV---SoC-main/Task_5.7/build/coremark/performance_80/coremark_word.hex +CONSOLE=/home/user/Downloads/1tops-RISCV---SoC-main/Task_5.7/logs/coremark/performance_80/console.log +WORDS=3210 +BSS_START=00003228 +BSS_END=00003a04 +MAX_CYCLES=1500000000 +MAX_GRANT=0 +MAX_RESP=0 +ntb_random_seed=101 -l /home/user/Downloads/1tops-RISCV---SoC-main/Task_5.7/logs/coremark/performance_80/run.log
+Chronologic VCS simulator copyright 1991-2023
+Contains Synopsys proprietary information.
+Compiler version U-2023.03_Full64; Runtime version U-2023.03_Full64;  Dec 22 22:06 2026
+[MEM] MAX_GRANT = 0
+[MEM] MAX_RESP  = 0
+========================================
+COREMARK PERFORMANCE MODE
+Iterations = 80
+Clock      = 50 MHz
+========================================
+[PASS] BSS words cleared=503
+[BENCH_START] cycle=219888
+[LIST_ENTRY] count=1 cycle=220170
+[PROGRESS] cycle=1000000 MW=75712 delta_MW=75712 list_calls=1 delta_calls=1 last_PC=00001720 last_INST=36c080e7 started=1 stopped=0
+[PROGRESS] cycle=2000000 MW=170061 delta_MW=94349 list_calls=1 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=3000000 MW=264249 delta_MW=94188 list_calls=1 delta_calls=0 last_PC=00001830 last_INST=25c080e7 started=1 stopped=0
+[PROGRESS] cycle=4000000 MW=358805 delta_MW=94556 list_calls=1 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=5000000 MW=453536 delta_MW=94731 list_calls=1 delta_calls=0 last_PC=00002a98 last_INST=00c50533 started=1 stopped=0
+[PROGRESS] cycle=6000000 MW=546163 delta_MW=92627 list_calls=1 delta_calls=0 last_PC=00001644 last_INST=fe8992e3 started=1 stopped=0
+[PROGRESS] cycle=7000000 MW=640496 delta_MW=94333 list_calls=1 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[LIST_ENTRY] count=2 cycle=7913212
+[PROGRESS] cycle=8000000 MW=729415 delta_MW=88919 list_calls=2 delta_calls=1 last_PC=00000ff4 last_INST=feea18e3 started=1 stopped=0
+[LIST_ENTRY] count=3 cycle=8579219
+[PROGRESS] cycle=9000000 MW=797192 delta_MW=67777 list_calls=3 delta_calls=1 last_PC=00000e04 last_INST=00078863 started=1 stopped=0
+[PROGRESS] cycle=10000000 MW=888271 delta_MW=91079 list_calls=3 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=11000000 MW=982667 delta_MW=94396 list_calls=3 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=12000000 MW=1077311 delta_MW=94644 list_calls=3 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=13000000 MW=1171712 delta_MW=94401 list_calls=3 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=14000000 MW=1265165 delta_MW=93453 list_calls=3 delta_calls=0 last_PC=00001f38 last_INST=0ff57513 started=1 stopped=0
+[PROGRESS] cycle=15000000 MW=1358701 delta_MW=93536 list_calls=3 delta_calls=0 last_PC=00001828 last_INST=008d0d33 started=1 stopped=0
+[PROGRESS] cycle=16000000 MW=1453174 delta_MW=94473 list_calls=3 delta_calls=0 last_PC=00000b0c last_INST=40a40533 started=1 stopped=0
+[LIST_ENTRY] count=4 cycle=16273794
+[LIST_ENTRY] count=5 cycle=16939794
+[PROGRESS] cycle=17000000 MW=1527058 delta_MW=73884 list_calls=5 delta_calls=2 last_PC=00000e10 last_INST=fe9718e3 started=1 stopped=0
+[PROGRESS] cycle=18000000 MW=1606522 delta_MW=79464 list_calls=5 delta_calls=0 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[PROGRESS] cycle=19000000 MW=1701402 delta_MW=94880 list_calls=5 delta_calls=0 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[PROGRESS] cycle=20000000 MW=1795748 delta_MW=94346 list_calls=5 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=21000000 MW=1889875 delta_MW=94127 list_calls=5 delta_calls=0 last_PC=00001848 last_INST=244080e7 started=1 stopped=0
+[PROGRESS] cycle=22000000 MW=1983590 delta_MW=93715 list_calls=5 delta_calls=0 last_PC=000025c4 last_INST=00800793 started=1 stopped=0
+[PROGRESS] cycle=23000000 MW=2077363 delta_MW=93773 list_calls=5 delta_calls=0 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[PROGRESS] cycle=24000000 MW=2172030 delta_MW=94667 list_calls=5 delta_calls=0 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[LIST_ENTRY] count=6 cycle=24632471
+[PROGRESS] cycle=25000000 MW=2251703 delta_MW=79673 list_calls=6 delta_calls=1 last_PC=00000e1c last_INST=00070413 started=1 stopped=0
+[LIST_ENTRY] count=7 cycle=25298471
+[PROGRESS] cycle=26000000 MW=2325613 delta_MW=73910 list_calls=7 delta_calls=1 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[PROGRESS] cycle=27000000 MW=2419793 delta_MW=94180 list_calls=7 delta_calls=0 last_PC=00001834 last_INST=40255693 started=1 stopped=0
+[PROGRESS] cycle=28000000 MW=2513964 delta_MW=94171 list_calls=7 delta_calls=0 last_PC=00001838 last_INST=40555593 started=1 stopped=0
+[PROGRESS] cycle=29000000 MW=2608691 delta_MW=94727 list_calls=7 delta_calls=0 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[PROGRESS] cycle=30000000 MW=2703226 delta_MW=94535 list_calls=7 delta_calls=0 last_PC=00002aa8 last_INST=00008067 started=1 stopped=0
+[PROGRESS] cycle=31000000 MW=2796044 delta_MW=92818 list_calls=7 delta_calls=0 last_PC=0000194c last_INST=0007d703 started=1 stopped=0
+[PROGRESS] cycle=32000000 MW=2890225 delta_MW=94181 list_calls=7 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[LIST_ENTRY] count=8 cycle=32990081
+[PROGRESS] cycle=33000000 MW=2981728 delta_MW=91503 list_calls=8 delta_calls=1 last_PC=0000101c last_INST=01079813 started=1 stopped=0
+[LIST_ENTRY] count=9 cycle=33656081
+[PROGRESS] cycle=34000000 MW=3049462 delta_MW=67734 list_calls=9 delta_calls=1 last_PC=00000e1c last_INST=00070413 started=1 stopped=0
+[PROGRESS] cycle=35000000 MW=3138029 delta_MW=88567 list_calls=9 delta_calls=0 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[PROGRESS] cycle=36000000 MW=3232607 delta_MW=94578 list_calls=9 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=37000000 MW=3327327 delta_MW=94720 list_calls=9 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=38000000 MW=3421492 delta_MW=94165 list_calls=9 delta_calls=0 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[PROGRESS] cycle=39000000 MW=3514285 delta_MW=92793 list_calls=9 delta_calls=0 last_PC=00002580 last_INST=00060713 started=1 stopped=0
+[PROGRESS] cycle=40000000 MW=3608442 delta_MW=94157 list_calls=9 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=41000000 MW=3702224 delta_MW=93782 list_calls=9 delta_calls=0 last_PC=00002114 last_INST=ecdff06f started=1 stopped=0
+[LIST_ENTRY] count=10 cycle=41351275
+[PROGRESS] cycle=42000000 MW=3778512 delta_MW=76288 list_calls=10 delta_calls=1 last_PC=00002674 last_INST=00070663 started=1 stopped=0
+[LIST_ENTRY] count=11 cycle=42017275
+[PROGRESS] cycle=43000000 MW=3856478 delta_MW=77966 list_calls=11 delta_calls=1 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[PROGRESS] cycle=44000000 MW=3951132 delta_MW=94654 list_calls=11 delta_calls=0 last_PC=00002a88 last_INST=00050613 started=1 stopped=0
+[PROGRESS] cycle=45000000 MW=4045484 delta_MW=94352 list_calls=11 delta_calls=0 last_PC=00001810 last_INST=00098d13 started=1 stopped=0
+[PROGRESS] cycle=46000000 MW=4139574 delta_MW=94090 list_calls=11 delta_calls=0 last_PC=00002a98 last_INST=00c50533 started=1 stopped=0
+[PROGRESS] cycle=47000000 MW=4233634 delta_MW=94060 list_calls=11 delta_calls=0 last_PC=00001fa0 last_INST=02e00793 started=1 stopped=0
+[PROGRESS] cycle=48000000 MW=4327284 delta_MW=93650 list_calls=11 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=49000000 MW=4421767 delta_MW=94483 list_calls=11 delta_calls=0 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[LIST_ENTRY] count=12 cycle=49713831
+[PROGRESS] cycle=50000000 MW=4503975 delta_MW=82208 list_calls=12 delta_calls=1 last_PC=00000e24 last_INST=00d42023 started=1 stopped=0
+[LIST_ENTRY] count=13 cycle=50379831
+[PROGRESS] cycle=51000000 MW=4575151 delta_MW=71176 list_calls=13 delta_calls=1 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=52000000 MW=4669456 delta_MW=94305 list_calls=13 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=53000000 MW=4763602 delta_MW=94146 list_calls=13 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=54000000 MW=4858529 delta_MW=94927 list_calls=13 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=55000000 MW=4952880 delta_MW=94351 list_calls=13 delta_calls=0 last_PC=00001828 last_INST=008d0d33 started=1 stopped=0
+[PROGRESS] cycle=56000000 MW=5044906 delta_MW=92026 list_calls=13 delta_calls=0 last_PC=00001fac last_INST=0ff77713 started=1 stopped=0
+[PROGRESS] cycle=57000000 MW=5139829 delta_MW=94923 list_calls=13 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=58000000 MW=5231395 delta_MW=91566 list_calls=13 delta_calls=0 last_PC=00000944 last_INST=00060a63 started=1 stopped=0
+[LIST_ENTRY] count=14 cycle=58073794
+[LIST_ENTRY] count=15 cycle=58739794
+[PROGRESS] cycle=59000000 MW=5301765 delta_MW=70370 list_calls=15 delta_calls=2 last_PC=00000e24 last_INST=00d42023 started=1 stopped=0
+[PROGRESS] cycle=60000000 MW=5387612 delta_MW=85847 list_calls=15 delta_calls=0 last_PC=00001820 last_INST=000d9503 started=1 stopped=0
+[PROGRESS] cycle=61000000 MW=5482402 delta_MW=94790 list_calls=15 delta_calls=0 last_PC=00001710 last_INST=00041503 started=1 stopped=0
+[PROGRESS] cycle=62000000 MW=5576911 delta_MW=94509 list_calls=15 delta_calls=0 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[PROGRESS] cycle=63000000 MW=5671079 delta_MW=94168 list_calls=15 delta_calls=0 last_PC=00002a8c last_INST=00000513 started=1 stopped=0
+[PROGRESS] cycle=64000000 MW=5764347 delta_MW=93268 list_calls=15 delta_calls=0 last_PC=00002040 last_INST=00f5aa23 started=1 stopped=0
+[PROGRESS] cycle=65000000 MW=5858010 delta_MW=93663 list_calls=15 delta_calls=0 last_PC=0000170c last_INST=000d9583 started=1 stopped=0
+[PROGRESS] cycle=66000000 MW=5952340 delta_MW=94330 list_calls=15 delta_calls=0 last_PC=00001f50 last_INST=08a68c63 started=1 stopped=0
+[LIST_ENTRY] count=16 cycle=66434046
+[PROGRESS] cycle=67000000 MW=6028495 delta_MW=76155 list_calls=16 delta_calls=1 last_PC=00000cfc last_INST=05405863 started=1 stopped=0
+[LIST_ENTRY] count=17 cycle=67100046
+[PROGRESS] cycle=68000000 MW=6106194 delta_MW=77699 list_calls=17 delta_calls=1 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=69000000 MW=6200840 delta_MW=94646 list_calls=17 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=70000000 MW=6295029 delta_MW=94189 list_calls=17 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=71000000 MW=6389290 delta_MW=94261 list_calls=17 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=72000000 MW=6483756 delta_MW=94466 list_calls=17 delta_calls=0 last_PC=00002034 last_INST=0145a783 started=1 stopped=0
+[PROGRESS] cycle=73000000 MW=6577021 delta_MW=93265 list_calls=17 delta_calls=0 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[PROGRESS] cycle=74000000 MW=6671301 delta_MW=94280 list_calls=17 delta_calls=0 last_PC=00001828 last_INST=008d0d33 started=1 stopped=0
+[LIST_ENTRY] count=18 cycle=74792640
+[PROGRESS] cycle=75000000 MW=6756281 delta_MW=84980 list_calls=18 delta_calls=1 last_PC=00000fe8 last_INST=e20786e3 started=1 stopped=0
+[LIST_ENTRY] count=19 cycle=75458640
+[PROGRESS] cycle=76000000 MW=6825032 delta_MW=68751 list_calls=19 delta_calls=1 last_PC=00000a44 last_INST=00899023 started=1 stopped=0
+[PROGRESS] cycle=77000000 MW=6919124 delta_MW=94092 list_calls=19 delta_calls=0 last_PC=00002aa8 last_INST=00008067 started=1 stopped=0
+[PROGRESS] cycle=78000000 MW=7013222 delta_MW=94098 list_calls=19 delta_calls=0 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[PROGRESS] cycle=79000000 MW=7108392 delta_MW=95170 list_calls=19 delta_calls=0 last_PC=00002aa8 last_INST=00008067 started=1 stopped=0
+[PROGRESS] cycle=80000000 MW=7202559 delta_MW=94167 list_calls=19 delta_calls=0 last_PC=00002a98 last_INST=00c50533 started=1 stopped=0
+[PROGRESS] cycle=81000000 MW=7295158 delta_MW=92599 list_calls=19 delta_calls=0 last_PC=00001f1c last_INST=00050613 started=1 stopped=0
+[PROGRESS] cycle=82000000 MW=7389536 delta_MW=94378 list_calls=19 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=83000000 MW=7481141 delta_MW=91605 list_calls=19 delta_calls=0 last_PC=00002628 last_INST=00177713 started=1 stopped=0
+[LIST_ENTRY] count=20 cycle=83151915
+[LIST_ENTRY] count=21 cycle=83817915
+[PROGRESS] cycle=84000000 MW=7554021 delta_MW=72880 list_calls=21 delta_calls=2 last_PC=00000e1c last_INST=00070413 started=1 stopped=0
+[PROGRESS] cycle=85000000 MW=7637333 delta_MW=83312 list_calls=21 delta_calls=0 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[PROGRESS] cycle=86000000 MW=7732286 delta_MW=94953 list_calls=21 delta_calls=0 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[PROGRESS] cycle=87000000 MW=7826621 delta_MW=94335 list_calls=21 delta_calls=0 last_PC=00001850 last_INST=fc9d96e3 started=1 stopped=0
+[PROGRESS] cycle=88000000 MW=7920783 delta_MW=94162 list_calls=21 delta_calls=0 last_PC=00002aa8 last_INST=00008067 started=1 stopped=0
+[PROGRESS] cycle=89000000 MW=8014586 delta_MW=93803 list_calls=21 delta_calls=0 last_PC=000021f4 last_INST=dedff06f started=1 stopped=0
+[PROGRESS] cycle=90000000 MW=8107938 delta_MW=93352 list_calls=21 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=91000000 MW=8202596 delta_MW=94658 list_calls=21 delta_calls=0 last_PC=00001f2c last_INST=00000513 started=1 stopped=0
+[LIST_ENTRY] count=22 cycle=91512243
+[PROGRESS] cycle=92000000 MW=8278569 delta_MW=75973 list_calls=22 delta_calls=1 last_PC=00000e24 last_INST=00d42023 started=1 stopped=0
+[LIST_ENTRY] count=23 cycle=92178243
+[PROGRESS] cycle=93000000 MW=8356154 delta_MW=77585 list_calls=23 delta_calls=1 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=94000000 MW=8450613 delta_MW=94459 list_calls=23 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=95000000 MW=8544793 delta_MW=94180 list_calls=23 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=96000000 MW=8639237 delta_MW=94444 list_calls=23 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=97000000 MW=8734044 delta_MW=94807 list_calls=23 delta_calls=0 last_PC=00002014 last_INST=0ff77713 started=1 stopped=0
+[PROGRESS] cycle=98000000 MW=8826799 delta_MW=92755 list_calls=23 delta_calls=0 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[PROGRESS] cycle=99000000 MW=8921116 delta_MW=94317 list_calls=23 delta_calls=0 last_PC=0000181c last_INST=000d1583 started=1 stopped=0
+[LIST_ENTRY] count=24 cycle=99872839
+[PROGRESS] cycle=100000000 MW=9008670 delta_MW=87554 list_calls=24 delta_calls=1 last_PC=00000ff4 last_INST=feea18e3 started=1 stopped=0
+[LIST_ENTRY] count=25 cycle=100538839
+[PROGRESS] cycle=101000000 MW=9076472 delta_MW=67802 list_calls=25 delta_calls=1 last_PC=00000e08 last_INST=0047a703 started=1 stopped=0
+[PROGRESS] cycle=102000000 MW=9168866 delta_MW=92394 list_calls=25 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=103000000 MW=9263158 delta_MW=94292 list_calls=25 delta_calls=0 last_PC=00001728 last_INST=fe8912e3 started=1 stopped=0
+[PROGRESS] cycle=104000000 MW=9358016 delta_MW=94858 list_calls=25 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=105000000 MW=9452323 delta_MW=94307 list_calls=25 delta_calls=0 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[PROGRESS] cycle=106000000 MW=9545528 delta_MW=93205 list_calls=25 delta_calls=0 last_PC=00002150 last_INST=fd080793 started=1 stopped=0
+[PROGRESS] cycle=107000000 MW=9639385 delta_MW=93857 list_calls=25 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=108000000 MW=9732930 delta_MW=93545 list_calls=25 delta_calls=0 last_PC=000009d0 last_INST=01812403 started=1 stopped=0
+[LIST_ENTRY] count=26 cycle=108236344
+[LIST_ENTRY] count=27 cycle=108902344
+[PROGRESS] cycle=109000000 MW=9806477 delta_MW=73547 list_calls=27 delta_calls=2 last_PC=00000e94 last_INST=01079893 started=1 stopped=0
+[PROGRESS] cycle=110000000 MW=9887045 delta_MW=80568 list_calls=27 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=111000000 MW=9982022 delta_MW=94977 list_calls=27 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=112000000 MW=10076354 delta_MW=94332 list_calls=27 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=113000000 MW=10170495 delta_MW=94141 list_calls=27 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=114000000 MW=10264867 delta_MW=94372 list_calls=27 delta_calls=0 last_PC=000025e8 last_INST=00068663 started=1 stopped=0
+[PROGRESS] cycle=115000000 MW=10357859 delta_MW=92992 list_calls=27 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=116000000 MW=10452645 delta_MW=94786 list_calls=27 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[LIST_ENTRY] count=28 cycle=116597044
+[PROGRESS] cycle=117000000 MW=10531069 delta_MW=78424 list_calls=28 delta_calls=1 last_PC=00000fe8 last_INST=e20786e3 started=1 stopped=0
+[LIST_ENTRY] count=29 cycle=117263044
+[PROGRESS] cycle=118000000 MW=10606121 delta_MW=75052 list_calls=29 delta_calls=1 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[PROGRESS] cycle=119000000 MW=10700366 delta_MW=94245 list_calls=29 delta_calls=0 last_PC=0000181c last_INST=000d1583 started=1 stopped=0
+[PROGRESS] cycle=120000000 MW=10794553 delta_MW=94187 list_calls=29 delta_calls=0 last_PC=00001824 last_INST=002d8d93 started=1 stopped=0
+[PROGRESS] cycle=121000000 MW=10889214 delta_MW=94661 list_calls=29 delta_calls=0 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[PROGRESS] cycle=122000000 MW=10983835 delta_MW=94621 list_calls=29 delta_calls=0 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[PROGRESS] cycle=123000000 MW=11076408 delta_MW=92573 list_calls=29 delta_calls=0 last_PC=00002aa8 last_INST=00008067 started=1 stopped=0
+[PROGRESS] cycle=124000000 MW=11170827 delta_MW=94419 list_calls=29 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[LIST_ENTRY] count=30 cycle=124955954
+[PROGRESS] cycle=125000000 MW=11261120 delta_MW=90293 list_calls=30 delta_calls=1 last_PC=00000e14 last_INST=00000693 started=1 stopped=0
+[LIST_ENTRY] count=31 cycle=125621954
+[PROGRESS] cycle=126000000 MW=11328890 delta_MW=67770 list_calls=31 delta_calls=1 last_PC=00000e08 last_INST=0047a703 started=1 stopped=0
+[PROGRESS] cycle=127000000 MW=11418559 delta_MW=89669 list_calls=31 delta_calls=0 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[PROGRESS] cycle=128000000 MW=11513055 delta_MW=94496 list_calls=31 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=129000000 MW=11608025 delta_MW=94970 list_calls=31 delta_calls=0 last_PC=00001c10 last_INST=00070693 started=1 stopped=0
+[PROGRESS] cycle=130000000 MW=11702012 delta_MW=93987 list_calls=31 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=131000000 MW=11795425 delta_MW=93413 list_calls=31 delta_calls=0 last_PC=00002560 last_INST=010545b3 started=1 stopped=0
+[PROGRESS] cycle=132000000 MW=11889000 delta_MW=93575 list_calls=31 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=133000000 MW=11982807 delta_MW=93807 list_calls=31 delta_calls=0 last_PC=000025a8 last_INST=00165613 started=1 stopped=0
+[LIST_ENTRY] count=32 cycle=133316199
+[LIST_ENTRY] count=33 cycle=133982199
+[PROGRESS] cycle=134000000 MW=12058793 delta_MW=75986 list_calls=33 delta_calls=2 last_PC=00000e2c last_INST=fe0718e3 started=1 stopped=0
+[PROGRESS] cycle=135000000 MW=12136998 delta_MW=78205 list_calls=33 delta_calls=0 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[PROGRESS] cycle=136000000 MW=12231598 delta_MW=94600 list_calls=33 delta_calls=0 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[PROGRESS] cycle=137000000 MW=12326115 delta_MW=94517 list_calls=33 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=138000000 MW=12420284 delta_MW=94169 list_calls=33 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=139000000 MW=12514021 delta_MW=93737 list_calls=33 delta_calls=0 last_PC=00001fb4 last_INST=00e7ec63 started=1 stopped=0
+[PROGRESS] cycle=140000000 MW=12607811 delta_MW=93790 list_calls=33 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=141000000 MW=12702387 delta_MW=94576 list_calls=33 delta_calls=0 last_PC=000017fc last_INST=00812783 started=1 stopped=0
+[LIST_ENTRY] count=34 cycle=141674525
+[PROGRESS] cycle=142000000 MW=12783481 delta_MW=81094 list_calls=34 delta_calls=1 last_PC=00000ff4 last_INST=feea18e3 started=1 stopped=0
+[LIST_ENTRY] count=35 cycle=142340525
+[PROGRESS] cycle=143000000 MW=12855887 delta_MW=72406 list_calls=35 delta_calls=1 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=144000000 MW=12950172 delta_MW=94285 list_calls=35 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=145000000 MW=13044329 delta_MW=94157 list_calls=35 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=146000000 MW=13139161 delta_MW=94832 list_calls=35 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=147000000 MW=13233600 delta_MW=94439 list_calls=35 delta_calls=0 last_PC=0000181c last_INST=000d1583 started=1 stopped=0
+[PROGRESS] cycle=148000000 MW=13326011 delta_MW=92411 list_calls=35 delta_calls=0 last_PC=000025d0 last_INST=fff78793 started=1 stopped=0
+[PROGRESS] cycle=149000000 MW=13420557 delta_MW=94546 list_calls=35 delta_calls=0 last_PC=00002a8c last_INST=00000513 started=1 stopped=0
+[PROGRESS] cycle=150000000 MW=13511850 delta_MW=91293 list_calls=35 delta_calls=0 last_PC=0000262c last_INST=0ff7f793 started=1 stopped=0
+[LIST_ENTRY] count=36 cycle=150032907
+[LIST_ENTRY] count=37 cycle=150698907
+[PROGRESS] cycle=151000000 MW=13581132 delta_MW=69282 list_calls=37 delta_calls=2 last_PC=00000e04 last_INST=00078863 started=1 stopped=0
+[PROGRESS] cycle=152000000 MW=13668328 delta_MW=87196 list_calls=37 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=153000000 MW=13763022 delta_MW=94694 list_calls=37 delta_calls=0 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[PROGRESS] cycle=154000000 MW=13857639 delta_MW=94617 list_calls=37 delta_calls=0 last_PC=00002a98 last_INST=00c50533 started=1 stopped=0
+[PROGRESS] cycle=155000000 MW=13951817 delta_MW=94178 list_calls=37 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=156000000 MW=14044839 delta_MW=93022 list_calls=37 delta_calls=0 last_PC=0000217c last_INST=00e5a423 started=1 stopped=0
+[PROGRESS] cycle=157000000 MW=14138652 delta_MW=93813 list_calls=37 delta_calls=0 last_PC=00002a98 last_INST=00c50533 started=1 stopped=0
+[PROGRESS] cycle=158000000 MW=14232817 delta_MW=94165 list_calls=37 delta_calls=0 last_PC=00001fe4 last_INST=00008067 started=1 stopped=0
+[LIST_ENTRY] count=38 cycle=158396308
+[PROGRESS] cycle=159000000 MW=14308551 delta_MW=75734 list_calls=38 delta_calls=1 last_PC=0000097c last_INST=01079713 started=1 stopped=0
+[LIST_ENTRY] count=39 cycle=159062308
+[PROGRESS] cycle=160000000 MW=14386824 delta_MW=78273 list_calls=39 delta_calls=1 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=161000000 MW=14481558 delta_MW=94734 list_calls=39 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=162000000 MW=14575744 delta_MW=94186 list_calls=39 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=163000000 MW=14669916 delta_MW=94172 list_calls=39 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=164000000 MW=14764183 delta_MW=94267 list_calls=39 delta_calls=0 last_PC=000022fc last_INST=03010593 started=1 stopped=0
+[PROGRESS] cycle=165000000 MW=14857618 delta_MW=93435 list_calls=39 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=166000000 MW=14952012 delta_MW=94394 list_calls=39 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[LIST_ENTRY] count=40 cycle=166754648
+[PROGRESS] cycle=167000000 MW=15035750 delta_MW=83738 list_calls=40 delta_calls=1 last_PC=00000e80 last_INST=0004c863 started=1 stopped=0
+[LIST_ENTRY] count=41 cycle=167420648
+[PROGRESS] cycle=168000000 MW=15105395 delta_MW=69645 list_calls=41 delta_calls=1 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=169000000 MW=15199821 delta_MW=94426 list_calls=41 delta_calls=0 last_PC=00002a98 last_INST=00c50533 started=1 stopped=0
+[PROGRESS] cycle=170000000 MW=15293850 delta_MW=94029 list_calls=41 delta_calls=0 last_PC=00001b90 last_INST=fcc4d8e3 started=1 stopped=0
+[PROGRESS] cycle=171000000 MW=15389017 delta_MW=95167 list_calls=41 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=172000000 MW=15483252 delta_MW=94235 list_calls=41 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=173000000 MW=15575585 delta_MW=92333 list_calls=41 delta_calls=0 last_PC=00001f48 last_INST=1ea68463 started=1 stopped=0
+[PROGRESS] cycle=174000000 MW=15670202 delta_MW=94617 list_calls=41 delta_calls=0 last_PC=00002a98 last_INST=00c50533 started=1 stopped=0
+[PROGRESS] cycle=175000000 MW=15762391 delta_MW=92189 list_calls=41 delta_calls=0 last_PC=0000266c last_INST=00b54633 started=1 stopped=0
+[LIST_ENTRY] count=42 cycle=175114041
+[LIST_ENTRY] count=43 cycle=175780041
+[PROGRESS] cycle=176000000 MW=15833449 delta_MW=71058 list_calls=43 delta_calls=2 last_PC=00000e24 last_INST=00d42023 started=1 stopped=0
+[PROGRESS] cycle=177000000 MW=15917977 delta_MW=84528 list_calls=43 delta_calls=0 last_PC=0000184c last_INST=00ac8cb3 started=1 stopped=0
+[PROGRESS] cycle=178000000 MW=16012851 delta_MW=94874 list_calls=43 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=179000000 MW=16107270 delta_MW=94419 list_calls=43 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=180000000 MW=16201426 delta_MW=94156 list_calls=43 delta_calls=0 last_PC=00002a8c last_INST=00000513 started=1 stopped=0
+[PROGRESS] cycle=181000000 MW=16294973 delta_MW=93547 list_calls=43 delta_calls=0 last_PC=00001fc0 last_INST=1c070663 started=1 stopped=0
+[PROGRESS] cycle=182000000 MW=16388486 delta_MW=93513 list_calls=43 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=183000000 MW=16482998 delta_MW=94512 list_calls=43 delta_calls=0 last_PC=000022c0 last_INST=fc0718e3 started=1 stopped=0
+[LIST_ENTRY] count=44 cycle=183475759
+[PROGRESS] cycle=184000000 MW=16558516 delta_MW=75518 list_calls=44 delta_calls=1 last_PC=00002624 last_INST=00155513 started=1 stopped=0
+[LIST_ENTRY] count=45 cycle=184141759
+[PROGRESS] cycle=185000000 MW=16636701 delta_MW=78185 list_calls=45 delta_calls=1 last_PC=00001720 last_INST=36c080e7 started=1 stopped=0
+[PROGRESS] cycle=186000000 MW=16731234 delta_MW=94533 list_calls=45 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=187000000 MW=16825422 delta_MW=94188 list_calls=45 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=188000000 MW=16919781 delta_MW=94359 list_calls=45 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=189000000 MW=17014411 delta_MW=94630 list_calls=45 delta_calls=0 last_PC=00002000 last_INST=1ef70463 started=1 stopped=0
+[PROGRESS] cycle=190000000 MW=17107563 delta_MW=93152 list_calls=45 delta_calls=0 last_PC=0000171c last_INST=00001097 started=1 stopped=0
+[PROGRESS] cycle=191000000 MW=17201760 delta_MW=94197 list_calls=45 delta_calls=0 last_PC=00001844 last_INST=00001097 started=1 stopped=0
+[LIST_ENTRY] count=46 cycle=191837627
+[PROGRESS] cycle=192000000 MW=17288124 delta_MW=86364 list_calls=46 delta_calls=1 last_PC=00000fe4 last_INST=0007a783 started=1 stopped=0
+[LIST_ENTRY] count=47 cycle=192503627
+[PROGRESS] cycle=193000000 MW=17355936 delta_MW=67812 list_calls=47 delta_calls=1 last_PC=00000e24 last_INST=00d42023 started=1 stopped=0
+[PROGRESS] cycle=194000000 MW=17449501 delta_MW=93565 list_calls=47 delta_calls=0 last_PC=00001850 last_INST=fc9d96e3 started=1 stopped=0
+[PROGRESS] cycle=195000000 MW=17543722 delta_MW=94221 list_calls=47 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=196000000 MW=17638671 delta_MW=94949 list_calls=47 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=197000000 MW=17732946 delta_MW=94275 list_calls=47 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=198000000 MW=17825888 delta_MW=92942 list_calls=47 delta_calls=0 last_PC=00002294 last_INST=000a8513 started=1 stopped=0
+[PROGRESS] cycle=199000000 MW=17919945 delta_MW=94057 list_calls=47 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=200000000 MW=18012531 delta_MW=92586 list_calls=47 delta_calls=0 last_PC=00000ae0 last_INST=00812423 started=1 stopped=0
+[LIST_ENTRY] count=48 cycle=200199516
+[LIST_ENTRY] count=49 cycle=200865516
+[PROGRESS] cycle=201000000 MW=18085871 delta_MW=73340 list_calls=49 delta_calls=2 last_PC=00000e10 last_INST=fe9718e3 started=1 stopped=0
+[PROGRESS] cycle=202000000 MW=18167523 delta_MW=81652 list_calls=49 delta_calls=0 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[PROGRESS] cycle=203000000 MW=18262698 delta_MW=95175 list_calls=49 delta_calls=0 last_PC=00002a98 last_INST=00c50533 started=1 stopped=0
+[PROGRESS] cycle=204000000 MW=18356908 delta_MW=94210 list_calls=49 delta_calls=0 last_PC=00002aa8 last_INST=00008067 started=1 stopped=0
+[PROGRESS] cycle=205000000 MW=18451070 delta_MW=94162 list_calls=49 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=206000000 MW=18545209 delta_MW=94139 list_calls=49 delta_calls=0 last_PC=00002110 last_INST=00170713 started=1 stopped=0
+[PROGRESS] cycle=207000000 MW=18638340 delta_MW=93131 list_calls=49 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=208000000 MW=18733233 delta_MW=94893 list_calls=49 delta_calls=0 last_PC=00001f84 last_INST=0005a503 started=1 stopped=0
+[LIST_ENTRY] count=50 cycle=208554575
+[PROGRESS] cycle=209000000 MW=18810410 delta_MW=77177 list_calls=50 delta_calls=1 last_PC=00000df0 last_INST=1e04c463 started=1 stopped=0
+[LIST_ENTRY] count=51 cycle=209220575
+[PROGRESS] cycle=210000000 MW=18886706 delta_MW=76296 list_calls=51 delta_calls=1 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=211000000 MW=18981054 delta_MW=94348 list_calls=51 delta_calls=0 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[PROGRESS] cycle=212000000 MW=19075240 delta_MW=94186 list_calls=51 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=213000000 MW=19169793 delta_MW=94553 list_calls=51 delta_calls=0 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[PROGRESS] cycle=214000000 MW=19264520 delta_MW=94727 list_calls=51 delta_calls=0 last_PC=00002aa8 last_INST=00008067 started=1 stopped=0
+[PROGRESS] cycle=215000000 MW=19357193 delta_MW=92673 list_calls=51 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=216000000 MW=19451525 delta_MW=94332 list_calls=51 delta_calls=0 last_PC=00002aa8 last_INST=00008067 started=1 stopped=0
+[LIST_ENTRY] count=52 cycle=216916224
+[PROGRESS] cycle=217000000 MW=19540512 delta_MW=88987 list_calls=52 delta_calls=1 last_PC=00000e2c last_INST=fe0718e3 started=1 stopped=0
+[LIST_ENTRY] count=53 cycle=217582224
+[PROGRESS] cycle=218000000 MW=19608286 delta_MW=67774 list_calls=53 delta_calls=1 last_PC=00000e2c last_INST=fe0718e3 started=1 stopped=0
+[PROGRESS] cycle=219000000 MW=19699252 delta_MW=90966 list_calls=53 delta_calls=0 last_PC=00001828 last_INST=008d0d33 started=1 stopped=0
+[PROGRESS] cycle=220000000 MW=19793662 delta_MW=94410 list_calls=53 delta_calls=0 last_PC=00002a88 last_INST=00050613 started=1 stopped=0
+[PROGRESS] cycle=221000000 MW=19888323 delta_MW=94661 list_calls=53 delta_calls=0 last_PC=000019ac last_INST=004d0d13 started=1 stopped=0
+[PROGRESS] cycle=222000000 MW=19982695 delta_MW=94372 list_calls=53 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=223000000 MW=20076120 delta_MW=93425 list_calls=53 delta_calls=0 last_PC=00002024 last_INST=00168693 started=1 stopped=0
+[PROGRESS] cycle=224000000 MW=20169636 delta_MW=93516 list_calls=53 delta_calls=0 last_PC=00001848 last_INST=244080e7 started=1 stopped=0
+[PROGRESS] cycle=225000000 MW=20264094 delta_MW=94458 list_calls=53 delta_calls=0 last_PC=000024d4 last_INST=00b54633 started=1 stopped=0
+[LIST_ENTRY] count=54 cycle=225276566
+[LIST_ENTRY] count=55 cycle=225942566
+[PROGRESS] cycle=226000000 MW=20338113 delta_MW=74019 list_calls=55 delta_calls=2 last_PC=00000e1c last_INST=00070413 started=1 stopped=0
+[PROGRESS] cycle=227000000 MW=20417482 delta_MW=79369 list_calls=55 delta_calls=0 last_PC=00001724 last_INST=00ad0d33 started=1 stopped=0
+[PROGRESS] cycle=228000000 MW=20512354 delta_MW=94872 list_calls=55 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=229000000 MW=20606695 delta_MW=94341 list_calls=55 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=230000000 MW=20700826 delta_MW=94131 list_calls=55 delta_calls=0 last_PC=00001848 last_INST=244080e7 started=1 stopped=0
+[PROGRESS] cycle=231000000 MW=20794477 delta_MW=93651 list_calls=55 delta_calls=0 last_PC=000025e0 last_INST=00b54633 started=1 stopped=0
+[PROGRESS] cycle=232000000 MW=20888240 delta_MW=93763 list_calls=55 delta_calls=0 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[PROGRESS] cycle=233000000 MW=20982909 delta_MW=94669 list_calls=55 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[LIST_ENTRY] count=56 cycle=233633957
+[PROGRESS] cycle=234000000 MW=21062645 delta_MW=79736 list_calls=56 delta_calls=1 last_PC=00001000 last_INST=001e0e13 started=1 stopped=0
+[LIST_ENTRY] count=57 cycle=234299957
+[PROGRESS] cycle=235000000 MW=21136513 delta_MW=73868 list_calls=57 delta_calls=1 last_PC=00001720 last_INST=36c080e7 started=1 stopped=0
+[PROGRESS] cycle=236000000 MW=21230690 delta_MW=94177 list_calls=57 delta_calls=0 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[PROGRESS] cycle=237000000 MW=21324866 delta_MW=94176 list_calls=57 delta_calls=0 last_PC=00002aa8 last_INST=00008067 started=1 stopped=0
+[PROGRESS] cycle=238000000 MW=21419593 delta_MW=94727 list_calls=57 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=239000000 MW=21514127 delta_MW=94534 list_calls=57 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=240000000 MW=21606937 delta_MW=92810 list_calls=57 delta_calls=0 last_PC=00001950 last_INST=00278793 started=1 stopped=0
+[PROGRESS] cycle=241000000 MW=21701082 delta_MW=94145 list_calls=57 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[LIST_ENTRY] count=58 cycle=241993535
+[PROGRESS] cycle=242000000 MW=21792644 delta_MW=91562 list_calls=58 delta_calls=1 last_PC=00000fec last_INST=0047a703 started=1 stopped=0
+[LIST_ENTRY] count=59 cycle=242659535
+[PROGRESS] cycle=243000000 MW=21860398 delta_MW=67754 list_calls=59 delta_calls=1 last_PC=00000e10 last_INST=fe9718e3 started=1 stopped=0
+[PROGRESS] cycle=244000000 MW=21948848 delta_MW=88450 list_calls=59 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=245000000 MW=22043444 delta_MW=94596 list_calls=59 delta_calls=0 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[PROGRESS] cycle=246000000 MW=22138154 delta_MW=94710 list_calls=59 delta_calls=0 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[PROGRESS] cycle=247000000 MW=22232330 delta_MW=94176 list_calls=59 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=248000000 MW=22325052 delta_MW=92722 list_calls=59 delta_calls=0 last_PC=00002558 last_INST=0016f693 started=1 stopped=0
+[PROGRESS] cycle=249000000 MW=22419260 delta_MW=94208 list_calls=59 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=250000000 MW=22513073 delta_MW=93813 list_calls=59 delta_calls=0 last_PC=00002030 last_INST=fd1ff06f started=1 stopped=0
+[LIST_ENTRY] count=60 cycle=250354756
+[PROGRESS] cycle=251000000 MW=22589213 delta_MW=76140 list_calls=60 delta_calls=1 last_PC=00002680 last_INST=fc079ce3 started=1 stopped=0
+[LIST_ENTRY] count=61 cycle=251020756
+[PROGRESS] cycle=252000000 MW=22667233 delta_MW=78020 list_calls=61 delta_calls=1 last_PC=0000170c last_INST=000d9583 started=1 stopped=0
+[PROGRESS] cycle=253000000 MW=22761918 delta_MW=94685 list_calls=61 delta_calls=0 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[PROGRESS] cycle=254000000 MW=22856258 delta_MW=94340 list_calls=61 delta_calls=0 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[PROGRESS] cycle=255000000 MW=22950330 delta_MW=94072 list_calls=61 delta_calls=0 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[PROGRESS] cycle=256000000 MW=23044434 delta_MW=94104 list_calls=61 delta_calls=0 last_PC=0000231c last_INST=fc062783 started=1 stopped=0
+[PROGRESS] cycle=257000000 MW=23138084 delta_MW=93650 list_calls=61 delta_calls=0 last_PC=00002aa8 last_INST=00008067 started=1 stopped=0
+[PROGRESS] cycle=258000000 MW=23232556 delta_MW=94472 list_calls=61 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[LIST_ENTRY] count=62 cycle=258712133
+[PROGRESS] cycle=259000000 MW=23314916 delta_MW=82360 list_calls=62 delta_calls=1 last_PC=00000fe4 last_INST=0007a783 started=1 stopped=0
+[LIST_ENTRY] count=63 cycle=259378133
+[PROGRESS] cycle=260000000 MW=23386118 delta_MW=71202 list_calls=63 delta_calls=1 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=261000000 MW=23480420 delta_MW=94302 list_calls=63 delta_calls=0 last_PC=00001830 last_INST=25c080e7 started=1 stopped=0
+[PROGRESS] cycle=262000000 MW=23574582 delta_MW=94162 list_calls=63 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=263000000 MW=23669514 delta_MW=94932 list_calls=63 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=264000000 MW=23763866 delta_MW=94352 list_calls=63 delta_calls=0 last_PC=00002aa8 last_INST=00008067 started=1 stopped=0
+[PROGRESS] cycle=265000000 MW=23855898 delta_MW=92032 list_calls=63 delta_calls=0 last_PC=00001fe4 last_INST=00008067 started=1 stopped=0
+[PROGRESS] cycle=266000000 MW=23950815 delta_MW=94917 list_calls=63 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=267000000 MW=24042293 delta_MW=91478 list_calls=63 delta_calls=0 last_PC=0000098c last_INST=00e7e7b3 started=1 stopped=0
+[LIST_ENTRY] count=64 cycle=267072391
+[LIST_ENTRY] count=65 cycle=267738391
+[PROGRESS] cycle=268000000 MW=24112646 delta_MW=70353 list_calls=65 delta_calls=2 last_PC=00000e1c last_INST=00070413 started=1 stopped=0
+[PROGRESS] cycle=269000000 MW=24198510 delta_MW=85864 list_calls=65 delta_calls=0 last_PC=00001834 last_INST=40255693 started=1 stopped=0
+[PROGRESS] cycle=270000000 MW=24293305 delta_MW=94795 list_calls=65 delta_calls=0 last_PC=00001728 last_INST=fe8912e3 started=1 stopped=0
+[PROGRESS] cycle=271000000 MW=24387818 delta_MW=94513 list_calls=65 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=272000000 MW=24481975 delta_MW=94157 list_calls=65 delta_calls=0 last_PC=00001848 last_INST=244080e7 started=1 stopped=0
+[PROGRESS] cycle=273000000 MW=24575254 delta_MW=93279 list_calls=65 delta_calls=0 last_PC=00002048 last_INST=16078663 started=1 stopped=0
+[PROGRESS] cycle=274000000 MW=24668996 delta_MW=93742 list_calls=65 delta_calls=0 last_PC=00002aa8 last_INST=00008067 started=1 stopped=0
+[PROGRESS] cycle=275000000 MW=24763324 delta_MW=94328 list_calls=65 delta_calls=0 last_PC=00001ff4 last_INST=00a5a023 started=1 stopped=0
+[LIST_ENTRY] count=66 cycle=275434954
+[PROGRESS] cycle=276000000 MW=24839426 delta_MW=76102 list_calls=66 delta_calls=1 last_PC=0000099c last_INST=00008067 started=1 stopped=0
+[LIST_ENTRY] count=67 cycle=276100954
+[PROGRESS] cycle=277000000 MW=24917114 delta_MW=77688 list_calls=67 delta_calls=1 last_PC=0000170c last_INST=000d9583 started=1 stopped=0
+[PROGRESS] cycle=278000000 MW=25011752 delta_MW=94638 list_calls=67 delta_calls=0 last_PC=0000181c last_INST=000d1583 started=1 stopped=0
+[PROGRESS] cycle=279000000 MW=25105937 delta_MW=94185 list_calls=67 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=280000000 MW=25200199 delta_MW=94262 list_calls=67 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=281000000 MW=25294669 delta_MW=94470 list_calls=67 delta_calls=0 last_PC=000022ac last_INST=00c12703 started=1 stopped=0
+[PROGRESS] cycle=282000000 MW=25387957 delta_MW=93288 list_calls=67 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=283000000 MW=25482233 delta_MW=94276 list_calls=67 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[LIST_ENTRY] count=68 cycle=283795289
+[PROGRESS] cycle=284000000 MW=25567243 delta_MW=85010 list_calls=68 delta_calls=1 last_PC=00000e2c last_INST=fe0718e3 started=1 stopped=0
+[LIST_ENTRY] count=69 cycle=284461289
+[PROGRESS] cycle=285000000 MW=25635865 delta_MW=68622 list_calls=69 delta_calls=1 last_PC=000024dc last_INST=00070663 started=1 stopped=0
+[PROGRESS] cycle=286000000 MW=25729991 delta_MW=94126 list_calls=69 delta_calls=0 last_PC=00001820 last_INST=000d9503 started=1 stopped=0
+[PROGRESS] cycle=287000000 MW=25824095 delta_MW=94104 list_calls=69 delta_calls=0 last_PC=00002a98 last_INST=00c50533 started=1 stopped=0
+[PROGRESS] cycle=288000000 MW=25919254 delta_MW=95159 list_calls=69 delta_calls=0 last_PC=00002a98 last_INST=00c50533 started=1 stopped=0
+[PROGRESS] cycle=289000000 MW=26013429 delta_MW=94175 list_calls=69 delta_calls=0 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[PROGRESS] cycle=290000000 MW=26105981 delta_MW=92552 list_calls=69 delta_calls=0 last_PC=00001f2c last_INST=00000513 started=1 stopped=0
+[PROGRESS] cycle=291000000 MW=26200390 delta_MW=94409 list_calls=69 delta_calls=0 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[PROGRESS] cycle=292000000 MW=26291833 delta_MW=91443 list_calls=69 delta_calls=0 last_PC=00000f08 last_INST=0049a783 started=1 stopped=0
+[LIST_ENTRY] count=70 cycle=292159420
+[LIST_ENTRY] count=71 cycle=292825420
+[PROGRESS] cycle=293000000 MW=26364982 delta_MW=73149 list_calls=71 delta_calls=2 last_PC=00000e10 last_INST=fe9718e3 started=1 stopped=0
+[PROGRESS] cycle=294000000 MW=26448052 delta_MW=83070 list_calls=71 delta_calls=0 last_PC=00002a98 last_INST=00c50533 started=1 stopped=0
+[PROGRESS] cycle=295000000 MW=26543017 delta_MW=94965 list_calls=71 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=296000000 MW=26637336 delta_MW=94319 list_calls=71 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=297000000 MW=26731492 delta_MW=94156 list_calls=71 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=298000000 MW=26825359 delta_MW=93867 list_calls=71 delta_calls=0 last_PC=00001fa0 last_INST=02e00793 started=1 stopped=0
+[PROGRESS] cycle=299000000 MW=26918666 delta_MW=93307 list_calls=71 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=300000000 MW=27013368 delta_MW=94702 list_calls=71 delta_calls=0 last_PC=00001f3c last_INST=00900813 started=1 stopped=0
+[LIST_ENTRY] count=72 cycle=300518813
+[PROGRESS] cycle=301000000 MW=27089523 delta_MW=76155 list_calls=72 delta_calls=1 last_PC=00000fec last_INST=0047a703 started=1 stopped=0
+[LIST_ENTRY] count=73 cycle=301184813
+[PROGRESS] cycle=302000000 MW=27166892 delta_MW=77369 list_calls=73 delta_calls=1 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[PROGRESS] cycle=303000000 MW=27261337 delta_MW=94445 list_calls=73 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=304000000 MW=27355527 delta_MW=94190 list_calls=73 delta_calls=0 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[PROGRESS] cycle=305000000 MW=27449975 delta_MW=94448 list_calls=73 delta_calls=0 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[PROGRESS] cycle=306000000 MW=27544792 delta_MW=94817 list_calls=73 delta_calls=0 last_PC=000020fc last_INST=00178793 started=1 stopped=0
+[PROGRESS] cycle=307000000 MW=27637443 delta_MW=92651 list_calls=73 delta_calls=0 last_PC=00001644 last_INST=fe8992e3 started=1 stopped=0
+[PROGRESS] cycle=308000000 MW=27731763 delta_MW=94320 list_calls=73 delta_calls=0 last_PC=00001844 last_INST=00001097 started=1 stopped=0
+[LIST_ENTRY] count=74 cycle=308878356
+[PROGRESS] cycle=309000000 MW=27819519 delta_MW=87756 list_calls=74 delta_calls=1 last_PC=00000fe8 last_INST=e20786e3 started=1 stopped=0
+[LIST_ENTRY] count=75 cycle=309544356
+[PROGRESS] cycle=310000000 MW=27887316 delta_MW=67797 list_calls=75 delta_calls=1 last_PC=00000e10 last_INST=fe9718e3 started=1 stopped=0
+[PROGRESS] cycle=311000000 MW=27979534 delta_MW=92218 list_calls=75 delta_calls=0 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[PROGRESS] cycle=312000000 MW=28073837 delta_MW=94303 list_calls=75 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=313000000 MW=28168679 delta_MW=94842 list_calls=75 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=314000000 MW=28262976 delta_MW=94297 list_calls=75 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=315000000 MW=28356131 delta_MW=93155 list_calls=75 delta_calls=0 last_PC=00002148 last_INST=0af80863 started=1 stopped=0
+[PROGRESS] cycle=316000000 MW=28449935 delta_MW=93804 list_calls=75 delta_calls=0 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[PROGRESS] cycle=317000000 MW=28543662 delta_MW=93727 list_calls=75 delta_calls=0 last_PC=00000b04 last_INST=ea0080e7 started=1 stopped=0
+[LIST_ENTRY] count=76 cycle=317241496
+[LIST_ENTRY] count=77 cycle=317907496
+[PROGRESS] cycle=318000000 MW=28617242 delta_MW=73580 list_calls=77 delta_calls=2 last_PC=00000df8 last_INST=00040793 started=1 stopped=0
+[PROGRESS] cycle=319000000 MW=28697647 delta_MW=80405 list_calls=77 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=320000000 MW=28792636 delta_MW=94989 list_calls=77 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=321000000 MW=28886965 delta_MW=94329 list_calls=77 delta_calls=0 last_PC=00001838 last_INST=40555593 started=1 stopped=0
+[PROGRESS] cycle=322000000 MW=28981116 delta_MW=94151 list_calls=77 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=323000000 MW=29075363 delta_MW=94247 list_calls=77 delta_calls=0 last_PC=0000252c last_INST=00068663 started=1 stopped=0
+[PROGRESS] cycle=324000000 MW=29168507 delta_MW=93144 list_calls=77 delta_calls=0 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[PROGRESS] cycle=325000000 MW=29263281 delta_MW=94774 list_calls=77 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[LIST_ENTRY] count=78 cycle=325600104
+[PROGRESS] cycle=326000000 MW=29341886 delta_MW=78605 list_calls=78 delta_calls=1 last_PC=00000e2c last_INST=fe0718e3 started=1 stopped=0
+[LIST_ENTRY] count=79 cycle=326266104
+[PROGRESS] cycle=327000000 MW=29416805 delta_MW=74919 list_calls=79 delta_calls=1 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=328000000 MW=29511040 delta_MW=94235 list_calls=79 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=329000000 MW=29605216 delta_MW=94176 list_calls=79 delta_calls=0 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[PROGRESS] cycle=330000000 MW=29699884 delta_MW=94668 list_calls=79 delta_calls=0 last_PC=0000171c last_INST=00001097 started=1 stopped=0
+[PROGRESS] cycle=331000000 MW=29794495 delta_MW=94611 list_calls=79 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=332000000 MW=29886982 delta_MW=92487 list_calls=79 delta_calls=0 last_PC=00001998 last_INST=00090593 started=1 stopped=0
+[PROGRESS] cycle=333000000 MW=29981389 delta_MW=94407 list_calls=79 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[LIST_ENTRY] count=80 cycle=333958444
+[PROGRESS] cycle=334000000 MW=30071880 delta_MW=90491 list_calls=80 delta_calls=1 last_PC=00000fe4 last_INST=0007a783 started=1 stopped=0
+[LIST_ENTRY] count=81 cycle=334624444
+[PROGRESS] cycle=335000000 MW=30139633 delta_MW=67753 list_calls=81 delta_calls=1 last_PC=00000e2c last_INST=fe0718e3 started=1 stopped=0
+[PROGRESS] cycle=336000000 MW=30229244 delta_MW=89611 list_calls=81 delta_calls=0 last_PC=00001820 last_INST=000d9503 started=1 stopped=0
+[PROGRESS] cycle=337000000 MW=30323754 delta_MW=94510 list_calls=81 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=338000000 MW=30418666 delta_MW=94912 list_calls=81 delta_calls=0 last_PC=00001c14 last_INST=0007a703 started=1 stopped=0
+[PROGRESS] cycle=339000000 MW=30512702 delta_MW=94036 list_calls=81 delta_calls=0 last_PC=00002a88 last_INST=00050613 started=1 stopped=0
+[PROGRESS] cycle=340000000 MW=30606073 delta_MW=93371 list_calls=81 delta_calls=0 last_PC=000025b8 last_INST=fc079ce3 started=1 stopped=0
+[PROGRESS] cycle=341000000 MW=30699665 delta_MW=93592 list_calls=81 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=342000000 MW=30793429 delta_MW=93764 list_calls=81 delta_calls=0 last_PC=000025f4 last_INST=fc079ce3 started=1 stopped=0
+[LIST_ENTRY] count=82 cycle=342317225
+[LIST_ENTRY] count=83 cycle=342983225
+[PROGRESS] cycle=343000000 MW=30869510 delta_MW=76081 list_calls=83 delta_calls=2 last_PC=00000e20 last_INST=00042703 started=1 stopped=0
+[PROGRESS] cycle=344000000 MW=30947698 delta_MW=78188 list_calls=83 delta_calls=0 last_PC=00001718 last_INST=009d8db3 started=1 stopped=0
+[PROGRESS] cycle=345000000 MW=31042302 delta_MW=94604 list_calls=83 delta_calls=0 last_PC=00001994 last_INST=000d9503 started=1 stopped=0
+[PROGRESS] cycle=346000000 MW=31136821 delta_MW=94519 list_calls=83 delta_calls=0 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[PROGRESS] cycle=347000000 MW=31230967 delta_MW=94146 list_calls=83 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=348000000 MW=31324697 delta_MW=93730 list_calls=83 delta_calls=0 last_PC=00002030 last_INST=fd1ff06f started=1 stopped=0
+[PROGRESS] cycle=349000000 MW=31418477 delta_MW=93780 list_calls=83 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=350000000 MW=31513054 delta_MW=94577 list_calls=83 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[LIST_ENTRY] count=84 cycle=350674147
+[PROGRESS] cycle=351000000 MW=31594192 delta_MW=81138 list_calls=84 delta_calls=1 last_PC=00000fe8 last_INST=e20786e3 started=1 stopped=0
+[LIST_ENTRY] count=85 cycle=351340147
+[PROGRESS] cycle=352000000 MW=31666677 delta_MW=72485 list_calls=85 delta_calls=1 last_PC=00001634 last_INST=00248493 started=1 stopped=0
+[PROGRESS] cycle=353000000 MW=31760959 delta_MW=94282 list_calls=85 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=354000000 MW=31855124 delta_MW=94165 list_calls=85 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=355000000 MW=31949960 delta_MW=94836 list_calls=85 delta_calls=0 last_PC=00001710 last_INST=00041503 started=1 stopped=0
+[PROGRESS] cycle=356000000 MW=32044405 delta_MW=94445 list_calls=85 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=357000000 MW=32136922 delta_MW=92517 list_calls=85 delta_calls=0 last_PC=0000250c last_INST=00188893 started=1 stopped=0
+[PROGRESS] cycle=358000000 MW=32231468 delta_MW=94546 list_calls=85 delta_calls=0 last_PC=00001840 last_INST=00f6f513 started=1 stopped=0
+[PROGRESS] cycle=359000000 MW=32322825 delta_MW=91357 list_calls=85 delta_calls=0 last_PC=00002658 last_INST=00a6c733 started=1 stopped=0
+[LIST_ENTRY] count=86 cycle=359032198
+[LIST_ENTRY] count=87 cycle=359698198
+[PROGRESS] cycle=360000000 MW=32392074 delta_MW=69249 list_calls=87 delta_calls=2 last_PC=00000e20 last_INST=00042703 started=1 stopped=0
+[PROGRESS] cycle=361000000 MW=32479277 delta_MW=87203 list_calls=87 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=362000000 MW=32573949 delta_MW=94672 list_calls=87 delta_calls=0 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[PROGRESS] cycle=363000000 MW=32668582 delta_MW=94633 list_calls=87 delta_calls=0 last_PC=00001848 last_INST=244080e7 started=1 stopped=0
+[PROGRESS] cycle=364000000 MW=32762731 delta_MW=94149 list_calls=87 delta_calls=0 last_PC=00001850 last_INST=fc9d96e3 started=1 stopped=0
+[PROGRESS] cycle=365000000 MW=32855739 delta_MW=93008 list_calls=87 delta_calls=0 last_PC=000020a4 last_INST=00f87a63 started=1 stopped=0
+[PROGRESS] cycle=366000000 MW=32949599 delta_MW=93860 list_calls=87 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=367000000 MW=33043768 delta_MW=94169 list_calls=87 delta_calls=0 last_PC=00001fc8 last_INST=fd5ff06f started=1 stopped=0
+[LIST_ENTRY] count=88 cycle=367393096
+[PROGRESS] cycle=368000000 MW=33119492 delta_MW=75724 list_calls=88 delta_calls=1 last_PC=00000998 last_INST=40f50533 started=1 stopped=0
+[LIST_ENTRY] count=89 cycle=368059096
+[PROGRESS] cycle=369000000 MW=33197806 delta_MW=78314 list_calls=89 delta_calls=1 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[PROGRESS] cycle=370000000 MW=33292549 delta_MW=94743 list_calls=89 delta_calls=0 last_PC=00001c58 last_INST=f9dff06f started=1 stopped=0
+[PROGRESS] cycle=371000000 MW=33386719 delta_MW=94170 list_calls=89 delta_calls=0 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[PROGRESS] cycle=372000000 MW=33480881 delta_MW=94162 list_calls=89 delta_calls=0 last_PC=00001720 last_INST=36c080e7 started=1 stopped=0
+[PROGRESS] cycle=373000000 MW=33575133 delta_MW=94252 list_calls=89 delta_calls=0 last_PC=00002020 last_INST=0016c703 started=1 stopped=0
+[PROGRESS] cycle=374000000 MW=33668530 delta_MW=93397 list_calls=89 delta_calls=0 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[PROGRESS] cycle=375000000 MW=33762922 delta_MW=94392 list_calls=89 delta_calls=0 last_PC=0000181c last_INST=000d1583 started=1 stopped=0
+[LIST_ENTRY] count=90 cycle=375753932
+[PROGRESS] cycle=376000000 MW=33846592 delta_MW=83670 list_calls=90 delta_calls=1 last_PC=00000ff4 last_INST=feea18e3 started=1 stopped=0
+[LIST_ENTRY] count=91 cycle=376419932
+[PROGRESS] cycle=377000000 MW=33916264 delta_MW=69672 list_calls=91 delta_calls=1 last_PC=0000199c last_INST=002d8d93 started=1 stopped=0
+[PROGRESS] cycle=378000000 MW=34010695 delta_MW=94431 list_calls=91 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=379000000 MW=34104739 delta_MW=94044 list_calls=91 delta_calls=0 last_PC=00001b58 last_INST=00088793 started=1 stopped=0
+[PROGRESS] cycle=380000000 MW=34199907 delta_MW=95168 list_calls=91 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=381000000 MW=34294139 delta_MW=94232 list_calls=91 delta_calls=0 last_PC=00002a98 last_INST=00c50533 started=1 stopped=0
+[PROGRESS] cycle=382000000 MW=34386491 delta_MW=92352 list_calls=91 delta_calls=0 last_PC=00002020 last_INST=0016c703 started=1 stopped=0
+[PROGRESS] cycle=383000000 MW=34481197 delta_MW=94706 list_calls=91 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=384000000 MW=34573221 delta_MW=92024 list_calls=91 delta_calls=0 last_PC=00002680 last_INST=fc079ce3 started=1 stopped=0
+[LIST_ENTRY] count=92 cycle=384117135
+[LIST_ENTRY] count=93 cycle=384783135
+[PROGRESS] cycle=385000000 MW=34644414 delta_MW=71193 list_calls=93 delta_calls=2 last_PC=00000e08 last_INST=0047a703 started=1 stopped=0
+[PROGRESS] cycle=386000000 MW=34728851 delta_MW=84437 list_calls=93 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=387000000 MW=34823741 delta_MW=94890 list_calls=93 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=388000000 MW=34918161 delta_MW=94420 list_calls=93 delta_calls=0 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[PROGRESS] cycle=389000000 MW=35012319 delta_MW=94158 list_calls=93 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=390000000 MW=35105845 delta_MW=93526 list_calls=93 delta_calls=0 last_PC=00001fb4 last_INST=00e7ec63 started=1 stopped=0
+[PROGRESS] cycle=391000000 MW=35199341 delta_MW=93496 list_calls=93 delta_calls=0 last_PC=00001728 last_INST=fe8912e3 started=1 stopped=0
+[PROGRESS] cycle=392000000 MW=35293865 delta_MW=94524 list_calls=93 delta_calls=0 last_PC=00001fb4 last_INST=00e7ec63 started=1 stopped=0
+[LIST_ENTRY] count=94 cycle=392477084
+[PROGRESS] cycle=393000000 MW=35369381 delta_MW=75516 list_calls=94 delta_calls=1 last_PC=00002644 last_INST=fc079ce3 started=1 stopped=0
+[LIST_ENTRY] count=95 cycle=393143084
+[PROGRESS] cycle=394000000 MW=35447565 delta_MW=78184 list_calls=95 delta_calls=1 last_PC=00001720 last_INST=36c080e7 started=1 stopped=0
+[PROGRESS] cycle=395000000 MW=35542094 delta_MW=94529 list_calls=95 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=396000000 MW=35636296 delta_MW=94202 list_calls=95 delta_calls=0 last_PC=00001820 last_INST=000d9503 started=1 stopped=0
+[PROGRESS] cycle=397000000 MW=35730660 delta_MW=94364 list_calls=95 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=398000000 MW=35825294 delta_MW=94634 list_calls=95 delta_calls=0 last_PC=00002028 last_INST=16070863 started=1 stopped=0
+[PROGRESS] cycle=399000000 MW=35918303 delta_MW=93009 list_calls=95 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=400000000 MW=36012494 delta_MW=94191 list_calls=95 delta_calls=0 last_PC=00002a88 last_INST=00050613 started=1 stopped=0
+[LIST_ENTRY] count=96 cycle=400835994
+[PROGRESS] cycle=401000000 MW=36098885 delta_MW=86391 list_calls=96 delta_calls=1 last_PC=00000e1c last_INST=00070413 started=1 stopped=0
+[LIST_ENTRY] count=97 cycle=401501994
+[PROGRESS] cycle=402000000 MW=36166695 delta_MW=67810 list_calls=97 delta_calls=1 last_PC=00000e0c last_INST=00271703 started=1 stopped=0
+[PROGRESS] cycle=403000000 MW=36260303 delta_MW=93608 list_calls=97 delta_calls=0 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[PROGRESS] cycle=404000000 MW=36354502 delta_MW=94199 list_calls=97 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=405000000 MW=36449440 delta_MW=94938 list_calls=97 delta_calls=0 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[PROGRESS] cycle=406000000 MW=36543735 delta_MW=94295 list_calls=97 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=407000000 MW=36636578 delta_MW=92843 list_calls=97 delta_calls=0 last_PC=00002110 last_INST=00170713 started=1 stopped=0
+[PROGRESS] cycle=408000000 MW=36730644 delta_MW=94066 list_calls=97 delta_calls=0 last_PC=00001848 last_INST=244080e7 started=1 stopped=0
+[PROGRESS] cycle=409000000 MW=36823221 delta_MW=92577 list_calls=97 delta_calls=0 last_PC=000009e4 last_INST=00008067 started=1 stopped=0
+[LIST_ENTRY] count=98 cycle=409196280
+[LIST_ENTRY] count=99 cycle=409862280
+[PROGRESS] cycle=410000000 MW=36896553 delta_MW=73332 list_calls=99 delta_calls=2 last_PC=00000e08 last_INST=0047a703 started=1 stopped=0
+[PROGRESS] cycle=411000000 MW=36978325 delta_MW=81772 list_calls=99 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=412000000 MW=37073490 delta_MW=95165 list_calls=99 delta_calls=0 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[PROGRESS] cycle=413000000 MW=37167714 delta_MW=94224 list_calls=99 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=414000000 MW=37261861 delta_MW=94147 list_calls=99 delta_calls=0 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[PROGRESS] cycle=415000000 MW=37356007 delta_MW=94146 list_calls=99 delta_calls=0 last_PC=00002030 last_INST=fd1ff06f started=1 stopped=0
+[PROGRESS] cycle=416000000 MW=37449206 delta_MW=93199 list_calls=99 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=417000000 MW=37544091 delta_MW=94885 list_calls=99 delta_calls=0 last_PC=00001f30 last_INST=1ef68063 started=1 stopped=0
+[LIST_ENTRY] count=100 cycle=417557296
+[PROGRESS] cycle=418000000 MW=37621208 delta_MW=77117 list_calls=100 delta_calls=1 last_PC=00000fe8 last_INST=e20786e3 started=1 stopped=0
+[LIST_ENTRY] count=101 cycle=418223296
+[PROGRESS] cycle=419000000 MW=37697438 delta_MW=76230 list_calls=101 delta_calls=1 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[PROGRESS] cycle=420000000 MW=37791791 delta_MW=94353 list_calls=101 delta_calls=0 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[PROGRESS] cycle=421000000 MW=37885968 delta_MW=94177 list_calls=101 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=422000000 MW=37980538 delta_MW=94570 list_calls=101 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=423000000 MW=38075266 delta_MW=94728 list_calls=101 delta_calls=0 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[PROGRESS] cycle=424000000 MW=38167879 delta_MW=92613 list_calls=101 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=425000000 MW=38262204 delta_MW=94325 list_calls=101 delta_calls=0 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[LIST_ENTRY] count=102 cycle=425916557
+[PROGRESS] cycle=426000000 MW=38351222 delta_MW=89018 list_calls=102 delta_calls=1 last_PC=00000e20 last_INST=00042703 started=1 stopped=0
+[LIST_ENTRY] count=103 cycle=426582557
+[PROGRESS] cycle=427000000 MW=38418999 delta_MW=67777 list_calls=103 delta_calls=1 last_PC=00000e24 last_INST=00d42023 started=1 stopped=0
+[PROGRESS] cycle=428000000 MW=38509969 delta_MW=90970 list_calls=103 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=429000000 MW=38604380 delta_MW=94411 list_calls=103 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=430000000 MW=38699052 delta_MW=94672 list_calls=103 delta_calls=0 last_PC=00002a8c last_INST=00000513 started=1 stopped=0
+[PROGRESS] cycle=431000000 MW=38793424 delta_MW=94372 list_calls=103 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=432000000 MW=38886851 delta_MW=93427 list_calls=103 delta_calls=0 last_PC=00002030 last_INST=fd1ff06f started=1 stopped=0
+[PROGRESS] cycle=433000000 MW=38980423 delta_MW=93572 list_calls=103 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=434000000 MW=39074900 delta_MW=94477 list_calls=103 delta_calls=0 last_PC=00002484 last_INST=00a64733 started=1 stopped=0
+[LIST_ENTRY] count=104 cycle=434277799
+[LIST_ENTRY] count=105 cycle=434943799
+[PROGRESS] cycle=435000000 MW=39148928 delta_MW=74028 list_calls=105 delta_calls=2 last_PC=00000e2c last_INST=fe0718e3 started=1 stopped=0
+[PROGRESS] cycle=436000000 MW=39228273 delta_MW=79345 list_calls=105 delta_calls=0 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[PROGRESS] cycle=437000000 MW=39323179 delta_MW=94906 list_calls=105 delta_calls=0 last_PC=00001638 last_INST=00001097 started=1 stopped=0
+[PROGRESS] cycle=438000000 MW=39417513 delta_MW=94334 list_calls=105 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=439000000 MW=39511656 delta_MW=94143 list_calls=105 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=440000000 MW=39605295 delta_MW=93639 list_calls=105 delta_calls=0 last_PC=0000255c last_INST=0ff7f793 started=1 stopped=0
+[PROGRESS] cycle=441000000 MW=39699069 delta_MW=93774 list_calls=105 delta_calls=0 last_PC=00001714 last_INST=00240413 started=1 stopped=0
+[PROGRESS] cycle=442000000 MW=39793739 delta_MW=94670 list_calls=105 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[LIST_ENTRY] count=106 cycle=442637783
+[PROGRESS] cycle=443000000 MW=39873532 delta_MW=79793 list_calls=106 delta_calls=1 last_PC=00000fec last_INST=0047a703 started=1 stopped=0
+[LIST_ENTRY] count=107 cycle=443303783
+[PROGRESS] cycle=444000000 MW=39947290 delta_MW=73758 list_calls=107 delta_calls=1 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[PROGRESS] cycle=445000000 MW=40041456 delta_MW=94166 list_calls=107 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=446000000 MW=40135627 delta_MW=94171 list_calls=107 delta_calls=0 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[PROGRESS] cycle=447000000 MW=40230384 delta_MW=94757 list_calls=107 delta_calls=0 last_PC=00002a98 last_INST=00c50533 started=1 stopped=0
+[PROGRESS] cycle=448000000 MW=40324902 delta_MW=94518 list_calls=107 delta_calls=0 last_PC=0000181c last_INST=000d1583 started=1 stopped=0
+[PROGRESS] cycle=449000000 MW=40417808 delta_MW=92906 list_calls=107 delta_calls=0 last_PC=00000b18 last_INST=01010113 started=1 stopped=0
+[PROGRESS] cycle=450000000 MW=40511941 delta_MW=94133 list_calls=107 delta_calls=0 last_PC=0000181c last_INST=000d1583 started=1 stopped=0
+[PROGRESS] cycle=451000000 MW=40603580 delta_MW=91639 list_calls=107 delta_calls=0 last_PC=00000fb0 last_INST=00090513 started=1 stopped=0
+[LIST_ENTRY] count=108 cycle=451001674
+[LIST_ENTRY] count=109 cycle=451667674
+[PROGRESS] cycle=452000000 MW=40671400 delta_MW=67820 list_calls=109 delta_calls=2 last_PC=00000e10 last_INST=fe9718e3 started=1 stopped=0
+[PROGRESS] cycle=453000000 MW=40759617 delta_MW=88217 list_calls=109 delta_calls=0 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[PROGRESS] cycle=454000000 MW=40854231 delta_MW=94614 list_calls=109 delta_calls=0 last_PC=00001728 last_INST=fe8912e3 started=1 stopped=0
+[PROGRESS] cycle=455000000 MW=40948924 delta_MW=94693 list_calls=109 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=456000000 MW=41043075 delta_MW=94151 list_calls=109 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=457000000 MW=41135874 delta_MW=92799 list_calls=109 delta_calls=0 last_PC=0000213c last_INST=00a5a023 started=1 stopped=0
+[PROGRESS] cycle=458000000 MW=41229985 delta_MW=94111 list_calls=109 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=459000000 MW=41323830 delta_MW=93845 list_calls=109 delta_calls=0 last_PC=0000209c last_INST=00900813 started=1 stopped=0
+[LIST_ENTRY] count=110 cycle=459360351
+[PROGRESS] cycle=460000000 MW=41399944 delta_MW=76114 list_calls=110 delta_calls=1 last_PC=00002624 last_INST=00155513 started=1 stopped=0
+[LIST_ENTRY] count=111 cycle=460026351
+[PROGRESS] cycle=461000000 MW=41478058 delta_MW=78114 list_calls=111 delta_calls=1 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=462000000 MW=41572759 delta_MW=94701 list_calls=111 delta_calls=0 last_PC=00002a98 last_INST=00c50533 started=1 stopped=0
+[PROGRESS] cycle=463000000 MW=41667082 delta_MW=94323 list_calls=111 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=464000000 MW=41761154 delta_MW=94072 list_calls=111 delta_calls=0 last_PC=00002a8c last_INST=00000513 started=1 stopped=0
+[PROGRESS] cycle=465000000 MW=41855273 delta_MW=94119 list_calls=111 delta_calls=0 last_PC=00001fbc last_INST=00168693 started=1 stopped=0
+[PROGRESS] cycle=466000000 MW=41948898 delta_MW=93625 list_calls=111 delta_calls=0 last_PC=00001724 last_INST=00ad0d33 started=1 stopped=0
+[PROGRESS] cycle=467000000 MW=42043352 delta_MW=94454 list_calls=111 delta_calls=0 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[LIST_ENTRY] count=112 cycle=467721875
+[PROGRESS] cycle=468000000 MW=42125876 delta_MW=82524 list_calls=112 delta_calls=1 last_PC=00000ff4 last_INST=feea18e3 started=1 stopped=0
+[LIST_ENTRY] count=113 cycle=468387875
+[PROGRESS] cycle=469000000 MW=42196745 delta_MW=70869 list_calls=113 delta_calls=1 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[PROGRESS] cycle=470000000 MW=42291041 delta_MW=94296 list_calls=113 delta_calls=0 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[PROGRESS] cycle=471000000 MW=42385206 delta_MW=94165 list_calls=113 delta_calls=0 last_PC=00001824 last_INST=002d8d93 started=1 stopped=0
+[PROGRESS] cycle=472000000 MW=42480153 delta_MW=94947 list_calls=113 delta_calls=0 last_PC=00001728 last_INST=fe8912e3 started=1 stopped=0
+[PROGRESS] cycle=473000000 MW=42574490 delta_MW=94337 list_calls=113 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=474000000 MW=42666578 delta_MW=92088 list_calls=113 delta_calls=0 last_PC=00001f38 last_INST=0ff57513 started=1 stopped=0
+[PROGRESS] cycle=475000000 MW=42761390 delta_MW=94812 list_calls=113 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=476000000 MW=42853118 delta_MW=91728 list_calls=113 delta_calls=0 last_PC=00000cf4 last_INST=00078493 started=1 stopped=0
+[LIST_ENTRY] count=114 cycle=476080180
+[LIST_ENTRY] count=115 cycle=476746180
+[PROGRESS] cycle=477000000 MW=42923579 delta_MW=70461 list_calls=115 delta_calls=2 last_PC=00000e10 last_INST=fe9718e3 started=1 stopped=0
+[PROGRESS] cycle=478000000 MW=43009220 delta_MW=85641 list_calls=115 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=479000000 MW=43104005 delta_MW=94785 list_calls=115 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=480000000 MW=43198514 delta_MW=94509 list_calls=115 delta_calls=0 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[PROGRESS] cycle=481000000 MW=43292678 delta_MW=94164 list_calls=115 delta_calls=0 last_PC=00002a8c last_INST=00000513 started=1 stopped=0
+[PROGRESS] cycle=482000000 MW=43386005 delta_MW=93327 list_calls=115 delta_calls=0 last_PC=00001fc8 last_INST=fd5ff06f started=1 stopped=0
+[PROGRESS] cycle=483000000 MW=43479663 delta_MW=93658 list_calls=115 delta_calls=0 last_PC=00001728 last_INST=fe8912e3 started=1 stopped=0
+[PROGRESS] cycle=484000000 MW=43574026 delta_MW=94363 list_calls=115 delta_calls=0 last_PC=0000208c last_INST=0185a503 started=1 stopped=0
+[LIST_ENTRY] count=116 cycle=484435913
+[PROGRESS] cycle=485000000 MW=43650271 delta_MW=76245 list_calls=116 delta_calls=1 last_PC=00000d24 last_INST=fa098ee3 started=1 stopped=0
+[LIST_ENTRY] count=117 cycle=485101913
+[PROGRESS] cycle=486000000 MW=43727980 delta_MW=77709 list_calls=117 delta_calls=1 last_PC=0000170c last_INST=000d9583 started=1 stopped=0
+[PROGRESS] cycle=487000000 MW=43822616 delta_MW=94636 list_calls=117 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=488000000 MW=43916802 delta_MW=94186 list_calls=117 delta_calls=0 last_PC=00001824 last_INST=002d8d93 started=1 stopped=0
+[PROGRESS] cycle=489000000 MW=44011076 delta_MW=94274 list_calls=117 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=490000000 MW=44105537 delta_MW=94461 list_calls=117 delta_calls=0 last_PC=00001fb4 last_INST=00e7ec63 started=1 stopped=0
+[PROGRESS] cycle=491000000 MW=44198797 delta_MW=93260 list_calls=117 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=492000000 MW=44293073 delta_MW=94276 list_calls=117 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[LIST_ENTRY] count=118 cycle=492795209
+[PROGRESS] cycle=493000000 MW=44378099 delta_MW=85026 list_calls=118 delta_calls=1 last_PC=00000e2c last_INST=fe0718e3 started=1 stopped=0
+[LIST_ENTRY] count=119 cycle=493461209
+[PROGRESS] cycle=494000000 MW=44446724 delta_MW=68625 list_calls=119 delta_calls=1 last_PC=000024e0 last_INST=01061513 started=1 stopped=0
+[PROGRESS] cycle=495000000 MW=44540827 delta_MW=94103 list_calls=119 delta_calls=0 last_PC=00002a98 last_INST=00c50533 started=1 stopped=0
+[PROGRESS] cycle=496000000 MW=44634931 delta_MW=94104 list_calls=119 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=497000000 MW=44730084 delta_MW=95153 list_calls=119 delta_calls=0 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[PROGRESS] cycle=498000000 MW=44824259 delta_MW=94175 list_calls=119 delta_calls=0 last_PC=00002a98 last_INST=00c50533 started=1 stopped=0
+[PROGRESS] cycle=499000000 MW=44916842 delta_MW=92583 list_calls=119 delta_calls=0 last_PC=00001f58 last_INST=1ca68c63 started=1 stopped=0
+[PROGRESS] cycle=500000000 MW=45011224 delta_MW=94382 list_calls=119 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=501000000 MW=45102729 delta_MW=91505 list_calls=119 delta_calls=0 last_PC=00002660 last_INST=00155513 started=1 stopped=0
+[LIST_ENTRY] count=120 cycle=501156232
+[LIST_ENTRY] count=121 cycle=501822232
+[PROGRESS] cycle=502000000 MW=45175742 delta_MW=73013 list_calls=121 delta_calls=2 last_PC=00000e2c last_INST=fe0718e3 started=1 stopped=0
+[PROGRESS] cycle=503000000 MW=45258909 delta_MW=83167 list_calls=121 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=504000000 MW=45353885 delta_MW=94976 list_calls=121 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=505000000 MW=45448208 delta_MW=94323 list_calls=121 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=506000000 MW=45542362 delta_MW=94154 list_calls=121 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=507000000 MW=45636204 delta_MW=93842 list_calls=121 delta_calls=0 last_PC=0000213c last_INST=00a5a023 started=1 stopped=0
+[PROGRESS] cycle=508000000 MW=45729507 delta_MW=93303 list_calls=121 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=509000000 MW=45824200 delta_MW=94693 list_calls=121 delta_calls=0 last_PC=00002030 last_INST=fd1ff06f started=1 stopped=0
+[LIST_ENTRY] count=122 cycle=509519125
+[PROGRESS] cycle=510000000 MW=45900247 delta_MW=76047 list_calls=122 delta_calls=1 last_PC=00000ff4 last_INST=feea18e3 started=1 stopped=0
+[LIST_ENTRY] count=123 cycle=510185125
+[PROGRESS] cycle=511000000 MW=45977628 delta_MW=77381 list_calls=123 delta_calls=1 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=512000000 MW=46072065 delta_MW=94437 list_calls=123 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=513000000 MW=46166258 delta_MW=94193 list_calls=123 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=514000000 MW=46260718 delta_MW=94460 list_calls=123 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=515000000 MW=46355545 delta_MW=94827 list_calls=123 delta_calls=0 last_PC=000022c0 last_INST=fc0718e3 started=1 stopped=0
+[PROGRESS] cycle=516000000 MW=46448254 delta_MW=92709 list_calls=123 delta_calls=0 last_PC=0000164c last_INST=004a0a13 started=1 stopped=0
+[PROGRESS] cycle=517000000 MW=46542571 delta_MW=94317 list_calls=123 delta_calls=0 last_PC=00002a98 last_INST=00c50533 started=1 stopped=0
+[LIST_ENTRY] count=124 cycle=517877458
+[PROGRESS] cycle=518000000 MW=46630334 delta_MW=87763 list_calls=124 delta_calls=1 last_PC=00000fec last_INST=0047a703 started=1 stopped=0
+[LIST_ENTRY] count=125 cycle=518543458
+[PROGRESS] cycle=519000000 MW=46698128 delta_MW=67794 list_calls=125 delta_calls=1 last_PC=00000e04 last_INST=00078863 started=1 stopped=0
+[PROGRESS] cycle=520000000 MW=46790389 delta_MW=92261 list_calls=125 delta_calls=0 last_PC=00001830 last_INST=25c080e7 started=1 stopped=0
+[PROGRESS] cycle=521000000 MW=46884690 delta_MW=94301 list_calls=125 delta_calls=0 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[PROGRESS] cycle=522000000 MW=46979553 delta_MW=94863 list_calls=125 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=523000000 MW=47073843 delta_MW=94290 list_calls=125 delta_calls=0 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[PROGRESS] cycle=524000000 MW=47167017 delta_MW=93174 list_calls=125 delta_calls=0 last_PC=0000214c last_INST=0085a703 started=1 stopped=0
+[PROGRESS] cycle=525000000 MW=47260881 delta_MW=93864 list_calls=125 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=526000000 MW=47354595 delta_MW=93714 list_calls=125 delta_calls=0 last_PC=000009c4 last_INST=02078263 started=1 stopped=0
+[LIST_ENTRY] count=126 cycle=526234752
+[LIST_ENTRY] count=127 cycle=526900752
+[PROGRESS] cycle=527000000 MW=47428149 delta_MW=73554 list_calls=127 delta_calls=2 last_PC=00000e08 last_INST=0047a703 started=1 stopped=0
+[PROGRESS] cycle=528000000 MW=47508768 delta_MW=80619 list_calls=127 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=529000000 MW=47603767 delta_MW=94999 list_calls=127 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=530000000 MW=47698087 delta_MW=94320 list_calls=127 delta_calls=0 last_PC=00001810 last_INST=00098d13 started=1 stopped=0
+[PROGRESS] cycle=531000000 MW=47792212 delta_MW=94125 list_calls=127 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=532000000 MW=47886582 delta_MW=94370 list_calls=127 delta_calls=0 last_PC=000024a0 last_INST=00070663 started=1 stopped=0
+[PROGRESS] cycle=533000000 MW=47979564 delta_MW=92982 list_calls=127 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=534000000 MW=48074351 delta_MW=94787 list_calls=127 delta_calls=0 last_PC=00001850 last_INST=fc9d96e3 started=1 stopped=0
+[LIST_ENTRY] count=128 cycle=534595341
+[PROGRESS] cycle=535000000 MW=48152681 delta_MW=78330 list_calls=128 delta_calls=1 last_PC=00000e2c last_INST=fe0718e3 started=1 stopped=0
+[LIST_ENTRY] count=129 cycle=535261341
+[PROGRESS] cycle=536000000 MW=48227747 delta_MW=75066 list_calls=129 delta_calls=1 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[PROGRESS] cycle=537000000 MW=48321996 delta_MW=94249 list_calls=129 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=538000000 MW=48416178 delta_MW=94182 list_calls=129 delta_calls=0 last_PC=00002a98 last_INST=00c50533 started=1 stopped=0
+[PROGRESS] cycle=539000000 MW=48510828 delta_MW=94650 list_calls=129 delta_calls=0 last_PC=00002aa8 last_INST=00008067 started=1 stopped=0
+[PROGRESS] cycle=540000000 MW=48605448 delta_MW=94620 list_calls=129 delta_calls=0 last_PC=00001830 last_INST=25c080e7 started=1 stopped=0
+[PROGRESS] cycle=541000000 MW=48698002 delta_MW=92554 list_calls=129 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=542000000 MW=48792438 delta_MW=94436 list_calls=129 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[LIST_ENTRY] count=130 cycle=542954369
+[PROGRESS] cycle=543000000 MW=48882708 delta_MW=90270 list_calls=130 delta_calls=1 last_PC=00000e28 last_INST=00040693 started=1 stopped=0
+[LIST_ENTRY] count=131 cycle=543620369
+[PROGRESS] cycle=544000000 MW=48950472 delta_MW=67764 list_calls=131 delta_calls=1 last_PC=00000e2c last_INST=fe0718e3 started=1 stopped=0
+[PROGRESS] cycle=545000000 MW=49040228 delta_MW=89756 list_calls=131 delta_calls=0 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[PROGRESS] cycle=546000000 MW=49134722 delta_MW=94494 list_calls=131 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=547000000 MW=49229725 delta_MW=95003 list_calls=131 delta_calls=0 last_PC=00001c50 last_INST=01288663 started=1 stopped=0
+[PROGRESS] cycle=548000000 MW=49323685 delta_MW=93960 list_calls=131 delta_calls=0 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[PROGRESS] cycle=549000000 MW=49417118 delta_MW=93433 list_calls=131 delta_calls=0 last_PC=00002374 last_INST=00498993 started=1 stopped=0
+[PROGRESS] cycle=550000000 MW=49510618 delta_MW=93500 list_calls=131 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=551000000 MW=49604460 delta_MW=93842 list_calls=131 delta_calls=0 last_PC=00002514 last_INST=fff78793 started=1 stopped=0
+[LIST_ENTRY] count=132 cycle=551315330
+[LIST_ENTRY] count=133 cycle=551981330
+[PROGRESS] cycle=552000000 MW=49680331 delta_MW=75871 list_calls=133 delta_calls=2 last_PC=00000e68 last_INST=00042783 started=1 stopped=0
+[PROGRESS] cycle=553000000 MW=49758531 delta_MW=78200 list_calls=133 delta_calls=0 last_PC=00001718 last_INST=009d8db3 started=1 stopped=0
+[PROGRESS] cycle=554000000 MW=49853128 delta_MW=94597 list_calls=133 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=555000000 MW=49947650 delta_MW=94522 list_calls=133 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=556000000 MW=50041811 delta_MW=94161 list_calls=133 delta_calls=0 last_PC=00001848 last_INST=244080e7 started=1 stopped=0
+[PROGRESS] cycle=557000000 MW=50135556 delta_MW=93745 list_calls=133 delta_calls=0 last_PC=000021f4 last_INST=dedff06f started=1 stopped=0
+[PROGRESS] cycle=558000000 MW=50229336 delta_MW=93780 list_calls=133 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=559000000 MW=50323914 delta_MW=94578 list_calls=133 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[LIST_ENTRY] count=134 cycle=559671393
+[PROGRESS] cycle=560000000 MW=50404952 delta_MW=81038 list_calls=134 delta_calls=1 last_PC=00000e20 last_INST=00042703 started=1 stopped=0
+[LIST_ENTRY] count=135 cycle=560337393
+[PROGRESS] cycle=561000000 MW=50477498 delta_MW=72546 list_calls=135 delta_calls=1 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=562000000 MW=50571783 delta_MW=94285 list_calls=135 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=563000000 MW=50665952 delta_MW=94169 list_calls=135 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=564000000 MW=50760764 delta_MW=94812 list_calls=135 delta_calls=0 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[PROGRESS] cycle=565000000 MW=50855219 delta_MW=94455 list_calls=135 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=566000000 MW=50947681 delta_MW=92462 list_calls=135 delta_calls=0 last_PC=000025e4 last_INST=00175713 started=1 stopped=0
+[PROGRESS] cycle=567000000 MW=51042202 delta_MW=94521 list_calls=135 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=568000000 MW=51133567 delta_MW=91365 list_calls=135 delta_calls=0 last_PC=0000265c last_INST=fff78793 started=1 stopped=0
+[LIST_ENTRY] count=136 cycle=568030352
+[LIST_ENTRY] count=137 cycle=568696352
+[PROGRESS] cycle=569000000 MW=51202728 delta_MW=69161 list_calls=137 delta_calls=2 last_PC=00000e28 last_INST=00040693 started=1 stopped=0
+[PROGRESS] cycle=570000000 MW=51289984 delta_MW=87256 list_calls=137 delta_calls=0 last_PC=00001828 last_INST=008d0d33 started=1 stopped=0
+[PROGRESS] cycle=571000000 MW=51384657 delta_MW=94673 list_calls=137 delta_calls=0 last_PC=00002a98 last_INST=00c50533 started=1 stopped=0
+[PROGRESS] cycle=572000000 MW=51479286 delta_MW=94629 list_calls=137 delta_calls=0 last_PC=00001848 last_INST=244080e7 started=1 stopped=0
+[PROGRESS] cycle=573000000 MW=51573456 delta_MW=94170 list_calls=137 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=574000000 MW=51666431 delta_MW=92975 list_calls=137 delta_calls=0 last_PC=00002320 last_INST=00074703 started=1 stopped=0
+[PROGRESS] cycle=575000000 MW=51760313 delta_MW=93882 list_calls=137 delta_calls=0 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[PROGRESS] cycle=576000000 MW=51854461 delta_MW=94148 list_calls=137 delta_calls=0 last_PC=00002010 last_INST=fd070713 started=1 stopped=0
+[LIST_ENTRY] count=138 cycle=576391525
+[PROGRESS] cycle=577000000 MW=51930171 delta_MW=75710 list_calls=138 delta_calls=1 last_PC=00000d34 last_INST=000c00e7 started=1 stopped=0
+[LIST_ENTRY] count=139 cycle=577057525
+[PROGRESS] cycle=578000000 MW=52008544 delta_MW=78373 list_calls=139 delta_calls=1 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[PROGRESS] cycle=579000000 MW=52103319 delta_MW=94775 list_calls=139 delta_calls=0 last_PC=00001c30 last_INST=fcc4d8e3 started=1 stopped=0
+[PROGRESS] cycle=580000000 MW=52197457 delta_MW=94138 list_calls=139 delta_calls=0 last_PC=00002a98 last_INST=00c50533 started=1 stopped=0
+[PROGRESS] cycle=581000000 MW=52291623 delta_MW=94166 list_calls=139 delta_calls=0 last_PC=00001750 last_INST=017c0c33 started=1 stopped=0
+[PROGRESS] cycle=582000000 MW=52385877 delta_MW=94254 list_calls=139 delta_calls=0 last_PC=00002020 last_INST=0016c703 started=1 stopped=0
+[PROGRESS] cycle=583000000 MW=52479260 delta_MW=93383 list_calls=139 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=584000000 MW=52573644 delta_MW=94384 list_calls=139 delta_calls=0 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[LIST_ENTRY] count=140 cycle=584751488
+[PROGRESS] cycle=585000000 MW=52657174 delta_MW=83530 list_calls=140 delta_calls=1 last_PC=00000e2c last_INST=fe0718e3 started=1 stopped=0
+[LIST_ENTRY] count=141 cycle=585417488
+[PROGRESS] cycle=586000000 MW=52726878 delta_MW=69704 list_calls=141 delta_calls=1 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=587000000 MW=52821328 delta_MW=94450 list_calls=141 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=588000000 MW=52915394 delta_MW=94066 list_calls=141 delta_calls=0 last_PC=00001b64 last_INST=00478793 started=1 stopped=0
+[PROGRESS] cycle=589000000 MW=53010505 delta_MW=95111 list_calls=141 delta_calls=0 last_PC=00001714 last_INST=00240413 started=1 stopped=0
+[PROGRESS] cycle=590000000 MW=53104751 delta_MW=94246 list_calls=141 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=591000000 MW=53197032 delta_MW=92281 list_calls=141 delta_calls=0 last_PC=00001f48 last_INST=1ea68463 started=1 stopped=0
+[PROGRESS] cycle=592000000 MW=53291732 delta_MW=94700 list_calls=141 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=593000000 MW=53383872 delta_MW=92140 list_calls=141 delta_calls=0 last_PC=00000cd8 last_INST=02805263 started=1 stopped=0
+[LIST_ENTRY] count=142 cycle=593107840
+[LIST_ENTRY] count=143 cycle=593773840
+[PROGRESS] cycle=594000000 MW=53454792 delta_MW=70920 list_calls=143 delta_calls=2 last_PC=00000e10 last_INST=fe9718e3 started=1 stopped=0
+[PROGRESS] cycle=595000000 MW=53539507 delta_MW=84715 list_calls=143 delta_calls=0 last_PC=0000181c last_INST=000d1583 started=1 stopped=0
+[PROGRESS] cycle=596000000 MW=53634362 delta_MW=94855 list_calls=143 delta_calls=0 last_PC=00001720 last_INST=36c080e7 started=1 stopped=0
+[PROGRESS] cycle=597000000 MW=53728815 delta_MW=94453 list_calls=143 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=598000000 MW=53822969 delta_MW=94154 list_calls=143 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=599000000 MW=53916496 delta_MW=93527 list_calls=143 delta_calls=0 last_PC=00002098 last_INST=00150513 started=1 stopped=0
+[PROGRESS] cycle=600000000 MW=54010009 delta_MW=93513 list_calls=143 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=601000000 MW=54104492 delta_MW=94483 list_calls=143 delta_calls=0 last_PC=00001fc4 last_INST=02c00793 started=1 stopped=0
+[LIST_ENTRY] count=144 cycle=601467824
+[PROGRESS] cycle=602000000 MW=54180162 delta_MW=75670 list_calls=144 delta_calls=1 last_PC=00000f30 last_INST=fe0992e3 started=1 stopped=0
+[LIST_ENTRY] count=145 cycle=602133824
+[PROGRESS] cycle=603000000 MW=54258218 delta_MW=78056 list_calls=145 delta_calls=1 last_PC=00001720 last_INST=36c080e7 started=1 stopped=0
+[PROGRESS] cycle=604000000 MW=54352764 delta_MW=94546 list_calls=145 delta_calls=0 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[PROGRESS] cycle=605000000 MW=54446971 delta_MW=94207 list_calls=145 delta_calls=0 last_PC=00002a8c last_INST=00000513 started=1 stopped=0
+[PROGRESS] cycle=606000000 MW=54541312 delta_MW=94341 list_calls=145 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=607000000 MW=54635935 delta_MW=94623 list_calls=145 delta_calls=0 last_PC=000022b4 last_INST=00074703 started=1 stopped=0
+[PROGRESS] cycle=608000000 MW=54728991 delta_MW=93056 list_calls=145 delta_calls=0 last_PC=00001720 last_INST=36c080e7 started=1 stopped=0
+[PROGRESS] cycle=609000000 MW=54823198 delta_MW=94207 list_calls=145 delta_calls=0 last_PC=00002aa8 last_INST=00008067 started=1 stopped=0
+[LIST_ENTRY] count=146 cycle=609829369
+[PROGRESS] cycle=610000000 MW=54909316 delta_MW=86118 list_calls=146 delta_calls=1 last_PC=00000e28 last_INST=00040693 started=1 stopped=0
+[LIST_ENTRY] count=147 cycle=610495369
+[PROGRESS] cycle=611000000 MW=54977124 delta_MW=67808 list_calls=147 delta_calls=1 last_PC=00000e18 last_INST=0080006f started=1 stopped=0
+[PROGRESS] cycle=612000000 MW=55070950 delta_MW=93826 list_calls=147 delta_calls=0 last_PC=00001830 last_INST=25c080e7 started=1 stopped=0
+[PROGRESS] cycle=613000000 MW=55165136 delta_MW=94186 list_calls=147 delta_calls=0 last_PC=00002a98 last_INST=00c50533 started=1 stopped=0
+[PROGRESS] cycle=614000000 MW=55260110 delta_MW=94974 list_calls=147 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=615000000 MW=55354396 delta_MW=94286 list_calls=147 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=616000000 MW=55447237 delta_MW=92841 list_calls=147 delta_calls=0 last_PC=00001f1c last_INST=00050613 started=1 stopped=0
+[PROGRESS] cycle=617000000 MW=55541371 delta_MW=94134 list_calls=147 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=618000000 MW=55633787 delta_MW=92416 list_calls=147 delta_calls=0 last_PC=000009d8 last_INST=01012903 started=1 stopped=0
+[LIST_ENTRY] count=148 cycle=618188720
+[LIST_ENTRY] count=149 cycle=618854720
+[PROGRESS] cycle=619000000 MW=55707051 delta_MW=73264 list_calls=149 delta_calls=2 last_PC=00000e2c last_INST=fe0718e3 started=1 stopped=0
+[PROGRESS] cycle=620000000 MW=55789046 delta_MW=81995 list_calls=149 delta_calls=0 last_PC=0000170c last_INST=000d9583 started=1 stopped=0
+[PROGRESS] cycle=621000000 MW=55884189 delta_MW=95143 list_calls=149 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=622000000 MW=55978448 delta_MW=94259 list_calls=149 delta_calls=0 last_PC=00001848 last_INST=244080e7 started=1 stopped=0
+[PROGRESS] cycle=623000000 MW=56072608 delta_MW=94160 list_calls=149 delta_calls=0 last_PC=00001840 last_INST=00f6f513 started=1 stopped=0
+[PROGRESS] cycle=624000000 MW=56166664 delta_MW=94056 list_calls=149 delta_calls=0 last_PC=00001f2c last_INST=00000513 started=1 stopped=0
+[PROGRESS] cycle=625000000 MW=56259855 delta_MW=93191 list_calls=149 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=626000000 MW=56354727 delta_MW=94872 list_calls=149 delta_calls=0 last_PC=0000207c last_INST=0026c783 started=1 stopped=0
+[LIST_ENTRY] count=150 cycle=626547164
+[PROGRESS] cycle=627000000 MW=56431562 delta_MW=76835 list_calls=150 delta_calls=1 last_PC=00000ff4 last_INST=feea18e3 started=1 stopped=0
+[LIST_ENTRY] count=151 cycle=627213164
+[PROGRESS] cycle=628000000 MW=56508107 delta_MW=76545 list_calls=151 delta_calls=1 last_PC=00002a8c last_INST=00000513 started=1 stopped=0
+[PROGRESS] cycle=629000000 MW=56602460 delta_MW=94353 list_calls=151 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=630000000 MW=56696657 delta_MW=94197 list_calls=151 delta_calls=0 last_PC=00001850 last_INST=fc9d96e3 started=1 stopped=0
+[PROGRESS] cycle=631000000 MW=56791187 delta_MW=94530 list_calls=151 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=632000000 MW=56885942 delta_MW=94755 list_calls=151 delta_calls=0 last_PC=00001c20 last_INST=00e6a6b3 started=1 stopped=0
+[PROGRESS] cycle=633000000 MW=56978579 delta_MW=92637 list_calls=151 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=634000000 MW=57072909 delta_MW=94330 list_calls=151 delta_calls=0 last_PC=00002a98 last_INST=00c50533 started=1 stopped=0
+[LIST_ENTRY] count=152 cycle=634906790
+[PROGRESS] cycle=635000000 MW=57161594 delta_MW=88685 list_calls=152 delta_calls=1 last_PC=00000e1c last_INST=00070413 started=1 stopped=0
+[LIST_ENTRY] count=153 cycle=635572790
+[PROGRESS] cycle=636000000 MW=57229370 delta_MW=67776 list_calls=153 delta_calls=1 last_PC=00000e2c last_INST=fe0718e3 started=1 stopped=0
+[PROGRESS] cycle=637000000 MW=57320679 delta_MW=91309 list_calls=153 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=638000000 MW=57415061 delta_MW=94382 list_calls=153 delta_calls=0 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[PROGRESS] cycle=639000000 MW=57509683 delta_MW=94622 list_calls=153 delta_calls=0 last_PC=00002a98 last_INST=00c50533 started=1 stopped=0
+[PROGRESS] cycle=640000000 MW=57604131 delta_MW=94448 list_calls=153 delta_calls=0 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[PROGRESS] cycle=641000000 MW=57697549 delta_MW=93418 list_calls=153 delta_calls=0 last_PC=00002030 last_INST=fd1ff06f started=1 stopped=0
+[PROGRESS] cycle=642000000 MW=57791173 delta_MW=93624 list_calls=153 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=643000000 MW=57885591 delta_MW=94418 list_calls=153 delta_calls=0 last_PC=000009b8 last_INST=01212823 started=1 stopped=0
+[LIST_ENTRY] count=154 cycle=643267303
+[LIST_ENTRY] count=155 cycle=643933303
+[PROGRESS] cycle=644000000 MW=57959374 delta_MW=73783 list_calls=155 delta_calls=2 last_PC=00000e10 last_INST=fe9718e3 started=1 stopped=0
+[PROGRESS] cycle=645000000 MW=58039017 delta_MW=79643 list_calls=155 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=646000000 MW=58133928 delta_MW=94911 list_calls=155 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=647000000 MW=58228260 delta_MW=94332 list_calls=155 delta_calls=0 last_PC=00002aa8 last_INST=00008067 started=1 stopped=0
+[PROGRESS] cycle=648000000 MW=58322396 delta_MW=94136 list_calls=155 delta_calls=0 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[PROGRESS] cycle=649000000 MW=58416212 delta_MW=93816 list_calls=155 delta_calls=0 last_PC=000025f4 last_INST=fc079ce3 started=1 stopped=0
+[PROGRESS] cycle=650000000 MW=58509823 delta_MW=93611 list_calls=155 delta_calls=0 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[PROGRESS] cycle=651000000 MW=58604523 delta_MW=94700 list_calls=155 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[LIST_ENTRY] count=156 cycle=651626689
+[PROGRESS] cycle=652000000 MW=58683977 delta_MW=79454 list_calls=156 delta_calls=1 last_PC=00000e20 last_INST=00042703 started=1 stopped=0
+[LIST_ENTRY] count=157 cycle=652292689
+[PROGRESS] cycle=653000000 MW=58758053 delta_MW=74076 list_calls=157 delta_calls=1 last_PC=00002aa0 last_INST=00161613 started=1 stopped=0
+[PROGRESS] cycle=654000000 MW=58852242 delta_MW=94189 list_calls=157 delta_calls=0 last_PC=00002aa8 last_INST=00008067 started=1 stopped=0
+[PROGRESS] cycle=655000000 MW=58946428 delta_MW=94186 list_calls=157 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=656000000 MW=59041140 delta_MW=94712 list_calls=157 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=657000000 MW=59135676 delta_MW=94536 list_calls=157 delta_calls=0 last_PC=00001838 last_INST=40555593 started=1 stopped=0
+[PROGRESS] cycle=658000000 MW=59228380 delta_MW=92704 list_calls=157 delta_calls=0 last_PC=00001994 last_INST=000d9503 started=1 stopped=0
+[PROGRESS] cycle=659000000 MW=59322698 delta_MW=94318 list_calls=157 delta_calls=0 last_PC=00002a90 last_INST=0015f693 started=1 stopped=0
+[LIST_ENTRY] count=158 cycle=659983708
+[PROGRESS] cycle=660000000 MW=59413965 delta_MW=91267 list_calls=158 delta_calls=1 last_PC=00000fec last_INST=0047a703 started=1 stopped=0
+[LIST_ENTRY] count=159 cycle=660649708
+[PROGRESS] cycle=661000000 MW=59481704 delta_MW=67739 list_calls=159 delta_calls=1 last_PC=00000e20 last_INST=00042703 started=1 stopped=0
+[PROGRESS] cycle=662000000 MW=59570486 delta_MW=88782 list_calls=159 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=663000000 MW=59665041 delta_MW=94555 list_calls=159 delta_calls=0 last_PC=00002a9c last_INST=0015d593 started=1 stopped=0
+[PROGRESS] cycle=664000000 MW=59759790 delta_MW=94749 list_calls=159 delta_calls=0 last_PC=00002aa4 last_INST=fe0596e3 started=1 stopped=0
+[PROGRESS] cycle=665000000 MW=59853960 delta_MW=94170 list_calls=159 delta_calls=0 last_PC=00002a94 last_INST=00068463 started=1 stopped=0
+[PROGRESS] cycle=666000000 MW=59946880 delta_MW=92920 list_calls=159 delta_calls=0 last_PC=000025ac last_INST=00068663 started=1 stopped=0
+[PROGRESS] cycle=667000000 MW=60040870 delta_MW=93990 list_calls=159 delta_calls=0 last_PC=00001828 last_INST=008d0d33 started=1 stopped=0
+[PROGRESS] cycle=668000000 MW=60134626 delta_MW=93756 list_calls=159 delta_calls=0 last_PC=00002014 last_INST=0ff77713 started=1 stopped=0
+[LIST_ENTRY] count=160 cycle=668342482
+[PROGRESS] cycle=669000000 MW=60211113 delta_MW=76487 list_calls=160 delta_calls=1 last_PC=00000f94 last_INST=fe0412e3 started=1 stopped=0
+[BENCH_STOP] cycle=669008601
+[TIMER] Measured ticks=668788713
+
+========================================
+COREMARK RTL EXECUTION RESULTS
+========================================
+Start cycle = 219888
+Stop cycle = 669008601
+Benchmark cycles = 668788713
+Total cycles = 669174433
+Benchmark MW count = 60193624
+BSS words cleared = 503
+AXI AR = 95010994
+AXI R  = 95010994
+AXI AW = 1218983
+AXI W  = 1218983
+AXI B  = 1218983
+Console characters = 720
+Linked-list function entries = 160
+Forbidden paths executed = 0
+Runtime trap monitor = PASS
+RTL EXECUTION PASSED
+$finish called from file "/home/user/Downloads/1tops-RISCV---SoC-main/Task_5.7/tb/tb_coremark_performance_80.sv", line 720.
+$finish at simulation time    13383488760000000
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 13383488760000000 fs
+CPU Time:    623.370 seconds;       Data structure size:   0.5Mb
+Tue Dec 22 22:18:11 2026

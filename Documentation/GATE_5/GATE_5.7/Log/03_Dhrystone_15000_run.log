@@ -1,0 +1,191 @@
+Command: /home/user/Downloads/1tops-RISCV---SoC-main/Task_5.7/build/dhrystone/./simv_dhrystone +HEX=/home/user/Downloads/1tops-RISCV---SoC-main/Task_5.7/build/dhrystone/dhrystone_word.hex +EXPECTED=/home/user/Downloads/1tops-RISCV---SoC-main/Task_5.7/build/dhrystone/expected_signature.hex +WORDS=665 +ITERATIONS=15000 +BSS_START=00000a70 +BSS_END=00003690 +MAX_CYCLES=150000000 +MAX_GRANT=0 +MAX_RESP=0 +ntb_random_seed=101 -l /home/user/Downloads/1tops-RISCV---SoC-main/Task_5.7/logs/dhrystone/run_15000/run.log
+Chronologic VCS simulator copyright 1991-2023
+Contains Synopsys proprietary information.
+Compiler version U-2023.03_Full64; Runtime version U-2023.03_Full64;  Dec 22 21:44 2026
+[MEM] MAX_GRANT = 0
+[MEM] MAX_RESP  = 0
+========================================
+DHRYSTONE 2.1 RTL BENCHMARK
+========================================
+Iterations    = 15000
+Program words = 665
+Clock         = 50 MHz
+Memory        = 256 KiB AXI RAM
+BSS range     = 00000a70 to 00003690
+Reset released
+[PASS] BSS cleared: 2824 words cycle=158157
+[BENCH_START] cycle=164000
+[PROGRESS] cycle=1000000 PC=0000088c started=1 stopped=0
+[PROGRESS] cycle=2000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=3000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=4000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=5000000 PC=00000668 started=1 stopped=0
+[PROGRESS] cycle=6000000 PC=00000868 started=1 stopped=0
+[PROGRESS] cycle=7000000 PC=00000480 started=1 stopped=0
+[PROGRESS] cycle=8000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=9000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=10000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=11000000 PC=0000060c started=1 stopped=0
+[PROGRESS] cycle=12000000 PC=00000868 started=1 stopped=0
+[PROGRESS] cycle=13000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=14000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=15000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=16000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=17000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=18000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=19000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=20000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=21000000 PC=000005f8 started=1 stopped=0
+[PROGRESS] cycle=22000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=23000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=24000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=25000000 PC=00000868 started=1 stopped=0
+[PROGRESS] cycle=26000000 PC=0000060c started=1 stopped=0
+[PROGRESS] cycle=27000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=28000000 PC=00000658 started=1 stopped=0
+[PROGRESS] cycle=29000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=30000000 PC=00000474 started=1 stopped=0
+[PROGRESS] cycle=31000000 PC=00000868 started=1 stopped=0
+[PROGRESS] cycle=32000000 PC=000004c0 started=1 stopped=0
+[PROGRESS] cycle=33000000 PC=0000085c started=1 stopped=0
+[PROGRESS] cycle=34000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=35000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=36000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=37000000 PC=000006c8 started=1 stopped=0
+[PROGRESS] cycle=38000000 PC=000005ac started=1 stopped=0
+[PROGRESS] cycle=39000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=40000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=41000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=42000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=43000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=44000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=45000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=46000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=47000000 PC=00000884 started=1 stopped=0
+[PROGRESS] cycle=48000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=49000000 PC=0000016c started=1 stopped=0
+[PROGRESS] cycle=50000000 PC=00000868 started=1 stopped=0
+[PROGRESS] cycle=51000000 PC=0000064c started=1 stopped=0
+[PROGRESS] cycle=52000000 PC=0000085c started=1 stopped=0
+[PROGRESS] cycle=53000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=54000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=55000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=56000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=57000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=58000000 PC=0000085c started=1 stopped=0
+[PROGRESS] cycle=59000000 PC=0000073c started=1 stopped=0
+[PROGRESS] cycle=60000000 PC=000006b8 started=1 stopped=0
+[PROGRESS] cycle=61000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=62000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=63000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=64000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=65000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=66000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=67000000 PC=00000418 started=1 stopped=0
+[PROGRESS] cycle=68000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=69000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=70000000 PC=00000890 started=1 stopped=0
+[PROGRESS] cycle=71000000 PC=0000085c started=1 stopped=0
+[PROGRESS] cycle=72000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=73000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=74000000 PC=00000640 started=1 stopped=0
+[PROGRESS] cycle=75000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=76000000 PC=00000460 started=1 stopped=0
+[PROGRESS] cycle=77000000 PC=0000085c started=1 stopped=0
+[PROGRESS] cycle=78000000 PC=000004a8 started=1 stopped=0
+[PROGRESS] cycle=79000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=80000000 PC=00000428 started=1 stopped=0
+[PROGRESS] cycle=81000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=82000000 PC=0000072c started=1 stopped=0
+[PROGRESS] cycle=83000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=84000000 PC=00000598 started=1 stopped=0
+[PROGRESS] cycle=85000000 PC=00000880 started=1 stopped=0
+[PROGRESS] cycle=86000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=87000000 PC=00000880 started=1 stopped=0
+[PROGRESS] cycle=88000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=89000000 PC=00000880 started=1 stopped=0
+[PROGRESS] cycle=90000000 PC=00000408 started=1 stopped=0
+[PROGRESS] cycle=91000000 PC=00000880 started=1 stopped=0
+[PROGRESS] cycle=92000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=93000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=94000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=95000000 PC=00000708 started=1 stopped=0
+[PROGRESS] cycle=96000000 PC=0000085c started=1 stopped=0
+[PROGRESS] cycle=97000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=98000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=99000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=100000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=101000000 PC=0000049c started=1 stopped=0
+[PROGRESS] cycle=102000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=103000000 PC=000004e4 started=1 stopped=0
+[PROGRESS] cycle=104000000 PC=00000868 started=1 stopped=0
+[PROGRESS] cycle=105000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=106000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=107000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=108000000 PC=0000088c started=1 stopped=0
+[PROGRESS] cycle=109000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=110000000 PC=0000088c started=1 stopped=0
+[PROGRESS] cycle=111000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=112000000 PC=0000088c started=1 stopped=0
+[PROGRESS] cycle=113000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=114000000 PC=0000088c started=1 stopped=0
+[PROGRESS] cycle=115000000 PC=000005cc started=1 stopped=0
+[PROGRESS] cycle=116000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=117000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=118000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=119000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=120000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=121000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=122000000 PC=00000000 started=1 stopped=0
+[PROGRESS] cycle=123000000 PC=00000868 started=1 stopped=0
+[BENCH_STOP] cycle=123599168
+[PASS] SIGNATURE[0] addr=00020000 data=00003a98 cycle=123599271
+[PASS] SIGNATURE[1] addr=00020004 data=00000005 cycle=123599292
+[PASS] SIGNATURE[2] addr=00020008 data=00000001 cycle=123599313
+[PASS] SIGNATURE[3] addr=0002000c data=00000041 cycle=123599394
+[PASS] SIGNATURE[4] addr=00020010 data=00000042 cycle=123599469
+[PASS] SIGNATURE[5] addr=00020014 data=00000007 cycle=123599490
+[PASS] SIGNATURE[6] addr=00020018 data=00003aa2 cycle=123599511
+[PASS] SIGNATURE[7] addr=0002001c data=00000000 cycle=123599579
+[PASS] SIGNATURE[8] addr=00020020 data=00000002 cycle=123599634
+[PASS] SIGNATURE[9] addr=00020024 data=00000011 cycle=123599689
+[PASS] SIGNATURE[10] addr=00020028 data=00000000 cycle=123599730
+[PASS] SIGNATURE[11] addr=0002002c data=00000001 cycle=123599771
+[PASS] SIGNATURE[12] addr=00020030 data=00000012 cycle=123599812
+[PASS] SIGNATURE[13] addr=00020034 data=00000005 cycle=123599853
+[PASS] SIGNATURE[14] addr=00020038 data=0000000d cycle=123599874
+[PASS] SIGNATURE[15] addr=0002003c data=00000007 cycle=123599915
+[PASS] SIGNATURE[16] addr=00020040 data=00000001 cycle=123599976
+[PASS] SIGNATURE[17] addr=00020044 data=00000001 cycle=123600087
+[PASS] SIGNATURE[18] addr=00020048 data=00000001 cycle=123603006
+[PASS] SIGNATURE[19] addr=0002004c data=00000001 cycle=123605898
+[PASS] SIGNATURE[20] addr=00020050 data=00000001 cycle=123608776
+[PASS] SIGNATURE[21] addr=00020054 data=00000001 cycle=123611701
+[PASS] SIGNATURE[22] addr=00020058 data=00000001 cycle=123611756
+[PASS] SIGNATURE[23] addr=0002005c data=600d600d cycle=123611811
+
+========================================
+DHRYSTONE FINAL RESULTS
+========================================
+Iterations             = 15000
+Signature checks       = 24/24
+BSS words cleared      = 2824
+Start cycle            = 164000
+Stop cycle             = 123599168
+Benchmark cycles       = 123435168
+Total cycles           = 123611812
+Benchmark MW count     = 8955018
+Total MW count         = 8967685
+AXI AR handshakes      = 16702372
+AXI R handshakes       = 16702372
+AXI AW handshakes      = 1217935
+AXI W handshakes       = 1217935
+AXI B handshakes       = 1217935
+Benchmark correctness  = PASS
+TEST PASSED
+$finish called from file "/home/user/Downloads/1tops-RISCV---SoC-main/Task_5.7/tb/tb_dhrystone.sv", line 768.
+$finish at simulation time     2472236340000000
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 2472236340000000 fs
+CPU Time:    100.730 seconds;       Data structure size:   0.5Mb
+Tue Dec 22 21:46:20 2026
