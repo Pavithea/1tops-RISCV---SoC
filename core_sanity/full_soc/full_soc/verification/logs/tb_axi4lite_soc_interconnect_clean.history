@@ -1,0 +1,1 @@
+s1(02Aug2026:10:47:34):  xrun -64bit rtl/axi4lite_soc_interconnect.v verification/tb/tb_axi4lite_soc_interconnect.v -top tb_axi4lite_soc_interconnect -xmlibdirname verification/out/xcelium_axi_interconnect_clean.d -logfile verification/logs/tb_axi4lite_soc_interconnect_clean.log 

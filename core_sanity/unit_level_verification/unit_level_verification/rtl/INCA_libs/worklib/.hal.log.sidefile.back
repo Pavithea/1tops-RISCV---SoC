@@ -1,0 +1,13 @@
+halsynth: Loading design snapshot....
+halsynth: Traversing design hierarchy....
+halsynth: *M,_SCOPE: tb_inst_dec
+halsynth: *W,INIUSP (./tb_inst_dec.v,119|0): Module tb_inst_dec has an initial block or a variable declaration assignment, which is ignored by synthesis tools.
+~:CLKOUT
+~:CLKSRD
+~:COMBLP
+~:INPOUT
+~:MUDREG
+~:MULWIR
+~:UNDRIV
+halsynth: Total errors   = 0.
+halsynth: Total warnings = 1.

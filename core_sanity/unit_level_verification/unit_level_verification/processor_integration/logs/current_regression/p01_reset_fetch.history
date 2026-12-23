@@ -1,0 +1,1 @@
+s1(30Jul2026:13:03:24):  xrun -64bit -clean -sv -access +rwc -f processor_integration/filelists/p01_reset_fetch.f -top tb_p01_reset_fetch_backpressure -l processor_integration/logs/current_regression/p01_reset_fetch.log 

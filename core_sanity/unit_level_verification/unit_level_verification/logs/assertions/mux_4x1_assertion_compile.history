@@ -1,0 +1,1 @@
+s1(25Jul2026:16:25:57):  xrun -64bit -clean -sv -compile -f filelists/assertions/mux_4x1_assertion.f -l logs/assertions/mux_4x1_assertion_compile.log 

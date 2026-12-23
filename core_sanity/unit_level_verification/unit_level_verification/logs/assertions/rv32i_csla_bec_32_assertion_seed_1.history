@@ -1,0 +1,1 @@
+s1(25Jul2026:15:43:56):  xrun -64bit -clean -sv -access +rwc -f filelists/assertions/rv32i_csla_bec_32_assertion.f -top tb_rv32i_csla_bec_32 +SEED=1 -coverage all -covoverwrite -covworkdir coverage/rv32i_csla_bec_32_assertions -covtest rv32i_csla_bec_32_assertion_seed_1 -l logs/assertions/rv32i_csla_bec_32_assertion_seed_1.log 

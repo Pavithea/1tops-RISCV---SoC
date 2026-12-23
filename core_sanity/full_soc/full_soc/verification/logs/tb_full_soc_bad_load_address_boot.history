@@ -1,0 +1,1 @@
+s1(01Aug2026:20:09:20):  xrun -64bit -f verification/scripts/rtl_sim.f rtl/spi_flash_model.v verification/tb/tb_full_soc_bad_load_address_boot.v -top tb_full_soc_bad_load_address_boot +FLASH_HEX=verification/models/bad_load_address_boot.hex -xmlibdirname verification/out/xcelium_bad_load_address_boot.d -logfile verification/logs/tb_full_soc_bad_load_address_boot.log 

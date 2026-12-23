@@ -1,0 +1,52 @@
+============================================================
+ REG_FILE UNIT COVERAGE SIGNOFF
+============================================================
+
+TEST RESULTS
+------------------------------------------------------------
+Directed tests       : 70/70 PASS
+Random cycles        : 10000/10000 PASS
+Total tests          : 10070/10070 PASS
+Test failures        : 0
+
+COVERAGE RESULTS
+------------------------------------------------------------
+Block coverage       : 7/7       (100.00%)
+Expression coverage  : 3/3       (100.00%)
+Toggle coverage      : 2212/2212 (100.00%)
+Functional coverage  : 353/353   (100.00%)
+Assertions covered   : 160/160   (100.00%)
+Cover properties hit : 6/6       (100.00%)
+Assertion failures   : 0
+
+VERIFIED FUNCTIONALITY
+------------------------------------------------------------
+Synchronous active-high reset clears x1 through x31.
+Register x0 always reads as zero.
+Writes to x0 are ignored.
+All writable registers x1 through x31 were written and read.
+Disabled writes preserve register contents.
+Both asynchronous read ports were verified.
+Same-address and different-address dual reads were verified.
+Same-cycle write and read behavior was verified.
+Back-to-back writes were verified.
+Register-memory multidimensional-array toggles were enabled and covered.
+Random register addresses, write data, reset and write-enable cases were tested.
+
+COVERAGE EXCLUSIONS
+------------------------------------------------------------
+The RTL loop variable integer i is not toggle-coverable by Xcelium.
+It is used only to iterate through registers during reset and is not
+an architectural state element or functional datapath signal.
+
+No functional RTL coverage exclusions are required.
+
+FINAL STATUS
+------------------------------------------------------------
+REG_FILE UNIT COVERAGE SIGNOFF: PASS
+
+All applicable code, functional, assertion and cover-property
+coverage metrics achieved 100 percent coverage.
+
+No RTL modification is required.
+============================================================

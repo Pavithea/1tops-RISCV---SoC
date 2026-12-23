@@ -1,0 +1,2 @@
+-f processor_integration/filelists/processor_soc_rtl.f
+processor_integration/tb/tb_p08d_load_access_fault.sv

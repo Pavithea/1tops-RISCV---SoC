@@ -1,0 +1,39 @@
+============================================================
+ ADDER_UNIT UNIT COVERAGE SIGNOFF
+============================================================
+
+TEST RESULTS
+------------------------------------------------------------
+Directed tests       : 36/36 PASS
+Random tests         : 100000/100000 PASS
+Total tests          : 100036/100036 PASS
+Test failures        : 0
+
+COVERAGE RESULTS
+------------------------------------------------------------
+Block coverage       : N/A (0 coverable blocks)
+Expression coverage  : 4/4     (100.00%)
+Toggle coverage      : 260/260 (100.00%)
+Functional coverage  : 237/237 (100.00%)
+Assertions covered   : 6/6     (100.00%)
+Assertion failures   : 0
+
+BLOCK COVERAGE JUSTIFICATION
+------------------------------------------------------------
+The adder_unit module is implemented using continuous assignments
+and contains no procedural always/case/if blocks.
+
+Therefore, Xcelium reports 0/0 block coverage. This means block
+coverage is not applicable to this module and is not a coverage gap.
+
+COVERAGE EXCLUSIONS
+------------------------------------------------------------
+None.
+
+FINAL STATUS
+------------------------------------------------------------
+ADDER_UNIT UNIT COVERAGE SIGNOFF: PASS
+
+All applicable code, functional and assertion coverage metrics
+achieved 100 percent coverage. No RTL modification is required.
+============================================================

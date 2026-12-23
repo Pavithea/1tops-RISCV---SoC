@@ -1,0 +1,1 @@
+s1(25Jul2026:14:59:14):  xrun -64bit -clean -sv -access +rwc -f filelists/assertions/csr_reg_assertion.f -top tb_csr_reg +SEED=1 -coverage all -covoverwrite -covworkdir coverage/csr_reg_assertions -covtest csr_reg_assertion_seed_1 -l logs/assertions/csr_reg_assertion_seed_1.log 

@@ -1,0 +1,1 @@
+s1(24Jul2026:16:47:54):  xrun -64bit -clean -access +rwc -f filelists/mux_4x1_unit.f -top tb_mux_4x1 +SEED=1 -l logs/mux_4x1_seed_1.log 

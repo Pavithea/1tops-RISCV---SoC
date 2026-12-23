@@ -114,3 +114,11 @@ spyglass_spysch/
 # Windows thumbnail files
 Thumbs.db
 
+
+# Cadence/Incisive generated simulation files
+INCA_libs/
+core_sanity/**/INCA_libs/
+*.pak
+*.daidir/
+*.log
+*.history

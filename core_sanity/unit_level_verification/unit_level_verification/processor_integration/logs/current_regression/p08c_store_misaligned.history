@@ -1,0 +1,1 @@
+s1(30Jul2026:13:04:12):  xrun -64bit -clean -sv -access +rwc -f processor_integration/filelists/p08c_store_misaligned.f -top tb_p08c_store_misaligned -l processor_integration/logs/current_regression/p08c_store_misaligned.log 

@@ -1,0 +1,1 @@
+s1(29Jul2026:11:36:52):  xrun -64bit -clean -sv -access +rwc -f filelists/assertions/alu_assertion.f coverage_models/alu_coverage.sv coverage_models/alu_coverage_bind.sv -top tb_alu +SEED=1 -coverage all -covfile module_coverage/alu/config/alu.ccf -covoverwrite -covworkdir module_coverage/alu/cov_work -covtest alu_seed_1 -l module_coverage/alu/logs/compile_sim_seed_1.log 

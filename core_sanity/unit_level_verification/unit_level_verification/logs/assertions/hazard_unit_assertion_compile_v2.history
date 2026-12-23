@@ -1,0 +1,1 @@
+s1(25Jul2026:14:53:06):  xrun -64bit -clean -sv -compile rtl/hazard_unit.v tb/tb_hazard_unit.v assertions/hazard_unit_assertions.sv assertions/hazard_unit_bind.sv -l logs/assertions/hazard_unit_assertion_compile_v2.log 

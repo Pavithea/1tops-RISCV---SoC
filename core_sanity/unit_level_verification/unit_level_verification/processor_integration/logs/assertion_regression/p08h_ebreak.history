@@ -1,0 +1,1 @@
+s1(30Jul2026:13:15:36):  xrun -64bit -clean -sv -access +rwc -f processor_integration/filelists/p08h_ebreak.f processor_integration/assertions/processor_soc_assertions.sv processor_integration/assertions/processor_soc_assertions_bind.sv -top tb_p08h_ebreak -l processor_integration/logs/assertion_regression/p08h_ebreak.log 

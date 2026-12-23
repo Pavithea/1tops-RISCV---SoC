@@ -1,0 +1,21 @@
+RV32I PROCESSOR INTEGRATION — P01 RESET/FETCH/BACKPRESSURE
+
+Simulator                    : Xcelium 22.09-s003
+Compilation errors           : 0
+Compilation warnings         : 0
+Functional checks            : 39 PASS
+Functional failures          : 0
+Retired instructions         : 4
+
+Reset-vector fetch           : PASS
+Fetch request persistence    : PASS
+Instruction backpressure     : PASS
+Wrong response rejection     : PASS
+Sequential PC progression    : PASS
+Retirement PC tagging        : PASS
+Register write-back          : PASS
+Unexpected memory access     : NONE
+Unexpected trap              : NONE
+Illegal instruction          : NONE
+
+FINAL RESULT                 : PASS

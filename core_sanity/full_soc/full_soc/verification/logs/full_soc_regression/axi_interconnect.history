@@ -1,0 +1,1 @@
+s1(02Aug2026:18:21:10):  xrun -64bit rtl/axi4lite_soc_interconnect.v verification/tb/tb_axi4lite_soc_interconnect.v -top tb_axi4lite_soc_interconnect -xmlibdirname /home/ragesh/Documents/full_soc/verification/out/full_soc_regression/axi_interconnect.d -logfile /home/ragesh/Documents/full_soc/verification/logs/full_soc_regression/axi_interconnect.log 

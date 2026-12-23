@@ -1,0 +1,679 @@
+hal: Options:   -cdslib /home/ragesh/Documents/unit_level_verification/rtl/cds.lib -logfile hal.log worklib.tb_inst_dec:module.
+hal: Snapshot:  worklib.tb_inst_dec:module.
+hal: Workspace: /home/ragesh/Documents/unit_level_verification/rtl.
+hal: Date: Fri Aug 28 13:07:15 IST 2026.
+hal: Running on elaborated SNAPSHOT.....
+hal: *M,_SCOPE: __dummy_top
+halcheck: *M,_SCOPE: tb_inst_dec
+halcheck: *N,CDNOTE (./tb_inst_dec.v,1|0): The compiler directive '`timescale' is used in the RTL.
+halcheck: *W,MAXLEN (./tb_inst_dec.v,71|0): The HDL source line is 107 characters, which exceeds the recommended length of 80 characters.
+halcheck: *W,MAXLEN (./tb_inst_dec.v,94|0): The HDL source line is 97 characters, which exceeds the recommended length of 80 characters.
+halcheck: *W,MAXLEN (./tb_inst_dec.v,104|0): The HDL source line is 97 characters, which exceeds the recommended length of 80 characters.
+halcheck: *W,MAXLEN (./tb_inst_dec.v,140|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+halcheck: *W,MAXLEN (./tb_inst_dec.v,142|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+halcheck: *W,MAXLEN (./tb_inst_dec.v,234|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+halcheck: *W,MAXLEN (./tb_inst_dec.v,236|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+halcheck: *W,MAXLEN (./tb_inst_dec.v,246|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+halcheck: *W,MAXLEN (./tb_inst_dec.v,248|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+halcheck: *W,MAXLEN (./tb_inst_dec.v,254|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+halcheck: *W,NEEDIO (./tb_inst_dec.v,3|0): Top-level module 'tb_inst_dec' has no inputs/outputs/inouts.
+@:tb_inst_dec tb_inst_dec
+halcheck: *W,NUMSUF (./tb_inst_dec.v,7|0): Identifier 'rs1' has a numeric value suffix.
+halcheck: *W,STYVAL (./tb_inst_dec.v,7|0): Numeric value '4' used for identifier 'rs1'. Use constants to avoid portability issues.
+halcheck: *W,NUMSUF (./tb_inst_dec.v,8|0): Identifier 'rs2' has a numeric value suffix.
+halcheck: *W,STYVAL (./tb_inst_dec.v,8|0): Numeric value '4' used for identifier 'rs2'. Use constants to avoid portability issues.
+halcheck: *W,STYVAL (./tb_inst_dec.v,9|0): Numeric value '4' used for identifier 'rd'. Use constants to avoid portability issues.
+halcheck: *W,STYVAL (./tb_inst_dec.v,10|0): Numeric value '6' used for identifier 'opcode'. Use constants to avoid portability issues.
+halcheck: *W,NUMSUF (./tb_inst_dec.v,11|0): Identifier 'funct3' has a numeric value suffix.
+halcheck: *W,STYVAL (./tb_inst_dec.v,11|0): Numeric value '2' used for identifier 'funct3'. Use constants to avoid portability issues.
+halcheck: *W,NUMSUF (./tb_inst_dec.v,12|0): Identifier 'funct7' has a numeric value suffix.
+halcheck: *W,STYVAL (./tb_inst_dec.v,12|0): Numeric value '6' used for identifier 'funct7'. Use constants to avoid portability issues.
+halcheck: *W,STYVAL (./tb_inst_dec.v,5|0): Numeric value '31' used for identifier 'inst'. Use constants to avoid portability issues.
+halcheck: *W,STYVAL (./tb_inst_dec.v,23|0): Numeric value '31' used for identifier 'random_inst'. Use constants to avoid portability issues.
+halcheck: *W,NOBLKN (./tb_inst_dec.v,119|0): Each block should be labeled with a meaningful name.
+halcheck: *W,NBGEND (./tb_inst_dec.v,135|0): Missing begin/end statement in the 'if' block.
+halcheck: *W,CONDSZ (./tb_inst_dec.v,135|0): Expression in condition does not result in a single bit value in module/design-unit tb_inst_dec.
+halcheck: *W,BADSYS (./tb_inst_dec.v,135|0): System task $value$plusargs in module 'tb_inst_dec' is ignored.
+halcheck: *W,BADSYS (./tb_inst_dec.v,136|0): System task $display in module 'tb_inst_dec' is ignored.
+halcheck: *W,BADSYS (./tb_inst_dec.v,138|0): System task $display in module 'tb_inst_dec' is ignored.
+halcheck: *W,BADSYS (./tb_inst_dec.v,140|0): System task $display in module 'tb_inst_dec' is ignored.
+halcheck: *W,BADSYS (./tb_inst_dec.v,141|0): System task $display in module 'tb_inst_dec' is ignored.
+halcheck: *W,BADSYS (./tb_inst_dec.v,142|0): System task $display in module 'tb_inst_dec' is ignored.
+halcheck: *W,NEQPRM (./tb_inst_dec.v,147|0): Size mismatch between formal 'test_name' and actual '"ADD"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,147): Actual parameter '"ADD"' is of 24 bit(s).
+halcheck: (./tb_inst_dec.v,147): Actual parameter will be padded with 232 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,148|0): Size mismatch between formal 'test_name' and actual '"SUB"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,148): Actual parameter '"SUB"' is of 24 bit(s).
+halcheck: (./tb_inst_dec.v,148): Actual parameter will be padded with 232 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,149|0): Size mismatch between formal 'test_name' and actual '"SLL"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,149): Actual parameter '"SLL"' is of 24 bit(s).
+halcheck: (./tb_inst_dec.v,149): Actual parameter will be padded with 232 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,150|0): Size mismatch between formal 'test_name' and actual '"SLT"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,150): Actual parameter '"SLT"' is of 24 bit(s).
+halcheck: (./tb_inst_dec.v,150): Actual parameter will be padded with 232 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,151|0): Size mismatch between formal 'test_name' and actual '"SLTU"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,151): Actual parameter '"SLTU"' is of 32 bit(s).
+halcheck: (./tb_inst_dec.v,151): Actual parameter will be padded with 224 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,152|0): Size mismatch between formal 'test_name' and actual '"XOR"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,152): Actual parameter '"XOR"' is of 24 bit(s).
+halcheck: (./tb_inst_dec.v,152): Actual parameter will be padded with 232 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,153|0): Size mismatch between formal 'test_name' and actual '"SRL"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,153): Actual parameter '"SRL"' is of 24 bit(s).
+halcheck: (./tb_inst_dec.v,153): Actual parameter will be padded with 232 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,154|0): Size mismatch between formal 'test_name' and actual '"SRA"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,154): Actual parameter '"SRA"' is of 24 bit(s).
+halcheck: (./tb_inst_dec.v,154): Actual parameter will be padded with 232 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,155|0): Size mismatch between formal 'test_name' and actual '"OR"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,155): Actual parameter '"OR"' is of 16 bit(s).
+halcheck: (./tb_inst_dec.v,155): Actual parameter will be padded with 240 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,156|0): Size mismatch between formal 'test_name' and actual '"AND"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,156): Actual parameter '"AND"' is of 24 bit(s).
+halcheck: (./tb_inst_dec.v,156): Actual parameter will be padded with 232 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,161|0): Size mismatch between formal 'test_name' and actual '"ADDI"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,161): Actual parameter '"ADDI"' is of 32 bit(s).
+halcheck: (./tb_inst_dec.v,161): Actual parameter will be padded with 224 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,162|0): Size mismatch between formal 'test_name' and actual '"SLLI"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,162): Actual parameter '"SLLI"' is of 32 bit(s).
+halcheck: (./tb_inst_dec.v,162): Actual parameter will be padded with 224 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,163|0): Size mismatch between formal 'test_name' and actual '"SLTI"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,163): Actual parameter '"SLTI"' is of 32 bit(s).
+halcheck: (./tb_inst_dec.v,163): Actual parameter will be padded with 224 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,164|0): Size mismatch between formal 'test_name' and actual '"SLTIU"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,164): Actual parameter '"SLTIU"' is of 40 bit(s).
+halcheck: (./tb_inst_dec.v,164): Actual parameter will be padded with 216 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,165|0): Size mismatch between formal 'test_name' and actual '"XORI"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,165): Actual parameter '"XORI"' is of 32 bit(s).
+halcheck: (./tb_inst_dec.v,165): Actual parameter will be padded with 224 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,166|0): Size mismatch between formal 'test_name' and actual '"SRLI"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,166): Actual parameter '"SRLI"' is of 32 bit(s).
+halcheck: (./tb_inst_dec.v,166): Actual parameter will be padded with 224 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,167|0): Size mismatch between formal 'test_name' and actual '"SRAI"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,167): Actual parameter '"SRAI"' is of 32 bit(s).
+halcheck: (./tb_inst_dec.v,167): Actual parameter will be padded with 224 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,168|0): Size mismatch between formal 'test_name' and actual '"ORI"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,168): Actual parameter '"ORI"' is of 24 bit(s).
+halcheck: (./tb_inst_dec.v,168): Actual parameter will be padded with 232 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,169|0): Size mismatch between formal 'test_name' and actual '"ANDI"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,169): Actual parameter '"ANDI"' is of 32 bit(s).
+halcheck: (./tb_inst_dec.v,169): Actual parameter will be padded with 224 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,174|0): Size mismatch between formal 'test_name' and actual '"LB"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,174): Actual parameter '"LB"' is of 16 bit(s).
+halcheck: (./tb_inst_dec.v,174): Actual parameter will be padded with 240 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,175|0): Size mismatch between formal 'test_name' and actual '"LH"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,175): Actual parameter '"LH"' is of 16 bit(s).
+halcheck: (./tb_inst_dec.v,175): Actual parameter will be padded with 240 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,176|0): Size mismatch between formal 'test_name' and actual '"LW"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,176): Actual parameter '"LW"' is of 16 bit(s).
+halcheck: (./tb_inst_dec.v,176): Actual parameter will be padded with 240 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,177|0): Size mismatch between formal 'test_name' and actual '"LBU"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,177): Actual parameter '"LBU"' is of 24 bit(s).
+halcheck: (./tb_inst_dec.v,177): Actual parameter will be padded with 232 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,178|0): Size mismatch between formal 'test_name' and actual '"LHU"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,178): Actual parameter '"LHU"' is of 24 bit(s).
+halcheck: (./tb_inst_dec.v,178): Actual parameter will be padded with 232 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,183|0): Size mismatch between formal 'test_name' and actual '"SB"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,183): Actual parameter '"SB"' is of 16 bit(s).
+halcheck: (./tb_inst_dec.v,183): Actual parameter will be padded with 240 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,184|0): Size mismatch between formal 'test_name' and actual '"SH"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,184): Actual parameter '"SH"' is of 16 bit(s).
+halcheck: (./tb_inst_dec.v,184): Actual parameter will be padded with 240 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,185|0): Size mismatch between formal 'test_name' and actual '"SW"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,185): Actual parameter '"SW"' is of 16 bit(s).
+halcheck: (./tb_inst_dec.v,185): Actual parameter will be padded with 240 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,190|0): Size mismatch between formal 'test_name' and actual '"BEQ"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,190): Actual parameter '"BEQ"' is of 24 bit(s).
+halcheck: (./tb_inst_dec.v,190): Actual parameter will be padded with 232 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,191|0): Size mismatch between formal 'test_name' and actual '"BNE"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,191): Actual parameter '"BNE"' is of 24 bit(s).
+halcheck: (./tb_inst_dec.v,191): Actual parameter will be padded with 232 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,192|0): Size mismatch between formal 'test_name' and actual '"BLT"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,192): Actual parameter '"BLT"' is of 24 bit(s).
+halcheck: (./tb_inst_dec.v,192): Actual parameter will be padded with 232 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,193|0): Size mismatch between formal 'test_name' and actual '"BGE"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,193): Actual parameter '"BGE"' is of 24 bit(s).
+halcheck: (./tb_inst_dec.v,193): Actual parameter will be padded with 232 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,194|0): Size mismatch between formal 'test_name' and actual '"BLTU"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,194): Actual parameter '"BLTU"' is of 32 bit(s).
+halcheck: (./tb_inst_dec.v,194): Actual parameter will be padded with 224 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,195|0): Size mismatch between formal 'test_name' and actual '"BGEU"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,195): Actual parameter '"BGEU"' is of 32 bit(s).
+halcheck: (./tb_inst_dec.v,195): Actual parameter will be padded with 224 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,200|0): Size mismatch between formal 'test_name' and actual '"LUI"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,200): Actual parameter '"LUI"' is of 24 bit(s).
+halcheck: (./tb_inst_dec.v,200): Actual parameter will be padded with 232 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,201|0): Size mismatch between formal 'test_name' and actual '"AUIPC"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,201): Actual parameter '"AUIPC"' is of 40 bit(s).
+halcheck: (./tb_inst_dec.v,201): Actual parameter will be padded with 216 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,206|0): Size mismatch between formal 'test_name' and actual '"JAL"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,206): Actual parameter '"JAL"' is of 24 bit(s).
+halcheck: (./tb_inst_dec.v,206): Actual parameter will be padded with 232 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,207|0): Size mismatch between formal 'test_name' and actual '"JALR"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,207): Actual parameter '"JALR"' is of 32 bit(s).
+halcheck: (./tb_inst_dec.v,207): Actual parameter will be padded with 224 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,212|0): Size mismatch between formal 'test_name' and actual '"CSRRW"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,212): Actual parameter '"CSRRW"' is of 40 bit(s).
+halcheck: (./tb_inst_dec.v,212): Actual parameter will be padded with 216 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,213|0): Size mismatch between formal 'test_name' and actual '"CSRRS"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,213): Actual parameter '"CSRRS"' is of 40 bit(s).
+halcheck: (./tb_inst_dec.v,213): Actual parameter will be padded with 216 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,214|0): Size mismatch between formal 'test_name' and actual '"CSRRC"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,214): Actual parameter '"CSRRC"' is of 40 bit(s).
+halcheck: (./tb_inst_dec.v,214): Actual parameter will be padded with 216 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,219|0): Size mismatch between formal 'test_name' and actual '"ECALL"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,219): Actual parameter '"ECALL"' is of 40 bit(s).
+halcheck: (./tb_inst_dec.v,219): Actual parameter will be padded with 216 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,220|0): Size mismatch between formal 'test_name' and actual '"EBREAK"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,220): Actual parameter '"EBREAK"' is of 48 bit(s).
+halcheck: (./tb_inst_dec.v,220): Actual parameter will be padded with 208 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,221|0): Size mismatch between formal 'test_name' and actual '"MRET"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,221): Actual parameter '"MRET"' is of 32 bit(s).
+halcheck: (./tb_inst_dec.v,221): Actual parameter will be padded with 224 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,226|0): Size mismatch between formal 'test_name' and actual '"ALL_ZERO"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,226): Actual parameter '"ALL_ZERO"' is of 64 bit(s).
+halcheck: (./tb_inst_dec.v,226): Actual parameter will be padded with 192 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,227|0): Size mismatch between formal 'test_name' and actual '"ALL_ONE"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,227): Actual parameter '"ALL_ONE"' is of 56 bit(s).
+halcheck: (./tb_inst_dec.v,227): Actual parameter will be padded with 200 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,228|0): Size mismatch between formal 'test_name' and actual '"ALT_AAAA"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,228): Actual parameter '"ALT_AAAA"' is of 64 bit(s).
+halcheck: (./tb_inst_dec.v,228): Actual parameter will be padded with 192 bit(s).
+halcheck: *W,NEQPRM (./tb_inst_dec.v,229|0): Size mismatch between formal 'test_name' and actual '"ALT_5555"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,229): Actual parameter '"ALT_5555"' is of 64 bit(s).
+halcheck: (./tb_inst_dec.v,229): Actual parameter will be padded with 192 bit(s).
+halcheck: *W,BADSYS (./tb_inst_dec.v,234|0): System task $display in module 'tb_inst_dec' is ignored.
+halcheck: *W,BADSYS (./tb_inst_dec.v,235|0): System task $display in module 'tb_inst_dec' is ignored.
+halcheck: *W,BADSYS (./tb_inst_dec.v,236|0): System task $display in module 'tb_inst_dec' is ignored.
+halcheck: *W,BADSYS (./tb_inst_dec.v,239|0): System task $random in module 'tb_inst_dec' is ignored.
+halcheck: *W,NEQPRM (./tb_inst_dec.v,240|0): Size mismatch between formal 'test_name' and actual '"RANDOM"' parameters of function 'check_decode'.
+halcheck: (./tb_inst_dec.v,44): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_inst_dec.v,240): Actual parameter '"RANDOM"' is of 48 bit(s).
+halcheck: (./tb_inst_dec.v,240): Actual parameter will be padded with 208 bit(s).
+halcheck: *W,BADSYS (./tb_inst_dec.v,246|0): System task $display in module 'tb_inst_dec' is ignored.
+halcheck: *W,BADSYS (./tb_inst_dec.v,247|0): System task $display in module 'tb_inst_dec' is ignored.
+halcheck: *W,BADSYS (./tb_inst_dec.v,248|0): System task $display in module 'tb_inst_dec' is ignored.
+halcheck: *W,BADSYS (./tb_inst_dec.v,249|0): System task $display in module 'tb_inst_dec' is ignored.
+halcheck: *W,BADSYS (./tb_inst_dec.v,250|0): System task $display in module 'tb_inst_dec' is ignored.
+halcheck: *W,BADSYS (./tb_inst_dec.v,251|0): System task $display in module 'tb_inst_dec' is ignored.
+halcheck: *W,BADSYS (./tb_inst_dec.v,252|0): System task $display in module 'tb_inst_dec' is ignored.
+halcheck: *W,BADSYS (./tb_inst_dec.v,253|0): System task $display in module 'tb_inst_dec' is ignored.
+halcheck: *W,BADSYS (./tb_inst_dec.v,254|0): System task $display in module 'tb_inst_dec' is ignored.
+halcheck: *W,BADSYS (./tb_inst_dec.v,260|0): System task $display in module 'tb_inst_dec' is ignored.
+halcheck: *W,BADSYS (./tb_inst_dec.v,261|0): System task $display in module 'tb_inst_dec' is ignored.
+halcheck: *W,BADSYS (./tb_inst_dec.v,262|0): System task $finish in module 'tb_inst_dec' is ignored.
+halcheck: *W,BADSYS (./tb_inst_dec.v,265|0): System task $display in module 'tb_inst_dec' is ignored.
+halcheck: *W,BADSYS (./tb_inst_dec.v,266|0): System task $display in module 'tb_inst_dec' is ignored.
+halcheck: *W,BADSYS (./tb_inst_dec.v,267|0): System task $finish in module 'tb_inst_dec' is ignored.
+halcheck: *W,STYVAL (./tb_inst_dec.v,43|0): Numeric value '31' used for identifier 'instruction'. Use constants to avoid portability issues.
+halcheck: *W,STYVAL (./tb_inst_dec.v,44|0): Numeric value '8' used for identifier 'test_name'. Use constants to avoid portability issues.
+halcheck: *W,EMPSTM (./tb_inst_dec.v,48|0): Module 'tb_inst_dec' contains an empty statement.
+halcheck: *E,METAEQ (./tb_inst_dec.v,56|0): In module 'tb_inst_dec', the === comparison operator is not supported.
+halcheck: *W,LRGOPR (./tb_inst_dec.v,69|0): Arithmetic or relational operation performed on large operands in module/design-unit tb_inst_dec.
+halcheck: *W,BADSYS (./tb_inst_dec.v,70|0): System task $display in module 'tb_inst_dec' is ignored.
+halcheck: *W,BADSYS (./tb_inst_dec.v,86|0): System task $display in module 'tb_inst_dec' is ignored.
+halcheck: *W,BADSYS (./tb_inst_dec.v,93|0): System task $display in module 'tb_inst_dec' is ignored.
+halcheck: *W,BADSYS (./tb_inst_dec.v,103|0): System task $display in module 'tb_inst_dec' is ignored.
+halcheck: *W,TSETGV (./tb_inst_dec.v,47|0): Task 'check_decode' in module 'tb_inst_dec' assigns a value to global variable 'inst'.
+halcheck: *W,TSETGV (./tb_inst_dec.v,50|0): Task 'check_decode' in module 'tb_inst_dec' assigns a value to global variable 'test_count'.
+halcheck: *W,TUSEGV (./tb_inst_dec.v,50|0): Task 'check_decode' in module 'tb_inst_dec' uses global variable 'test_count'.
+halcheck: *W,TUSEGV (./tb_inst_dec.v,56|0): Task 'check_decode' in module 'tb_inst_dec' uses global variable 'opcode'.
+halcheck: *W,TUSEGV (./tb_inst_dec.v,56|0): Task 'check_decode' in module 'tb_inst_dec' uses global variable 'rd'.
+halcheck: *W,TUSEGV (./tb_inst_dec.v,56|0): Task 'check_decode' in module 'tb_inst_dec' uses global variable 'funct3'.
+halcheck: *W,TUSEGV (./tb_inst_dec.v,56|0): Task 'check_decode' in module 'tb_inst_dec' uses global variable 'rs1'.
+halcheck: *W,TUSEGV (./tb_inst_dec.v,56|0): Task 'check_decode' in module 'tb_inst_dec' uses global variable 'rs2'.
+halcheck: *W,TUSEGV (./tb_inst_dec.v,56|0): Task 'check_decode' in module 'tb_inst_dec' uses global variable 'funct7'.
+halcheck: *W,TSETGV (./tb_inst_dec.v,63|0): Task 'check_decode' in module 'tb_inst_dec' assigns a value to global variable 'pass_count'.
+halcheck: *W,TUSEGV (./tb_inst_dec.v,63|0): Task 'check_decode' in module 'tb_inst_dec' uses global variable 'pass_count'.
+halcheck: *W,TUSEGV (./tb_inst_dec.v,69|0): Task 'check_decode' in module 'tb_inst_dec' uses global variable 'test_count'.
+halcheck: *W,TUSEGV (./tb_inst_dec.v,69|0): Task 'check_decode' in module 'tb_inst_dec' uses global variable 'directed_count'.
+halcheck: *W,TUSEGV (./tb_inst_dec.v,70|0): Task 'check_decode' in module 'tb_inst_dec' uses global variable 'opcode'.
+halcheck: *W,TUSEGV (./tb_inst_dec.v,70|0): Task 'check_decode' in module 'tb_inst_dec' uses global variable 'rd'.
+halcheck: *W,TUSEGV (./tb_inst_dec.v,70|0): Task 'check_decode' in module 'tb_inst_dec' uses global variable 'funct3'.
+halcheck: *W,TUSEGV (./tb_inst_dec.v,70|0): Task 'check_decode' in module 'tb_inst_dec' uses global variable 'rs1'.
+halcheck: *W,TUSEGV (./tb_inst_dec.v,70|0): Task 'check_decode' in module 'tb_inst_dec' uses global variable 'rs2'.
+halcheck: *W,TUSEGV (./tb_inst_dec.v,70|0): Task 'check_decode' in module 'tb_inst_dec' uses global variable 'funct7'.
+halcheck: *W,TSETGV (./tb_inst_dec.v,84|0): Task 'check_decode' in module 'tb_inst_dec' assigns a value to global variable 'fail_count'.
+halcheck: *W,TUSEGV (./tb_inst_dec.v,84|0): Task 'check_decode' in module 'tb_inst_dec' uses global variable 'fail_count'.
+halcheck: *W,TUSEGV (./tb_inst_dec.v,86|0): Task 'check_decode' in module 'tb_inst_dec' uses global variable 'test_count'.
+halcheck: *W,TUSEGV (./tb_inst_dec.v,103|0): Task 'check_decode' in module 'tb_inst_dec' uses global variable 'opcode'.
+halcheck: *W,TUSEGV (./tb_inst_dec.v,103|0): Task 'check_decode' in module 'tb_inst_dec' uses global variable 'rd'.
+halcheck: *W,TUSEGV (./tb_inst_dec.v,103|0): Task 'check_decode' in module 'tb_inst_dec' uses global variable 'funct3'.
+halcheck: *W,TUSEGV (./tb_inst_dec.v,103|0): Task 'check_decode' in module 'tb_inst_dec' uses global variable 'rs1'.
+halcheck: *W,TUSEGV (./tb_inst_dec.v,103|0): Task 'check_decode' in module 'tb_inst_dec' uses global variable 'rs2'.
+halcheck: *W,TUSEGV (./tb_inst_dec.v,103|0): Task 'check_decode' in module 'tb_inst_dec' uses global variable 'funct7'.
+halcheck: *N,IDLENG (./tb_inst_dec.v,28|0): Identifier name 'dut' is not of appropriate length (4 to 16 characters).
+halcheck: *M,_SCOPE: tb_inst_dec.dut
+halcheck: *N,CDNOTE (./inst_dec.v,1|0): The compiler directive '`timescale' is used in the RTL.
+halcheck: *N,PRTCNT (./inst_dec.v,2|0): Module/Entity 'inst_dec' contains '7' ports.
+halcheck: (./inst_dec.v,2): Number of Input ports: 1.
+halcheck: (./inst_dec.v,2): Number of Output ports: 6.
+halcheck: *W,STYVAL (./inst_dec.v,3|0): Numeric value '31' used for identifier 'inst'. Use constants to avoid portability issues.
+halcheck: *W,NUMSUF (./inst_dec.v,4|0): Identifier 'rs1' has a numeric value suffix.
+halcheck: *W,STYVAL (./inst_dec.v,4|0): Numeric value '4' used for identifier 'rs1'. Use constants to avoid portability issues.
+halcheck: *W,NUMSUF (./inst_dec.v,5|0): Identifier 'rs2' has a numeric value suffix.
+halcheck: *W,STYVAL (./inst_dec.v,5|0): Numeric value '4' used for identifier 'rs2'. Use constants to avoid portability issues.
+halcheck: *W,STYVAL (./inst_dec.v,6|0): Numeric value '4' used for identifier 'rd'. Use constants to avoid portability issues.
+halcheck: *W,STYVAL (./inst_dec.v,7|0): Numeric value '6' used for identifier 'opcode'. Use constants to avoid portability issues.
+halcheck: *W,NUMSUF (./inst_dec.v,8|0): Identifier 'funct3' has a numeric value suffix.
+halcheck: *W,STYVAL (./inst_dec.v,8|0): Numeric value '2' used for identifier 'funct3'. Use constants to avoid portability issues.
+halcheck: *W,NUMSUF (./inst_dec.v,9|0): Identifier 'funct7' has a numeric value suffix.
+halcheck: *W,STYVAL (./inst_dec.v,9|0): Numeric value '6' used for identifier 'funct7'. Use constants to avoid portability issues.
+halcheck: *M,_SCOPE: tb_inst_dec
+halcheck: Total errors   = 1.
+halcheck: Total warnings = 146.
+hal: *M,_SCOPE: __dummy_top
+halsynth: Loading design snapshot....
+halsynth: Traversing design hierarchy....
+halsynth: *M,_SCOPE: tb_inst_dec
+halsynth: *W,INIUSP (./tb_inst_dec.v,119|0): Module tb_inst_dec has an initial block or a variable declaration assignment, which is ignored by synthesis tools.
+~:CLKOUT
+~:CLKSRD
+~:COMBLP
+~:INPOUT
+~:MUDREG
+~:MULWIR
+~:UNDRIV
+halsynth: Total errors   = 0.
+halsynth: Total warnings = 1.
+hal: *M,_SCOPE: __dummy_top
+halstruct: *M,_SCOPE: tb_inst_dec
+halstruct: *E,UNCONI (./tb_inst_dec.v,28|0): Input port 'inst' of entity/module 'inst_dec' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_inst_dec.dut'.
+@:dut 
+halstruct: (./tb_inst_dec.v,28): 'inst[24:20]' mapped to actual expression 'inst' which is undriven.
+@:inst 
+@:inst[24:20] tb_inst_dec.dut
+halstruct: (./tb_inst_dec.v,28): 'inst[11:7]' mapped to actual expression 'inst' which is undriven.
+@:inst 
+@:inst[11:7] tb_inst_dec.dut
+halstruct: (./tb_inst_dec.v,28): 'inst[6:0]' mapped to actual expression 'inst' which is undriven.
+@:inst 
+@:inst[6:0] tb_inst_dec.dut
+halstruct: (./tb_inst_dec.v,28): 'inst[14:12]' mapped to actual expression 'inst' which is undriven.
+@:inst 
+@:inst[14:12] tb_inst_dec.dut
+halstruct: (./tb_inst_dec.v,28): 'inst[31:25]' mapped to actual expression 'inst' which is undriven.
+@:inst 
+@:inst[31:25] tb_inst_dec.dut
+halstruct: (./tb_inst_dec.v,28): 'inst[19:15]' mapped to actual expression 'inst' which is undriven.
+@:inst 
+@:inst[19:15] tb_inst_dec.dut
+halstruct: *W,UNCONO (./tb_inst_dec.v,28|0): Port 'rs1' (which is being used as an output) of entity/module 'inst_dec' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_inst_dec.dut'.
+@:rs1 tb_inst_dec.dut
+halstruct: *W,UNCONO (./tb_inst_dec.v,28|0): Port 'rs2' (which is being used as an output) of entity/module 'inst_dec' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_inst_dec.dut'.
+@:rs2 tb_inst_dec.dut
+halstruct: *W,UNCONO (./tb_inst_dec.v,28|0): Port 'rd' (which is being used as an output) of entity/module 'inst_dec' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_inst_dec.dut'.
+@:rd tb_inst_dec.dut
+halstruct: *W,UNCONO (./tb_inst_dec.v,28|0): Port 'opcode' (which is being used as an output) of entity/module 'inst_dec' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_inst_dec.dut'.
+@:opcode tb_inst_dec.dut
+halstruct: *W,UNCONO (./tb_inst_dec.v,28|0): Port 'funct3' (which is being used as an output) of entity/module 'inst_dec' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_inst_dec.dut'.
+@:funct3 tb_inst_dec.dut
+halstruct: *W,UNCONO (./tb_inst_dec.v,28|0): Port 'funct7' (which is being used as an output) of entity/module 'inst_dec' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_inst_dec.dut'.
+@:funct7 tb_inst_dec.dut
+halstruct: *M,_SCOPE: tb_inst_dec.dut
+halstruct: *W,FDTHRU (./inst_dec.v,11|0): Feedthrough detected from input 'inst[19:15]' to output 'rs1'.
+@:inst[19:15] 
+@:rs1 
+@:rs1 
+halstruct: *W,FDTHRU (./inst_dec.v,12|0): Feedthrough detected from input 'inst[24:20]' to output 'rs2'.
+@:inst[24:20] 
+@:rs2 
+@:rs2 
+halstruct: *W,FDTHRU (./inst_dec.v,13|0): Feedthrough detected from input 'inst[11:7]' to output 'rd'.
+@:inst[11:7] 
+@:rd 
+@:rd 
+halstruct: *W,FDTHRU (./inst_dec.v,14|0): Feedthrough detected from input 'inst[6:0]' to output 'opcode'.
+@:inst[6:0] 
+@:opcode 
+@:opcode 
+halstruct: *W,FDTHRU (./inst_dec.v,15|0): Feedthrough detected from input 'inst[14:12]' to output 'funct3'.
+@:inst[14:12] 
+@:funct3 
+@:funct3 
+halstruct: *W,FDTHRU (./inst_dec.v,16|0): Feedthrough detected from input 'inst[31:25]' to output 'funct7'.
+@:inst[31:25] 
+@:funct7 
+@:funct7 
+halstruct: *N,NUMDFF (./tb_inst_dec.v,3|0): Number of single-bit D flip-flops present in the hierarchy is 0.
+halstruct: Design facts generated in 'hal.design_facts'.
+halstruct: Total errors   = 1.
+halstruct: Total warnings = 12.
+~:DSCNCK
+^:DSCNCK
+~:SLENEX
+^:SLENEX
+~:DSCNEN
+^:DSCNEN
+~:PCNOTC
+^:PCNOTC
+~:INPASN
+~:UNCONN
+~:UNDRIV
+~:USEPRT
+~:UASPRT
+~:URDPRT
+~:GATCLK
+~:RENAME
+~:RWRACE
+~:WWRACE
+~:LPISCS
+~:LPSRCS
+~:CMBPAU
+^:CMBPAU
+~:ASNCFL
+^:ASNCFL
+~:CONTLN
+^:CONTLN
+~:LATINF
+^:LATINF
+~:MULMCK
+^:MULMCK
+~:FFCKNP
+^:FFCKNP
+~:GTDCLK
+^:GTDCLK
+~:CLKLAT
+^:CLKLAT
+~:CLKNPI
+^:CLKNPI
+~:GTCLKN
+^:GTCLKN
+~:MRSTDT
+^:MRSTDT
+~:FDTHRU
+^:FDTHRU
+~:DFDRVS
+^:DFDRVS
+~:NEFLOP
+^:NEFLOP
+~:ACNCPI
+^:ACNCPI
+~:LENCPI
+^:LENCPI
+~:CLKDAT
+^:CLKDAT
+~:CLKLDT
+^:CLKLDT
+~:CLKINF
+^:CLKINF
+~:CDFDAT
+^:CDFDAT
+~:CDLDAT
+^:CDLDAT
+~:CAAFSR
+^:CAAFSR
+~:CACSRF
+^:CACSRF
+~:CAALSR
+^:CAALSR
+~:CACSRL
+^:CACSRL
+~:CLKDMN
+^:CLKDMN
+~:INSYNC
+^:INSYNC
+~:CBPAHI
+^:CBPAHI
+~:LFLTSE
+^:LFLTSE
+~:LFFTNE
+^:LFFTNE
+~:INFNOT
+^:INFNOT
+~:DALIAS
+^:DALIAS
+~:JKFFDT
+^:JKFFDT
+~:LATRAN
+^:LATRAN
+~:UNCONI
+^:UNCONI
+~:UNCONO
+^:UNCONO
+~:DIFCLK
+^:DIFCLK
+~:DIFRST
+^:DIFRST
+~:MLTDRV
+^:MLTDRV
+~:SUTHRU
+^:SUTHRU
+~:SEICLK
+^:SEICLK
+~:SMTCLK
+^:SMTCLK
+~:ASRTCK
+^:ASRTCK
+~:ASRTCL
+^:ASRTCL
+~:ASRTSC
+^:ASRTSC
+~:SCICLK
+^:SCICLK
+~:MULTCK
+^:MULTCK
+~:NOTCLK
+^:NOTCLK
+~:TCDFDT
+^:TCDFDT
+~:TCDLDT
+^:TCDLDT
+~:TCKDAT
+^:TCKDAT
+~:TCKLDT
+^:TCKLDT
+~:TXCNOP
+^:TXCNOP
+~:MEMNOP
+^:MEMNOP
+~:TENNOC
+^:TENNOC
+~:TENNOD
+^:TENNOD
+~:GLTASR
+^:GLTASR
+~:RSTEDG
+^:RSTEDG
+~:NOTSCN
+^:NOTSCN
+~:MCKNDB
+^:MCKNDB
+~:WENNDB
+^:WENNDB
+~:SCNLEN
+^:SCNLEN
+~:TMSCFF
+^:TMSCFF
+~:OUTMNR
+^:OUTMNR
+~:INPMNR
+^:INPMNR
+~:SRENSL
+^:SRENSL
+~:LDFFPI
+^:LDFFPI
+~:RSTDAT
+^:RSTDAT
+~:RSTGNH
+^:RSTGNH
+~:CLKGNH
+^:CLKGNH
+~:MXTSBC
+^:MXTSBC
+~:TSBNTH
+^:TSBNTH
+~:MXFNOT
+^:MXFNOT
+~:ATLGLC
+^:ATLGLC
+~:SLNOTP
+^:SLNOTP
+~:TPOUNR
+^:TPOUNR
+~:SELCLK
+^:SELCLK
+~:EDGMIX
+^:EDGMIX
+~:LGRSTL
+^:LGRSTL
+~:FRSTDL
+^:FRSTDL
+~:FRSTDF
+^:FRSTDF
+~:RSTDPT
+^:RSTDPT
+~:CLKDPT
+^:CLKDPT
+~:CLKUCL
+^:CLKUCL
+~:RSTUCL
+^:RSTUCL
+~:ENGTNR
+^:ENGTNR
+~:RSTDMN
+^:RSTDMN
+~:CLKNTP
+^:CLKNTP
+~:ADRSND
+^:ADRSND
+~:CGCENC
+^:CGCENC
+~:SEDFRS
+^:SEDFRS
+~:MULTCC
+^:MULTCC
+~:SMCKRS
+^:SMCKRS
+~:MEMNCB
+^:MEMNCB
+~:MTOMPH
+^:MTOMPH
+~:UVRFCN
+^:UVRFCN
+~:CONVRF
+^:CONVRF
+~:RSTENA
+^:RSTENA
+~:MOTINP
+^:MOTINP
+~:OPDNMT
+^:OPDNMT
+~:FENCNT
+^:FENCNT
+~:TPIUNR
+^:TPIUNR
+~:IPRTNR
+^:IPRTNR
+~:SYNPRT
+^:SYNPRT
+~:CONCLK
+^:CONCLK
+~:DATUNB
+^:DATUNB
+~:RSTINF
+^:RSTINF
+~:CKSMFC
+^:CKSMFC
+~:CDRNCF
+^:CDRNCF
+~:SAMESR
+^:SAMESR
+~:CGECCP
+^:CGECCP
+~:RSTNFR
+^:RSTNFR
+~:DTUNCP
+^:DTUNCP
+~:INSTCL
+^:INSTCL
+~:INSTCN
+^:INSTCN
+~:RSTCCK
+^:RSTCCK
+~:CGCPCK
+^:CGCPCK
+~:RSTCLK
+^:RSTCLK
+~:FFSRST
+^:FFSRST
+~:SGUNDV
+^:SGUNDV
+~:FFWASR
+^:FFWASR
+~:FFWNSR
+^:FFWNSR
+~:FFASRT
+^:FFASRT
+~:LCNSTD
+^:LCNSTD
+~:FFCSTD
+^:FFCSTD
+~:GENTOP
+^:GENTOP
+~:LTCHNT
+^:LTCHNT
+~:MLTDIO
+^:MLTDIO
+~:SYNASN
+^:SYNASN
+~:MULRST
+^:MULRST
+~:MCKDMN
+^:MCKDMN
+~:CLKGNP
+^:CLKGNP
+~:RSTGNP
+^:RSTGNP
+~:TSBINF
+^:TSBINF
+~:RTCDAT
+^:RTCDAT
+~:LENCPC
+^:LENCPC
+hal: *M,_SCOPE: __dummy_top

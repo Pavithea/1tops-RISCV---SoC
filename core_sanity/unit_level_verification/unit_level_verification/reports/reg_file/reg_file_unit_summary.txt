@@ -1,0 +1,14 @@
+RV32I REGISTER FILE UNIT VERIFICATION
+Date          : 2026-07-24
+Simulator     : Xcelium 22.09-s003
+RTL           : rtl/reg_file.v
+Testbench     : tb/tb_reg_file.v
+
+Directed tests : 70
+Random cycles  : 10000
+Total tests    : 10070
+Pass count     : 10070
+Fail count     : 0
+Initial seed   : 1
+[PASS] REG_FILE UNIT SIGNOFF
+* TEST PASS *

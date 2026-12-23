@@ -1,0 +1,9 @@
+RV32I MUX_4X1 ASSERTION VERIFICATION
+Date               : 2026-07-25
+Simulator          : Xcelium 22.09-s003
+Directed tests     : 24
+Random tests       : 10000
+Total tests        : 10024
+Functional failures: 0
+Assertion failures : 0
+Result             : PASS

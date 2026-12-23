@@ -1,0 +1,5 @@
+//
+// File created by:  xrun
+// Do not modify this file
+
+s1::(03Aug2026:15:01:18):( xrun -64bit -f verification/scripts/rtl_sim.f rtl/spi_flash_model.v verification/tb/tb_full_soc_uart_register_irq_coverage_boot.v -top tb_full_soc_uart_register_irq_coverage_boot +FLASH_HEX=verification/models/uart_register_irq_coverage_test_boot.hex -xmlibdirname verification/out/xcelium_uart_register_irq_coverage.d -logfile verification/logs/tb_full_soc_uart_register_irq_coverage_boot.log )

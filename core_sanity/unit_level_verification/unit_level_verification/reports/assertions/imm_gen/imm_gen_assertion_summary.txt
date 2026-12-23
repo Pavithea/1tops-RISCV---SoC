@@ -1,0 +1,9 @@
+RV32I IMMEDIATE GENERATOR ASSERTION VERIFICATION
+Date               : 2026-07-25
+Simulator          : Xcelium 22.09-s003
+Directed tests     : 29
+Random tests       : 10000
+Total tests        : 10029
+Functional failures: 0
+Assertion failures : 0
+Result             : PASS

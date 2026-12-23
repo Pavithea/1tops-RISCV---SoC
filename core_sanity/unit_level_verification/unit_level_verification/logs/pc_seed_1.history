@@ -1,0 +1,1 @@
+s1(24Jul2026:17:45:32):  xrun -64bit -clean -access +rwc -f filelists/pc_unit.f -top tb_pc +SEED=1 -l logs/pc_seed_1.log 

@@ -1,0 +1,22 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-amsdlibdir
+verification/out/xcelium_apb_decoder.d/AMSD
+-XMLIBDIRNAME
+verification/out/xcelium_apb_decoder.d
+-no_analogsolver
+-MESSAGES
+tb_apb_peripheral_decoder
+-XLMODE
+verification/out/xcelium_apb_decoder.d/run.lnx8664.22.09.d
+-RUNMODE
+-CDSLIB
+verification/out/xcelium_apb_decoder.d/run.lnx8664.22.09.d/cds.lib
+-HDLVAR
+verification/out/xcelium_apb_decoder.d/run.lnx8664.22.09.d/hdl.var
+-WORK
+worklib
+-IRUNHASTOP
+-HASXLMODE

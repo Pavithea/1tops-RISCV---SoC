@@ -1,0 +1,1 @@
+s1(04Aug2026:21:34:38):  xrun -64bit -f verification/scripts/rtl_sim.f rtl/spi_flash_model.v verification/tb/tb_full_soc_uart_mode_coverage_boot.v -top tb_full_soc_uart_mode_coverage_boot +FLASH_HEX=verification/models/uart_mode_coverage_test_boot.hex -xmlibdirname verification/out/xcelium_uart_mode_coverage.d -logfile verification/logs/tb_full_soc_uart_mode_coverage_boot.log 

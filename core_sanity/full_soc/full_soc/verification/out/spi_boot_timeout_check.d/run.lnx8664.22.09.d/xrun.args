@@ -1,0 +1,24 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-64bit
+-f
+verification/scripts/rtl_sim.f
+rtl/spi_flash_model.v
+verification/tb/tb_full_soc_spi_boot_timeout.v
+-top
+tb_full_soc_spi_boot_timeout
+-coverage
+all
+-covdut
+rv32i_soc_top_bootrom_spiflash
+-covtest
+spi_boot_timeout
+-covworkdir
+verification/out/cov_work_spi_boot_timeout_check
+-covoverwrite
+-xmlibdirname
+verification/out/spi_boot_timeout_check.d
+-logfile
+verification/logs/spi_boot_timeout_check.log

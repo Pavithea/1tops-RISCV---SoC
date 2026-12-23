@@ -1,0 +1,1 @@
+s1(27Jul2026:15:05:54):  xrun -64bit -clean -access +rwc -top tb_p10c_external_interrupt_mret -f processor_integration/filelists/p10c_external_interrupt_mret.f -l processor_integration/logs/P10C_external_interrupt_mret.log 

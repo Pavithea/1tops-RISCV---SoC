@@ -1,0 +1,31 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++FLASH_HEX=verification/models/uart_register_irq_coverage_test_boot.hex
+-amsdlibdir
+verification/out/uart_divisor_check.d/AMSD
+-COVTEST
+uart_register_irq_coverage_boot
+-COVWORKDIR
+verification/out/cov_work_uart_divisor_check
+-COVOVERWRITE
+-MESSAGES
++EMGRLOG
+verification/logs/uart_divisor_check.log
+-XLSTIME
+1786016548
+-XLKEEP
+-XLMODE
+verification/out/uart_divisor_check.d/run.lnx8664.22.09.d
+-RUNMODE
+-CDSLIB
+verification/out/uart_divisor_check.d/run.lnx8664.22.09.d/cds.lib
+-HDLVAR
+verification/out/uart_divisor_check.d/run.lnx8664.22.09.d/hdl.var
+-XLNAME
+xrun
+-XLVERSION
+"TOOL:	xrun(64)	22.09-s003"
+-XLNAME
+./verification/out/uart_divisor_check.d/run.lnx8664.22.09.d/seceece27.sece.ac.in_1084795

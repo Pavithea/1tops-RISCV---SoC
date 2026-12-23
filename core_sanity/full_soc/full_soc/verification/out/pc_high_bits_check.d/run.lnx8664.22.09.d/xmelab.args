@@ -1,0 +1,27 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++FLASH_HEX=verification/models/rv32i_illegal_instruction_test_boot.hex
+-amsdlibdir
+verification/out/pc_high_bits_check.d/AMSD
+-COVERAGE
+all
+-COVDUT
+rv32i_soc_top_bootrom_spiflash
+-XMLIBDIRNAME
+verification/out/pc_high_bits_check.d
+-no_analogsolver
+-MESSAGES
+tb_full_soc_rv32i_illegal_instruction_boot
+-XLMODE
+verification/out/pc_high_bits_check.d/run.lnx8664.22.09.d
+-RUNMODE
+-CDSLIB
+verification/out/pc_high_bits_check.d/run.lnx8664.22.09.d/cds.lib
+-HDLVAR
+verification/out/pc_high_bits_check.d/run.lnx8664.22.09.d/hdl.var
+-WORK
+worklib
+-IRUNHASTOP
+-HASXLMODE

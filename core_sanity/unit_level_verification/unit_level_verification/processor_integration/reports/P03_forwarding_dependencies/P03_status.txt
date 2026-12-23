@@ -1,0 +1,22 @@
+RV32I PROCESSOR INTEGRATION — P03 FORWARDING DEPENDENCIES
+
+Simulator                         : Xcelium 22.09-s003
+Compilation errors                : 0
+Compilation warnings              : 0
+Functional checks                 : 76 PASS
+Functional failures               : 0
+Retired instructions              : 14/14
+
+Immediate RAW on rs1              : PASS
+Immediate RAW on rs2              : PASS
+Both-source forwarding            : PASS
+Arithmetic dependency chains      : PASS
+Shift dependency forwarding       : PASS
+Logical dependency forwarding     : PASS
+Sequential PC tagging             : PASS
+Instruction retirement tagging    : PASS
+Unexpected memory side effects    : NONE
+Unexpected trap                   : NONE
+Illegal instruction               : NONE
+
+FINAL RESULT                      : PASS

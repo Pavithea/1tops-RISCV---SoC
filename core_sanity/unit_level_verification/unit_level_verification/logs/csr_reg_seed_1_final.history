@@ -1,0 +1,1 @@
+s1(25Jul2026:10:30:28):  xrun -64bit -clean -access +rwc -f filelists/csr_reg_unit.f -top tb_csr_reg +SEED=1 -l logs/csr_reg_seed_1_final.log 

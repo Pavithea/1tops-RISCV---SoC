@@ -1,0 +1,1 @@
+s1(02Aug2026:18:21:05):  xrun -64bit rtl/apb_peripheral_decoder.v verification/tb/tb_apb_peripheral_decoder.v -top tb_apb_peripheral_decoder -xmlibdirname /home/ragesh/Documents/full_soc/verification/out/full_soc_regression/apb_decoder.d -logfile /home/ragesh/Documents/full_soc/verification/logs/full_soc_regression/apb_decoder.log 

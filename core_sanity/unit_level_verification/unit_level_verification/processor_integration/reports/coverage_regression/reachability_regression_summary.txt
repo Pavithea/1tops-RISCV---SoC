@@ -1,0 +1,36 @@
+p01_reset_fetch                            RC=0   PASS [PASS][P01] PROCESSOR RESET/FETCH/BACKPRESSURE PASSED
+p02_alu_writeback                          RC=0   PASS [PASS][P02] PROCESSOR ALU/WRITE-BACK PASSED
+p03_forwarding_dependencies                RC=0   PASS [PASS][P03] PROCESSOR FORWARDING DEPENDENCIES PASSED
+p04_load_store_backpressure                RC=0   PASS [PASS][P04] PROCESSOR LOAD/STORE BACKPRESSURE PASSED
+p05_load_use_hazard                        RC=0   PASS [PASS][P05] PROCESSOR LOAD-USE HAZARD PASSED
+p06_branch_flush                           RC=0   PASS [PASS][P06] PROCESSOR BRANCH AND FLUSH PASSED
+p07_jal_jalr                               RC=0   PASS [PASS][P07] PROCESSOR JAL AND JALR PASSED
+p08a_illegal_instruction                   RC=0   PASS [PASS][P08A] PROCESSOR ILLEGAL INSTRUCTION PASSED
+p08b_load_misaligned                       RC=0   PASS [PASS][P08B] PROCESSOR LOAD MISALIGNED PASSED
+p08c_store_misaligned                      RC=0   PASS [PASS][P08C] PROCESSOR STORE MISALIGNED PASSED
+p08d_load_access_fault                     RC=0   PASS [PASS][P08D] PROCESSOR LOAD ACCESS FAULT PASSED
+p08e_store_access_fault                    RC=0   PASS [PASS][P08E] PROCESSOR STORE ACCESS FAULT PASSED
+p08f_instruction_misaligned                RC=0   PASS [PASS][P08F] PROCESSOR INSTRUCTION MISALIGNED PASSED
+p08g_instruction_access_fault              RC=0   PASS [PASS][P08G] PROCESSOR INSTRUCTION ACCESS FAULT PASSED
+p08h_ebreak                                RC=0   PASS [PASS][P08H] PROCESSOR EBREAK PASSED
+p08i_ecall_machine                         RC=0   PASS [PASS][P08I] PROCESSOR ECALL MACHINE PASSED
+p08j_illegal_csr_access                    RC=0   PASS [PASS][P08J] PROCESSOR ILLEGAL CSR ACCESS PASSED
+p09_mret_trap_return                       RC=0   PASS [PASS][P09] PROCESSOR MRET TRAP RETURN PASSED
+p10a_timer_interrupt_mret                  RC=0   PASS [PASS][P10A] PROCESSOR TIMER INTERRUPT MRET PASSED
+p10b_software_interrupt_mret               RC=0   PASS [PASS][P10B] PROCESSOR SOFTWARE INTERRUPT MRET PASSED
+p10c_external_interrupt_mret               RC=0   PASS [PASS][P10C] PROCESSOR EXTERNAL INTERRUPT MRET PASSED
+p11a_timer_interrupt_deferred              RC=0   PASS [PASS][P11A] PROCESSOR TIMER INTERRUPT DEFERRAL PASSED
+p11b_software_interrupt_deferred           RC=0   PASS [PASS][P11B] PROCESSOR SOFTWARE INTERRUPT DEFERRAL PASSED
+p11c_external_interrupt_deferred           RC=0   PASS [PASS][P11C] PROCESSOR EXTERNAL INTERRUPT DEFERRAL PASSED
+============================================================
+TOTAL=25 PASS=25 FAIL=0
+UCM_COUNT=25
+UCD_COUNT=25
+============================================================
+============================================================
+VALID_TEST_TOTAL=24
+VALID_TEST_PASS=24
+VALID_TEST_FAIL=0
+UCM_COUNT=24
+UCD_COUNT=24
+============================================================

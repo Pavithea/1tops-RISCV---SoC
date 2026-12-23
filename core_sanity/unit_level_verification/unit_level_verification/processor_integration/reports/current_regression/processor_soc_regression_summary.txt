@@ -1,0 +1,29 @@
+p01_reset_fetch                            PASS
+p02_alu_writeback                          PASS
+p03_forwarding_dependencies                PASS
+p04_load_store_backpressure                PASS
+p05_load_use_hazard                        PASS
+p06_branch_flush                           PASS
+p07_jal_jalr                               PASS
+p08a_illegal_instruction                   PASS
+p08b_load_misaligned                       PASS
+p08c_store_misaligned                      PASS
+p08d_load_access_fault                     PASS
+p08e_store_access_fault                    PASS
+p08f_instruction_misaligned                PASS
+p08g_instruction_access_fault              PASS
+p08h_ebreak                                PASS
+p08i_ecall_machine                         PASS
+p08j_illegal_csr_access                    PASS
+p09_mret_trap_return                       PASS
+p10a_timer_interrupt_mret                  PASS
+p10b_software_interrupt_mret               PASS
+p10c_external_interrupt_mret               PASS
+============================================================
+ PROCESSOR_SOC CURRENT RTL REGRESSION SUMMARY
+============================================================
+TOTAL TESTS : 21
+PASS        : 21
+FAIL        : 0
+FINAL STATUS: PASS
+============================================================

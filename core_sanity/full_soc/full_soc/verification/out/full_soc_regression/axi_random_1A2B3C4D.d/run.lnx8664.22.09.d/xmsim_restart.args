@@ -1,0 +1,26 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++SEED=1A2B3C4D
+-amsdlibdir
+/home/ragesh/Documents/full_soc/verification/out/full_soc_regression/axi_random_1A2B3C4D.d/AMSD
+-MESSAGES
++EMGRLOG
+/home/ragesh/Documents/full_soc/verification/logs/full_soc_regression/axi_random_1A2B3C4D.log
+-XLSTIME
+1785675080
+-XLKEEP
+-XLMODE
+/home/ragesh/Documents/full_soc/verification/out/full_soc_regression/axi_random_1A2B3C4D.d/run.lnx8664.22.09.d
+-RUNMODE
+-CDSLIB
+/home/ragesh/Documents/full_soc/verification/out/full_soc_regression/axi_random_1A2B3C4D.d/run.lnx8664.22.09.d/cds.lib
+-HDLVAR
+/home/ragesh/Documents/full_soc/verification/out/full_soc_regression/axi_random_1A2B3C4D.d/run.lnx8664.22.09.d/hdl.var
+-XLNAME
+xrun
+-XLVERSION
+"TOOL:	xrun(64)	22.09-s003"
+-XLNAME
+./verification/out/full_soc_regression/axi_random_1A2B3C4D.d/run.lnx8664.22.09.d/seceece27.sece.ac.in_765361

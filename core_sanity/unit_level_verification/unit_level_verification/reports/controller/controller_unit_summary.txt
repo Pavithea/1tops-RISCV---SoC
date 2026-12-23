@@ -1,0 +1,14 @@
+RV32I CONTROLLER UNIT VERIFICATION
+Date          : 2026-07-24
+Simulator     : Xcelium 22.09-s003
+RTL           : rtl/controller.v
+Testbench     : tb/tb_controller.v
+
+Directed tests : 56
+Random tests   : 100000
+Total tests    : 100056
+Pass count     : 100056
+Fail count     : 0
+Initial seed   : 1
+[PASS] CONTROLLER UNIT SIGNOFF
+* TEST PASS *

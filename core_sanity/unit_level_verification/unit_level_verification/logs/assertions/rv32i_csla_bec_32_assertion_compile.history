@@ -1,0 +1,1 @@
+s1(25Jul2026:15:43:43):  xrun -64bit -clean -sv -compile -f filelists/assertions/rv32i_csla_bec_32_assertion.f -l logs/assertions/rv32i_csla_bec_32_assertion_compile.log 

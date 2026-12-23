@@ -1,0 +1,121 @@
+================================================================================
+RV32I_CSLA_BEC_32 MODULE-LEVEL COVERAGE SIGNOFF
+================================================================================
+
+MODULE
+--------------------------------------------------------------------------------
+RTL MODULE             : rv32i_csla_bec_32_
+SUBMODULE               : csla_bec_block (7 instances)
+TESTBENCH               : tb_rv32i_csla_bec_32
+SIMULATOR               : Cadence Xcelium 22.09-s003
+VERIFICATION TYPE       : Directed plus constrained random
+
+TEST RESULTS
+--------------------------------------------------------------------------------
+DIRECTED_TESTS          : 32
+RANDOM_TESTS            : 100000
+TOTAL_TESTS             : 100032
+PASS_COUNT              : 100032
+FAIL_COUNT              : 0
+INITIAL_SEED            : 1
+TEST_STATUS             : PASS
+
+DUT HIERARCHICAL CODE COVERAGE
+--------------------------------------------------------------------------------
+BLOCK_STATUS            : NOT_APPLICABLE
+BLOCK_ITEMS_TOTAL       : 0
+BLOCK_REASON            : Top module and all seven CSLA-BEC submodules use
+                          continuous assignments with no procedural DUT blocks
+
+EXPRESSION_ITEMS_TOTAL  : 749
+EXPRESSION_ITEMS_HIT    : 749
+EXPRESSION_PERCENT      : 100.00
+EXPRESSION_STATUS       : PASS
+
+TOGGLE_ITEMS_TOTAL      : 660
+TOGGLE_ITEMS_HIT        : 660
+TOGGLE_PERCENT          : 100.00
+TOGGLE_STATUS           : PASS
+
+FSM_STATUS              : NOT_APPLICABLE
+FSM_COUNT               : 0
+FSM_REASON              : DUT is purely combinational
+
+FUNCTIONAL COVERAGE
+--------------------------------------------------------------------------------
+FUNCTIONAL_ITEMS_TOTAL  : 85
+FUNCTIONAL_ITEMS_HIT    : 85
+FUNCTIONAL_PERCENT      : 100.00
+FUNCTIONAL_STATUS       : PASS
+
+COVERED SCENARIOS
+--------------------------------------------------------------------------------
+CARRY_IN_VALUES         : 0 and 1
+CARRY_OUT_VALUES        : 0 and 1
+OPERAND_CLASSES         : zero, all ones, signed boundaries,
+                          alternating patterns and arbitrary values
+RESULT_CLASSES          : zero, all ones, maximum positive,
+                          minimum negative and general results
+CARRY_BOUNDARIES        : All 4-bit CSLA boundaries
+CIN_COUT_CROSS          : Fully covered
+
+ASSERTION COVERAGE
+--------------------------------------------------------------------------------
+ASSERTIONS_TOTAL        : 7
+ASSERTIONS_EXERCISED    : 7
+ASSERTION_FAILURES      : 0
+
+a_full_add_correct
+  PASS_COUNT            : 100033
+  FAIL_COUNT            : 0
+
+a_sum_correct
+  PASS_COUNT            : 100033
+  FAIL_COUNT            : 0
+
+a_cout_correct
+  PASS_COUNT            : 100033
+  FAIL_COUNT            : 0
+
+a_add_zero_identity
+  PASS_COUNT            : 3
+  FAIL_COUNT            : 0
+
+a_zero_add_identity
+  PASS_COUNT            : 1
+  FAIL_COUNT            : 0
+
+a_cin_only
+  PASS_COUNT            : 1
+  FAIL_COUNT            : 0
+
+a_full_width_carry
+  PASS_COUNT            : 1
+  FAIL_COUNT            : 0
+
+ASSERTION_STATUS        : PASS
+
+COVERAGE CLOSURE
+--------------------------------------------------------------------------------
+INITIAL_FUNCTIONAL      : 84/85 = 98.82%
+UNCOVERED_BIN           : cp_sum_class.max_pos
+CLOSURE_VECTOR          : a=0x7FFFFFFF, b=0x00000000, cin=0
+FINAL_FUNCTIONAL        : 85/85 = 100.00%
+CLOSURE_VECTOR_COUNTED  : NO
+
+ARTIFACTS
+--------------------------------------------------------------------------------
+SIMULATION_LOG          : module_coverage/rv32i_csla_bec_32/logs/compile_sim_seed_1.log
+UCIS_TEXT_DUMP          : module_coverage/rv32i_csla_bec_32/logs/ucis_traverse_seed_1.txt
+COVERAGE_DATABASE       : module_coverage/rv32i_csla_bec_32/cov_work
+COVERAGE_MODEL          : coverage_models/rv32i_csla_bec_32_coverage.sv
+COVERAGE_CONFIGURATION  : module_coverage/rv32i_csla_bec_32/config/rv32i_csla_bec_32.ccf
+
+FINAL SIGNOFF
+--------------------------------------------------------------------------------
+RTL_MODIFIED            : NO
+TESTBENCH_MODIFIED      : YES - one uncounted functional-coverage closure vector
+COVERAGE_MODEL_ADDED    : YES
+OVERALL_STATUS          : PASS
+RV32I_CSLA_BEC_32_SIGNOFF : CLOSED
+================================================================================

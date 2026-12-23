@@ -1,0 +1,14 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++NoArgsToLog
+-64bit
+-COVERAGE
+all
+-COVTEST
+bad_entry_address_boot
+-COVWORKDIR
+verification/out/cov_work_bad_entry_address_boot_toggle_check
+-COVOVERWRITE
+-UPDATE

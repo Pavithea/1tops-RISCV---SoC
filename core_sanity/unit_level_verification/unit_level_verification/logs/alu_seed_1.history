@@ -1,0 +1,1 @@
+s1(24Jul2026:17:37:39):  xrun -64bit -clean -access +rwc -f filelists/alu_unit.f -top tb_alu +SEED=1 -l logs/alu_seed_1.log 

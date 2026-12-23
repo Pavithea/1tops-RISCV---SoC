@@ -1,0 +1,1 @@
+s1(30Jul2026:13:14:57):  xrun -64bit -clean -sv -access +rwc -f processor_integration/filelists/p04_load_store_backpressure.f processor_integration/assertions/processor_soc_assertions.sv processor_integration/assertions/processor_soc_assertions_bind.sv -top tb_p04_load_store_backpressure -l processor_integration/logs/assertion_regression/p04_load_store_backpressure.log 

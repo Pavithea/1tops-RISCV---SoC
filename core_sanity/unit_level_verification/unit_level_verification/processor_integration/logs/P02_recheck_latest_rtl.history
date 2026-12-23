@@ -1,0 +1,1 @@
+s1(27Jul2026:10:22:17):  xrun -64bit -clean -access +rwc -top tb_p02_alu_writeback -f processor_integration/filelists/p02_alu_writeback.f -l processor_integration/logs/P02_recheck_latest_rtl.log 

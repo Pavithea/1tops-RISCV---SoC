@@ -1,0 +1,5 @@
+//
+// File created by:  xrun
+// Do not modify this file
+
+s1::(02Aug2026:19:15:05):( xrun -64bit -f verification/scripts/rtl_sim.f rtl/spi_flash_model.v verification/tb/tb_full_soc_valid_spi_boot.v -top tb_full_soc_valid_spi_boot +FLASH_HEX=verification/models/valid_boot.hex -coverage all -covdut rv32i_soc_top_bootrom_spiflash -covtest valid_spi_boot -covworkdir verification/out/cov_work_full_soc_smoke -covoverwrite -xmlibdirname verification/out/xcelium_cov_valid_boot.d -logfile verification/logs/tb_full_soc_valid_spi_boot_coverage.log )

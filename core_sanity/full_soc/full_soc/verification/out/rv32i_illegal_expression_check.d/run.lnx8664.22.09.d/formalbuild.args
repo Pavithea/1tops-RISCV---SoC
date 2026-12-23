@@ -1,0 +1,14 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++NoArgsToLog
+-64bit
+-COVERAGE
+all
+-COVTEST
+rv32i_illegal_instruction_boot
+-COVWORKDIR
+verification/out/cov_work_rv32i_illegal_expression_check
+-COVOVERWRITE
+-UPDATE

@@ -1,0 +1,1 @@
+s1(01Aug2026:14:25:33):  xrun -64bit -f verification/scripts/rtl_sim.f -top rv32i_soc_top_bootrom_spiflash -elaborate -xmlibdirname verification/out/xcelium_soc_elab.d -logfile verification/logs/step5_soc_elaboration.log 

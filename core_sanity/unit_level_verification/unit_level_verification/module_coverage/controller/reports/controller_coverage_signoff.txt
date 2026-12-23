@@ -1,0 +1,56 @@
+============================================================
+ CONTROLLER UNIT COVERAGE SIGNOFF
+============================================================
+
+TEST RESULTS
+------------------------------------------------------------
+Directed tests       : 64/64 PASS
+Random tests         : 100000/100000 PASS
+Total tests          : 100064/100064 PASS
+Test failures        : 0
+
+COVERAGE RESULTS
+------------------------------------------------------------
+Block coverage       : 85/87  (97.70%)
+Expression coverage  : 15/15  (100.00%)
+Toggle coverage      : 128/128 (100.00%)
+Functional coverage  : 186/186 (100.00%)
+Assertions covered   : 60/60  (100.00%)
+Assertion failures   : 0
+
+JUSTIFIED BLOCK EXCLUSIONS
+------------------------------------------------------------
+1. rtl/controller.v:154
+   R-type funct3 case default.
+
+   Justification:
+   funct3 is a 3-bit signal and all eight possible binary values,
+   3'b000 through 3'b111, are explicitly handled by the case
+   statement. The default branch is structurally unreachable for
+   known binary inputs.
+
+2. rtl/controller.v:209
+   I-type ALU funct3 case default.
+
+   Justification:
+   funct3 is a 3-bit signal and all eight possible binary values,
+   3'b000 through 3'b111, are explicitly handled by the case
+   statement. The default branch is structurally unreachable for
+   known binary inputs.
+
+EFFECTIVE COVERAGE AFTER JUSTIFIED EXCLUSIONS
+------------------------------------------------------------
+Effective block coverage : 85/85 (100.00%)
+Expression coverage      : 100.00%
+Toggle coverage          : 100.00%
+Functional coverage      : 100.00%
+Assertion coverage       : 100.00%
+Assertion failures       : 0
+
+FINAL STATUS
+------------------------------------------------------------
+CONTROLLER UNIT COVERAGE SIGNOFF: PASS
+
+The two uncovered RTL blocks are justified structural exclusions.
+No processor RTL modification is required.
+============================================================

@@ -1,0 +1,14 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++NoArgsToLog
+-64bit
+-COVERAGE
+all
+-COVTEST
+uart_register_irq_coverage_boot
+-COVWORKDIR
+verification/out/cov_work_uart_divisor_check
+-COVOVERWRITE
+-UPDATE

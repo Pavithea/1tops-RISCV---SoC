@@ -1,0 +1,101 @@
+================================================================================
+MUX_4X1 MODULE-LEVEL COVERAGE SIGNOFF
+================================================================================
+
+MODULE
+--------------------------------------------------------------------------------
+RTL MODULE             : mux_4x1
+TESTBENCH               : tb_mux_4x1
+SEED                    : 1
+SIMULATOR               : Cadence Xcelium 22.09-s003
+
+TEST RESULTS
+--------------------------------------------------------------------------------
+DIRECTED_TESTS          : 28
+RANDOM_TESTS            : 10000
+TOTAL_TESTS             : 10028
+PASS_COUNT              : 10028
+FAIL_COUNT              : 0
+TEST_STATUS             : PASS
+
+DUT CODE COVERAGE
+--------------------------------------------------------------------------------
+BLOCK_ITEMS_COVERED     : 6
+BLOCK_ITEMS_TOTAL       : 6
+BLOCK_PERCENT           : 100.00
+BLOCK_STATUS            : PASS
+
+TOGGLE_BITS_TOTAL       : 162
+TOGGLE_DIRECTIONS_TOTAL : 324
+TOGGLE_DIRECTIONS_HIT   : 324
+TOGGLE_PERCENT          : 100.00
+TOGGLE_STATUS           : PASS
+
+EXPRESSION_STATUS       : NOT_APPLICABLE
+EXPRESSION_REASON       : DUT contains no independently scored Boolean expression
+
+FSM_STATUS              : NOT_APPLICABLE
+FSM_COUNT               : 0
+FSM_REASON               : DUT is purely combinational and contains no state machine
+
+FUNCTIONAL COVERAGE
+--------------------------------------------------------------------------------
+CP_SELECT_BINS           : 4/4
+CP_ALL_INPUTS_EQUAL_BINS : 2/2
+CP_SELECTED_CLASS_BINS   : 3/3
+SELECT_CLASS_CROSS_BINS  : 12/12
+FUNCTIONAL_PERCENT       : 100.00
+FUNCTIONAL_STATUS        : PASS
+
+ASSERTION COVERAGE
+--------------------------------------------------------------------------------
+ASSERTIONS_TOTAL         : 7
+ASSERTIONS_EXERCISED     : 7
+ASSERTION_FAILURES       : 0
+
+a_mux_output_correct
+  PASS_COUNT             : 10028
+  FAIL_COUNT             : 0
+
+a_select_in_0
+  PASS_COUNT             : 2558
+  FAIL_COUNT             : 0
+
+a_select_in_1
+  PASS_COUNT             : 2429
+  FAIL_COUNT             : 0
+
+a_select_in_2
+  PASS_COUNT             : 2498
+  FAIL_COUNT             : 0
+
+a_select_in_3
+  PASS_COUNT             : 2539
+  FAIL_COUNT             : 0
+
+a_unknown_select_defaults_in_0
+  PASS_COUNT             : 4
+  FAIL_COUNT             : 0
+
+a_all_inputs_equal
+  PASS_COUNT             : 4
+  FAIL_COUNT             : 0
+
+ASSERTION_STATUS         : PASS
+
+ARTIFACTS
+--------------------------------------------------------------------------------
+SIMULATION_LOG           : module_coverage/mux_4x1/logs/compile_sim_seed_1.log
+UCIS_TEXT_DUMP           : module_coverage/mux_4x1/logs/ucis_traverse_seed_1.txt
+COVERAGE_DATABASE        : module_coverage/mux_4x1/cov_work
+COVERAGE_MODEL           : coverage_models/mux_4x1_coverage.sv
+COVERAGE_CONFIGURATION   : module_coverage/mux_4x1/config/mux_4x1.ccf
+
+FINAL SIGNOFF
+--------------------------------------------------------------------------------
+RTL_MODIFIED             : NO
+TESTBENCH_MODIFIED       : YES - four directed functional-coverage closure cases
+COVERAGE_MODEL_MODIFIED  : YES - race-free explicit sampling classification
+OVERALL_STATUS           : PASS
+MUX_4X1_COVERAGE_SIGNOFF : CLOSED
+================================================================================

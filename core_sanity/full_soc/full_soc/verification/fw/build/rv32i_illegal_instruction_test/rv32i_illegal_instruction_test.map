@@ -1,0 +1,93 @@
+
+Discarded input sections
+
+ .text          0x00000000        0x0 /tmp/ccT2pBlD.o
+ .data          0x00000000        0x0 /tmp/ccT2pBlD.o
+ .bss           0x00000000        0x0 /tmp/ccT2pBlD.o
+ .data          0x00000000        0x0 /tmp/ccIxOBTU.o
+ .bss           0x00000000        0x0 /tmp/ccIxOBTU.o
+ .text          0x00000000        0x0 /tmp/ccWyCTlQ.o
+ .data          0x00000000        0x0 /tmp/ccWyCTlQ.o
+ .bss           0x00000000        0x0 /tmp/ccWyCTlQ.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+PROG             0x00010000         0x00004000         xr
+DATA             0x00020000         0x00004000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+
+.text           0x00010000      0x200
+                0x00010000                        . = ALIGN (0x4)
+ *(.text.start)
+ .text.start    0x00010000       0x64 /tmp/ccT2pBlD.o
+                0x00010000                _start
+ *(.text*)
+ .text          0x00010064       0xc0 /tmp/ccIxOBTU.o
+                0x00010064                rv32i_illegal_instruction_sequence
+                0x000100bc                rv32i_illegal_instruction_trap_entry
+ .text.startup.main
+                0x00010124       0xdc /tmp/ccWyCTlQ.o
+                0x00010124                main
+ *(.rodata*)
+                0x00010200                        . = ALIGN (0x4)
+
+.rela.dyn       0x00010200        0x0
+ .rela.text.start
+                0x00010200        0x0 /tmp/ccT2pBlD.o
+
+.data           0x00020000        0x0 load address 0x00010200
+                0x00020000                        . = ALIGN (0x4)
+                0x00020000                        _sdata = .
+ *(.data*)
+ *(.sdata*)
+                0x00020000                        . = ALIGN (0x4)
+                0x00020000                        _edata = .
+                0x00010200                        _sidata = LOADADDR (.data)
+
+.bss            0x00020000       0x10 load address 0x00010200
+                0x00020000                        . = ALIGN (0x4)
+                0x00020000                        _sbss = .
+ *(.bss*)
+ *(.sbss*)
+ .sbss.illegal_last_mepc
+                0x00020000        0x4 /tmp/ccWyCTlQ.o
+                0x00020000                illegal_last_mepc
+ .sbss.illegal_bad_mtval
+                0x00020004        0x4 /tmp/ccWyCTlQ.o
+                0x00020004                illegal_bad_mtval
+ .sbss.illegal_bad_cause
+                0x00020008        0x4 /tmp/ccWyCTlQ.o
+                0x00020008                illegal_bad_cause
+ .sbss.illegal_trap_count
+                0x0002000c        0x4 /tmp/ccWyCTlQ.o
+                0x0002000c                illegal_trap_count
+ *(COMMON)
+                0x00020010                        . = ALIGN (0x4)
+                0x00020010                        _ebss = .
+                0x00023ff0                        _stack_top = ((ORIGIN (DATA) + LENGTH (DATA)) - 0x10)
+LOAD /tmp/ccT2pBlD.o
+LOAD /tmp/ccIxOBTU.o
+LOAD /tmp/ccWyCTlQ.o
+OUTPUT(verification/fw/build/rv32i_illegal_instruction_test/rv32i_illegal_instruction_test.elf elf32-littleriscv)
+
+.riscv.attributes
+                0x00000000       0x29
+ .riscv.attributes
+                0x00000000       0x23 /tmp/ccT2pBlD.o
+ .riscv.attributes
+                0x00000023       0x27 /tmp/ccIxOBTU.o
+ .riscv.attributes
+                0x0000004a       0x29 /tmp/ccWyCTlQ.o
+
+.comment        0x00000000       0x33
+ .comment       0x00000000       0x33 /tmp/ccWyCTlQ.o
+                                 0x34 (size before relaxing)
+
+.note.GNU-stack
+                0x00000000        0x0
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/ccWyCTlQ.o

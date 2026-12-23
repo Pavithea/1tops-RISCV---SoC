@@ -1,0 +1,7 @@
+RV32I HAZARD UNIT ASSERTION VERIFICATION
+Date               : 2026-07-25
+Simulator          : Xcelium 22.09-s003
+Functional tests   : 100036
+Functional failures: 0
+Assertion failures : 0
+Result             : PASS

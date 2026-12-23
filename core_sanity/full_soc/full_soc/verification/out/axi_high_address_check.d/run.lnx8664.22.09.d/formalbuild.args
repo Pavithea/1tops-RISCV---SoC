@@ -1,0 +1,14 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++NoArgsToLog
+-64bit
+-COVERAGE
+all
+-COVTEST
+axi_backpressure_coverage_boot
+-COVWORKDIR
+verification/out/cov_work_axi_high_address_check
+-COVOVERWRITE
+-UPDATE

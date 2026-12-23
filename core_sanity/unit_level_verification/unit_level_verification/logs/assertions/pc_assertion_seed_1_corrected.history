@@ -1,0 +1,1 @@
+s1(25Jul2026:10:44:32):  xrun -64bit -clean -sv -access +rwc -f filelists/assertions/pc_assertion.f -top tb_pc +SEED=1 -coverage all -covoverwrite -covworkdir coverage/pc_assertions -covtest pc_assertion_seed_1 -l logs/assertions/pc_assertion_seed_1_corrected.log 

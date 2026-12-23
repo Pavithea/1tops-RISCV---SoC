@@ -1,0 +1,1 @@
+s1(25Jul2026:15:36:52):  xrun -64bit -clean -sv -compile -f filelists/assertions/adder_unit_assertion.f -l logs/assertions/adder_unit_assertion_compile.log 

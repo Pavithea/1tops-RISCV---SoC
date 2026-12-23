@@ -1,0 +1,1 @@
+s1(02Aug2026:14:34:30):  xrun -64bit rtl/axi4lite_soc_interconnect.v verification/tb/tb_axi4lite_soc_interconnect_random.v -top tb_axi4lite_soc_interconnect_random +SEED=DEADBEEF -xmlibdirname verification/out/xcelium_axi_random_DEADBEEF.d -logfile verification/logs/tb_axi4lite_soc_interconnect_random_DEADBEEF.log 

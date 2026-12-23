@@ -1,0 +1,24 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++FLASH_HEX=verification/models/bad_magic_boot.hex
+-amsdlibdir
+verification/out/xcelium_bad_magic_boot.d/AMSD
+-MESSAGES
++EMGRLOG
+verification/logs/tb_full_soc_bad_magic_spi_boot.log
+-XLSTIME
+1785594193
+-XLKEEP
+-XLMODE
+verification/out/xcelium_bad_magic_boot.d/run.lnx8664.22.09.d
+-RUNMODE
+-CDSLIB
+verification/out/xcelium_bad_magic_boot.d/run.lnx8664.22.09.d/cds.lib
+-HDLVAR
+verification/out/xcelium_bad_magic_boot.d/run.lnx8664.22.09.d/hdl.var
+-XLNAME
+xrun
+-XLVERSION
+"TOOL:	xrun(64)	22.09-s003"

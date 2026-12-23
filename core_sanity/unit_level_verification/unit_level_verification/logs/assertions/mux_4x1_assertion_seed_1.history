@@ -1,0 +1,1 @@
+s1(25Jul2026:16:26:12):  xrun -64bit -clean -sv -access +rwc -f filelists/assertions/mux_4x1_assertion.f -top tb_mux_4x1 +SEED=1 -coverage all -covoverwrite -covworkdir coverage/mux_4x1_assertions -covtest mux_4x1_assertion_seed_1 -l logs/assertions/mux_4x1_assertion_seed_1.log 

@@ -1,0 +1,1 @@
+s1(30Jul2026:13:04:21):  xrun -64bit -clean -sv -access +rwc -f processor_integration/filelists/p08e_store_access_fault.f -top tb_p08e_store_access_fault -l processor_integration/logs/current_regression/p08e_store_access_fault.log 

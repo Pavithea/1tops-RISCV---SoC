@@ -1,0 +1,1 @@
+s1(24Jul2026:17:27:16):  xrun -64bit -clean -access +rwc -f filelists/rv32i_csla_bec_32_unit.f -top tb_rv32i_csla_bec_32 +SEED=1 -l logs/rv32i_csla_bec_32_seed_1.log 

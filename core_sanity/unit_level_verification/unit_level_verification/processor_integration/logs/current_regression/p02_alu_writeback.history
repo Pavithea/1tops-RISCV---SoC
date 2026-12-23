@@ -1,0 +1,1 @@
+s1(30Jul2026:13:03:29):  xrun -64bit -clean -sv -access +rwc -f processor_integration/filelists/p02_alu_writeback.f -top tb_p02_alu_writeback -l processor_integration/logs/current_regression/p02_alu_writeback.log 

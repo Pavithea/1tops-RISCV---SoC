@@ -1,0 +1,1 @@
+s1(25Jul2026:16:28:35):  xrun -64bit -clean -sv -compile -f filelists/assertions/inst_dec_assertion.f -l logs/assertions/inst_dec_assertion_compile.log 

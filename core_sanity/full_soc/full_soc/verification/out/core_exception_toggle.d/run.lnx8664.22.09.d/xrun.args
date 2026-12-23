@@ -1,0 +1,25 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-64bit
+-f
+verification/scripts/rtl_sim.f
+rtl/spi_flash_model.v
+verification/tb/tb_full_soc_rv32i_illegal_instruction_boot.v
+-top
+tb_full_soc_rv32i_illegal_instruction_boot
+-coverage
+all
+-covdut
+rv32i_soc_top_bootrom_spiflash
+-covtest
+core_exception_toggle
+-covworkdir
+verification/out/cov_work_core_exception_toggle
+-covoverwrite
+-xmlibdirname
+verification/out/core_exception_toggle.d
+-logfile
+verification/logs/core_exception_toggle.log
++FLASH_HEX=verification/models/rv32i_illegal_instruction_test_boot.hex

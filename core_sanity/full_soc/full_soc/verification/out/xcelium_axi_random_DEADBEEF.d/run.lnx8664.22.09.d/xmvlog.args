@@ -1,0 +1,24 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-XLMODE
+verification/out/xcelium_axi_random_DEADBEEF.d/run.lnx8664.22.09.d
+-RUNMODE
+-amsdlibdir
+verification/out/xcelium_axi_random_DEADBEEF.d/AMSD
+rtl/axi4lite_soc_interconnect.v
+verification/tb/tb_axi4lite_soc_interconnect_random.v
+-XMLIBDIRNAME
+verification/out/xcelium_axi_random_DEADBEEF.d
+-CDSLIB
+verification/out/xcelium_axi_random_DEADBEEF.d/run.lnx8664.22.09.d/cdsrun.lib
+-HDLVAR
+verification/out/xcelium_axi_random_DEADBEEF.d/run.lnx8664.22.09.d/hdlrun.var
+-no_analogsolver
+-MESSAGES
+-UPDATE
+-XLLIBSTORE
+verification/out/xcelium_axi_random_DEADBEEF.d/run.lnx8664.22.09.d/xllibs
+-ALLOWUNBOUND
+-hastop

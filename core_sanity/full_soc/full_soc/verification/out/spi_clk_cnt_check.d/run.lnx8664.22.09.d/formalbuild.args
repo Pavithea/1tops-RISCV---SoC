@@ -1,0 +1,14 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++NoArgsToLog
+-64bit
+-COVERAGE
+all
+-COVTEST
+spi_loopback_boot
+-COVWORKDIR
+verification/out/cov_work_spi_clk_cnt_check
+-COVOVERWRITE
+-UPDATE

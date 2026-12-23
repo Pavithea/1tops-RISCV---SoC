@@ -1,0 +1,1 @@
+s1(24Jul2026:17:50:28):  xrun -64bit -clean -access +rwc -f filelists/reg_file_unit.f -top tb_reg_file +SEED=1 -l logs/reg_file_seed_1.log 

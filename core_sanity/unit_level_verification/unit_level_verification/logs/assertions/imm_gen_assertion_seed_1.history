@@ -1,0 +1,1 @@
+s1(25Jul2026:16:11:59):  xrun -64bit -clean -sv -access +rwc -f filelists/assertions/imm_gen_assertion.f -top tb_imm_gen +SEED=1 -coverage all -covoverwrite -covworkdir coverage/imm_gen_assertions -covtest imm_gen_assertion_seed_1 -l logs/assertions/imm_gen_assertion_seed_1.log 

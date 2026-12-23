@@ -1,0 +1,2 @@
+-f processor_integration/filelists/processor_soc_rtl.f
+processor_integration/tb/tb_p08b_load_misaligned.sv

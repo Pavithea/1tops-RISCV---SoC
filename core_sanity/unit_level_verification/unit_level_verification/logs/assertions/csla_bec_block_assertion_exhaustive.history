@@ -1,0 +1,1 @@
+s1(25Jul2026:16:03:22):  xrun -64bit -clean -sv -access +rwc -f filelists/assertions/csla_bec_block_assertion.f -top tb_csla_bec_block -coverage all -covoverwrite -covworkdir coverage/csla_bec_block_assertions -covtest csla_bec_block_assertion_exhaustive -l logs/assertions/csla_bec_block_assertion_exhaustive.log 

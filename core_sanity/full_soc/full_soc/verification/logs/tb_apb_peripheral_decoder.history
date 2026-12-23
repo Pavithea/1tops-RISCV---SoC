@@ -1,0 +1,1 @@
+s1(02Aug2026:10:49:39):  xrun -64bit rtl/apb_peripheral_decoder.v verification/tb/tb_apb_peripheral_decoder.v -top tb_apb_peripheral_decoder -xmlibdirname verification/out/xcelium_apb_decoder.d -logfile verification/logs/tb_apb_peripheral_decoder.log 

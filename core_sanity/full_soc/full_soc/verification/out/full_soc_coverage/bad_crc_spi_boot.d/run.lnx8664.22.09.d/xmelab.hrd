@@ -1,0 +1,10 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+
+tb_full_soc_bad_crc_spi_boot
+-COVERAGE
+all
+-COVDUT
+rv32i_soc_top_bootrom_spiflash

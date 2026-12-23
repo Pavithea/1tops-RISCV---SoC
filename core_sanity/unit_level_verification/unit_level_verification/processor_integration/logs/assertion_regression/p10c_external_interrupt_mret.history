@@ -1,0 +1,1 @@
+s1(30Jul2026:13:15:56):  xrun -64bit -clean -sv -access +rwc -f processor_integration/filelists/p10c_external_interrupt_mret.f processor_integration/assertions/processor_soc_assertions.sv processor_integration/assertions/processor_soc_assertions_bind.sv -top tb_p10c_external_interrupt_mret -l processor_integration/logs/assertion_regression/p10c_external_interrupt_mret.log 

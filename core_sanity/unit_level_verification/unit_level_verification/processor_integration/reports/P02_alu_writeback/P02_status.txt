@@ -1,0 +1,23 @@
+RV32I PROCESSOR INTEGRATION — P02 ALU/WRITE-BACK
+
+Simulator                    : Xcelium 22.09-s003
+Compilation errors           : 0
+Compilation warnings         : 0
+Functional checks            : 121 PASS
+Functional failures          : 0
+Retired instructions         : 23/23
+
+R-type ALU integration       : PASS
+I-type ALU integration       : PASS
+Shift operations             : PASS
+Signed/unsigned comparisons  : PASS
+LUI                          : PASS
+PC retirement tagging        : PASS
+Instruction retirement tag   : PASS
+Destination register         : PASS
+Write-back value             : PASS
+Unexpected memory access     : NONE
+Unexpected trap              : NONE
+Illegal decode               : NONE
+
+FINAL RESULT                 : PASS

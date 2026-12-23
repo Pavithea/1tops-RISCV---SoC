@@ -1,0 +1,80 @@
+
+Discarded input sections
+
+ .text          0x00000000        0x0 /tmp/cccteFhG.o
+ .data          0x00000000        0x0 /tmp/cccteFhG.o
+ .bss           0x00000000        0x0 /tmp/cccteFhG.o
+ .data          0x00000000        0x0 /tmp/ccpMHzcl.o
+ .bss           0x00000000        0x0 /tmp/ccpMHzcl.o
+ .data          0x00000000        0x0 /tmp/cclqig8C.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+PROG             0x00010000         0x00004000         xr
+DATA             0x00020000         0x00004000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /tmp/cccteFhG.o
+LOAD /tmp/ccpMHzcl.o
+LOAD /tmp/cclqig8C.o
+
+.text           0x00010000      0x2c8
+                0x00010000                        . = ALIGN (0x4)
+ *(.text.start)
+ .text.start    0x00010000       0x64 /tmp/cccteFhG.o
+                0x00010000                _start
+ *(.text*)
+ .text          0x00010064      0x130 /tmp/ccpMHzcl.o
+                0x00010064                timer_irq_trap_entry
+ .text          0x00010194      0x134 /tmp/cclqig8C.o
+                0x00010194                main
+ *(.rodata*)
+                0x000102c8                        . = ALIGN (0x4)
+
+.rela.dyn       0x000102c8        0x0
+ .rela.text.start
+                0x000102c8        0x0 /tmp/cccteFhG.o
+
+.data           0x00020000        0x0 load address 0x000102c8
+                0x00020000                        . = ALIGN (0x4)
+                0x00020000                        _sdata = .
+ *(.data*)
+ *(.sdata*)
+                0x00020000                        . = ALIGN (0x4)
+                0x00020000                        _edata = .
+                0x000102c8                        _sidata = LOADADDR (.data)
+
+.bss            0x00020000        0x8 load address 0x000102c8
+                0x00020000                        . = ALIGN (0x4)
+                0x00020000                        _sbss = .
+ *(.bss*)
+ .bss           0x00020000        0x8 /tmp/cclqig8C.o
+                0x00020000                timer_irq_seen
+                0x00020004                timer_irq_mcause
+ *(.sbss*)
+ *(COMMON)
+                0x00020008                        . = ALIGN (0x4)
+                0x00020008                        _ebss = .
+                0x00023ff0                        _stack_top = ((ORIGIN (DATA) + LENGTH (DATA)) - 0x10)
+OUTPUT(verification/fw/build/timer_interrupt_test/timer_interrupt_test.elf elf32-littleriscv)
+
+.riscv.attributes
+                0x00000000       0x29
+ .riscv.attributes
+                0x00000000       0x23 /tmp/cccteFhG.o
+ .riscv.attributes
+                0x00000023       0x27 /tmp/ccpMHzcl.o
+ .riscv.attributes
+                0x0000004a       0x29 /tmp/cclqig8C.o
+
+.comment        0x00000000       0x33
+ .comment       0x00000000       0x33 /tmp/cclqig8C.o
+                                 0x34 (size before relaxing)
+
+.note.GNU-stack
+                0x00000000        0x0
+ .note.GNU-stack
+                0x00000000        0x0 /tmp/cclqig8C.o

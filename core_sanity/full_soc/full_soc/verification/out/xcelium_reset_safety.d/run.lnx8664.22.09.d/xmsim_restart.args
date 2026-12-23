@@ -1,0 +1,25 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-amsdlibdir
+verification/out/xcelium_reset_safety.d/AMSD
+-MESSAGES
++EMGRLOG
+verification/logs/tb_chip_reset_safety.log
+-XLSTIME
+1785576271
+-XLKEEP
+-XLMODE
+verification/out/xcelium_reset_safety.d/run.lnx8664.22.09.d
+-RUNMODE
+-CDSLIB
+verification/out/xcelium_reset_safety.d/run.lnx8664.22.09.d/cds.lib
+-HDLVAR
+verification/out/xcelium_reset_safety.d/run.lnx8664.22.09.d/hdl.var
+-XLNAME
+xrun
+-XLVERSION
+"TOOL:	xrun(64)	22.09-s003"
+-XLNAME
+./verification/out/xcelium_reset_safety.d/run.lnx8664.22.09.d/seceece27.sece.ac.in_722438

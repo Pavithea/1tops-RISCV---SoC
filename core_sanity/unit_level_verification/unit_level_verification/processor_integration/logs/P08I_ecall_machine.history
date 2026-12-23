@@ -1,0 +1,1 @@
+s1(27Jul2026:12:17:58):  xrun -64bit -clean -access +rwc -top tb_p08i_ecall_machine -f processor_integration/filelists/p08i_ecall_machine.f -l processor_integration/logs/P08I_ecall_machine.log 

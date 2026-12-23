@@ -1,0 +1,14 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++NoArgsToLog
+-64bit
+-COVERAGE
+all
+-COVTEST
+expected_crc_toggle
+-COVWORKDIR
+verification/out/cov_work_expected_crc_toggle
+-COVOVERWRITE
+-UPDATE

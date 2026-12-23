@@ -1,0 +1,1 @@
+s1(30Jul2026:13:13:47):  xrun -64bit -clean -sv -access +rwc -f processor_integration/filelists/p01_reset_fetch.f processor_integration/assertions/processor_soc_assertions.sv processor_integration/assertions/processor_soc_assertions_bind.sv -top tb_p01_reset_fetch_backpressure -l processor_integration/logs/assertion_smoke/p01_assertion_smoke.log 

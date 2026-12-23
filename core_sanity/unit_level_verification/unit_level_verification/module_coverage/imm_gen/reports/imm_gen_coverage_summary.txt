@@ -1,0 +1,47 @@
+IMM_GEN MODULE-LEVEL COVERAGE SIGNOFF
+=====================================
+
+MODULE
+------
+RTL Module        : imm_gen
+Testbench         : tb_imm_gen
+Seed              : 1
+RTL Modified      : No
+
+TEST RESULTS
+------------
+Directed Tests    : 29
+Random Tests      : 10000
+Total Tests       : 10029
+Passed Tests      : 10029
+Failed Tests      : 0
+Test Status       : PASS
+
+CODE COVERAGE
+-------------
+Block Coverage    : 14/14 (100.00%)
+Expression        : N/A (0 scoreable expressions)
+Toggle Coverage   : 128/128 (100.00%)
+FSM Coverage      : N/A (combinational module)
+
+FUNCTIONAL COVERAGE
+-------------------
+Functional Bins   : 47/47 (100.00%)
+Functional Status : PASS
+
+ASSERTION COVERAGE
+------------------
+Assertions        : 11
+Assertions Hit    : 11
+Assertion Failures: 0
+Assertion Status  : PASS
+
+CLOSURE NOTE
+------------
+One coverage-only vector was added to sample immediate value 32'h00000001.
+This vector was not included in the counted directed or random test totals.
+No DUT RTL modification was required.
+
+FINAL STATUS
+------------
+IMM_GEN MODULE COVERAGE SIGNOFF: CLOSED

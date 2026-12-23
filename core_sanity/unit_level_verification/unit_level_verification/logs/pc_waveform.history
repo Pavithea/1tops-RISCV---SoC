@@ -1,0 +1,1 @@
+s1(27Jul2026:15:37:42):  xrun -64bit -clean -access +rwc -gui -top tb_pc rtl/pc.v tb/tb_pc.v -l logs/pc_waveform.log 

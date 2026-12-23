@@ -1,0 +1,1 @@
+s1(25Jul2026:16:07:01):  xrun -64bit -clean -sv -access +rwc -f filelists/assertions/br_cond_assertion.f -top tb_br_cond +SEED=1 -coverage all -covoverwrite -covworkdir coverage/br_cond_assertions -covtest br_cond_assertion_seed_1 -l logs/assertions/br_cond_assertion_seed_1.log 

@@ -1,0 +1,1 @@
+s1(25Jul2026:11:20:43):  xrun -64bit -clean -sv -access +rwc -f filelists/assertions/reg_file_assertion.f -top tb_reg_file +SEED=1 -coverage all -covoverwrite -covworkdir coverage/reg_file_assertions -covtest reg_file_assertion_seed_1 -l logs/assertions/reg_file_assertion_seed_1.log 

@@ -1,0 +1,25 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-64bit
+-f
+verification/scripts/rtl_sim.f
+rtl/spi_flash_model.v
+verification/tb/tb_full_soc_uart_register_irq_coverage_boot.v
+-top
+tb_full_soc_uart_register_irq_coverage_boot
+-coverage
+all
+-covdut
+rv32i_soc_top_bootrom_spiflash
+-covtest
+uart_register_irq_coverage_boot
+-covworkdir
+/home/ragesh/Documents/full_soc/verification/out/cov_work_full_soc
+-covoverwrite
+-xmlibdirname
+/home/ragesh/Documents/full_soc/verification/out/full_soc_coverage/uart_register_irq_coverage_boot.d
+-logfile
+/home/ragesh/Documents/full_soc/verification/logs/full_soc_coverage/uart_register_irq_coverage_boot.log
++FLASH_HEX=verification/models/uart_register_irq_coverage_test_boot.hex

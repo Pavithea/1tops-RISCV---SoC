@@ -1,0 +1,24 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++FLASH_HEX=verification/models/gpio_functional_test_boot.hex
+-amsdlibdir
+verification/out/xcelium_gpio_functional_boot.d/AMSD
+-MESSAGES
++EMGRLOG
+verification/logs/tb_full_soc_gpio_functional_boot.log
+-XLSTIME
+1785645918
+-XLKEEP
+-XLMODE
+verification/out/xcelium_gpio_functional_boot.d/run.lnx8664.22.09.d
+-RUNMODE
+-CDSLIB
+verification/out/xcelium_gpio_functional_boot.d/run.lnx8664.22.09.d/cds.lib
+-HDLVAR
+verification/out/xcelium_gpio_functional_boot.d/run.lnx8664.22.09.d/hdl.var
+-XLNAME
+xrun
+-XLVERSION
+"TOOL:	xrun(64)	22.09-s003"

@@ -1,0 +1,13 @@
+RV32I CSLA_BEC_BLOCK UNIT VERIFICATION
+Date          : 2026-07-24
+Simulator     : Xcelium 22.09-s003
+RTL           : rtl/csla_bec_block.v
+Testbench     : tb/tb_csla_bec_block.v
+
+Verification type : EXHAUSTIVE
+Expected tests    : 512
+Total tests       : 512
+Pass count        : 512
+Fail count        : 0
+[PASS] CSLA_BEC_BLOCK UNIT SIGNOFF
+* TEST PASS *

@@ -1,0 +1,1 @@
+s1(25Jul2026:15:04:46):  xrun -64bit -clean -sv -compile -f filelists/assertions/controller_assertion.f -l logs/assertions/controller_assertion_compile.log 

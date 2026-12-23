@@ -1,0 +1,1 @@
+s1(30Jul2026:11:36:13):  xrun -64bit -clean -sv -access +rwc rtl/controller.v tb/tb_controller.v assertions/controller_assertions.sv coverage_models/controller_coverage.sv -top tb_controller +SEED=1 -coverage all -covoverwrite -covworkdir module_coverage/controller/cov_work -covtest controller_seed_1 -l module_coverage/controller/logs/compile_sim_seed_1.log 

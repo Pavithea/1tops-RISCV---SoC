@@ -1,0 +1,1 @@
+s1(24Jul2026:18:11:17):  xrun -64bit -clean -access +rwc -f filelists/hazard_unit.f -top tb_hazard_unit +SEED=1 -l logs/hazard_unit_seed_1.log 

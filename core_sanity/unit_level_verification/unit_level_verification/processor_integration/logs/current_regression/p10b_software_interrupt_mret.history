@@ -1,0 +1,1 @@
+s1(30Jul2026:13:04:53):  xrun -64bit -clean -sv -access +rwc -f processor_integration/filelists/p10b_software_interrupt_mret.f -top tb_p10b_software_interrupt_mret -l processor_integration/logs/current_regression/p10b_software_interrupt_mret.log 

@@ -1,0 +1,1 @@
+s1(27Jul2026:10:20:59):  xrun -64bit -clean -compile -f processor_integration/filelists/processor_soc_rtl.f -l processor_integration/logs/recheck_processor_rtl_compile.log 

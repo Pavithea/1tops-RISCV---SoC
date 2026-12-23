@@ -1,0 +1,8 @@
+define XMSIMRC	( /home/install/XCELIUM2209/tools/xcelium/files/xmsimrc, ~/.xmsimrc )
+define AMSRC	( /home/install/XCELIUM2209/tools/xcelium/files/amsrc, ~/.amsrc )
+include ./hdlrun.var
+define SNAPSHOT worklib.rv32i_chip_top_bootrom_spiflash:v
+DEFINE RUNMODEDEFAULT 1
+DEFINE LIB_MAP ( + => worklib )
+define ELAB_SNAPSHOT
+define SNAPSHOT worklib.tb_full_soc_sram_bank_coverage_boot:v

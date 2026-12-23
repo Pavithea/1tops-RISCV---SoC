@@ -1,0 +1,23 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++FLASH_HEX=verification/models/general_timer_test_boot.hex
+-amsdlibdir
+verification/out/xcelium_general_timer_boot.d/AMSD
+-XMLIBDIRNAME
+verification/out/xcelium_general_timer_boot.d
+-no_analogsolver
+-MESSAGES
+tb_full_soc_general_timer_boot
+-XLMODE
+verification/out/xcelium_general_timer_boot.d/run.lnx8664.22.09.d
+-RUNMODE
+-CDSLIB
+verification/out/xcelium_general_timer_boot.d/run.lnx8664.22.09.d/cds.lib
+-HDLVAR
+verification/out/xcelium_general_timer_boot.d/run.lnx8664.22.09.d/hdl.var
+-WORK
+worklib
+-IRUNHASTOP
+-HASXLMODE

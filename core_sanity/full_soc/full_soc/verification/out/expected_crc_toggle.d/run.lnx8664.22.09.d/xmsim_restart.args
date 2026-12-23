@@ -1,0 +1,31 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++FLASH_HEX=verification/models/bad_crc_all_ones_expected_crc.hex
+-amsdlibdir
+verification/out/expected_crc_toggle.d/AMSD
+-COVTEST
+expected_crc_toggle
+-COVWORKDIR
+verification/out/cov_work_expected_crc_toggle
+-COVOVERWRITE
+-MESSAGES
++EMGRLOG
+verification/logs/expected_crc_toggle.log
+-XLSTIME
+1786039897
+-XLKEEP
+-XLMODE
+verification/out/expected_crc_toggle.d/run.lnx8664.22.09.d
+-RUNMODE
+-CDSLIB
+verification/out/expected_crc_toggle.d/run.lnx8664.22.09.d/cds.lib
+-HDLVAR
+verification/out/expected_crc_toggle.d/run.lnx8664.22.09.d/hdl.var
+-XLNAME
+xrun
+-XLVERSION
+"TOOL:	xrun(64)	22.09-s003"
+-XLNAME
+./verification/out/expected_crc_toggle.d/run.lnx8664.22.09.d/seceece27.sece.ac.in_1106893

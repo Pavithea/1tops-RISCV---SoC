@@ -1,0 +1,26 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++FLASH_HEX=verification/models/axi_lane_access_coverage_test_boot.hex
+-amsdlibdir
+verification/out/pending_debug.d/AMSD
+-MESSAGES
++EMGRLOG
+verification/logs/pending_debug_run.log
+-XLSTIME
+1786092942
+-XLKEEP
+-XLMODE
+verification/out/pending_debug.d/run.lnx8664.22.09.d
+-RUNMODE
+-CDSLIB
+verification/out/pending_debug.d/run.lnx8664.22.09.d/cds.lib
+-HDLVAR
+verification/out/pending_debug.d/run.lnx8664.22.09.d/hdl.var
+-XLNAME
+xrun
+-XLVERSION
+"TOOL:	xrun(64)	22.09-s003"
+-XLNAME
+./verification/out/pending_debug.d/run.lnx8664.22.09.d/seceece27.sece.ac.in_1128068

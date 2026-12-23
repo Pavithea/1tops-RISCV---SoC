@@ -1,0 +1,1 @@
+s1(25Jul2026:16:11:45):  xrun -64bit -clean -sv -compile -f filelists/assertions/imm_gen_assertion.f -l logs/assertions/imm_gen_assertion_compile.log 

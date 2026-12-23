@@ -1,0 +1,1 @@
+s1(25Jul2026:16:28:49):  xrun -64bit -clean -sv -access +rwc -f filelists/assertions/inst_dec_assertion.f -top tb_inst_dec +SEED=1 -coverage all -covoverwrite -covworkdir coverage/inst_dec_assertions -covtest inst_dec_assertion_seed_1 -l logs/assertions/inst_dec_assertion_seed_1.log 

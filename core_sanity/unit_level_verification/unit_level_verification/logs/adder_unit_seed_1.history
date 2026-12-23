@@ -1,0 +1,1 @@
+s1(24Jul2026:17:33:15):  xrun -64bit -clean -access +rwc -f filelists/adder_unit_unit.f -top tb_adder_unit +SEED=1 -l logs/adder_unit_seed_1.log 

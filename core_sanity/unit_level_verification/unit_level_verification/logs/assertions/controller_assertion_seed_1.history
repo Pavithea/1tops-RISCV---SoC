@@ -1,0 +1,1 @@
+s1(25Jul2026:15:05:11):  xrun -64bit -clean -sv -access +rwc -f filelists/assertions/controller_assertion.f -top tb_controller +SEED=1 -coverage all -covoverwrite -covworkdir coverage/controller_assertions -covtest controller_assertion_seed_1 -l logs/assertions/controller_assertion_seed_1.log 

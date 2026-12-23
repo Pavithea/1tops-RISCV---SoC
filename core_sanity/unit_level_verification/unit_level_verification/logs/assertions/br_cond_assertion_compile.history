@@ -1,0 +1,1 @@
+s1(25Jul2026:16:06:47):  xrun -64bit -clean -sv -compile -f filelists/assertions/br_cond_assertion.f -l logs/assertions/br_cond_assertion_compile.log 

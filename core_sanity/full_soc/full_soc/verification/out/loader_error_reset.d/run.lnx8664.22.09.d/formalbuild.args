@@ -1,0 +1,14 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++NoArgsToLog
+-64bit
+-COVERAGE
+all
+-COVTEST
+loader_error_reset
+-COVWORKDIR
+verification/out/cov_work_loader_error_reset
+-COVOVERWRITE
+-UPDATE

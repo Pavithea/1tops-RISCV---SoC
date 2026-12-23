@@ -1,0 +1,23 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++FLASH_HEX=verification/models/valid_boot.hex
+-amsdlibdir
+verification/out/xcelium_spi_boot_timeout.d/AMSD
+-XMLIBDIRNAME
+verification/out/xcelium_spi_boot_timeout.d
+-no_analogsolver
+-MESSAGES
+tb_full_soc_spi_boot_timeout
+-XLMODE
+verification/out/xcelium_spi_boot_timeout.d/run.lnx8664.22.09.d
+-RUNMODE
+-CDSLIB
+verification/out/xcelium_spi_boot_timeout.d/run.lnx8664.22.09.d/cds.lib
+-HDLVAR
+verification/out/xcelium_spi_boot_timeout.d/run.lnx8664.22.09.d/hdl.var
+-WORK
+worklib
+-IRUNHASTOP
+-HASXLMODE

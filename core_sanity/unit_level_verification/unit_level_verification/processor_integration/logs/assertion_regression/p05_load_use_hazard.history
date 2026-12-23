@@ -1,0 +1,1 @@
+s1(30Jul2026:13:15:00):  xrun -64bit -clean -sv -access +rwc -f processor_integration/filelists/p05_load_use_hazard.f processor_integration/assertions/processor_soc_assertions.sv processor_integration/assertions/processor_soc_assertions_bind.sv -top tb_p05_load_use_hazard -l processor_integration/logs/assertion_regression/p05_load_use_hazard.log 

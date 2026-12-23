@@ -1,0 +1,5 @@
+//
+// File created by:  xrun
+// Do not modify this file
+
+s1::(07Aug2026:14:25:42):( xrun -64bit -f verification/scripts/rtl_sim.f rtl/spi_flash_model.v verification/tb/tb_full_soc_axi_backpressure_coverage_boot.v -top tb_full_soc_axi_backpressure_coverage_boot -xmlibdirname verification/out/pending_debug.d -logfile verification/logs/pending_debug_run.log +FLASH_HEX=verification/models/axi_lane_access_coverage_test_boot.hex )

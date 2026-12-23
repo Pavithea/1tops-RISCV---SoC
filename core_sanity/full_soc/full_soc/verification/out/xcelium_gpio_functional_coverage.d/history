@@ -1,0 +1,5 @@
+//
+// File created by:  xrun
+// Do not modify this file
+
+s1::(04Aug2026:23:31:55):( xrun -64bit -f verification/scripts/rtl_sim.f rtl/spi_flash_model.v verification/tb/tb_full_soc_gpio_functional_boot.v -top tb_full_soc_gpio_functional_boot +FLASH_HEX=verification/models/gpio_functional_test_boot.hex -xmlibdirname verification/out/xcelium_gpio_functional_coverage.d -logfile verification/logs/tb_full_soc_gpio_functional_boot.log )

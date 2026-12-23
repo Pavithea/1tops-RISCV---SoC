@@ -1,0 +1,1 @@
+s1(30Jul2026:11:54:49):  xrun -64bit -clean -sv -access +rwc rtl/pc.v tb/tb_pc.v assertions/pc_assertions.sv assertions/pc_bind.sv coverage_models/pc_coverage.sv coverage_models/pc_coverage_bind.sv -top tb_pc +SEED=1 -coverage all -covoverwrite -covworkdir module_coverage/pc/cov_work -covtest pc_seed_1 -l module_coverage/pc/logs/compile_sim_seed_1.log 

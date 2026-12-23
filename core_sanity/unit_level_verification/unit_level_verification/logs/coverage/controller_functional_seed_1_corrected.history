@@ -1,0 +1,1 @@
+s1(25Jul2026:17:02:04):  xrun -64bit -clean -sv -access +rwc -f filelists/coverage/controller_coverage.f -top tb_controller +SEED=1 -coverage all -covoverwrite -covworkdir coverage/controller_functional -covtest controller_functional_seed_1 -l logs/coverage/controller_functional_seed_1_corrected.log 

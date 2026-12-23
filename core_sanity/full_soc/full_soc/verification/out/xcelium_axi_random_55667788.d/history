@@ -1,0 +1,5 @@
+//
+// File created by:  xrun
+// Do not modify this file
+
+s1::(02Aug2026:14:34:16):( xrun -64bit rtl/axi4lite_soc_interconnect.v verification/tb/tb_axi4lite_soc_interconnect_random.v -top tb_axi4lite_soc_interconnect_random +SEED=55667788 -xmlibdirname verification/out/xcelium_axi_random_55667788.d -logfile verification/logs/tb_axi4lite_soc_interconnect_random_55667788.log )

@@ -1,0 +1,14 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++NoArgsToLog
+-64bit
+-COVERAGE
+all
+-COVTEST
+plic_coverage_boot
+-COVWORKDIR
+verification/out/cov_work_plic_highest_priority_check
+-COVOVERWRITE
+-UPDATE

@@ -1,0 +1,15 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-64bit
+-f
+verification/scripts/rtl_sim.f
+rtl/spi_flash_model.v
+verification/tb/tb_chip_reset_safety.v
+-top
+tb_chip_reset_safety
+-xmlibdirname
+/home/ragesh/Documents/full_soc/verification/out/full_soc_regression/chip_reset_safety.d
+-logfile
+/home/ragesh/Documents/full_soc/verification/logs/full_soc_regression/chip_reset_safety.log

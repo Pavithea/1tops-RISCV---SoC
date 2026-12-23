@@ -1,0 +1,1 @@
+s1(28Jul2026:11:03:10):  xrun -64bit -clean -access +rwc -gui -linedebug -top tb_reg_file rtl/reg_file.v tb/tb_reg_file.v -l logs/reg_file_waveform.log 

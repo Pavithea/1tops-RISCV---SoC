@@ -1,0 +1,14 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++NoArgsToLog
+-64bit
+-COVERAGE
+all
+-COVOVERWRITE
+-COVWORKDIR
+verification/out/full_soc_sva_cov
+-COVTEST
+valid_spi_boot
+-UPDATE

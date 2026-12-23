@@ -1,0 +1,1 @@
+s1(30Jul2026:13:03:58):  xrun -64bit -clean -sv -access +rwc -f processor_integration/filelists/p07_jal_jalr.f -top tb_p07_jal_jalr -l processor_integration/logs/current_regression/p07_jal_jalr.log 

@@ -1,0 +1,14 @@
+RV32I MUX_2X1 UNIT VERIFICATION
+Date          : 2026-07-24
+Simulator     : Xcelium 22.09-s003
+RTL           : rtl/mux_2x1.v
+Testbench     : tb/tb_mux_2x1.v
+
+Directed tests : 16
+Random tests   : 10000
+Total tests    : 10016
+Pass count     : 10016
+Fail count     : 0
+Seed used      : 1271185105
+[PASS] MUX_2X1 UNIT SIGNOFF
+* TEST PASS *

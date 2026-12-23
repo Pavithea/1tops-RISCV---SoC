@@ -1,0 +1,14 @@
+RV32I IMM_GEN UNIT VERIFICATION
+Date          : 2026-07-24
+Simulator     : Xcelium 22.09-s003
+RTL           : rtl/imm_gen.v
+Testbench     : tb/tb_imm_gen.v
+
+Directed tests : 29
+Random tests   : 10000
+Total tests    : 10029
+Pass count     : 10029
+Fail count     : 0
+Initial seed   : 1
+[PASS] IMM_GEN UNIT SIGNOFF
+* TEST PASS *

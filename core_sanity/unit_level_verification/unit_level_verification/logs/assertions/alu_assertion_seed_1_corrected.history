@@ -1,0 +1,1 @@
+s1(25Jul2026:15:16:24):  xrun -64bit -clean -sv -access +rwc -f filelists/assertions/alu_assertion.f -top tb_alu +SEED=1 -coverage all -covoverwrite -covworkdir coverage/alu_assertions -covtest alu_assertion_seed_1 -l logs/assertions/alu_assertion_seed_1_corrected.log 

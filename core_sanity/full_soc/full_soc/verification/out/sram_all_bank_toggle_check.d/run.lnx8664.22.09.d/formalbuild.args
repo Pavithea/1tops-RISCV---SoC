@@ -1,0 +1,14 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++NoArgsToLog
+-64bit
+-COVERAGE
+all
+-COVTEST
+sram_bank_coverage_boot
+-COVWORKDIR
+verification/out/cov_work_sram_all_bank_toggle_check
+-COVOVERWRITE
+-UPDATE

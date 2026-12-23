@@ -1,0 +1,1 @@
+s1(30Jul2026:13:04:02):  xrun -64bit -clean -sv -access +rwc -f processor_integration/filelists/p08a_illegal_instruction.f -top tb_p08a_illegal_instruction -l processor_integration/logs/current_regression/p08a_illegal_instruction.log 

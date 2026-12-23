@@ -1,0 +1,22 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-amsdlibdir
+verification/out/xcelium_axi_interconnect_random.d/AMSD
+-XMLIBDIRNAME
+verification/out/xcelium_axi_interconnect_random.d
+-no_analogsolver
+-MESSAGES
+tb_axi4lite_soc_interconnect_random
+-XLMODE
+verification/out/xcelium_axi_interconnect_random.d/run.lnx8664.22.09.d
+-RUNMODE
+-CDSLIB
+verification/out/xcelium_axi_interconnect_random.d/run.lnx8664.22.09.d/cds.lib
+-HDLVAR
+verification/out/xcelium_axi_interconnect_random.d/run.lnx8664.22.09.d/hdl.var
+-WORK
+worklib
+-IRUNHASTOP
+-HASXLMODE

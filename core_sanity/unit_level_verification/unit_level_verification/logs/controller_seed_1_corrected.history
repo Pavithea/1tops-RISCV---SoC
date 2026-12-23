@@ -1,0 +1,1 @@
+s1(24Jul2026:18:06:41):  xrun -64bit -clean -access +rwc -f filelists/controller_unit.f -top tb_controller +SEED=1 -l logs/controller_seed_1_corrected.log 

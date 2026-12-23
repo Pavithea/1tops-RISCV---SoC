@@ -1,0 +1,13 @@
+RV32I CONTROLLER COVERAGE STATUS
+Simulator               : Xcelium 22.09-s003
+Functional tests        : 100056
+Functional failures     : 0
+Assertion failures      : 0
+Illegal-bin errors      : 0
+SV functional coverage  : Collected
+Code coverage           : Collected
+Coverage database       : Generated
+Coverage percentage     : Pending
+Reason                  : Only IMC/vManager 15.20 is installed
+Required viewer         : IMC/vManager 20.09 or newer
+Result                  : COVERAGE COLLECTION PASS

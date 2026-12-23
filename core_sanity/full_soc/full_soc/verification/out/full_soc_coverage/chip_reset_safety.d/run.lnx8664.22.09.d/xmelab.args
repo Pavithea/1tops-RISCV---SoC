@@ -1,0 +1,26 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-amsdlibdir
+/home/ragesh/Documents/full_soc/verification/out/full_soc_coverage/chip_reset_safety.d/AMSD
+-COVERAGE
+all
+-COVDUT
+rv32i_soc_top_bootrom_spiflash
+-XMLIBDIRNAME
+/home/ragesh/Documents/full_soc/verification/out/full_soc_coverage/chip_reset_safety.d
+-no_analogsolver
+-MESSAGES
+tb_chip_reset_safety
+-XLMODE
+/home/ragesh/Documents/full_soc/verification/out/full_soc_coverage/chip_reset_safety.d/run.lnx8664.22.09.d
+-RUNMODE
+-CDSLIB
+/home/ragesh/Documents/full_soc/verification/out/full_soc_coverage/chip_reset_safety.d/run.lnx8664.22.09.d/cds.lib
+-HDLVAR
+/home/ragesh/Documents/full_soc/verification/out/full_soc_coverage/chip_reset_safety.d/run.lnx8664.22.09.d/hdl.var
+-WORK
+worklib
+-IRUNHASTOP
+-HASXLMODE

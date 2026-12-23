@@ -1,0 +1,2 @@
+s1(24Jul2026:15:19:39):  xrun -64bit -clean -compile rtl/mux_2x1.v rtl/mux_4x1.v rtl/inst_dec.v rtl/imm_gen.v rtl/br_cond.v rtl/pc.v rtl/reg_file.v -l logs/simple_rtl_compile.log 
+s2(24Jul2026:16:05:19):  xrun -64bit -clean -access +rwc -f filelists/inst_dec_unit.f -top tb_inst_dec +SEED=1 -l logs/inst_dec_seed_1.log 

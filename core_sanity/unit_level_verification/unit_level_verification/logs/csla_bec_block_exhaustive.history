@@ -1,0 +1,1 @@
+s1(24Jul2026:17:20:01):  xrun -64bit -clean -access +rwc -f filelists/csla_bec_block_unit.f -top tb_csla_bec_block -l logs/csla_bec_block_exhaustive.log 

@@ -1,0 +1,1 @@
+s1(30Jul2026:13:04:46):  xrun -64bit -clean -sv -access +rwc -f processor_integration/filelists/p09_mret_trap_return.f -top tb_p09_mret_trap_return -l processor_integration/logs/current_regression/p09_mret_trap_return.log 
