@@ -1,0 +1,88 @@
+xrun(64): 22.09-s003: (c) Copyright 1995-2022 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	22.09-s003: Started on Dec 31, 2026 at 12:37:28 IST
+xrun
+	-64bit
+	reg_file.v
+	tb_reg_file.v
+	-top tb_reg_file
+	-access +rwc
+	-input reg_file_20261231_123728_22777_probe.tcl
+	-coverage all
+	-covtest reg_file_20261231_123728_22777
+	-l /home/pranav_j/Pranav_Task/04_reg_file/reg_file_20261231_123728_22777.log
+file: reg_file.v
+	module worklib.reg_file:v
+		errors: 0, warnings: 0
+file: tb_reg_file.v
+	module worklib.tb_reg_file:v
+		errors: 0, warnings: 0
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+	Top level design units:
+		tb_reg_file
+
+	Extracting FSMs for coverage:
+		worklib.reg_file
+		worklib.tb_reg_file
+	Total FSMs extracted = 0
+	Building instance overlay tables: .................... Done
+	Enabling instrumentation for coverage types: block expression FSM toggle functional
+xmelab: *W,COVDCL: By default expression coverage is scored only for Verilog logical operators (|| and &&) and VHDL logical operators (OR, AND, NOR, and NAND), and is scored only in condition expressions. To score coverage for other operators and for expressions in other statements, use the "set_expr_coverable_operators" and "set_expr_coverable_statements" coverage configuration file commands with suitable options at elaboration.
+	Generating native compiled code:
+		worklib.reg_file:v <0x60c5bf2c>
+			streams:   4, words:  3291
+		worklib.tb_reg_file:v <0x1cb1edde>
+			streams:  13, words: 40875
+    reg [31:0] reg_mem [1:31];
+                     |
+xmelab: *W,COVMDD (./reg_file.v,13|21): Toggle coverage for bit, logic, reg, wire, enum and struct multi-dimensional static arrays and vectors is not supported by default. To enable toggle coverage for enum multi-dimensional static arrays specify 'set_toggle_scoring -sv_enum enable_mda' and for other multi-dimensional static arrays, specify 'set_toggle_scoring -sv_mda [<max_bit_base2_exponent>] [-sv_mda_of_struct]' ccf command in the coverage configuration file.
+    integer i;
+            |
+xmelab: *W,COVUTA (./reg_file.v,14|12): Toggle coverage is not supported for SystemVerilog integer, real, string, dynamic array, sparse memory and reference ports. It is also not supported for VHDL multi-dimensional array and array of record. There may also be other such objects in the design.
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 2       2
+		Registers:              37      37
+		Scalar wires:            3       -
+		Vectored wires:          6       -
+		Always blocks:           3       3
+		Initial blocks:          1       1
+		Pseudo assignments:      7       7
+		Simulation timescale:  1fs
+	Writing initial simulation snapshot: worklib.tb_reg_file:v
+Loading snapshot worklib.tb_reg_file:v .................... Done
+xcelium> source /home/install/XCELIUM2209/tools/xcelium/files/xmsimrc
+xcelium> database -open waves -shm -into /home/pranav_j/Pranav_Task/04_reg_file/reg_file_20261231_123728_22777.shm -default
+Created default SHM database waves
+xcelium> probe -create -database waves tb_reg_file -all -depth all
+Created probe 1
+xcelium> run
+             Initial reset readback cycles=32 failed=0
+     Write timing and x0 protection cycles=32 failed=0
+        All 1024 read address pairs cycles=1024 failed=0
+                    Disabled writes cycles=32 failed=0
+       Walking one at every address cycles=1024 failed=0
+       Overwrite with distinct data cycles=32 failed=0
+                     Data retention cycles=32 failed=0
+      Synchronous reset beats write cycles=1 failed=0
+          All registers after reset cycles=32 failed=0
+                     Random traffic cycles=10000 failed=0
+                     Final readback cycles=32 failed=0
+CYCLES=12273 FAILED_CYCLES=0 CHECKS=49092 PASSED=49092 FAILED=0
+FINAL RESULT : PASS
+Simulation complete via $finish(1) at time 122736 NS + 0
+./tb_reg_file.v:142         $finish;
+xcelium> exit
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  tb_reg_file(tb_reg_file)
+  scope    :  scope
+  testname :  reg_file_20261231_123728_22777
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_6e98af1d_00000000.ucm
+  data               :  ./cov_work/scope/reg_file_20261231_123728_22777/icc_6e98af1d_00000000.ucd
+TOOL:	xrun(64)	22.09-s003: Exiting on Dec 31, 2026 at 12:37:37 IST  (total: 00:00:09)

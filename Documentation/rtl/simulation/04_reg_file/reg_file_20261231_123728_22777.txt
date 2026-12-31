@@ -1,0 +1,13 @@
+             Initial reset readback cycles=32 failed=0
+     Write timing and x0 protection cycles=32 failed=0
+        All 1024 read address pairs cycles=1024 failed=0
+                    Disabled writes cycles=32 failed=0
+       Walking one at every address cycles=1024 failed=0
+       Overwrite with distinct data cycles=32 failed=0
+                     Data retention cycles=32 failed=0
+      Synchronous reset beats write cycles=1 failed=0
+          All registers after reset cycles=32 failed=0
+                     Random traffic cycles=10000 failed=0
+                     Final readback cycles=32 failed=0
+CYCLES=12273 FAILED_CYCLES=0 CHECKS=49092 PASSED=49092 FAILED=0
+FINAL RESULT : PASS
