@@ -1,0 +1,585 @@
+hal(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+hal: Options:   -cdslib /home/ragesh/Documents/vlsid/simulation/adder_unit/cds.lib -logfile hal.log worklib.tb_adder_unit:module.
+hal: Snapshot:  worklib.tb_adder_unit:module.
+hal: Workspace: /home/ragesh/Documents/vlsid/simulation/adder_unit.
+hal: Date: Thu Dec 31 12:23:50 IST 2026.
+
+hal: Running on elaborated SNAPSHOT.....
+
+  ==========================================================================
+Performing lint checks 
+
+halcheck(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+visadev(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+`timescale 1ns/1fs
+|
+halcheck: *N,CDNOTE (./tb_adder_unit.v,1|0): The compiler directive '`timescale' is used in the RTL.
+                        "[PASS] %-30s a=%08h b=%08h sub=%b expected=%08h actual=%08h",
+|
+halcheck: *W,MAXLEN (./tb_adder_unit.v,64|0): The HDL source line is 86 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_adder_unit.v,124|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_adder_unit.v,126|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("------------------------------------------------------------");
+|
+halcheck: *W,MAXLEN (./tb_adder_unit.v,335|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("------------------------------------------------------------");
+|
+halcheck: *W,MAXLEN (./tb_adder_unit.v,340|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_adder_unit.v,367|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_adder_unit.v,369|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_adder_unit.v,376|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+module tb_adder_unit;
+|
+halcheck: *W,NEEDIO (./tb_adder_unit.v,3|0): Top-level module 'tb_adder_unit' has no inputs/outputs/inouts.
+    wire [31:0] result;
+|
+halcheck: *W,STYVAL (./tb_adder_unit.v,9|0): Numeric value '31' used for identifier 'result'. Use constants to avoid portability issues.
+    reg  [31:0] a;
+|
+halcheck: *W,STYVAL (./tb_adder_unit.v,5|0): Numeric value '31' used for identifier 'a'. Use constants to avoid portability issues.
+    reg  [31:0] b;
+|
+halcheck: *W,STYVAL (./tb_adder_unit.v,6|0): Numeric value '31' used for identifier 'b'. Use constants to avoid portability issues.
+    reg [31:0] random_a;
+|
+halcheck: *W,STYVAL (./tb_adder_unit.v,21|0): Numeric value '31' used for identifier 'random_a'. Use constants to avoid portability issues.
+    reg [31:0] random_b;
+|
+halcheck: *W,STYVAL (./tb_adder_unit.v,22|0): Numeric value '31' used for identifier 'random_b'. Use constants to avoid portability issues.
+    reg [31:0] expected_result;
+|
+halcheck: *W,STYVAL (./tb_adder_unit.v,24|0): Numeric value '31' used for identifier 'expected_result'. Use constants to avoid portability issues.
+    initial begin
+|
+halcheck: *W,NOBLKN (./tb_adder_unit.v,102|0): Each block should be labeled with a meaningful name.
+        if ($value$plusargs("SEED=%d", initial_seed))
+|
+halcheck: *W,NBGEND (./tb_adder_unit.v,117|0): Missing begin/end statement in the 'if' block.
+        if ($value$plusargs("SEED=%d", initial_seed))
+|
+halcheck: *W,CONDSZ (./tb_adder_unit.v,117|0): Expression in condition does not result in a single bit value in module/design-unit tb_adder_unit.
+        if ($value$plusargs("SEED=%d", initial_seed))
+|
+halcheck: *W,BADSYS (./tb_adder_unit.v,117|0): System task $value$plusargs in module 'tb_adder_unit' is ignored.
+            $display("Using command-line seed: %0d", initial_seed);
+|
+halcheck: *W,BADSYS (./tb_adder_unit.v,118|0): System task $display in module 'tb_adder_unit' is ignored.
+            $display("Using default seed: %0d", initial_seed);
+|
+halcheck: *W,BADSYS (./tb_adder_unit.v,120|0): System task $display in module 'tb_adder_unit' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_adder_unit.v,124|0): System task $display in module 'tb_adder_unit' is ignored.
+        $display(" ADDER_UNIT ADD/SUB UNIT VERIFICATION");
+|
+halcheck: *W,BADSYS (./tb_adder_unit.v,125|0): System task $display in module 'tb_adder_unit' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_adder_unit.v,126|0): System task $display in module 'tb_adder_unit' is ignored.
+        check_operation(
+|
+halcheck: *W,NEQPRM (./tb_adder_unit.v,131|0): Size mismatch between formal 'test_name' and actual '"ADD_ZERO_ZERO"' parameters of function 'check_operation'.
+halcheck: (./tb_adder_unit.v,43): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_adder_unit.v,133): Actual parameter '"ADD_ZERO_ZERO"' is of 104 bit(s).
+halcheck: (./tb_adder_unit.v,131): Actual parameter will be padded with 280 bit(s).
+        check_operation(
+|
+halcheck: *W,NEQPRM (./tb_adder_unit.v,136|0): Size mismatch between formal 'test_name' and actual '"ADD_ONE_ONE"' parameters of function 'check_operation'.
+halcheck: (./tb_adder_unit.v,43): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_adder_unit.v,138): Actual parameter '"ADD_ONE_ONE"' is of 88 bit(s).
+halcheck: (./tb_adder_unit.v,136): Actual parameter will be padded with 296 bit(s).
+        check_operation(
+|
+halcheck: *W,NEQPRM (./tb_adder_unit.v,141|0): Size mismatch between formal 'test_name' and actual '"ADD_ZERO_ONE"' parameters of function 'check_operation'.
+halcheck: (./tb_adder_unit.v,43): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_adder_unit.v,143): Actual parameter '"ADD_ZERO_ONE"' is of 96 bit(s).
+halcheck: (./tb_adder_unit.v,141): Actual parameter will be padded with 288 bit(s).
+        check_operation(
+|
+halcheck: *W,NEQPRM (./tb_adder_unit.v,146|0): Size mismatch between formal 'test_name' and actual '"ADD_ONE_ZERO"' parameters of function 'check_operation'.
+halcheck: (./tb_adder_unit.v,43): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_adder_unit.v,148): Actual parameter '"ADD_ONE_ZERO"' is of 96 bit(s).
+halcheck: (./tb_adder_unit.v,146): Actual parameter will be padded with 288 bit(s).
+        check_operation(
+|
+halcheck: *W,NEQPRM (./tb_adder_unit.v,154|0): Size mismatch between formal 'test_name' and actual '"ADD_WRAP_MAX_PLUS_O...' parameters of function 'check_operation'.
+halcheck: (./tb_adder_unit.v,43): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_adder_unit.v,156): Actual parameter '"ADD_WRAP_MAX_PLUS_O...' is of 168 bit(s).
+halcheck: (./tb_adder_unit.v,154): Actual parameter will be padded with 216 bit(s).
+        check_operation(
+|
+halcheck: *W,NEQPRM (./tb_adder_unit.v,159|0): Size mismatch between formal 'test_name' and actual '"ADD_MAX_PLUS_MAX"' parameters of function 'check_operation'.
+halcheck: (./tb_adder_unit.v,43): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_adder_unit.v,161): Actual parameter '"ADD_MAX_PLUS_MAX"' is of 128 bit(s).
+halcheck: (./tb_adder_unit.v,159): Actual parameter will be padded with 256 bit(s).
+        check_operation(
+|
+halcheck: *W,NEQPRM (./tb_adder_unit.v,164|0): Size mismatch between formal 'test_name' and actual '"ADD_MAX_POS_PLUS_ON...' parameters of function 'check_operation'.
+halcheck: (./tb_adder_unit.v,43): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_adder_unit.v,166): Actual parameter '"ADD_MAX_POS_PLUS_ON...' is of 160 bit(s).
+halcheck: (./tb_adder_unit.v,164): Actual parameter will be padded with 224 bit(s).
+        check_operation(
+|
+halcheck: *W,NEQPRM (./tb_adder_unit.v,169|0): Size mismatch between formal 'test_name' and actual '"ADD_MIN_NEG_PLUS_MI...' parameters of function 'check_operation'.
+halcheck: (./tb_adder_unit.v,43): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_adder_unit.v,171): Actual parameter '"ADD_MIN_NEG_PLUS_MI...' is of 192 bit(s).
+halcheck: (./tb_adder_unit.v,169): Actual parameter will be padded with 192 bit(s).
+        check_operation(
+|
+halcheck: *W,NEQPRM (./tb_adder_unit.v,174|0): Size mismatch between formal 'test_name' and actual '"ADD_MIN_NEG_MAX_POS...' parameters of function 'check_operation'.
+halcheck: (./tb_adder_unit.v,43): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_adder_unit.v,176): Actual parameter '"ADD_MIN_NEG_MAX_POS...' is of 152 bit(s).
+halcheck: (./tb_adder_unit.v,174): Actual parameter will be padded with 232 bit(s).
+        check_operation(
+|
+halcheck: *W,NEQPRM (./tb_adder_unit.v,182|0): Size mismatch between formal 'test_name' and actual '"ADD_COMPLEMENT_PATT...' parameters of function 'check_operation'.
+halcheck: (./tb_adder_unit.v,43): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_adder_unit.v,184): Actual parameter '"ADD_COMPLEMENT_PATT...' is of 184 bit(s).
+halcheck: (./tb_adder_unit.v,182): Actual parameter will be padded with 200 bit(s).
+        check_operation(
+|
+halcheck: *W,NEQPRM (./tb_adder_unit.v,187|0): Size mismatch between formal 'test_name' and actual '"ADD_ALT_A_ALT_A"' parameters of function 'check_operation'.
+halcheck: (./tb_adder_unit.v,43): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_adder_unit.v,189): Actual parameter '"ADD_ALT_A_ALT_A"' is of 120 bit(s).
+halcheck: (./tb_adder_unit.v,187): Actual parameter will be padded with 264 bit(s).
+        check_operation(
+|
+halcheck: *W,NEQPRM (./tb_adder_unit.v,192|0): Size mismatch between formal 'test_name' and actual '"ADD_ALT_5_ALT_5"' parameters of function 'check_operation'.
+halcheck: (./tb_adder_unit.v,43): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_adder_unit.v,194): Actual parameter '"ADD_ALT_5_ALT_5"' is of 120 bit(s).
+halcheck: (./tb_adder_unit.v,192): Actual parameter will be padded with 264 bit(s).
+        check_operation(
+|
+halcheck: *W,NEQPRM (./tb_adder_unit.v,197|0): Size mismatch between formal 'test_name' and actual '"ADD_ARBITRARY_1"' parameters of function 'check_operation'.
+halcheck: (./tb_adder_unit.v,43): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_adder_unit.v,199): Actual parameter '"ADD_ARBITRARY_1"' is of 120 bit(s).
+halcheck: (./tb_adder_unit.v,197): Actual parameter will be padded with 264 bit(s).
+        check_operation(
+|
+halcheck: *W,NEQPRM (./tb_adder_unit.v,202|0): Size mismatch between formal 'test_name' and actual '"ADD_ARBITRARY_2"' parameters of function 'check_operation'.
+halcheck: (./tb_adder_unit.v,43): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_adder_unit.v,204): Actual parameter '"ADD_ARBITRARY_2"' is of 120 bit(s).
+halcheck: (./tb_adder_unit.v,202): Actual parameter will be padded with 264 bit(s).
+        check_operation(
+|
+halcheck: *W,NEQPRM (./tb_adder_unit.v,210|0): Size mismatch between formal 'test_name' and actual '"ADD_CARRY_BIT3"' parameters of function 'check_operation'.
+halcheck: (./tb_adder_unit.v,43): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_adder_unit.v,212): Actual parameter '"ADD_CARRY_BIT3"' is of 112 bit(s).
+halcheck: (./tb_adder_unit.v,210): Actual parameter will be padded with 272 bit(s).
+        check_operation(
+|
+halcheck: *W,NEQPRM (./tb_adder_unit.v,215|0): Size mismatch between formal 'test_name' and actual '"ADD_CARRY_BIT7"' parameters of function 'check_operation'.
+halcheck: (./tb_adder_unit.v,43): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_adder_unit.v,217): Actual parameter '"ADD_CARRY_BIT7"' is of 112 bit(s).
+halcheck: (./tb_adder_unit.v,215): Actual parameter will be padded with 272 bit(s).
+        check_operation(
+|
+halcheck: *W,NEQPRM (./tb_adder_unit.v,220|0): Size mismatch between formal 'test_name' and actual '"ADD_CARRY_BIT15"' parameters of function 'check_operation'.
+halcheck: (./tb_adder_unit.v,43): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_adder_unit.v,222): Actual parameter '"ADD_CARRY_BIT15"' is of 120 bit(s).
+halcheck: (./tb_adder_unit.v,220): Actual parameter will be padded with 264 bit(s).
+        check_operation(
+|
+halcheck: *W,NEQPRM (./tb_adder_unit.v,225|0): Size mismatch between formal 'test_name' and actual '"ADD_CARRY_BIT23"' parameters of function 'check_operation'.
+halcheck: (./tb_adder_unit.v,43): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_adder_unit.v,227): Actual parameter '"ADD_CARRY_BIT23"' is of 120 bit(s).
+halcheck: (./tb_adder_unit.v,225): Actual parameter will be padded with 264 bit(s).
+        check_operation(
+|
+halcheck: *W,NEQPRM (./tb_adder_unit.v,230|0): Size mismatch between formal 'test_name' and actual '"ADD_CARRY_BIT27"' parameters of function 'check_operation'.
+halcheck: (./tb_adder_unit.v,43): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_adder_unit.v,232): Actual parameter '"ADD_CARRY_BIT27"' is of 120 bit(s).
+halcheck: (./tb_adder_unit.v,230): Actual parameter will be padded with 264 bit(s).
+        check_operation(
+|
+halcheck: *W,NEQPRM (./tb_adder_unit.v,238|0): Size mismatch between formal 'test_name' and actual '"SUB_ZERO_ZERO"' parameters of function 'check_operation'.
+halcheck: (./tb_adder_unit.v,43): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_adder_unit.v,240): Actual parameter '"SUB_ZERO_ZERO"' is of 104 bit(s).
+halcheck: (./tb_adder_unit.v,238): Actual parameter will be padded with 280 bit(s).
+        check_operation(
+|
+halcheck: *W,NEQPRM (./tb_adder_unit.v,243|0): Size mismatch between formal 'test_name' and actual '"SUB_EQUAL_ONE"' parameters of function 'check_operation'.
+halcheck: (./tb_adder_unit.v,43): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_adder_unit.v,245): Actual parameter '"SUB_EQUAL_ONE"' is of 104 bit(s).
+halcheck: (./tb_adder_unit.v,243): Actual parameter will be padded with 280 bit(s).
+        check_operation(
+|
+halcheck: *W,NEQPRM (./tb_adder_unit.v,248|0): Size mismatch between formal 'test_name' and actual '"SUB_EQUAL_PATTERN"' parameters of function 'check_operation'.
+halcheck: (./tb_adder_unit.v,43): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_adder_unit.v,250): Actual parameter '"SUB_EQUAL_PATTERN"' is of 136 bit(s).
+halcheck: (./tb_adder_unit.v,248): Actual parameter will be padded with 248 bit(s).
+        check_operation(
+|
+halcheck: *W,NEQPRM (./tb_adder_unit.v,253|0): Size mismatch between formal 'test_name' and actual '"SUB_TWO_MINUS_ONE"' parameters of function 'check_operation'.
+halcheck: (./tb_adder_unit.v,43): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_adder_unit.v,255): Actual parameter '"SUB_TWO_MINUS_ONE"' is of 136 bit(s).
+halcheck: (./tb_adder_unit.v,253): Actual parameter will be padded with 248 bit(s).
+        check_operation(
+|
+halcheck: *W,NEQPRM (./tb_adder_unit.v,258|0): Size mismatch between formal 'test_name' and actual '"SUB_ONE_MINUS_ZERO"' parameters of function 'check_operation'.
+halcheck: (./tb_adder_unit.v,43): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_adder_unit.v,260): Actual parameter '"SUB_ONE_MINUS_ZERO"' is of 144 bit(s).
+halcheck: (./tb_adder_unit.v,258): Actual parameter will be padded with 240 bit(s).
+        check_operation(
+|
+halcheck: *W,NEQPRM (./tb_adder_unit.v,266|0): Size mismatch between formal 'test_name' and actual '"SUB_ZERO_MINUS_ONE"' parameters of function 'check_operation'.
+halcheck: (./tb_adder_unit.v,43): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_adder_unit.v,268): Actual parameter '"SUB_ZERO_MINUS_ONE"' is of 144 bit(s).
+halcheck: (./tb_adder_unit.v,266): Actual parameter will be padded with 240 bit(s).
+        check_operation(
+|
+halcheck: *W,NEQPRM (./tb_adder_unit.v,271|0): Size mismatch between formal 'test_name' and actual '"SUB_ZERO_MINUS_MAX"' parameters of function 'check_operation'.
+halcheck: (./tb_adder_unit.v,43): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_adder_unit.v,273): Actual parameter '"SUB_ZERO_MINUS_MAX"' is of 144 bit(s).
+halcheck: (./tb_adder_unit.v,271): Actual parameter will be padded with 240 bit(s).
+        check_operation(
+|
+halcheck: *W,NEQPRM (./tb_adder_unit.v,276|0): Size mismatch between formal 'test_name' and actual '"SUB_MIN_NEG_MINUS_O...' parameters of function 'check_operation'.
+halcheck: (./tb_adder_unit.v,43): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_adder_unit.v,278): Actual parameter '"SUB_MIN_NEG_MINUS_O...' is of 168 bit(s).
+halcheck: (./tb_adder_unit.v,276): Actual parameter will be padded with 216 bit(s).
+        check_operation(
+|
+halcheck: *W,NEQPRM (./tb_adder_unit.v,281|0): Size mismatch between formal 'test_name' and actual '"SUB_MAX_POS_MINUS_N...' parameters of function 'check_operation'.
+halcheck: (./tb_adder_unit.v,43): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_adder_unit.v,283): Actual parameter '"SUB_MAX_POS_MINUS_N...' is of 176 bit(s).
+halcheck: (./tb_adder_unit.v,281): Actual parameter will be padded with 208 bit(s).
+        check_operation(
+|
+halcheck: *W,NEQPRM (./tb_adder_unit.v,286|0): Size mismatch between formal 'test_name' and actual '"SUB_BOUNDARY_WRAP"' parameters of function 'check_operation'.
+halcheck: (./tb_adder_unit.v,43): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_adder_unit.v,288): Actual parameter '"SUB_BOUNDARY_WRAP"' is of 136 bit(s).
+halcheck: (./tb_adder_unit.v,286): Actual parameter will be padded with 248 bit(s).
+        check_operation(
+|
+halcheck: *W,NEQPRM (./tb_adder_unit.v,294|0): Size mismatch between formal 'test_name' and actual '"SUB_ALT_A_MINUS_ALT...' parameters of function 'check_operation'.
+halcheck: (./tb_adder_unit.v,43): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_adder_unit.v,296): Actual parameter '"SUB_ALT_A_MINUS_ALT...' is of 168 bit(s).
+halcheck: (./tb_adder_unit.v,294): Actual parameter will be padded with 216 bit(s).
+        check_operation(
+|
+halcheck: *W,NEQPRM (./tb_adder_unit.v,299|0): Size mismatch between formal 'test_name' and actual '"SUB_ALT_5_MINUS_ALT...' parameters of function 'check_operation'.
+halcheck: (./tb_adder_unit.v,43): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_adder_unit.v,301): Actual parameter '"SUB_ALT_5_MINUS_ALT...' is of 168 bit(s).
+halcheck: (./tb_adder_unit.v,299): Actual parameter will be padded with 216 bit(s).
+        check_operation(
+|
+halcheck: *W,NEQPRM (./tb_adder_unit.v,304|0): Size mismatch between formal 'test_name' and actual '"SUB_ARBITRARY_1"' parameters of function 'check_operation'.
+halcheck: (./tb_adder_unit.v,43): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_adder_unit.v,306): Actual parameter '"SUB_ARBITRARY_1"' is of 120 bit(s).
+halcheck: (./tb_adder_unit.v,304): Actual parameter will be padded with 264 bit(s).
+        check_operation(
+|
+halcheck: *W,NEQPRM (./tb_adder_unit.v,309|0): Size mismatch between formal 'test_name' and actual '"SUB_ARBITRARY_2"' parameters of function 'check_operation'.
+halcheck: (./tb_adder_unit.v,43): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_adder_unit.v,311): Actual parameter '"SUB_ARBITRARY_2"' is of 120 bit(s).
+halcheck: (./tb_adder_unit.v,309): Actual parameter will be padded with 264 bit(s).
+        check_operation(
+|
+halcheck: *W,NEQPRM (./tb_adder_unit.v,317|0): Size mismatch between formal 'test_name' and actual '"SUB_BORROW_NIBBLE"' parameters of function 'check_operation'.
+halcheck: (./tb_adder_unit.v,43): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_adder_unit.v,319): Actual parameter '"SUB_BORROW_NIBBLE"' is of 136 bit(s).
+halcheck: (./tb_adder_unit.v,317): Actual parameter will be padded with 248 bit(s).
+        check_operation(
+|
+halcheck: *W,NEQPRM (./tb_adder_unit.v,322|0): Size mismatch between formal 'test_name' and actual '"SUB_BORROW_BYTE"' parameters of function 'check_operation'.
+halcheck: (./tb_adder_unit.v,43): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_adder_unit.v,324): Actual parameter '"SUB_BORROW_BYTE"' is of 120 bit(s).
+halcheck: (./tb_adder_unit.v,322): Actual parameter will be padded with 264 bit(s).
+        check_operation(
+|
+halcheck: *W,NEQPRM (./tb_adder_unit.v,327|0): Size mismatch between formal 'test_name' and actual '"SUB_BORROW_HALFWORD...' parameters of function 'check_operation'.
+halcheck: (./tb_adder_unit.v,43): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_adder_unit.v,329): Actual parameter '"SUB_BORROW_HALFWORD...' is of 152 bit(s).
+halcheck: (./tb_adder_unit.v,327): Actual parameter will be padded with 232 bit(s).
+        $display("------------------------------------------------------------");
+|
+halcheck: *W,BADSYS (./tb_adder_unit.v,335|0): System task $display in module 'tb_adder_unit' is ignored.
+        $display(
+|
+halcheck: *W,BADSYS (./tb_adder_unit.v,336|0): System task $display in module 'tb_adder_unit' is ignored.
+        $display("------------------------------------------------------------");
+|
+halcheck: *W,BADSYS (./tb_adder_unit.v,340|0): System task $display in module 'tb_adder_unit' is ignored.
+            random_a   = $random(seed);
+|
+halcheck: *W,BADSYS (./tb_adder_unit.v,343|0): System task $random in module 'tb_adder_unit' is ignored.
+            random_b   = $random(seed);
+|
+halcheck: *W,BADSYS (./tb_adder_unit.v,344|0): System task $random in module 'tb_adder_unit' is ignored.
+            random_sub = $random(seed);
+|
+halcheck: *W,UEASTR (./tb_adder_unit.v,345|0): Unequal length operands in assignment in module/design-unit tb_adder_unit. Length of RHS is greater than LHS.
+halcheck: (./tb_adder_unit.v,345): LHS 'random_sub' (unsigned) - 1 bit(s), RHS '$random(seed)' (unsigned) - 32 bit(s). 31 most significant bit(s) will be lost.
+            random_sub = $random(seed);
+|
+halcheck: *W,BADSYS (./tb_adder_unit.v,345|0): System task $random in module 'tb_adder_unit' is ignored.
+            check_operation(
+|
+halcheck: *W,NEQPRM (./tb_adder_unit.v,347|0): Size mismatch between formal 'test_name' and actual '"RANDOM"' parameters of function 'check_operation'.
+halcheck: (./tb_adder_unit.v,43): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_adder_unit.v,351): Actual parameter '"RANDOM"' is of 48 bit(s).
+halcheck: (./tb_adder_unit.v,347): Actual parameter will be padded with 336 bit(s).
+        #1;
+|
+halcheck: *W,EMPSTM (./tb_adder_unit.v,363|0): Module 'tb_adder_unit' contains an empty statement.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_adder_unit.v,367|0): System task $display in module 'tb_adder_unit' is ignored.
+        $display(" ADDER_UNIT TEST SUMMARY");
+|
+halcheck: *W,BADSYS (./tb_adder_unit.v,368|0): System task $display in module 'tb_adder_unit' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_adder_unit.v,369|0): System task $display in module 'tb_adder_unit' is ignored.
+        $display("Directed tests : %0d", directed_count);
+|
+halcheck: *W,BADSYS (./tb_adder_unit.v,370|0): System task $display in module 'tb_adder_unit' is ignored.
+        $display("Random tests   : %0d", random_count);
+|
+halcheck: *W,BADSYS (./tb_adder_unit.v,371|0): System task $display in module 'tb_adder_unit' is ignored.
+        $display("Total tests    : %0d", test_count);
+|
+halcheck: *W,BADSYS (./tb_adder_unit.v,372|0): System task $display in module 'tb_adder_unit' is ignored.
+        $display("Pass count     : %0d", pass_count);
+|
+halcheck: *W,BADSYS (./tb_adder_unit.v,373|0): System task $display in module 'tb_adder_unit' is ignored.
+        $display("Fail count     : %0d", fail_count);
+|
+halcheck: *W,BADSYS (./tb_adder_unit.v,374|0): System task $display in module 'tb_adder_unit' is ignored.
+        $display("Initial seed   : %0d", initial_seed);
+|
+halcheck: *W,BADSYS (./tb_adder_unit.v,375|0): System task $display in module 'tb_adder_unit' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_adder_unit.v,376|0): System task $display in module 'tb_adder_unit' is ignored.
+            $display("[PASS] ADDER_UNIT UNIT SIGNOFF");
+|
+halcheck: *W,BADSYS (./tb_adder_unit.v,382|0): System task $display in module 'tb_adder_unit' is ignored.
+            $display("* TEST PASS *");
+|
+halcheck: *W,BADSYS (./tb_adder_unit.v,383|0): System task $display in module 'tb_adder_unit' is ignored.
+            $finish;
+|
+halcheck: *W,BADSYS (./tb_adder_unit.v,384|0): System task $finish in module 'tb_adder_unit' is ignored.
+            $display("[FAIL] ADDER_UNIT UNIT SIGNOFF");
+|
+halcheck: *W,BADSYS (./tb_adder_unit.v,387|0): System task $display in module 'tb_adder_unit' is ignored.
+            $display("* TEST FAIL *");
+|
+halcheck: *W,BADSYS (./tb_adder_unit.v,388|0): System task $display in module 'tb_adder_unit' is ignored.
+            $finish(1);
+|
+halcheck: *W,BADSYS (./tb_adder_unit.v,389|0): System task $finish in module 'tb_adder_unit' is ignored.
+        input [31:0] test_a;
+|
+halcheck: *W,STYVAL (./tb_adder_unit.v,40|0): Numeric value '31' used for identifier 'test_a'. Use constants to avoid portability issues.
+        input [31:0] test_b;
+|
+halcheck: *W,STYVAL (./tb_adder_unit.v,41|0): Numeric value '31' used for identifier 'test_b'. Use constants to avoid portability issues.
+        input [8*48-1:0] test_name;
+|
+halcheck: *W,STYVAL (./tb_adder_unit.v,43|0): Numeric value '8' used for identifier 'test_name'. Use constants to avoid portability issues.
+            #1;
+|
+halcheck: *W,EMPSTM (./tb_adder_unit.v,50|0): Module 'tb_adder_unit' contains an empty statement.
+            if (test_sub)
+|
+halcheck: *W,NBGEND (./tb_adder_unit.v,52|0): Missing begin/end statement in the 'if' block.
+                expected_result = test_a - test_b;
+|
+halcheck: *W,LRGOPR (./tb_adder_unit.v,53|0): Arithmetic or relational operation performed on large operands in module/design-unit tb_adder_unit.
+                expected_result = test_a + test_b;
+|
+halcheck: *W,LRGOPR (./tb_adder_unit.v,55|0): Arithmetic or relational operation performed on large operands in module/design-unit tb_adder_unit.
+            if (result === expected_result) begin
+|
+halcheck: *W,LRGOPR (./tb_adder_unit.v,59|0): Arithmetic or relational operation performed on large operands in module/design-unit tb_adder_unit.
+            if (result === expected_result) begin
+|
+halcheck: *E,METAEQ (./tb_adder_unit.v,59|0): In module 'tb_adder_unit', the === comparison operator is not supported.
+                if (test_count <= directed_count) begin
+|
+halcheck: *W,LRGOPR (./tb_adder_unit.v,62|0): Arithmetic or relational operation performed on large operands in module/design-unit tb_adder_unit.
+                    $display(
+|
+halcheck: *W,BADSYS (./tb_adder_unit.v,63|0): System task $display in module 'tb_adder_unit' is ignored.
+                $display(
+|
+halcheck: *W,BADSYS (./tb_adder_unit.v,77|0): System task $display in module 'tb_adder_unit' is ignored.
+                $display(
+|
+halcheck: *W,BADSYS (./tb_adder_unit.v,83|0): System task $display in module 'tb_adder_unit' is ignored.
+                $display(
+|
+halcheck: *W,BADSYS (./tb_adder_unit.v,90|0): System task $display in module 'tb_adder_unit' is ignored.
+            a   = test_a;
+|
+halcheck: *W,TSETGV (./tb_adder_unit.v,46|0): Task 'check_operation' in module 'tb_adder_unit' assigns a value to global variable 'a'.
+            b   = test_b;
+|
+halcheck: *W,TSETGV (./tb_adder_unit.v,47|0): Task 'check_operation' in module 'tb_adder_unit' assigns a value to global variable 'b'.
+            sub = test_sub;
+|
+halcheck: *W,TSETGV (./tb_adder_unit.v,48|0): Task 'check_operation' in module 'tb_adder_unit' assigns a value to global variable 'sub'.
+                expected_result = test_a - test_b;
+|
+halcheck: *W,TSETGV (./tb_adder_unit.v,53|0): Task 'check_operation' in module 'tb_adder_unit' assigns a value to global variable 'expected_result'.
+                expected_result = test_a + test_b;
+|
+halcheck: *W,TSETGV (./tb_adder_unit.v,55|0): Task 'check_operation' in module 'tb_adder_unit' assigns a value to global variable 'expected_result'.
+            test_count = test_count + 1;
+|
+halcheck: *W,TSETGV (./tb_adder_unit.v,57|0): Task 'check_operation' in module 'tb_adder_unit' assigns a value to global variable 'test_count'.
+            test_count = test_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_adder_unit.v,57|0): Task 'check_operation' in module 'tb_adder_unit' uses global variable 'test_count'.
+            if (result === expected_result) begin
+|
+halcheck: *W,TUSEGV (./tb_adder_unit.v,59|0): Task 'check_operation' in module 'tb_adder_unit' uses global variable 'result'.
+            if (result === expected_result) begin
+|
+halcheck: *W,TUSEGV (./tb_adder_unit.v,59|0): Task 'check_operation' in module 'tb_adder_unit' uses global variable 'expected_result'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TSETGV (./tb_adder_unit.v,60|0): Task 'check_operation' in module 'tb_adder_unit' assigns a value to global variable 'pass_count'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_adder_unit.v,60|0): Task 'check_operation' in module 'tb_adder_unit' uses global variable 'pass_count'.
+                if (test_count <= directed_count) begin
+|
+halcheck: *W,TUSEGV (./tb_adder_unit.v,62|0): Task 'check_operation' in module 'tb_adder_unit' uses global variable 'test_count'.
+                if (test_count <= directed_count) begin
+|
+halcheck: *W,TUSEGV (./tb_adder_unit.v,62|0): Task 'check_operation' in module 'tb_adder_unit' uses global variable 'directed_count'.
+                    $display(
+|
+halcheck: *W,TUSEGV (./tb_adder_unit.v,63|0): Task 'check_operation' in module 'tb_adder_unit' uses global variable 'expected_result'.
+                    $display(
+|
+halcheck: *W,TUSEGV (./tb_adder_unit.v,63|0): Task 'check_operation' in module 'tb_adder_unit' uses global variable 'result'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TSETGV (./tb_adder_unit.v,75|0): Task 'check_operation' in module 'tb_adder_unit' assigns a value to global variable 'fail_count'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_adder_unit.v,75|0): Task 'check_operation' in module 'tb_adder_unit' uses global variable 'fail_count'.
+                $display(
+|
+halcheck: *W,TUSEGV (./tb_adder_unit.v,77|0): Task 'check_operation' in module 'tb_adder_unit' uses global variable 'test_count'.
+                $display(
+|
+halcheck: *W,TUSEGV (./tb_adder_unit.v,90|0): Task 'check_operation' in module 'tb_adder_unit' uses global variable 'expected_result'.
+                $display(
+|
+halcheck: *W,TUSEGV (./tb_adder_unit.v,90|0): Task 'check_operation' in module 'tb_adder_unit' uses global variable 'result'.
+    adder_unit dut (
+|
+halcheck: *N,IDLENG (./tb_adder_unit.v,29|0): Identifier name 'dut' is not of appropriate length (4 to 16 characters).
+`timescale 1ns/1fs
+|
+halcheck: *N,CDNOTE (./adder_unit.v,1|0): The compiler directive '`timescale' is used in the RTL.
+module adder_unit (
+|
+halcheck: *N,PRTCNT (./adder_unit.v,5|0): Module/Entity 'adder_unit' contains '4' ports.
+halcheck: (./adder_unit.v,5): Number of Input ports: 3.
+halcheck: (./adder_unit.v,5): Number of Output ports: 1.
+    input  [31:0] a,
+|
+halcheck: *W,STYVAL (./adder_unit.v,6|0): Numeric value '31' used for identifier 'a'. Use constants to avoid portability issues.
+    input  [31:0] b,
+|
+halcheck: *W,STYVAL (./adder_unit.v,7|0): Numeric value '31' used for identifier 'b'. Use constants to avoid portability issues.
+    output [31:0] result
+|
+halcheck: *W,STYVAL (./adder_unit.v,9|0): Numeric value '31' used for identifier 'result'. Use constants to avoid portability issues.
+    wire [31:0] b_mod;
+|
+halcheck: *W,STYVAL (./adder_unit.v,12|0): Numeric value '31' used for identifier 'b_mod'. Use constants to avoid portability issues.
+    assign result = a + b_mod + sub;
+|
+halcheck: *W,LRGOPR (./adder_unit.v,17|0): Arithmetic or relational operation performed on large operands in module/design-unit dut.
+    assign result = a + b_mod + sub;
+|
+halcheck: *W,UELOPR (./adder_unit.v,17|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit dut.
+halcheck: (./adder_unit.v,17): LHS operand 'a + b_mod' is 32 bits, RHS operand 'sub' is 1 bits.
+halcheck: Total errors   = 1.
+halcheck: Total warnings = 124.
+
+  ==========================================================================
+Performing synthesizability checks 
+
+cfe64: 15.20.s086..-(): (c) Copyright 1995 - 2020 Cadence Design Systems, Inc.
+cfe64 Build : Mon Dec  7 22:53:08 IST 2020 ldvopt223
+halsynth: Loading design snapshot....
+halsynth: Traversing design hierarchy....
+    initial begin
+|
+halsynth: *W,INIUSP (./tb_adder_unit.v,102|0): Module tb_adder_unit has an initial block or a variable declaration assignment, which is ignored by synthesis tools.
+halsynth: Total errors   = 0.
+halsynth: Total warnings = 1.
+
+  ==========================================================================
+Performing structural checks 
+
+halstruct(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+visadev(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+    adder_unit dut (
+|
+halstruct: *E,UNCONI (./tb_adder_unit.v,29|0): Input port 'a' of entity/module 'adder_unit' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_adder_unit.dut'.
+halstruct: (./tb_adder_unit.v,29): 'a[31:0]' mapped to actual expression 'a' which is undriven.
+    adder_unit dut (
+|
+halstruct: *E,UNCONI (./tb_adder_unit.v,29|0): Input port 'b' of entity/module 'adder_unit' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_adder_unit.dut'.
+halstruct: (./tb_adder_unit.v,29): 'b[31:0]' mapped to actual expression 'b' which is undriven.
+    adder_unit dut (
+|
+halstruct: *E,UNCONI (./tb_adder_unit.v,29|0): Input port 'sub' of entity/module 'adder_unit' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_adder_unit.dut'.
+halstruct: (./tb_adder_unit.v,29): 'sub' mapped to actual expression 'sub' which is undriven.
+    adder_unit dut (
+|
+halstruct: *W,UNCONO (./tb_adder_unit.v,29|0): Port 'result' (which is being used as an output) of entity/module 'adder_unit' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_adder_unit.dut'.
+    assign result = a + b_mod + sub;
+|
+halstruct: *W,SYNPRT (./adder_unit.v,17|0): Output port 'result' is assigned asynchronously.
+module tb_adder_unit;
+|
+halstruct: *N,NUMDFF (./tb_adder_unit.v,3|0): Number of single-bit D flip-flops present in the hierarchy is 0.
+halstruct: Design facts generated in 'hal.design_facts'.
+halstruct: Total errors   = 3.
+halstruct: Total warnings = 2.
+
+  ==========================================================================
+
+Analysis summary :
+
+ Errors   : (4)
+  METAEQ (1)      UNCONI (3)     
+
+ Warnings : (127)
+  BADSYS (32)     CONDSZ (1)      EMPSTM (2)      INIUSP (1)     
+  LRGOPR (5)      MAXLEN (8)      NBGEND (2)      NEEDIO (1)     
+  NEQPRM (37)     NOBLKN (1)      STYVAL (13)     SYNPRT (1)     
+  TSETGV (8)      TUSEGV (12)     UEASTR (1)      UELOPR (1)     
+  UNCONO (1)     
+
+ Notes    : (5)
+  CDNOTE (2)      IDLENG (1)      NUMDFF (1)      PRTCNT (1)     
+
+Analysis complete.
+
+ ==========================================================================
+
+To analyze results, run following command :
+    ncbrowse -64bit -cdslib /home/ragesh/Documents/vlsid/simulation/adder_unit/cds.lib -sortby severity -sortby category -sortby tag hal.log
+

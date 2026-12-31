@@ -1,0 +1,73 @@
+ncsim(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+
+-------------------------------------
+Relinquished control to SimVision...
+ncsim> 
+ncsim> database -open waves -into waves.shm -default
+Created default SHM database waves
+ncsim> probe -create -shm tb_adder_unit.a tb_adder_unit.b tb_adder_unit.directed_count tb_adder_unit.expected_result tb_adder_unit.fail_count tb_adder_unit.i tb_adder_unit.initial_seed tb_adder_unit.pass_count tb_adder_unit.random_a tb_adder_unit.random_b tb_adder_unit.random_count tb_adder_unit.random_sub tb_adder_unit.result tb_adder_unit.seed tb_adder_unit.sub tb_adder_unit.test_count
+Created probe 1
+ncsim> run
+Using default seed: 1
+============================================================
+ ADDER_UNIT ADD/SUB UNIT VERIFICATION
+============================================================
+[PASS]                                    ADD_ZERO_ZERO a=00000000 b=00000000 sub=0 expected=00000000 actual=00000000
+[PASS]                                      ADD_ONE_ONE a=00000001 b=00000001 sub=0 expected=00000002 actual=00000002
+[PASS]                                     ADD_ZERO_ONE a=00000000 b=00000001 sub=0 expected=00000001 actual=00000001
+[PASS]                                     ADD_ONE_ZERO a=00000001 b=00000000 sub=0 expected=00000001 actual=00000001
+[PASS]                            ADD_WRAP_MAX_PLUS_ONE a=ffffffff b=00000001 sub=0 expected=00000000 actual=00000000
+[PASS]                                 ADD_MAX_PLUS_MAX a=ffffffff b=ffffffff sub=0 expected=fffffffe actual=fffffffe
+[PASS]                             ADD_MAX_POS_PLUS_ONE a=7fffffff b=00000001 sub=0 expected=80000000 actual=80000000
+[PASS]                         ADD_MIN_NEG_PLUS_MIN_NEG a=80000000 b=80000000 sub=0 expected=00000000 actual=00000000
+[PASS]                              ADD_MIN_NEG_MAX_POS a=80000000 b=7fffffff sub=0 expected=ffffffff actual=ffffffff
+[PASS]                          ADD_COMPLEMENT_PATTERNS a=aaaaaaaa b=55555555 sub=0 expected=ffffffff actual=ffffffff
+[PASS]                                  ADD_ALT_A_ALT_A a=aaaaaaaa b=aaaaaaaa sub=0 expected=55555554 actual=55555554
+[PASS]                                  ADD_ALT_5_ALT_5 a=55555555 b=55555555 sub=0 expected=aaaaaaaa actual=aaaaaaaa
+[PASS]                                  ADD_ARBITRARY_1 a=12345678 b=87654321 sub=0 expected=99999999 actual=99999999
+[PASS]                                  ADD_ARBITRARY_2 a=deadbeef b=cafebabe sub=0 expected=a9ac79ad actual=a9ac79ad
+[PASS]                                   ADD_CARRY_BIT3 a=0000000f b=00000001 sub=0 expected=00000010 actual=00000010
+[PASS]                                   ADD_CARRY_BIT7 a=000000ff b=00000001 sub=0 expected=00000100 actual=00000100
+[PASS]                                  ADD_CARRY_BIT15 a=0000ffff b=00000001 sub=0 expected=00010000 actual=00010000
+[PASS]                                  ADD_CARRY_BIT23 a=00ffffff b=00000001 sub=0 expected=01000000 actual=01000000
+[PASS]                                  ADD_CARRY_BIT27 a=0fffffff b=00000001 sub=0 expected=10000000 actual=10000000
+[PASS]                                    SUB_ZERO_ZERO a=00000000 b=00000000 sub=1 expected=00000000 actual=00000000
+[PASS]                                    SUB_EQUAL_ONE a=00000001 b=00000001 sub=1 expected=00000000 actual=00000000
+[PASS]                                SUB_EQUAL_PATTERN a=12345678 b=12345678 sub=1 expected=00000000 actual=00000000
+[PASS]                                SUB_TWO_MINUS_ONE a=00000002 b=00000001 sub=1 expected=00000001 actual=00000001
+[PASS]                               SUB_ONE_MINUS_ZERO a=00000001 b=00000000 sub=1 expected=00000001 actual=00000001
+[PASS]                               SUB_ZERO_MINUS_ONE a=00000000 b=00000001 sub=1 expected=ffffffff actual=ffffffff
+[PASS]                               SUB_ZERO_MINUS_MAX a=00000000 b=ffffffff sub=1 expected=00000001 actual=00000001
+[PASS]                            SUB_MIN_NEG_MINUS_ONE a=80000000 b=00000001 sub=1 expected=7fffffff actual=7fffffff
+[PASS]                           SUB_MAX_POS_MINUS_NEG1 a=7fffffff b=ffffffff sub=1 expected=80000000 actual=80000000
+[PASS]                                SUB_BOUNDARY_WRAP a=80000000 b=7fffffff sub=1 expected=00000001 actual=00000001
+[PASS]                            SUB_ALT_A_MINUS_ALT_5 a=aaaaaaaa b=55555555 sub=1 expected=55555555 actual=55555555
+[PASS]                            SUB_ALT_5_MINUS_ALT_A a=55555555 b=aaaaaaaa sub=1 expected=aaaaaaab actual=aaaaaaab
+[PASS]                                  SUB_ARBITRARY_1 a=deadbeef b=cafebabe sub=1 expected=13af0431 actual=13af0431
+[PASS]                                  SUB_ARBITRARY_2 a=13579bdf b=2468ace0 sub=1 expected=eeeeeeff actual=eeeeeeff
+[PASS]                                SUB_BORROW_NIBBLE a=00000010 b=00000001 sub=1 expected=0000000f actual=0000000f
+[PASS]                                  SUB_BORROW_BYTE a=00000100 b=00000001 sub=1 expected=000000ff actual=000000ff
+[PASS]                              SUB_BORROW_HALFWORD a=00010000 b=00000001 sub=1 expected=0000ffff actual=0000ffff
+------------------------------------------------------------
+Starting 100000 random add/sub tests
+------------------------------------------------------------
+============================================================
+ ADDER_UNIT TEST SUMMARY
+============================================================
+Directed tests : 36
+Random tests   : 100000
+Total tests    : 100036
+Pass count     : 100036
+Fail count     : 0
+Initial seed   : 1
+============================================================
+[PASS] ADDER_UNIT UNIT SIGNOFF
+* TEST PASS *
+Simulation complete via $finish(1) at time 100037 NS + 0
+./tb_adder_unit.v:384             $finish;
+ncsim> ^C
+ncsim> exit
+...Regained control from SimVision
+-------------------------------------
+ncsim: Memory Usage - 38.6M program + 296.1M data = 334.7M total (338.3M Peak)
+ncsim: CPU Usage - 7.3s system + 3.8s user = 11.1s total (1404.6s, 0.8% cpu)
