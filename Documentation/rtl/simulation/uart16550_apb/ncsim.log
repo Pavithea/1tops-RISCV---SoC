@@ -1,0 +1,126 @@
+ncsim(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+
+-------------------------------------
+Relinquished control to SimVision...
+ncsim> 
+ncsim> database -open waves -into waves.shm -default
+Created default SHM database waves
+ncsim> probe -create -shm tb_uart16550_apb.PADDR tb_uart16550_apb.PCLK tb_uart16550_apb.PENABLE tb_uart16550_apb.PRDATA tb_uart16550_apb.PREADY tb_uart16550_apb.PRESETn tb_uart16550_apb.PSEL tb_uart16550_apb.PSLVERR tb_uart16550_apb.PWDATA tb_uart16550_apb.PWRITE tb_uart16550_apb.failed_tests tb_uart16550_apb.i tb_uart16550_apb.passed_tests tb_uart16550_apb.read_value tb_uart16550_apb.seed tb_uart16550_apb.total_tests tb_uart16550_apb.uart_cts_n tb_uart16550_apb.uart_dcd_n tb_uart16550_apb.uart_dsr_n tb_uart16550_apb.uart_dtr_n tb_uart16550_apb.uart_irq tb_uart16550_apb.uart_out1_n tb_uart16550_apb.uart_out2_n tb_uart16550_apb.uart_ri_n tb_uart16550_apb.uart_rts_n tb_uart16550_apb.uart_rxd tb_uart16550_apb.uart_txd
+Created probe 1
+ncsim> run
+
+====================================================
+       UART16550 APB TESTBENCH STARTED
+====================================================
+
+---- TEST 1: RESET AND DEFAULT VALUES ----
+[PASS] Default LCR = 8N1 | Actual=0x00000003 Expected=0x00000003 Mask=0x000000ff
+[PASS] Default IER = 0 | Actual=0x00000000 Expected=0x00000000 Mask=0x0000000f
+[PASS] Default MCR = 0 | Actual=0x00000000 Expected=0x00000000 Mask=0x0000001f
+[PASS] Default SCR = 0 | Actual=0x00000000 Expected=0x00000000 Mask=0x000000ff
+[PASS] Default DLL = 1 | Actual=0x00000001 Expected=0x00000001 Mask=0x000000ff
+[PASS] Default LSR THRE and TEMT | Actual=0x00000060 Expected=0x00000060 Mask=0x00000060
+[PASS] UART TX idle high | Actual=1 Expected=1
+[PASS] UART IRQ inactive after reset | Actual=0 Expected=0
+
+---- TEST 2: SCRATCH REGISTER ----
+[PASS] SCR write/read A5 | Actual=0x000000a5 Expected=0x000000a5 Mask=0x000000ff
+[PASS] SCR write/read 5A | Actual=0x0000005a Expected=0x0000005a Mask=0x000000ff
+
+---- TEST 3: LINE CONTROL REGISTER ----
+[PASS] LCR 5-bit configuration | Actual=0x00000000 Expected=0x00000000 Mask=0x000000ff
+[PASS] LCR 6-bit configuration | Actual=0x00000001 Expected=0x00000001 Mask=0x000000ff
+[PASS] LCR 7-bit configuration | Actual=0x00000002 Expected=0x00000002 Mask=0x000000ff
+[PASS] LCR 8-bit configuration | Actual=0x00000003 Expected=0x00000003 Mask=0x000000ff
+[PASS] CR parity and stop configuration | Actual=0x0000001b Expected=0x0000001b Mask=0x000000ff
+
+---- TEST 4: DLAB AND DIVISOR LATCH ----
+[PASS] Read DLL | Actual=0x00000034 Expected=0x00000034 Mask=0x000000ff
+[PASS] Read DLM | Actual=0x00000012 Expected=0x00000012 Mask=0x000000ff
+[PASS] IER unchanged after DLM write | Actual=0x00000000 Expected=0x00000000 Mask=0x0000000f
+
+---- TEST 5: INTERRUPT ENABLE REGISTER ----
+[PASS] IER all interrupt enables | Actual=0x0000000f Expected=0x0000000f Mask=0x0000000f
+[PASS] IER RDA and RLS enables | Actual=0x00000005 Expected=0x00000005 Mask=0x0000000f
+[PASS] IER cleared | Actual=0x00000000 Expected=0x00000000 Mask=0x0000000f
+
+---- TEST 6: FIFO CONTROL REGISTER ----
+[PASS] IIR FIFO bits disabled | Actual=0x00000001 Expected=0x00000001 Mask=0x000000c0
+[PASS] IIR FIFO bits enabled | Actual=0x000000c1 Expected=0x000000c1 Mask=0x000000c0
+[PASS] FCR trigger level 4 selected | Actual=0x000000c1 Expected=0x000000c1 Mask=0x000000c0
+[PASS] FCR trigger level 8 selected | Actual=0x000000c1 Expected=0x000000c1 Mask=0x000000c0
+[PASS] FCR trigger level 14 selected | Actual=0x000000c1 Expected=0x000000c1 Mask=0x000000c0
+[PASS] RX FIFO reset pulse deasserted | Actual=0 Expected=0
+[PASS] TX FIFO reset pulse deasserted | Actual=0 Expected=0
+
+---- TEST 7: MODEM CONTROL REGISTER ----
+[PASS] MCR write/read | Actual=0x0000000b Expected=0x0000000b Mask=0x0000001f
+[PASS] DTR active-low output | Actual=0 Expected=0
+[PASS] RTS active-low output | Actual=0 Expected=0
+[PASS] OUT1 active-low output | Actual=1 Expected=1
+[PASS] OUT2 active-low output | Actual=0 Expected=0
+[PASS] MCR loopback enabled | Actual=0x0000001f Expected=0x0000001f Mask=0x0000001f
+[PASS] easserted externally in loopback | Actual=1 Expected=1
+[PASS] easserted externally in loopback | Actual=1 Expected=1
+[PASS] easserted externally in loopback | Actual=1 Expected=1
+[PASS] easserted externally in loopback | Actual=1 Expected=1
+
+---- TEST 8: MODEM STATUS REGISTER ----
+[PASS] MSR current modem status | Actual=0x000000bb Expected=0x000000b0 Mask=0x000000f0
+[PASS] lta bits after modem transitions | Actual=0x000000bb Expected=0x0000000b Mask=0x0000000f
+[PASS] SR delta bits cleared after read | Actual=0x000000b0 Expected=0x00000000 Mask=0x0000000f
+[PASS] MSR TERI trailing-edge detection | Actual=0x000000b4 Expected=0x00000004 Mask=0x00000004
+
+---- TEST 9: LINE STATUS REGISTER ----
+[PASS] LSR no RX data and no errors | Actual=0x00000060 Expected=0x00000060 Mask=0x0000001f
+[PASS] LSR THRE set | Actual=1 Expected=1
+[PASS] LSR TEMT set | Actual=1 Expected=1
+
+---- TEST 10: THRE INTERRUPT ----
+[PASS] rupt asserted when TX FIFO empty | Actual=1 Expected=1
+[PASS] IIR reports THRE interrupt | Actual=0x000000c2 Expected=0x00000002 Mask=0x0000000f
+[PASS] e after disabling THRE interrupt | Actual=0 Expected=0
+
+---- TEST 11: READ-ONLY AND INVALID REGISTERS ----
+[PASS] LSR ignores write operation | Actual=0x00000060 Expected=0x00000060 Mask=0x0000001f
+[PASS] MSR ignores write operation | Actual=0x000000b0 Expected=0x000000b0 Mask=0x000000f0
+[PASS] FCR write updates FIFO enable | Actual=0x00000001 Expected=0x00000001 Mask=0x000000c0
+[PASS] Invalid address returns zero | Actual=0x00000000 Expected=0x00000000 Mask=0xffffffff
+
+---- TEST 12: RANDOM SCR REGISTER ACCESS ----
+[PASS] Random SCR read/write | Actual=0x00000025 Expected=0x00000025 Mask=0x000000ff
+[PASS] Random SCR read/write | Actual=0x000000cd Expected=0x000000cd Mask=0x000000ff
+[PASS] Random SCR read/write | Actual=0x00000055 Expected=0x00000055 Mask=0x000000ff
+[PASS] Random SCR read/write | Actual=0x0000003c Expected=0x0000003c Mask=0x000000ff
+[PASS] Random SCR read/write | Actual=0x00000060 Expected=0x00000060 Mask=0x000000ff
+[PASS] Random SCR read/write | Actual=0x000000a1 Expected=0x000000a1 Mask=0x000000ff
+[PASS] Random SCR read/write | Actual=0x00000059 Expected=0x00000059 Mask=0x000000ff
+[PASS] Random SCR read/write | Actual=0x00000016 Expected=0x00000016 Mask=0x000000ff
+[PASS] Random SCR read/write | Actual=0x0000003a Expected=0x0000003a Mask=0x000000ff
+[PASS] Random SCR read/write | Actual=0x00000099 Expected=0x00000099 Mask=0x000000ff
+[PASS] Random SCR read/write | Actual=0x00000057 Expected=0x00000057 Mask=0x000000ff
+[PASS] Random SCR read/write | Actual=0x00000035 Expected=0x00000035 Mask=0x000000ff
+[PASS] Random SCR read/write | Actual=0x0000006c Expected=0x0000006c Mask=0x000000ff
+[PASS] Random SCR read/write | Actual=0x00000053 Expected=0x00000053 Mask=0x000000ff
+[PASS] Random SCR read/write | Actual=0x0000000c Expected=0x0000000c Mask=0x000000ff
+[PASS] Random SCR read/write | Actual=0x0000006a Expected=0x0000006a Mask=0x000000ff
+[PASS] Random SCR read/write | Actual=0x000000c6 Expected=0x000000c6 Mask=0x000000ff
+[PASS] Random SCR read/write | Actual=0x00000002 Expected=0x00000002 Mask=0x000000ff
+[PASS] Random SCR read/write | Actual=0x000000cf Expected=0x000000cf Mask=0x000000ff
+[PASS] Random SCR read/write | Actual=0x000000e7 Expected=0x000000e7 Mask=0x000000ff
+
+====================================================
+           UART16550 APB TEST SUMMARY
+====================================================
+Total tests  : 72
+Passed tests : 72
+Failed tests : 0
+====================================================
+                 ALL TESTS PASSED
+====================================================
+Simulation complete via $finish(1) at time 3765 NS + 0
+./tb_uart16550_apb.v:769         $finish;
+ncsim> ^C
+ncsim> exit
+ncsim: Memory Usage - 38.6M program + 296.1M data = 334.7M total (338.3M Peak)
+ncsim: CPU Usage - 0.6s system + 0.3s user = 0.9s total (123.2s, 0.7% cpu)
