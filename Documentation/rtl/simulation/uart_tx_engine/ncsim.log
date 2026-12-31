@@ -1,0 +1,1593 @@
+ncsim(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+
+-------------------------------------
+Relinquished control to SimVision...
+ncsim> 
+ncsim> database -open waves -into waves.shm -default
+Created default SHM database waves
+ncsim> probe -create -shm tb_uart_tx_engine.baud_tick_x16 tb_uart_tx_engine.break_ctrl tb_uart_tx_engine.clk tb_uart_tx_engine.data_bits tb_uart_tx_engine.directed_count tb_uart_tx_engine.expected_bit tb_uart_tx_engine.expected_mask tb_uart_tx_engine.expected_parity tb_uart_tx_engine.fail_count tb_uart_tx_engine.fifo_empty tb_uart_tx_engine.fifo_rd_data tb_uart_tx_engine.fifo_rd_en tb_uart_tx_engine.frame_timeout tb_uart_tx_engine.i tb_uart_tx_engine.initial_seed tb_uart_tx_engine.j tb_uart_tx_engine.parity_en tb_uart_tx_engine.parity_even tb_uart_tx_engine.parity_stick tb_uart_tx_engine.pass_count tb_uart_tx_engine.random_count tb_uart_tx_engine.random_data tb_uart_tx_engine.rst_n tb_uart_tx_engine.seed tb_uart_tx_engine.stop_bits2 tb_uart_tx_engine.test_count tb_uart_tx_engine.test_data tb_uart_tx_engine.tick_div tb_uart_tx_engine.tx_busy tb_uart_tx_engine.tx_idle_line tb_uart_tx_engine.tx_serial tb_uart_tx_engine.word_len
+Created probe 1
+ncsim> run
+Using default seed: 1
+============================================================
+ UART TX ENGINE UNIT VERIFICATION
+============================================================
+[PASS] ASYNCHRONOUS_RESET
+[PASS] FIFO_EMPTY_IDLE
+[PASS]                                   8BIT_NO_PARITY FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                   8BIT_NO_PARITY TRANSMISSION_COMPLETE
+[PASS]                                   8BIT_NO_PARITY IDLE_LINE
+       DATA=a5 WORD_LENGTH=8 PARITY=0 STOPS=1
+[PASS]                                   5BIT_NO_PARITY FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                   5BIT_NO_PARITY TRANSMISSION_COMPLETE
+[PASS]                                   5BIT_NO_PARITY IDLE_LINE
+       DATA=1b WORD_LENGTH=5 PARITY=0 STOPS=1
+[PASS]                                   6BIT_NO_PARITY FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                   6BIT_NO_PARITY TRANSMISSION_COMPLETE
+[PASS]                                   6BIT_NO_PARITY IDLE_LINE
+       DATA=2d WORD_LENGTH=6 PARITY=0 STOPS=1
+[PASS]                                   7BIT_NO_PARITY FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                   7BIT_NO_PARITY TRANSMISSION_COMPLETE
+[PASS]                                   7BIT_NO_PARITY IDLE_LINE
+       DATA=55 WORD_LENGTH=7 PARITY=0 STOPS=1
+[PASS]                                 8BIT_NO_PARITY_2 FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                 8BIT_NO_PARITY_2 TRANSMISSION_COMPLETE
+[PASS]                                 8BIT_NO_PARITY_2 IDLE_LINE
+       DATA=96 WORD_LENGTH=8 PARITY=0 STOPS=1
+[PASS]                                 8BIT_EVEN_PARITY FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       PARITY_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                 8BIT_EVEN_PARITY TRANSMISSION_COMPLETE
+[PASS]                                 8BIT_EVEN_PARITY IDLE_LINE
+       DATA=a5 WORD_LENGTH=8 PARITY=1 STOPS=1
+[PASS]                                  8BIT_ODD_PARITY FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       PARITY_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                  8BIT_ODD_PARITY TRANSMISSION_COMPLETE
+[PASS]                                  8BIT_ODD_PARITY IDLE_LINE
+       DATA=a5 WORD_LENGTH=8 PARITY=1 STOPS=1
+[PASS]                               STICK_SPACE_PARITY FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       PARITY_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                               STICK_SPACE_PARITY TRANSMISSION_COMPLETE
+[PASS]                               STICK_SPACE_PARITY IDLE_LINE
+       DATA=3c WORD_LENGTH=8 PARITY=1 STOPS=1
+[PASS]                                STICK_MARK_PARITY FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       PARITY_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                STICK_MARK_PARITY TRANSMISSION_COMPLETE
+[PASS]                                STICK_MARK_PARITY IDLE_LINE
+       DATA=3c WORD_LENGTH=8 PARITY=1 STOPS=1
+[PASS]                               8BIT_TWO_STOP_BITS FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                               8BIT_TWO_STOP_BITS TRANSMISSION_COMPLETE
+[PASS]                               8BIT_TWO_STOP_BITS IDLE_LINE
+       DATA=c3 WORD_LENGTH=8 PARITY=0 STOPS=2
+[PASS]                            EVEN_PARITY_TWO_STOPS FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       PARITY_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                            EVEN_PARITY_TWO_STOPS TRANSMISSION_COMPLETE
+[PASS]                            EVEN_PARITY_TWO_STOPS IDLE_LINE
+       DATA=69 WORD_LENGTH=8 PARITY=1 STOPS=2
+[PASS]                                 5BIT_EVEN_PARITY FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       PARITY_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                 5BIT_EVEN_PARITY TRANSMISSION_COMPLETE
+[PASS]                                 5BIT_EVEN_PARITY IDLE_LINE
+       DATA=1f WORD_LENGTH=5 PARITY=1 STOPS=1
+[PASS]                                  6BIT_ODD_PARITY FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       PARITY_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                  6BIT_ODD_PARITY TRANSMISSION_COMPLETE
+[PASS]                                  6BIT_ODD_PARITY IDLE_LINE
+       DATA=2a WORD_LENGTH=6 PARITY=1 STOPS=1
+[PASS]                                 7BIT_EVEN_PARITY FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       PARITY_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                 7BIT_EVEN_PARITY TRANSMISSION_COMPLETE
+[PASS]                                 7BIT_EVEN_PARITY IDLE_LINE
+       DATA=55 WORD_LENGTH=7 PARITY=1 STOPS=1
+[PASS]                                   BREAK_ASSERTED expected=0 actual=0
+[PASS] BREAK_IDLE_STATUS
+[PASS]                                   BREAK_RELEASED expected=1 actual=1
+[PASS] BREAK_RELEASE_IDLE
+------------------------------------------------------------
+Starting 100 randomized UART frame tests
+------------------------------------------------------------
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=00 WORD_LENGTH=5 PARITY=0 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       PARITY_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=c6 WORD_LENGTH=8 PARITY=1 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       PARITY_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=7e WORD_LENGTH=6 PARITY=1 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=3c WORD_LENGTH=6 PARITY=0 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       PARITY_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=11 WORD_LENGTH=6 PARITY=1 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       PARITY_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=66 WORD_LENGTH=7 PARITY=1 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=c3 WORD_LENGTH=8 PARITY=0 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=a7 WORD_LENGTH=7 PARITY=0 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       PARITY_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=19 WORD_LENGTH=5 PARITY=1 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=e5 WORD_LENGTH=6 PARITY=0 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       PARITY_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=07 WORD_LENGTH=7 PARITY=1 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       PARITY_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=37 WORD_LENGTH=8 PARITY=1 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       PARITY_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=44 WORD_LENGTH=7 PARITY=1 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=22 WORD_LENGTH=8 PARITY=0 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=b0 WORD_LENGTH=7 PARITY=0 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=e7 WORD_LENGTH=7 PARITY=0 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=27 WORD_LENGTH=5 PARITY=0 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=e6 WORD_LENGTH=8 PARITY=0 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=7d WORD_LENGTH=6 PARITY=0 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=a9 WORD_LENGTH=7 PARITY=0 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       PARITY_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=f2 WORD_LENGTH=5 PARITY=1 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       PARITY_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=95 WORD_LENGTH=5 PARITY=1 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=e7 WORD_LENGTH=8 PARITY=0 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       PARITY_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=c9 WORD_LENGTH=8 PARITY=1 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       PARITY_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=0e WORD_LENGTH=7 PARITY=1 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=3f WORD_LENGTH=6 PARITY=0 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       PARITY_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=f3 WORD_LENGTH=7 PARITY=1 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=a9 WORD_LENGTH=6 PARITY=0 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       PARITY_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=13 WORD_LENGTH=7 PARITY=1 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=14 WORD_LENGTH=5 PARITY=0 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       PARITY_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=54 WORD_LENGTH=5 PARITY=1 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=e7 WORD_LENGTH=7 PARITY=0 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=22 WORD_LENGTH=8 PARITY=0 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=30 WORD_LENGTH=7 PARITY=0 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       PARITY_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=f8 WORD_LENGTH=5 PARITY=1 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       PARITY_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=da WORD_LENGTH=6 PARITY=1 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=a0 WORD_LENGTH=8 PARITY=0 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       PARITY_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=cd WORD_LENGTH=5 PARITY=1 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=ef WORD_LENGTH=7 PARITY=0 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       PARITY_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=77 WORD_LENGTH=7 PARITY=1 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       PARITY_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=4a WORD_LENGTH=6 PARITY=1 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=d9 WORD_LENGTH=5 PARITY=0 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=b4 WORD_LENGTH=7 PARITY=0 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=8e WORD_LENGTH=5 PARITY=0 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=b4 WORD_LENGTH=7 PARITY=0 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       PARITY_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=e0 WORD_LENGTH=5 PARITY=1 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=d8 WORD_LENGTH=7 PARITY=0 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=6d WORD_LENGTH=8 PARITY=0 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       PARITY_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=1d WORD_LENGTH=8 PARITY=1 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       PARITY_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=63 WORD_LENGTH=7 PARITY=1 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       PARITY_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=08 WORD_LENGTH=7 PARITY=1 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=e2 WORD_LENGTH=8 PARITY=0 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       PARITY_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=ac WORD_LENGTH=7 PARITY=1 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       PARITY_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=84 WORD_LENGTH=6 PARITY=1 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=78 WORD_LENGTH=8 PARITY=0 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       PARITY_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=9a WORD_LENGTH=8 PARITY=1 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=05 WORD_LENGTH=6 PARITY=0 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=1c WORD_LENGTH=5 PARITY=0 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=ad WORD_LENGTH=7 PARITY=0 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       PARITY_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=e3 WORD_LENGTH=7 PARITY=1 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       PARITY_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=45 WORD_LENGTH=8 PARITY=1 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=26 WORD_LENGTH=6 PARITY=0 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       PARITY_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=a4 WORD_LENGTH=6 PARITY=1 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       PARITY_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=cd WORD_LENGTH=5 PARITY=1 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=5c WORD_LENGTH=5 PARITY=0 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=97 WORD_LENGTH=6 PARITY=0 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=5a WORD_LENGTH=7 PARITY=0 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=aa WORD_LENGTH=7 PARITY=0 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       PARITY_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=c0 WORD_LENGTH=8 PARITY=1 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       PARITY_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=88 WORD_LENGTH=5 PARITY=1 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       PARITY_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=b8 WORD_LENGTH=7 PARITY=1 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=f2 WORD_LENGTH=5 PARITY=0 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       PARITY_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=8e WORD_LENGTH=6 PARITY=1 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       PARITY_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=cd WORD_LENGTH=5 PARITY=1 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       PARITY_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=da WORD_LENGTH=5 PARITY=1 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=7f WORD_LENGTH=6 PARITY=0 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=fd WORD_LENGTH=7 PARITY=0 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       PARITY_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=e1 WORD_LENGTH=8 PARITY=1 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=ba WORD_LENGTH=7 PARITY=0 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       PARITY_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=33 WORD_LENGTH=6 PARITY=1 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=3a WORD_LENGTH=8 PARITY=0 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=3b WORD_LENGTH=7 PARITY=0 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=36 WORD_LENGTH=5 PARITY=0 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       PARITY_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=f6 WORD_LENGTH=8 PARITY=1 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       PARITY_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=9f WORD_LENGTH=6 PARITY=1 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=fe WORD_LENGTH=6 PARITY=0 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       PARITY_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=7b WORD_LENGTH=8 PARITY=1 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       PARITY_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=18 WORD_LENGTH=6 PARITY=1 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=4e WORD_LENGTH=5 PARITY=0 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=07 WORD_LENGTH=6 PARITY=0 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       PARITY_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=ce WORD_LENGTH=7 PARITY=1 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       PARITY_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=12 WORD_LENGTH=6 PARITY=1 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       PARITY_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=2a WORD_LENGTH=8 PARITY=1 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       PARITY_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=61 WORD_LENGTH=6 PARITY=1 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       PARITY_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=b4 WORD_LENGTH=6 PARITY=1 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                       STOP_BIT_2 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=a5 WORD_LENGTH=5 PARITY=0 STOPS=2
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       PARITY_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=2c WORD_LENGTH=6 PARITY=1 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=18 WORD_LENGTH=7 PARITY=0 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=7c WORD_LENGTH=5 PARITY=0 STOPS=1
+[PASS]                                RANDOM_UART_FRAME FIFO_READ_ENABLE
+[PASS]                                        START_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=0 actual=0
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                         DATA_BIT expected=1 actual=1
+[PASS]                                       STOP_BIT_1 expected=1 actual=1
+[PASS]                                RANDOM_UART_FRAME TRANSMISSION_COMPLETE
+[PASS]                                RANDOM_UART_FRAME IDLE_LINE
+       DATA=61 WORD_LENGTH=7 PARITY=0 STOPS=1
+============================================================
+ UART_TX_ENGINE UNIT TEST SUMMARY
+============================================================
+Random tests   : 100
+Total tests    : 1443
+Pass count     : 1443
+Fail count     : 0
+Initial seed   : 1
+============================================================
+[PASS] UART_TX_ENGINE UNIT SIGNOFF
+* TEST PASS *
+Simulation complete via $finish(1) at time 352787 NS + 0
+./tb.v:917             $finish;
+ncsim> ^C
+ncsim> exit
+...Regained control from SimVision
+-------------------------------------
+ncsim: Memory Usage - 38.6M program + 300.3M data = 338.9M total (342.5M Peak)
+ncsim: CPU Usage - 0.4s system + 0.2s user = 0.6s total (94.9s, 0.7% cpu)

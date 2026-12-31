@@ -1,0 +1,1730 @@
+hal(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+hal: Options:   -cdslib /home/ragesh/Documents/vlsid/sim/uart_tx_engine/cds.lib -logfile hal.log worklib.tb_uart_tx_engine:module.
+hal: Snapshot:  worklib.tb_uart_tx_engine:module.
+hal: Workspace: /home/ragesh/Documents/vlsid/sim/uart_tx_engine.
+hal: Date: Thu Dec 31 15:47:35 IST 2026.
+
+hal: Running on elaborated SNAPSHOT.....
+
+  ==========================================================================
+Performing lint checks 
+
+halcheck(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+visadev(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+module tb_uart_tx_engine;
+|
+halcheck: *N,IDLENG (./tb.v,4|0): Identifier name 'tb_uart_tx_engine' is not of appropriate length (4 to 16 characters).
+`timescale 1ns/1fs
+|
+halcheck: *N,CDNOTE (./tb.v,2|0): The compiler directive '`timescale' is used in the RTL.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb.v,653|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb.v,655|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("------------------------------------------------------------");
+|
+halcheck: *W,MAXLEN (./tb.v,872|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("------------------------------------------------------------");
+|
+halcheck: *W,MAXLEN (./tb.v,877|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb.v,897|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb.v,899|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb.v,909|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+module tb_uart_tx_engine;
+|
+halcheck: *W,DIFFMN (./tb.v,4|0): Module name 'tb_uart_tx_engine' differs from file name 'tb.v'.
+module tb_uart_tx_engine;
+|
+halcheck: *W,NEEDIO (./tb.v,4|0): Top-level module 'tb_uart_tx_engine' has no inputs/outputs/inouts.
+    reg [1:0] word_len;
+|
+halcheck: *W,STYVAL (./tb.v,14|0): Numeric value '1' used for identifier 'word_len'. Use constants to avoid portability issues.
+    reg [7:0] fifo_rd_data;
+|
+halcheck: *W,STYVAL (./tb.v,21|0): Numeric value '7' used for identifier 'fifo_rd_data'. Use constants to avoid portability issues.
+    reg [7:0] test_data;
+|
+halcheck: *W,STYVAL (./tb.v,47|0): Numeric value '7' used for identifier 'test_data'. Use constants to avoid portability issues.
+    reg [7:0] expected_mask;
+|
+halcheck: *W,STYVAL (./tb.v,49|0): Numeric value '7' used for identifier 'expected_mask'. Use constants to avoid portability issues.
+    reg [7:0] random_data;
+|
+halcheck: *W,STYVAL (./tb.v,53|0): Numeric value '7' used for identifier 'random_data'. Use constants to avoid portability issues.
+    initial begin
+|
+halcheck: *W,NOBLKN (./tb.v,87|0): Each block should be labeled with a meaningful name.
+        forever #5 clk = ~clk;
+|
+halcheck: *W,SEPLIN (./tb.v,89|0): Use a separate line for each HDL statement.
+    initial begin
+|
+halcheck: *W,NOBLKN (./tb.v,98|0): Each block should be labeled with a meaningful name.
+        tick_div = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,99|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_tx_engine.
+        tick_div = 0;
+|
+halcheck: *W,INTTOB (./tb.v,99|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_tx_engine.
+        tick_div = 0;
+|
+halcheck: *W,TRUNCZ (./tb.v,99|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_tx_engine.
+        tick_div = 0;
+|
+halcheck: *W,REVROP (./tb.v,99|0): Register 'tick_div' is being read/assigned outside the process in which it was assigned using a blocking assignment.
+halcheck: (./tb.v,103): Assigned using blocking assignment in this process.
+        baud_tick_x16 = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,100|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_tx_engine.
+        baud_tick_x16 = 0;
+|
+halcheck: *W,INTTOB (./tb.v,100|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_tx_engine.
+        baud_tick_x16 = 0;
+|
+halcheck: *W,TRUNCZ (./tb.v,100|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_tx_engine.
+        baud_tick_x16 = 0;
+|
+halcheck: *W,REVROP (./tb.v,100|0): Register 'baud_tick_x16' is being read/assigned outside the process in which it was assigned using a blocking assignment.
+halcheck: (./tb.v,103): Assigned using blocking assignment in this process.
+    always @(negedge clk) begin
+|
+halcheck: *W,NOBLKN (./tb.v,103|0): Each block should be labeled with a meaningful name.
+            tick_div = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,105|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_tx_engine.
+            tick_div = 0;
+|
+halcheck: *W,BLKSQB (./tb.v,105|0): Blocking assignment encountered in a sequential block.
+            tick_div = 0;
+|
+halcheck: *W,INTTOB (./tb.v,105|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_tx_engine.
+            tick_div = 0;
+|
+halcheck: *W,TRUNCZ (./tb.v,105|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_tx_engine.
+            baud_tick_x16 = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,106|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_tx_engine.
+            baud_tick_x16 = 0;
+|
+halcheck: *W,BLKSQB (./tb.v,106|0): Blocking assignment encountered in a sequential block.
+            baud_tick_x16 = 0;
+|
+halcheck: *W,INTTOB (./tb.v,106|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_tx_engine.
+            baud_tick_x16 = 0;
+|
+halcheck: *W,TRUNCZ (./tb.v,106|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_tx_engine.
+            tick_div = ~tick_div;
+|
+halcheck: *W,BLKSQB (./tb.v,109|0): Blocking assignment encountered in a sequential block.
+            tick_div = ~tick_div;
+|
+halcheck: *W,RDBFAS (./tb.v,109|0): Register 'tick_div', assigned using blocking assignment, is being read before getting assigned.
+            baud_tick_x16 = tick_div;
+|
+halcheck: *W,BLKSQB (./tb.v,110|0): Blocking assignment encountered in a sequential block.
+    initial begin
+|
+halcheck: *W,NOBLKN (./tb.v,616|0): Each block should be labeled with a meaningful name.
+        rst_n = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,621|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_tx_engine.
+        rst_n = 0;
+|
+halcheck: *W,INTTOB (./tb.v,621|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_tx_engine.
+        rst_n = 0;
+|
+halcheck: *W,TRUNCZ (./tb.v,621|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_tx_engine.
+        baud_tick_x16 = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,623|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_tx_engine.
+        baud_tick_x16 = 0;
+|
+halcheck: *W,INTTOB (./tb.v,623|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_tx_engine.
+        baud_tick_x16 = 0;
+|
+halcheck: *W,TRUNCZ (./tb.v,623|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_tx_engine.
+        baud_tick_x16 = 0;
+|
+halcheck: *W,REVROP (./tb.v,623|0): Register 'baud_tick_x16' is being read/assigned outside the process in which it was assigned using a blocking assignment.
+halcheck: (./tb.v,103): Assigned using blocking assignment in this process.
+        stop_bits2 = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,626|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_tx_engine.
+        stop_bits2 = 0;
+|
+halcheck: *W,INTTOB (./tb.v,626|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_tx_engine.
+        stop_bits2 = 0;
+|
+halcheck: *W,TRUNCZ (./tb.v,626|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_tx_engine.
+        parity_en = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,628|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_tx_engine.
+        parity_en = 0;
+|
+halcheck: *W,INTTOB (./tb.v,628|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_tx_engine.
+        parity_en = 0;
+|
+halcheck: *W,TRUNCZ (./tb.v,628|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_tx_engine.
+        parity_even = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,629|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_tx_engine.
+        parity_even = 0;
+|
+halcheck: *W,INTTOB (./tb.v,629|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_tx_engine.
+        parity_even = 0;
+|
+halcheck: *W,TRUNCZ (./tb.v,629|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_tx_engine.
+        parity_stick = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,630|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_tx_engine.
+        parity_stick = 0;
+|
+halcheck: *W,INTTOB (./tb.v,630|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_tx_engine.
+        parity_stick = 0;
+|
+halcheck: *W,TRUNCZ (./tb.v,630|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_tx_engine.
+        break_ctrl = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,632|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_tx_engine.
+        break_ctrl = 0;
+|
+halcheck: *W,INTTOB (./tb.v,632|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_tx_engine.
+        break_ctrl = 0;
+|
+halcheck: *W,TRUNCZ (./tb.v,632|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_tx_engine.
+        fifo_rd_data = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,634|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_tx_engine.
+        fifo_rd_data = 0;
+|
+halcheck: *W,TRUNCZ (./tb.v,634|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_tx_engine.
+        fifo_empty = 1;
+|
+halcheck: *W,IMPDTC (./tb.v,635|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_tx_engine.
+        fifo_empty = 1;
+|
+halcheck: *W,INTTOB (./tb.v,635|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_tx_engine.
+        fifo_empty = 1;
+|
+halcheck: *W,TRUNCZ (./tb.v,635|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_tx_engine.
+        if ($value$plusargs("SEED=%d", initial_seed))
+|
+halcheck: *W,NBGEND (./tb.v,646|0): Missing begin/end statement in the 'if' block.
+        if ($value$plusargs("SEED=%d", initial_seed))
+|
+halcheck: *W,CONDSZ (./tb.v,646|0): Expression in condition does not result in a single bit value in module/design-unit tb_uart_tx_engine.
+        if ($value$plusargs("SEED=%d", initial_seed))
+|
+halcheck: *W,BADSYS (./tb.v,646|0): System task $value$plusargs in module 'tb_uart_tx_engine' is ignored.
+            $display("Using command-line seed: %0d", initial_seed);
+|
+halcheck: *W,BADSYS (./tb.v,647|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+            $display("Using default seed: %0d", initial_seed);
+|
+halcheck: *W,BADSYS (./tb.v,649|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb.v,653|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+        $display(" UART TX ENGINE UNIT VERIFICATION");
+|
+halcheck: *W,BADSYS (./tb.v,654|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb.v,655|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+        fifo_empty = 1;
+|
+halcheck: *W,IMPDTC (./tb.v,667|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_tx_engine.
+        fifo_empty = 1;
+|
+halcheck: *W,INTTOB (./tb.v,667|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_tx_engine.
+        fifo_empty = 1;
+|
+halcheck: *W,TRUNCZ (./tb.v,667|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_tx_engine.
+        repeat (5) @(posedge clk);
+|
+halcheck: *W,SEPLIN (./tb.v,669|0): Use a separate line for each HDL statement.
+        #1;
+|
+halcheck: *W,EMPSTM (./tb.v,671|0): Module 'tb_uart_tx_engine' contains an empty statement.
+        if ((fifo_rd_en === 1'b0) &&
+|
+halcheck: *E,METAEQ (./tb.v,675|0): In module 'tb_uart_tx_engine', the === comparison operator is not supported.
+            $display("[PASS] FIFO_EMPTY_IDLE");
+|
+halcheck: *W,BADSYS (./tb.v,682|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+            $display("[FAIL] FIFO_EMPTY_IDLE");
+|
+halcheck: *W,BADSYS (./tb.v,688|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+        check_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb.v,694|0): Size mismatch between formal 'test_name' and actual '"8BIT_NO_PARITY"' parameters of function 'check_uart_frame'.
+halcheck: (./tb.v,282): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb.v,701): Actual parameter '"8BIT_NO_PARITY"' is of 112 bit(s).
+halcheck: (./tb.v,694): Actual parameter will be padded with 272 bit(s).
+        check_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb.v,707|0): Size mismatch between formal 'test_name' and actual '"5BIT_NO_PARITY"' parameters of function 'check_uart_frame'.
+halcheck: (./tb.v,282): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb.v,714): Actual parameter '"5BIT_NO_PARITY"' is of 112 bit(s).
+halcheck: (./tb.v,707): Actual parameter will be padded with 272 bit(s).
+        check_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb.v,717|0): Size mismatch between formal 'test_name' and actual '"6BIT_NO_PARITY"' parameters of function 'check_uart_frame'.
+halcheck: (./tb.v,282): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb.v,724): Actual parameter '"6BIT_NO_PARITY"' is of 112 bit(s).
+halcheck: (./tb.v,717): Actual parameter will be padded with 272 bit(s).
+        check_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb.v,727|0): Size mismatch between formal 'test_name' and actual '"7BIT_NO_PARITY"' parameters of function 'check_uart_frame'.
+halcheck: (./tb.v,282): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb.v,734): Actual parameter '"7BIT_NO_PARITY"' is of 112 bit(s).
+halcheck: (./tb.v,727): Actual parameter will be padded with 272 bit(s).
+        check_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb.v,737|0): Size mismatch between formal 'test_name' and actual '"8BIT_NO_PARITY_2"' parameters of function 'check_uart_frame'.
+halcheck: (./tb.v,282): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb.v,744): Actual parameter '"8BIT_NO_PARITY_2"' is of 128 bit(s).
+halcheck: (./tb.v,737): Actual parameter will be padded with 256 bit(s).
+        check_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb.v,750|0): Size mismatch between formal 'test_name' and actual '"8BIT_EVEN_PARITY"' parameters of function 'check_uart_frame'.
+halcheck: (./tb.v,282): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb.v,757): Actual parameter '"8BIT_EVEN_PARITY"' is of 128 bit(s).
+halcheck: (./tb.v,750): Actual parameter will be padded with 256 bit(s).
+        check_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb.v,763|0): Size mismatch between formal 'test_name' and actual '"8BIT_ODD_PARITY"' parameters of function 'check_uart_frame'.
+halcheck: (./tb.v,282): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb.v,770): Actual parameter '"8BIT_ODD_PARITY"' is of 120 bit(s).
+halcheck: (./tb.v,763): Actual parameter will be padded with 264 bit(s).
+        check_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb.v,776|0): Size mismatch between formal 'test_name' and actual '"STICK_SPACE_PARITY"' parameters of function 'check_uart_frame'.
+halcheck: (./tb.v,282): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb.v,783): Actual parameter '"STICK_SPACE_PARITY"' is of 144 bit(s).
+halcheck: (./tb.v,776): Actual parameter will be padded with 240 bit(s).
+        check_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb.v,789|0): Size mismatch between formal 'test_name' and actual '"STICK_MARK_PARITY"' parameters of function 'check_uart_frame'.
+halcheck: (./tb.v,282): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb.v,796): Actual parameter '"STICK_MARK_PARITY"' is of 136 bit(s).
+halcheck: (./tb.v,789): Actual parameter will be padded with 248 bit(s).
+        check_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb.v,802|0): Size mismatch between formal 'test_name' and actual '"8BIT_TWO_STOP_BITS"' parameters of function 'check_uart_frame'.
+halcheck: (./tb.v,282): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb.v,809): Actual parameter '"8BIT_TWO_STOP_BITS"' is of 144 bit(s).
+halcheck: (./tb.v,802): Actual parameter will be padded with 240 bit(s).
+        check_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb.v,815|0): Size mismatch between formal 'test_name' and actual '"EVEN_PARITY_TWO_STO...' parameters of function 'check_uart_frame'.
+halcheck: (./tb.v,282): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb.v,822): Actual parameter '"EVEN_PARITY_TWO_STO...' is of 168 bit(s).
+halcheck: (./tb.v,815): Actual parameter will be padded with 216 bit(s).
+        check_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb.v,828|0): Size mismatch between formal 'test_name' and actual '"5BIT_EVEN_PARITY"' parameters of function 'check_uart_frame'.
+halcheck: (./tb.v,282): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb.v,835): Actual parameter '"5BIT_EVEN_PARITY"' is of 128 bit(s).
+halcheck: (./tb.v,828): Actual parameter will be padded with 256 bit(s).
+        check_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb.v,841|0): Size mismatch between formal 'test_name' and actual '"6BIT_ODD_PARITY"' parameters of function 'check_uart_frame'.
+halcheck: (./tb.v,282): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb.v,848): Actual parameter '"6BIT_ODD_PARITY"' is of 120 bit(s).
+halcheck: (./tb.v,841): Actual parameter will be padded with 264 bit(s).
+        check_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb.v,854|0): Size mismatch between formal 'test_name' and actual '"7BIT_EVEN_PARITY"' parameters of function 'check_uart_frame'.
+halcheck: (./tb.v,282): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb.v,861): Actual parameter '"7BIT_EVEN_PARITY"' is of 128 bit(s).
+halcheck: (./tb.v,854): Actual parameter will be padded with 256 bit(s).
+        $display("------------------------------------------------------------");
+|
+halcheck: *W,BADSYS (./tb.v,872|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+        $display(
+|
+halcheck: *W,BADSYS (./tb.v,873|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+        $display("------------------------------------------------------------");
+|
+halcheck: *W,BADSYS (./tb.v,877|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+            random_data = $random(seed);
+|
+halcheck: *W,UEASTR (./tb.v,881|0): Unequal length operands in assignment in module/design-unit tb_uart_tx_engine. Length of RHS is greater than LHS.
+halcheck: (./tb.v,881): LHS 'random_data' (unsigned) - 8 bit(s), RHS '$random(seed)' (unsigned) - 32 bit(s). 24 most significant bit(s) will be lost.
+            random_data = $random(seed);
+|
+halcheck: *W,BADSYS (./tb.v,881|0): System task $random in module 'tb_uart_tx_engine' is ignored.
+            check_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb.v,883|0): Size mismatch between formal 'length' and actual '$random(seed)' parameters of function 'check_uart_frame'.
+halcheck: (./tb.v,276): Formal parameter 'length' is of 2 bit(s).
+halcheck: (./tb.v,885): Actual parameter '$random(seed)' is of 32 bit(s).
+halcheck: (./tb.v,883): 30 most significant bit(s) of the actual parameter will be lost.
+            check_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb.v,883|0): Size mismatch between formal 'two_stops' and actual '$random(seed)' parameters of function 'check_uart_frame'.
+halcheck: (./tb.v,277): Formal parameter 'two_stops' is of 1 bit(s).
+halcheck: (./tb.v,886): Actual parameter '$random(seed)' is of 32 bit(s).
+halcheck: (./tb.v,883): 31 most significant bit(s) of the actual parameter will be lost.
+            check_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb.v,883|0): Size mismatch between formal 'enable_parity' and actual '$random(seed)' parameters of function 'check_uart_frame'.
+halcheck: (./tb.v,278): Formal parameter 'enable_parity' is of 1 bit(s).
+halcheck: (./tb.v,887): Actual parameter '$random(seed)' is of 32 bit(s).
+halcheck: (./tb.v,883): 31 most significant bit(s) of the actual parameter will be lost.
+            check_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb.v,883|0): Size mismatch between formal 'even_mode' and actual '$random(seed)' parameters of function 'check_uart_frame'.
+halcheck: (./tb.v,279): Formal parameter 'even_mode' is of 1 bit(s).
+halcheck: (./tb.v,888): Actual parameter '$random(seed)' is of 32 bit(s).
+halcheck: (./tb.v,883): 31 most significant bit(s) of the actual parameter will be lost.
+            check_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb.v,883|0): Size mismatch between formal 'stick_mode' and actual '$random(seed)' parameters of function 'check_uart_frame'.
+halcheck: (./tb.v,280): Formal parameter 'stick_mode' is of 1 bit(s).
+halcheck: (./tb.v,889): Actual parameter '$random(seed)' is of 32 bit(s).
+halcheck: (./tb.v,883): 31 most significant bit(s) of the actual parameter will be lost.
+            check_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb.v,883|0): Size mismatch between formal 'test_name' and actual '"RANDOM_UART_FRAME"' parameters of function 'check_uart_frame'.
+halcheck: (./tb.v,282): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb.v,890): Actual parameter '"RANDOM_UART_FRAME"' is of 136 bit(s).
+halcheck: (./tb.v,883): Actual parameter will be padded with 248 bit(s).
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb.v,897|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+        $display(" UART_TX_ENGINE UNIT TEST SUMMARY");
+|
+halcheck: *W,BADSYS (./tb.v,898|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb.v,899|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+        $display("Random tests   : %0d", random_count);
+|
+halcheck: *W,BADSYS (./tb.v,901|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+        $display("Total tests    : %0d", test_count);
+|
+halcheck: *W,BADSYS (./tb.v,902|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+        $display("Pass count     : %0d", pass_count);
+|
+halcheck: *W,BADSYS (./tb.v,904|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+        $display("Fail count     : %0d", fail_count);
+|
+halcheck: *W,BADSYS (./tb.v,905|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+        $display("Initial seed   : %0d", initial_seed);
+|
+halcheck: *W,BADSYS (./tb.v,907|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb.v,909|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+            $display("[PASS] UART_TX_ENGINE UNIT SIGNOFF");
+|
+halcheck: *W,BADSYS (./tb.v,914|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+            $display("* TEST PASS *");
+|
+halcheck: *W,BADSYS (./tb.v,915|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+            $finish;
+|
+halcheck: *W,BADSYS (./tb.v,917|0): System task $finish in module 'tb_uart_tx_engine' is ignored.
+            $display("[FAIL] UART_TX_ENGINE UNIT SIGNOFF");
+|
+halcheck: *W,BADSYS (./tb.v,921|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+            $display("* TEST FAIL *");
+|
+halcheck: *W,BADSYS (./tb.v,922|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+            $finish(1);
+|
+halcheck: *W,BADSYS (./tb.v,924|0): System task $finish in module 'tb_uart_tx_engine' is ignored.
+            rst_n = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,121|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_tx_engine.
+            rst_n = 0;
+|
+halcheck: *W,INTTOB (./tb.v,121|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_tx_engine.
+            rst_n = 0;
+|
+halcheck: *W,TRUNCZ (./tb.v,121|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_tx_engine.
+            fifo_empty = 1;
+|
+halcheck: *W,IMPDTC (./tb.v,123|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_tx_engine.
+            fifo_empty = 1;
+|
+halcheck: *W,INTTOB (./tb.v,123|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_tx_engine.
+            fifo_empty = 1;
+|
+halcheck: *W,TRUNCZ (./tb.v,123|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_tx_engine.
+            fifo_rd_data = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,124|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_tx_engine.
+            fifo_rd_data = 0;
+|
+halcheck: *W,TRUNCZ (./tb.v,124|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_tx_engine.
+            break_ctrl = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,126|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_tx_engine.
+            break_ctrl = 0;
+|
+halcheck: *W,INTTOB (./tb.v,126|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_tx_engine.
+            break_ctrl = 0;
+|
+halcheck: *W,TRUNCZ (./tb.v,126|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_tx_engine.
+            repeat (3) @(posedge clk);
+|
+halcheck: *W,SEPLIN (./tb.v,128|0): Use a separate line for each HDL statement.
+            #1;
+|
+halcheck: *W,EMPSTM (./tb.v,130|0): Module 'tb_uart_tx_engine' contains an empty statement.
+            if ((tx_busy === 1'b0) &&
+|
+halcheck: *E,METAEQ (./tb.v,134|0): In module 'tb_uart_tx_engine', the === comparison operator is not supported.
+                $display("[PASS] ASYNCHRONOUS_RESET");
+|
+halcheck: *W,BADSYS (./tb.v,141|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+                $display("[FAIL] ASYNCHRONOUS_RESET");
+|
+halcheck: *W,BADSYS (./tb.v,147|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+            rst_n = 1;
+|
+halcheck: *W,IMPDTC (./tb.v,151|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_tx_engine.
+            rst_n = 1;
+|
+halcheck: *W,INTTOB (./tb.v,151|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_tx_engine.
+            rst_n = 1;
+|
+halcheck: *W,TRUNCZ (./tb.v,151|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_tx_engine.
+            @(negedge clk);
+|
+halcheck: *E,TCLKED (./tb.v,119|0): Negedge of signal 'clk' used in task 'apply_reset'.
+            @(negedge clk);
+|
+halcheck: *W,TUSEGV (./tb.v,119|0): Task 'apply_reset' in module 'tb_uart_tx_engine' uses global variable 'clk'.
+            rst_n = 0;
+|
+halcheck: *W,TSETGV (./tb.v,121|0): Task 'apply_reset' in module 'tb_uart_tx_engine' assigns a value to global variable 'rst_n'.
+            fifo_empty = 1;
+|
+halcheck: *W,TSETGV (./tb.v,123|0): Task 'apply_reset' in module 'tb_uart_tx_engine' assigns a value to global variable 'fifo_empty'.
+            fifo_rd_data = 0;
+|
+halcheck: *W,TSETGV (./tb.v,124|0): Task 'apply_reset' in module 'tb_uart_tx_engine' assigns a value to global variable 'fifo_rd_data'.
+            break_ctrl = 0;
+|
+halcheck: *W,TSETGV (./tb.v,126|0): Task 'apply_reset' in module 'tb_uart_tx_engine' assigns a value to global variable 'break_ctrl'.
+            repeat (3) @(posedge clk);
+|
+halcheck: *E,TCLKED (./tb.v,128|0): Posedge of signal 'clk' used in task 'apply_reset'.
+            repeat (3) @(posedge clk);
+|
+halcheck: *W,TUSEGV (./tb.v,128|0): Task 'apply_reset' in module 'tb_uart_tx_engine' uses global variable 'clk'.
+            test_count = test_count + 1;
+|
+halcheck: *W,TSETGV (./tb.v,132|0): Task 'apply_reset' in module 'tb_uart_tx_engine' assigns a value to global variable 'test_count'.
+            test_count = test_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,132|0): Task 'apply_reset' in module 'tb_uart_tx_engine' uses global variable 'test_count'.
+            if ((tx_busy === 1'b0) &&
+|
+halcheck: *W,TUSEGV (./tb.v,134|0): Task 'apply_reset' in module 'tb_uart_tx_engine' uses global variable 'tx_busy'.
+            if ((tx_busy === 1'b0) &&
+|
+halcheck: *W,TUSEGV (./tb.v,134|0): Task 'apply_reset' in module 'tb_uart_tx_engine' uses global variable 'fifo_rd_en'.
+            if ((tx_busy === 1'b0) &&
+|
+halcheck: *W,TUSEGV (./tb.v,134|0): Task 'apply_reset' in module 'tb_uart_tx_engine' uses global variable 'tx_serial'.
+            if ((tx_busy === 1'b0) &&
+|
+halcheck: *W,TUSEGV (./tb.v,134|0): Task 'apply_reset' in module 'tb_uart_tx_engine' uses global variable 'tx_idle_line'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TSETGV (./tb.v,139|0): Task 'apply_reset' in module 'tb_uart_tx_engine' assigns a value to global variable 'pass_count'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,139|0): Task 'apply_reset' in module 'tb_uart_tx_engine' uses global variable 'pass_count'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TSETGV (./tb.v,145|0): Task 'apply_reset' in module 'tb_uart_tx_engine' assigns a value to global variable 'fail_count'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,145|0): Task 'apply_reset' in module 'tb_uart_tx_engine' uses global variable 'fail_count'.
+            @(negedge clk);
+|
+halcheck: *E,TCLKED (./tb.v,150|0): Negedge of signal 'clk' used in task 'apply_reset'.
+            @(negedge clk);
+|
+halcheck: *W,TUSEGV (./tb.v,150|0): Task 'apply_reset' in module 'tb_uart_tx_engine' uses global variable 'clk'.
+            rst_n = 1;
+|
+halcheck: *W,TSETGV (./tb.v,151|0): Task 'apply_reset' in module 'tb_uart_tx_engine' assigns a value to global variable 'rst_n'.
+        input [8*48-1:0] test_name;
+|
+halcheck: *W,STYVAL (./tb.v,160|0): Numeric value '8' used for identifier 'test_name'. Use constants to avoid portability issues.
+            if (tx_serial === expected) begin
+|
+halcheck: *E,METAEQ (./tb.v,165|0): In module 'tb_uart_tx_engine', the === comparison operator is not supported.
+                $display(
+|
+halcheck: *W,BADSYS (./tb.v,169|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+                $display(
+|
+halcheck: *W,BADSYS (./tb.v,180|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+            test_count = test_count + 1;
+|
+halcheck: *W,TSETGV (./tb.v,163|0): Task 'check_serial' in module 'tb_uart_tx_engine' assigns a value to global variable 'test_count'.
+            test_count = test_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,163|0): Task 'check_serial' in module 'tb_uart_tx_engine' uses global variable 'test_count'.
+            if (tx_serial === expected) begin
+|
+halcheck: *W,TUSEGV (./tb.v,165|0): Task 'check_serial' in module 'tb_uart_tx_engine' uses global variable 'tx_serial'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TSETGV (./tb.v,167|0): Task 'check_serial' in module 'tb_uart_tx_engine' assigns a value to global variable 'pass_count'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,167|0): Task 'check_serial' in module 'tb_uart_tx_engine' uses global variable 'pass_count'.
+                $display(
+|
+halcheck: *W,TUSEGV (./tb.v,169|0): Task 'check_serial' in module 'tb_uart_tx_engine' uses global variable 'tx_serial'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TSETGV (./tb.v,178|0): Task 'check_serial' in module 'tb_uart_tx_engine' assigns a value to global variable 'fail_count'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,178|0): Task 'check_serial' in module 'tb_uart_tx_engine' uses global variable 'fail_count'.
+                $display(
+|
+halcheck: *W,TUSEGV (./tb.v,180|0): Task 'check_serial' in module 'tb_uart_tx_engine' uses global variable 'tx_serial'.
+        input [7:0] data;
+|
+halcheck: *W,STYVAL (./tb.v,194|0): Numeric value '7' used for identifier 'data'. Use constants to avoid portability issues.
+        input [1:0] length;
+|
+halcheck: *W,STYVAL (./tb.v,195|0): Numeric value '1' used for identifier 'length'. Use constants to avoid portability issues.
+            parity_value = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,210|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_tx_engine.
+            parity_value = 0;
+|
+halcheck: *W,INTTOB (./tb.v,210|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_tx_engine.
+            parity_value = 0;
+|
+halcheck: *W,TRUNCZ (./tb.v,210|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_tx_engine.
+                2'b00: data_bits = 5;
+|
+halcheck: *W,TSETGV (./tb.v,204|0): Task 'calculate_parity' in module 'tb_uart_tx_engine' assigns a value to global variable 'data_bits'.
+                2'b01: data_bits = 6;
+|
+halcheck: *W,TSETGV (./tb.v,205|0): Task 'calculate_parity' in module 'tb_uart_tx_engine' assigns a value to global variable 'data_bits'.
+                2'b10: data_bits = 7;
+|
+halcheck: *W,TSETGV (./tb.v,206|0): Task 'calculate_parity' in module 'tb_uart_tx_engine' assigns a value to global variable 'data_bits'.
+                default: data_bits = 8;
+|
+halcheck: *W,TSETGV (./tb.v,207|0): Task 'calculate_parity' in module 'tb_uart_tx_engine' assigns a value to global variable 'data_bits'.
+            for (k = 0; k < data_bits; k = k + 1)
+|
+halcheck: *W,TUSEGV (./tb.v,212|0): Task 'calculate_parity' in module 'tb_uart_tx_engine' uses global variable 'data_bits'.
+                parity_value = parity_value ^ data[k];
+|
+halcheck: *W,RPTVAR (./tb.v,213|0): Variable 'parity_value' is used repeatedly in the statement inside the loop body.
+                expected_parity = even_mode ? 1'b0 : 1'b1;
+|
+halcheck: *W,TSETGV (./tb.v,216|0): Task 'calculate_parity' in module 'tb_uart_tx_engine' assigns a value to global variable 'expected_parity'.
+                expected_parity = even_mode ?
+|
+halcheck: *W,TSETGV (./tb.v,219|0): Task 'calculate_parity' in module 'tb_uart_tx_engine' assigns a value to global variable 'expected_parity'.
+        input [2:0] expected_state;
+|
+halcheck: *W,STYVAL (./tb.v,229|0): Numeric value '2' used for identifier 'expected_state'. Use constants to avoid portability issues.
+        input [8*48-1:0] test_name;
+|
+halcheck: *W,STYVAL (./tb.v,230|0): Numeric value '8' used for identifier 'test_name'. Use constants to avoid portability issues.
+            found = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,237|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_tx_engine.
+            found = 0;
+|
+halcheck: *W,INTTOB (./tb.v,237|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_tx_engine.
+            found = 0;
+|
+halcheck: *W,TRUNCZ (./tb.v,237|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_tx_engine.
+            while ((timeout_count < 20000) && !found) begin
+|
+halcheck: *W,MXUANS (./tb.v,239|0): Expression '(timeout_count <...' in module/design-unit tb_uart_tx_engine has both signed and unsigned variables/constants.
+halcheck: (./tb.v,239): Variable 'timeout_count' is signed.
+halcheck: (./tb.v,239): Variable 'found' is unsigned.
+                #1;
+|
+halcheck: *W,EMPSTM (./tb.v,242|0): Module 'tb_uart_tx_engine' contains an empty statement.
+                if (dut.state == expected_state)
+|
+halcheck: *W,NBGEND (./tb.v,244|0): Missing begin/end statement in the 'if' block.
+                    found = 1;
+|
+halcheck: *W,IMPDTC (./tb.v,245|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_tx_engine.
+                    found = 1;
+|
+halcheck: *W,INTTOB (./tb.v,245|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_tx_engine.
+                    found = 1;
+|
+halcheck: *W,TRUNCZ (./tb.v,245|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_tx_engine.
+                $display(
+|
+halcheck: *W,BADSYS (./tb.v,254|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+                @(posedge clk);
+|
+halcheck: *E,TCLKED (./tb.v,241|0): Posedge of signal 'clk' used in task 'wait_for_state'.
+                @(posedge clk);
+|
+halcheck: *W,TUSEGV (./tb.v,241|0): Task 'wait_for_state' in module 'tb_uart_tx_engine' uses global variable 'clk'.
+                if (dut.state == expected_state)
+|
+halcheck: *W,TUSEGV (./tb.v,244|0): Task 'wait_for_state' in module 'tb_uart_tx_engine' uses global variable 'state'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TSETGV (./tb.v,251|0): Task 'wait_for_state' in module 'tb_uart_tx_engine' assigns a value to global variable 'fail_count'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,251|0): Task 'wait_for_state' in module 'tb_uart_tx_engine' uses global variable 'fail_count'.
+                test_count = test_count + 1;
+|
+halcheck: *W,TSETGV (./tb.v,252|0): Task 'wait_for_state' in module 'tb_uart_tx_engine' assigns a value to global variable 'test_count'.
+                test_count = test_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,252|0): Task 'wait_for_state' in module 'tb_uart_tx_engine' uses global variable 'test_count'.
+        input [7:0] data;
+|
+halcheck: *W,STYVAL (./tb.v,275|0): Numeric value '7' used for identifier 'data'. Use constants to avoid portability issues.
+        input [1:0] length;
+|
+halcheck: *W,STYVAL (./tb.v,276|0): Numeric value '1' used for identifier 'length'. Use constants to avoid portability issues.
+        input [8*48-1:0] test_name;
+|
+halcheck: *W,STYVAL (./tb.v,282|0): Numeric value '8' used for identifier 'test_name'. Use constants to avoid portability issues.
+        reg [2:0] expected_state;
+|
+halcheck: *W,STYVAL (./tb.v,287|0): Numeric value '2' used for identifier 'expected_state'. Use constants to avoid portability issues.
+            break_ctrl   = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,303|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_tx_engine.
+            break_ctrl   = 0;
+|
+halcheck: *W,INTTOB (./tb.v,303|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_tx_engine.
+            break_ctrl   = 0;
+|
+halcheck: *W,TRUNCZ (./tb.v,303|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_tx_engine.
+            fifo_empty   = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,306|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_tx_engine.
+            fifo_empty   = 0;
+|
+halcheck: *W,INTTOB (./tb.v,306|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_tx_engine.
+            fifo_empty   = 0;
+|
+halcheck: *W,TRUNCZ (./tb.v,306|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_tx_engine.
+            found = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,321|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_tx_engine.
+            found = 0;
+|
+halcheck: *W,INTTOB (./tb.v,321|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_tx_engine.
+            found = 0;
+|
+halcheck: *W,TRUNCZ (./tb.v,321|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_tx_engine.
+            while ((timeout_count < 100) && !found) begin
+|
+halcheck: *W,MXUANS (./tb.v,323|0): Expression '(timeout_count <...' in module/design-unit tb_uart_tx_engine has both signed and unsigned variables/constants.
+halcheck: (./tb.v,323): Variable 'timeout_count' is signed.
+halcheck: (./tb.v,323): Variable 'found' is unsigned.
+                #1;
+|
+halcheck: *W,EMPSTM (./tb.v,326|0): Module 'tb_uart_tx_engine' contains an empty statement.
+                if (fifo_rd_en === 1'b1)
+|
+halcheck: *W,NBGEND (./tb.v,328|0): Missing begin/end statement in the 'if' block.
+                if (fifo_rd_en === 1'b1)
+|
+halcheck: *E,METAEQ (./tb.v,328|0): In module 'tb_uart_tx_engine', the === comparison operator is not supported.
+                    found = 1;
+|
+halcheck: *W,IMPDTC (./tb.v,329|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_tx_engine.
+                    found = 1;
+|
+halcheck: *W,INTTOB (./tb.v,329|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_tx_engine.
+                    found = 1;
+|
+halcheck: *W,TRUNCZ (./tb.v,329|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_tx_engine.
+                $display(
+|
+halcheck: *W,BADSYS (./tb.v,339|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+                $display(
+|
+halcheck: *W,BADSYS (./tb.v,347|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+            fifo_empty = 1;
+|
+halcheck: *W,IMPDTC (./tb.v,355|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_tx_engine.
+            fifo_empty = 1;
+|
+halcheck: *W,INTTOB (./tb.v,355|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_tx_engine.
+            fifo_empty = 1;
+|
+halcheck: *W,TRUNCZ (./tb.v,355|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_tx_engine.
+            wait_for_state(
+|
+halcheck: *W,NEQPRM (./tb.v,360|0): Size mismatch between formal 'test_name' and actual '"START_STATE"' parameters of function 'wait_for_state'.
+halcheck: (./tb.v,230): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb.v,362): Actual parameter '"START_STATE"' is of 88 bit(s).
+halcheck: (./tb.v,360): Actual parameter will be padded with 296 bit(s).
+            #1;
+|
+halcheck: *W,EMPSTM (./tb.v,366|0): Module 'tb_uart_tx_engine' contains an empty statement.
+            check_serial(
+|
+halcheck: *W,NEQPRM (./tb.v,368|0): Size mismatch between formal 'test_name' and actual '"START_BIT"' parameters of function 'check_serial'.
+halcheck: (./tb.v,160): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb.v,370): Actual parameter '"START_BIT"' is of 72 bit(s).
+halcheck: (./tb.v,368): Actual parameter will be padded with 312 bit(s).
+                found = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,387|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_tx_engine.
+                found = 0;
+|
+halcheck: *W,INTTOB (./tb.v,387|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_tx_engine.
+                found = 0;
+|
+halcheck: *W,TRUNCZ (./tb.v,387|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_tx_engine.
+                while ((timeout_count < 1000) && !found) begin
+|
+halcheck: *W,MXUANS (./tb.v,390|0): Expression '(timeout_count <...' in module/design-unit tb_uart_tx_engine has both signed and unsigned variables/constants.
+halcheck: (./tb.v,390): Variable 'timeout_count' is signed.
+halcheck: (./tb.v,390): Variable 'found' is unsigned.
+                    #1;
+|
+halcheck: *W,EMPSTM (./tb.v,393|0): Module 'tb_uart_tx_engine' contains an empty statement.
+                    if ((dut.state == 3'd2) &&
+|
+halcheck: *W,NBGEND (./tb.v,395|0): Missing begin/end statement in the 'if' block.
+                    if ((dut.state == 3'd2) &&
+|
+halcheck: *W,MXUANS (./tb.v,395|0): Expression '(state == 3'd2) ...' in module/design-unit tb_uart_tx_engine has both signed and unsigned variables/constants.
+halcheck: (./tb.v,395): Variable 'k' is signed.
+halcheck: (./tb.v,395): Variable 'bit_idx' is unsigned.
+halcheck: (./tb.v,395): Constant '3'd2' is unsigned.
+halcheck: (./tb.v,395): Variable 'state' is unsigned.
+                        (dut.bit_idx == k))
+|
+halcheck: *W,LRGOPR (./tb.v,396|0): Arithmetic or relational operation performed on large operands in module/design-unit tb_uart_tx_engine.
+                        (dut.bit_idx == k))
+|
+halcheck: *W,ULCMPE (./tb.v,396|0): Unequal length operands in equality operator encountered (padding produces incorrect result) in module/design-unit tb_uart_tx_engine. LHS operand is 4 bits, RHS operand is 32 bits.
+                        found = 1;
+|
+halcheck: *W,IMPDTC (./tb.v,397|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_tx_engine.
+                        found = 1;
+|
+halcheck: *W,INTTOB (./tb.v,397|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_tx_engine.
+                        found = 1;
+|
+halcheck: *W,TRUNCZ (./tb.v,397|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_tx_engine.
+                    #1;
+|
+halcheck: *W,EMPSTM (./tb.v,406|0): Module 'tb_uart_tx_engine' contains an empty statement.
+                    check_serial(
+|
+halcheck: *W,NEQPRM (./tb.v,408|0): Size mismatch between formal 'test_name' and actual '"DATA_BIT"' parameters of function 'check_serial'.
+halcheck: (./tb.v,160): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb.v,410): Actual parameter '"DATA_BIT"' is of 64 bit(s).
+halcheck: (./tb.v,408): Actual parameter will be padded with 320 bit(s).
+                    $display(
+|
+halcheck: *W,BADSYS (./tb.v,418|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+                wait_for_state(
+|
+halcheck: *W,NEQPRM (./tb.v,430|0): Size mismatch between formal 'test_name' and actual '"PARITY_STATE"' parameters of function 'wait_for_state'.
+halcheck: (./tb.v,230): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb.v,432): Actual parameter '"PARITY_STATE"' is of 96 bit(s).
+halcheck: (./tb.v,430): Actual parameter will be padded with 288 bit(s).
+                #1;
+|
+halcheck: *W,EMPSTM (./tb.v,436|0): Module 'tb_uart_tx_engine' contains an empty statement.
+                check_serial(
+|
+halcheck: *W,NEQPRM (./tb.v,438|0): Size mismatch between formal 'test_name' and actual '"PARITY_BIT"' parameters of function 'check_serial'.
+halcheck: (./tb.v,160): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb.v,440): Actual parameter '"PARITY_BIT"' is of 80 bit(s).
+halcheck: (./tb.v,438): Actual parameter will be padded with 304 bit(s).
+            wait_for_state(
+|
+halcheck: *W,NEQPRM (./tb.v,447|0): Size mismatch between formal 'test_name' and actual '"STOP1_STATE"' parameters of function 'wait_for_state'.
+halcheck: (./tb.v,230): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb.v,449): Actual parameter '"STOP1_STATE"' is of 88 bit(s).
+halcheck: (./tb.v,447): Actual parameter will be padded with 296 bit(s).
+            #1;
+|
+halcheck: *W,EMPSTM (./tb.v,453|0): Module 'tb_uart_tx_engine' contains an empty statement.
+            check_serial(
+|
+halcheck: *W,NEQPRM (./tb.v,455|0): Size mismatch between formal 'test_name' and actual '"STOP_BIT_1"' parameters of function 'check_serial'.
+halcheck: (./tb.v,160): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb.v,457): Actual parameter '"STOP_BIT_1"' is of 80 bit(s).
+halcheck: (./tb.v,455): Actual parameter will be padded with 304 bit(s).
+                wait_for_state(
+|
+halcheck: *W,NEQPRM (./tb.v,465|0): Size mismatch between formal 'test_name' and actual '"STOP2_STATE"' parameters of function 'wait_for_state'.
+halcheck: (./tb.v,230): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb.v,467): Actual parameter '"STOP2_STATE"' is of 88 bit(s).
+halcheck: (./tb.v,465): Actual parameter will be padded with 296 bit(s).
+                #1;
+|
+halcheck: *W,EMPSTM (./tb.v,471|0): Module 'tb_uart_tx_engine' contains an empty statement.
+                check_serial(
+|
+halcheck: *W,NEQPRM (./tb.v,473|0): Size mismatch between formal 'test_name' and actual '"STOP_BIT_2"' parameters of function 'check_serial'.
+halcheck: (./tb.v,160): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb.v,475): Actual parameter '"STOP_BIT_2"' is of 80 bit(s).
+halcheck: (./tb.v,473): Actual parameter will be padded with 304 bit(s).
+            found = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,483|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_tx_engine.
+            found = 0;
+|
+halcheck: *W,INTTOB (./tb.v,483|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_tx_engine.
+            found = 0;
+|
+halcheck: *W,TRUNCZ (./tb.v,483|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_tx_engine.
+            while ((timeout_count < 1000) && !found) begin
+|
+halcheck: *W,MXUANS (./tb.v,485|0): Expression '(timeout_count <...' in module/design-unit tb_uart_tx_engine has both signed and unsigned variables/constants.
+halcheck: (./tb.v,485): Variable 'timeout_count' is signed.
+halcheck: (./tb.v,485): Variable 'found' is unsigned.
+                #1;
+|
+halcheck: *W,EMPSTM (./tb.v,488|0): Module 'tb_uart_tx_engine' contains an empty statement.
+                if (tx_busy === 1'b0)
+|
+halcheck: *W,NBGEND (./tb.v,490|0): Missing begin/end statement in the 'if' block.
+                if (tx_busy === 1'b0)
+|
+halcheck: *E,METAEQ (./tb.v,490|0): In module 'tb_uart_tx_engine', the === comparison operator is not supported.
+                    found = 1;
+|
+halcheck: *W,IMPDTC (./tb.v,491|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_tx_engine.
+                    found = 1;
+|
+halcheck: *W,INTTOB (./tb.v,491|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_tx_engine.
+                    found = 1;
+|
+halcheck: *W,TRUNCZ (./tb.v,491|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_tx_engine.
+                $display(
+|
+halcheck: *W,BADSYS (./tb.v,502|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+                $display(
+|
+halcheck: *W,BADSYS (./tb.v,511|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+            #1;
+|
+halcheck: *W,EMPSTM (./tb.v,520|0): Module 'tb_uart_tx_engine' contains an empty statement.
+            if ((tx_serial === 1'b1) &&
+|
+halcheck: *E,METAEQ (./tb.v,524|0): In module 'tb_uart_tx_engine', the === comparison operator is not supported.
+                $display(
+|
+halcheck: *W,BADSYS (./tb.v,529|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+                $display(
+|
+halcheck: *W,BADSYS (./tb.v,538|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+            $display(
+|
+halcheck: *W,BADSYS (./tb.v,544|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+            @(negedge clk);
+|
+halcheck: *E,TCLKED (./tb.v,295|0): Negedge of signal 'clk' used in task 'check_uart_frame'.
+            @(negedge clk);
+|
+halcheck: *W,TUSEGV (./tb.v,295|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' uses global variable 'clk'.
+            word_len     = length;
+|
+halcheck: *W,TSETGV (./tb.v,297|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' assigns a value to global variable 'word_len'.
+            stop_bits2   = two_stops;
+|
+halcheck: *W,TSETGV (./tb.v,298|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' assigns a value to global variable 'stop_bits2'.
+            parity_en    = enable_parity;
+|
+halcheck: *W,TSETGV (./tb.v,299|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' assigns a value to global variable 'parity_en'.
+            parity_even  = even_mode;
+|
+halcheck: *W,TSETGV (./tb.v,300|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' assigns a value to global variable 'parity_even'.
+            parity_stick = stick_mode;
+|
+halcheck: *W,TSETGV (./tb.v,301|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' assigns a value to global variable 'parity_stick'.
+            break_ctrl   = 0;
+|
+halcheck: *W,TSETGV (./tb.v,303|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' assigns a value to global variable 'break_ctrl'.
+            fifo_rd_data = data;
+|
+halcheck: *W,TSETGV (./tb.v,305|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' assigns a value to global variable 'fifo_rd_data'.
+            fifo_empty   = 0;
+|
+halcheck: *W,TSETGV (./tb.v,306|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' assigns a value to global variable 'fifo_empty'.
+            test_data = data;
+|
+halcheck: *W,TSETGV (./tb.v,308|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' assigns a value to global variable 'test_data'.
+                @(posedge clk);
+|
+halcheck: *E,TCLKED (./tb.v,325|0): Posedge of signal 'clk' used in task 'check_uart_frame'.
+                @(posedge clk);
+|
+halcheck: *W,TUSEGV (./tb.v,325|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' uses global variable 'clk'.
+                if (fifo_rd_en === 1'b1)
+|
+halcheck: *W,TUSEGV (./tb.v,328|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' uses global variable 'fifo_rd_en'.
+            test_count = test_count + 1;
+|
+halcheck: *W,TSETGV (./tb.v,334|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' assigns a value to global variable 'test_count'.
+            test_count = test_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,334|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' uses global variable 'test_count'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TSETGV (./tb.v,337|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' assigns a value to global variable 'pass_count'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,337|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' uses global variable 'pass_count'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TSETGV (./tb.v,345|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' assigns a value to global variable 'fail_count'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,345|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' uses global variable 'fail_count'.
+            @(negedge clk);
+|
+halcheck: *E,TCLKED (./tb.v,354|0): Negedge of signal 'clk' used in task 'check_uart_frame'.
+            @(negedge clk);
+|
+halcheck: *W,TUSEGV (./tb.v,354|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' uses global variable 'clk'.
+            fifo_empty = 1;
+|
+halcheck: *W,TSETGV (./tb.v,355|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' assigns a value to global variable 'fifo_empty'.
+            wait_for_state(
+|
+halcheck: *W,NEQPRM (./tb.v,360|0): Size mismatch between formal 'test_name' and actual '"START_STATE"' parameters of function 'wait_for_state'.
+halcheck: (./tb.v,230): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb.v,362): Actual parameter '"START_STATE"' is of 88 bit(s).
+halcheck: (./tb.v,360): Actual parameter will be padded with 296 bit(s).
+            @(posedge clk);
+|
+halcheck: *E,TCLKED (./tb.v,365|0): Posedge of signal 'clk' used in task 'check_uart_frame'.
+            @(posedge clk);
+|
+halcheck: *W,TUSEGV (./tb.v,365|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' uses global variable 'clk'.
+            check_serial(
+|
+halcheck: *W,NEQPRM (./tb.v,368|0): Size mismatch between formal 'test_name' and actual '"START_BIT"' parameters of function 'check_serial'.
+halcheck: (./tb.v,160): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb.v,370): Actual parameter '"START_BIT"' is of 72 bit(s).
+halcheck: (./tb.v,368): Actual parameter will be padded with 312 bit(s).
+                2'b00: data_bits = 5;
+|
+halcheck: *W,TSETGV (./tb.v,377|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' assigns a value to global variable 'data_bits'.
+                2'b01: data_bits = 6;
+|
+halcheck: *W,TSETGV (./tb.v,378|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' assigns a value to global variable 'data_bits'.
+                2'b10: data_bits = 7;
+|
+halcheck: *W,TSETGV (./tb.v,379|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' assigns a value to global variable 'data_bits'.
+                default: data_bits = 8;
+|
+halcheck: *W,TSETGV (./tb.v,380|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' assigns a value to global variable 'data_bits'.
+            for (k = 0; k < data_bits; k = k + 1) begin
+|
+halcheck: *W,TUSEGV (./tb.v,383|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' uses global variable 'data_bits'.
+                    @(posedge clk);
+|
+halcheck: *E,TCLKED (./tb.v,392|0): Posedge of signal 'clk' used in task 'check_uart_frame'.
+                    @(posedge clk);
+|
+halcheck: *W,TUSEGV (./tb.v,392|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' uses global variable 'clk'.
+                    if ((dut.state == 3'd2) &&
+|
+halcheck: *W,TUSEGV (./tb.v,395|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' uses global variable 'state'.
+                    if ((dut.state == 3'd2) &&
+|
+halcheck: *W,TUSEGV (./tb.v,395|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' uses global variable 'bit_idx'.
+                    @(posedge clk);
+|
+halcheck: *E,TCLKED (./tb.v,405|0): Posedge of signal 'clk' used in task 'check_uart_frame'.
+                    @(posedge clk);
+|
+halcheck: *W,TUSEGV (./tb.v,405|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' uses global variable 'clk'.
+                    check_serial(
+|
+halcheck: *W,NEQPRM (./tb.v,408|0): Size mismatch between formal 'test_name' and actual '"DATA_BIT"' parameters of function 'check_serial'.
+halcheck: (./tb.v,160): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb.v,410): Actual parameter '"DATA_BIT"' is of 64 bit(s).
+halcheck: (./tb.v,408): Actual parameter will be padded with 320 bit(s).
+                    test_count = test_count + 1;
+|
+halcheck: *W,TSETGV (./tb.v,415|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' assigns a value to global variable 'test_count'.
+                    test_count = test_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,415|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' uses global variable 'test_count'.
+                    fail_count = fail_count + 1;
+|
+halcheck: *W,TSETGV (./tb.v,416|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' assigns a value to global variable 'fail_count'.
+                    fail_count = fail_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,416|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' uses global variable 'fail_count'.
+                wait_for_state(
+|
+halcheck: *W,NEQPRM (./tb.v,430|0): Size mismatch between formal 'test_name' and actual '"PARITY_STATE"' parameters of function 'wait_for_state'.
+halcheck: (./tb.v,230): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb.v,432): Actual parameter '"PARITY_STATE"' is of 96 bit(s).
+halcheck: (./tb.v,430): Actual parameter will be padded with 288 bit(s).
+                @(posedge clk);
+|
+halcheck: *E,TCLKED (./tb.v,435|0): Posedge of signal 'clk' used in task 'check_uart_frame'.
+                @(posedge clk);
+|
+halcheck: *W,TUSEGV (./tb.v,435|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' uses global variable 'clk'.
+                check_serial(
+|
+halcheck: *W,NEQPRM (./tb.v,438|0): Size mismatch between formal 'test_name' and actual '"PARITY_BIT"' parameters of function 'check_serial'.
+halcheck: (./tb.v,160): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb.v,440): Actual parameter '"PARITY_BIT"' is of 80 bit(s).
+halcheck: (./tb.v,438): Actual parameter will be padded with 304 bit(s).
+                check_serial(
+|
+halcheck: *W,TUSEGV (./tb.v,438|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' uses global variable 'expected_parity'.
+            wait_for_state(
+|
+halcheck: *W,NEQPRM (./tb.v,447|0): Size mismatch between formal 'test_name' and actual '"STOP1_STATE"' parameters of function 'wait_for_state'.
+halcheck: (./tb.v,230): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb.v,449): Actual parameter '"STOP1_STATE"' is of 88 bit(s).
+halcheck: (./tb.v,447): Actual parameter will be padded with 296 bit(s).
+            @(posedge clk);
+|
+halcheck: *E,TCLKED (./tb.v,452|0): Posedge of signal 'clk' used in task 'check_uart_frame'.
+            @(posedge clk);
+|
+halcheck: *W,TUSEGV (./tb.v,452|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' uses global variable 'clk'.
+            check_serial(
+|
+halcheck: *W,NEQPRM (./tb.v,455|0): Size mismatch between formal 'test_name' and actual '"STOP_BIT_1"' parameters of function 'check_serial'.
+halcheck: (./tb.v,160): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb.v,457): Actual parameter '"STOP_BIT_1"' is of 80 bit(s).
+halcheck: (./tb.v,455): Actual parameter will be padded with 304 bit(s).
+                wait_for_state(
+|
+halcheck: *W,NEQPRM (./tb.v,465|0): Size mismatch between formal 'test_name' and actual '"STOP2_STATE"' parameters of function 'wait_for_state'.
+halcheck: (./tb.v,230): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb.v,467): Actual parameter '"STOP2_STATE"' is of 88 bit(s).
+halcheck: (./tb.v,465): Actual parameter will be padded with 296 bit(s).
+                @(posedge clk);
+|
+halcheck: *E,TCLKED (./tb.v,470|0): Posedge of signal 'clk' used in task 'check_uart_frame'.
+                @(posedge clk);
+|
+halcheck: *W,TUSEGV (./tb.v,470|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' uses global variable 'clk'.
+                check_serial(
+|
+halcheck: *W,NEQPRM (./tb.v,473|0): Size mismatch between formal 'test_name' and actual '"STOP_BIT_2"' parameters of function 'check_serial'.
+halcheck: (./tb.v,160): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb.v,475): Actual parameter '"STOP_BIT_2"' is of 80 bit(s).
+halcheck: (./tb.v,473): Actual parameter will be padded with 304 bit(s).
+                @(posedge clk);
+|
+halcheck: *E,TCLKED (./tb.v,487|0): Posedge of signal 'clk' used in task 'check_uart_frame'.
+                @(posedge clk);
+|
+halcheck: *W,TUSEGV (./tb.v,487|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' uses global variable 'clk'.
+                if (tx_busy === 1'b0)
+|
+halcheck: *W,TUSEGV (./tb.v,490|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' uses global variable 'tx_busy'.
+            test_count = test_count + 1;
+|
+halcheck: *W,TSETGV (./tb.v,496|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' assigns a value to global variable 'test_count'.
+            test_count = test_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,496|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' uses global variable 'test_count'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TSETGV (./tb.v,500|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' assigns a value to global variable 'pass_count'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,500|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' uses global variable 'pass_count'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TSETGV (./tb.v,509|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' assigns a value to global variable 'fail_count'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,509|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' uses global variable 'fail_count'.
+            test_count = test_count + 1;
+|
+halcheck: *W,TSETGV (./tb.v,522|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' assigns a value to global variable 'test_count'.
+            test_count = test_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,522|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' uses global variable 'test_count'.
+            if ((tx_serial === 1'b1) &&
+|
+halcheck: *W,TUSEGV (./tb.v,524|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' uses global variable 'tx_serial'.
+            if ((tx_serial === 1'b1) &&
+|
+halcheck: *W,TUSEGV (./tb.v,524|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' uses global variable 'tx_idle_line'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TSETGV (./tb.v,527|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' assigns a value to global variable 'pass_count'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,527|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' uses global variable 'pass_count'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TSETGV (./tb.v,536|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' assigns a value to global variable 'fail_count'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,536|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' uses global variable 'fail_count'.
+            $display(
+|
+halcheck: *W,TUSEGV (./tb.v,544|0): Task 'check_uart_frame' in module 'tb_uart_tx_engine' uses global variable 'data_bits'.
+        reg [2:0] expected_state;
+|
+halcheck: *W,URAREG (./tb.v,287|0): Local register variable 'expected_state' defined in task 'check_uart_frame' is unused (neither read nor assigned).
+    task check_break_control;
+|
+halcheck: *N,IDLENG (./tb.v,558|0): Identifier name 'check_break_control' is not of appropriate length (4 to 16 characters).
+            break_ctrl = 1;
+|
+halcheck: *W,IMPDTC (./tb.v,562|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_tx_engine.
+            break_ctrl = 1;
+|
+halcheck: *W,INTTOB (./tb.v,562|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_tx_engine.
+            break_ctrl = 1;
+|
+halcheck: *W,TRUNCZ (./tb.v,562|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_tx_engine.
+            #1;
+|
+halcheck: *W,EMPSTM (./tb.v,564|0): Module 'tb_uart_tx_engine' contains an empty statement.
+            check_serial(
+|
+halcheck: *W,NEQPRM (./tb.v,566|0): Size mismatch between formal 'test_name' and actual '"BREAK_ASSERTED"' parameters of function 'check_serial'.
+halcheck: (./tb.v,160): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb.v,568): Actual parameter '"BREAK_ASSERTED"' is of 112 bit(s).
+halcheck: (./tb.v,566): Actual parameter will be padded with 272 bit(s).
+            if (tx_idle_line === 1'b0) begin
+|
+halcheck: *E,METAEQ (./tb.v,573|0): In module 'tb_uart_tx_engine', the === comparison operator is not supported.
+                $display("[PASS] BREAK_IDLE_STATUS");
+|
+halcheck: *W,BADSYS (./tb.v,577|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+                $display("[FAIL] BREAK_IDLE_STATUS");
+|
+halcheck: *W,BADSYS (./tb.v,583|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+            break_ctrl = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,587|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_tx_engine.
+            break_ctrl = 0;
+|
+halcheck: *W,INTTOB (./tb.v,587|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_tx_engine.
+            break_ctrl = 0;
+|
+halcheck: *W,TRUNCZ (./tb.v,587|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_tx_engine.
+            #1;
+|
+halcheck: *W,EMPSTM (./tb.v,589|0): Module 'tb_uart_tx_engine' contains an empty statement.
+            check_serial(
+|
+halcheck: *W,NEQPRM (./tb.v,591|0): Size mismatch between formal 'test_name' and actual '"BREAK_RELEASED"' parameters of function 'check_serial'.
+halcheck: (./tb.v,160): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb.v,593): Actual parameter '"BREAK_RELEASED"' is of 112 bit(s).
+halcheck: (./tb.v,591): Actual parameter will be padded with 272 bit(s).
+            if (tx_idle_line === 1'b1) begin
+|
+halcheck: *E,METAEQ (./tb.v,598|0): In module 'tb_uart_tx_engine', the === comparison operator is not supported.
+                $display("[PASS] BREAK_RELEASE_IDLE");
+|
+halcheck: *W,BADSYS (./tb.v,602|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+                $display("[FAIL] BREAK_RELEASE_IDLE");
+|
+halcheck: *W,BADSYS (./tb.v,608|0): System task $display in module 'tb_uart_tx_engine' is ignored.
+            @(negedge clk);
+|
+halcheck: *E,TCLKED (./tb.v,561|0): Negedge of signal 'clk' used in task 'check_break_control'.
+            @(negedge clk);
+|
+halcheck: *W,TUSEGV (./tb.v,561|0): Task 'check_break_control' in module 'tb_uart_tx_engine' uses global variable 'clk'.
+            break_ctrl = 1;
+|
+halcheck: *W,TSETGV (./tb.v,562|0): Task 'check_break_control' in module 'tb_uart_tx_engine' assigns a value to global variable 'break_ctrl'.
+            check_serial(
+|
+halcheck: *W,NEQPRM (./tb.v,566|0): Size mismatch between formal 'test_name' and actual '"BREAK_ASSERTED"' parameters of function 'check_serial'.
+halcheck: (./tb.v,160): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb.v,568): Actual parameter '"BREAK_ASSERTED"' is of 112 bit(s).
+halcheck: (./tb.v,566): Actual parameter will be padded with 272 bit(s).
+            test_count = test_count + 1;
+|
+halcheck: *W,TSETGV (./tb.v,571|0): Task 'check_break_control' in module 'tb_uart_tx_engine' assigns a value to global variable 'test_count'.
+            test_count = test_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,571|0): Task 'check_break_control' in module 'tb_uart_tx_engine' uses global variable 'test_count'.
+            if (tx_idle_line === 1'b0) begin
+|
+halcheck: *W,TUSEGV (./tb.v,573|0): Task 'check_break_control' in module 'tb_uart_tx_engine' uses global variable 'tx_idle_line'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TSETGV (./tb.v,575|0): Task 'check_break_control' in module 'tb_uart_tx_engine' assigns a value to global variable 'pass_count'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,575|0): Task 'check_break_control' in module 'tb_uart_tx_engine' uses global variable 'pass_count'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TSETGV (./tb.v,581|0): Task 'check_break_control' in module 'tb_uart_tx_engine' assigns a value to global variable 'fail_count'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,581|0): Task 'check_break_control' in module 'tb_uart_tx_engine' uses global variable 'fail_count'.
+            @(negedge clk);
+|
+halcheck: *E,TCLKED (./tb.v,586|0): Negedge of signal 'clk' used in task 'check_break_control'.
+            @(negedge clk);
+|
+halcheck: *W,TUSEGV (./tb.v,586|0): Task 'check_break_control' in module 'tb_uart_tx_engine' uses global variable 'clk'.
+            break_ctrl = 0;
+|
+halcheck: *W,TSETGV (./tb.v,587|0): Task 'check_break_control' in module 'tb_uart_tx_engine' assigns a value to global variable 'break_ctrl'.
+            check_serial(
+|
+halcheck: *W,NEQPRM (./tb.v,591|0): Size mismatch between formal 'test_name' and actual '"BREAK_RELEASED"' parameters of function 'check_serial'.
+halcheck: (./tb.v,160): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb.v,593): Actual parameter '"BREAK_RELEASED"' is of 112 bit(s).
+halcheck: (./tb.v,591): Actual parameter will be padded with 272 bit(s).
+            test_count = test_count + 1;
+|
+halcheck: *W,TSETGV (./tb.v,596|0): Task 'check_break_control' in module 'tb_uart_tx_engine' assigns a value to global variable 'test_count'.
+            test_count = test_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,596|0): Task 'check_break_control' in module 'tb_uart_tx_engine' uses global variable 'test_count'.
+            if (tx_idle_line === 1'b1) begin
+|
+halcheck: *W,TUSEGV (./tb.v,598|0): Task 'check_break_control' in module 'tb_uart_tx_engine' uses global variable 'tx_idle_line'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TSETGV (./tb.v,600|0): Task 'check_break_control' in module 'tb_uart_tx_engine' assigns a value to global variable 'pass_count'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,600|0): Task 'check_break_control' in module 'tb_uart_tx_engine' uses global variable 'pass_count'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TSETGV (./tb.v,606|0): Task 'check_break_control' in module 'tb_uart_tx_engine' assigns a value to global variable 'fail_count'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,606|0): Task 'check_break_control' in module 'tb_uart_tx_engine' uses global variable 'fail_count'.
+    uart_tx_engine dut (
+|
+halcheck: *N,IDLENG (./tb.v,61|0): Identifier name 'dut' is not of appropriate length (4 to 16 characters).
+`timescale 1ns/1ps
+|
+halcheck: *N,CDNOTE (./uart_tx_engine.v,7|0): The compiler directive '`timescale' is used in the RTL.
+    output wire          tx_idle_line  // combined idle status (no frame, no break)
+|
+halcheck: *W,MAXLEN (./uart_tx_engine.v,29|0): The HDL source line is 83 characters, which exceeds the recommended length of 80 characters.
+module uart_tx_engine (
+|
+halcheck: *N,PRTCNT (./uart_tx_engine.v,8|0): Module/Entity 'uart_tx_engine' contains '15' ports.
+halcheck: (./uart_tx_engine.v,8): Number of Input ports: 11.
+halcheck: (./uart_tx_engine.v,8): Number of Output ports: 4.
+    input  wire [1:0] word_len,     // 00=5,01=6,10=7,11=8 data bits
+|
+halcheck: *W,STYVAL (./uart_tx_engine.v,15|0): Numeric value '1' used for identifier 'word_len'. Use constants to avoid portability issues.
+    input  wire [7:0] fifo_rd_data,
+|
+halcheck: *W,STYVAL (./uart_tx_engine.v,23|0): Numeric value '7' used for identifier 'fifo_rd_data'. Use constants to avoid portability issues.
+    wire [7:0] mask = (8'hFF >> (4'd7 - nbits_m1));
+|
+halcheck: *W,STYVAL (./uart_tx_engine.v,57|0): Numeric value '7' used for identifier 'mask'. Use constants to avoid portability issues.
+    reg [2:0] state;
+|
+halcheck: *W,STYVAL (./uart_tx_engine.v,39|0): Numeric value '2' used for identifier 'state'. Use constants to avoid portability issues.
+    reg [3:0] bit_idx;
+|
+halcheck: *W,STYVAL (./uart_tx_engine.v,40|0): Numeric value '3' used for identifier 'bit_idx'. Use constants to avoid portability issues.
+    reg [7:0] shift_reg;
+|
+halcheck: *W,STYVAL (./uart_tx_engine.v,41|0): Numeric value '7' used for identifier 'shift_reg'. Use constants to avoid portability issues.
+    reg [3:0] nbits_m1;     // (data bits - 1)
+|
+halcheck: *W,NUMSUF (./uart_tx_engine.v,42|0): Identifier 'nbits_m1' has a numeric value suffix.
+    reg [3:0] nbits_m1;     // (data bits - 1)
+|
+halcheck: *W,STYVAL (./uart_tx_engine.v,42|0): Numeric value '3' used for identifier 'nbits_m1'. Use constants to avoid portability issues.
+    reg [3:0] period_cnt;   // local per-bit counter, 0..15, reset every new bit
+|
+halcheck: *W,STYVAL (./uart_tx_engine.v,45|0): Numeric value '3' used for identifier 'period_cnt'. Use constants to avoid portability issues.
+    always @(*) begin
+|
+halcheck: *W,NOBLKN (./uart_tx_engine.v,47|0): Each block should be labeled with a meaningful name.
+    always @(*) begin
+|
+halcheck: *W,NOBLKN (./uart_tx_engine.v,60|0): Each block should be labeled with a meaningful name.
+        if (parity_stick)
+|
+halcheck: *W,NBGEND (./uart_tx_engine.v,61|0): Missing begin/end statement in the 'if' block.
+    always @(posedge clk or negedge rst_n) begin
+|
+halcheck: *W,NOBLKN (./uart_tx_engine.v,67|0): Each block should be labeled with a meaningful name.
+                            period_cnt <= period_cnt + 1'b1;
+|
+halcheck: *W,POIASG (./uart_tx_engine.v,107|0): The result of addition operation may lead to a potential overflow in module/design-unit dut.
+halcheck: (./uart_tx_engine.v,107): LHS operand 'period_cnt' is 4 bit(s), RHS operand 'period_cnt + 1'b1' is 5 bit(s).
+halcheck: (./uart_tx_engine.v,107): Increase the size of LHS by 1 bit(s).
+                            period_cnt <= period_cnt + 1'b1;
+|
+halcheck: *W,PADMSB (./uart_tx_engine.v,107|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                            period_cnt <= period_cnt + 1'b1;
+|
+halcheck: *W,UELOPR (./uart_tx_engine.v,107|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit dut.
+halcheck: (./uart_tx_engine.v,107): LHS operand 'period_cnt' is 4 bits, RHS operand '1'b1' is 1 bits.
+                            if (bit_idx >= nbits_m1) begin
+|
+halcheck: *W,REVROP (./uart_tx_engine.v,118|0): Register 'nbits_m1' is being read/assigned outside the process in which it was assigned using a blocking assignment.
+halcheck: (./uart_tx_engine.v,47): Assigned using blocking assignment in this process.
+                                bit_idx <= bit_idx + 1'b1;
+|
+halcheck: *W,POIASG (./uart_tx_engine.v,121|0): The result of addition operation may lead to a potential overflow in module/design-unit dut.
+halcheck: (./uart_tx_engine.v,121): LHS operand 'bit_idx' is 4 bit(s), RHS operand 'bit_idx + 1'b1' is 5 bit(s).
+halcheck: (./uart_tx_engine.v,121): Increase the size of LHS by 1 bit(s).
+                                bit_idx <= bit_idx + 1'b1;
+|
+halcheck: *W,PADMSB (./uart_tx_engine.v,121|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                                bit_idx <= bit_idx + 1'b1;
+|
+halcheck: *W,UELOPR (./uart_tx_engine.v,121|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit dut.
+halcheck: (./uart_tx_engine.v,121): LHS operand 'bit_idx' is 4 bits, RHS operand '1'b1' is 1 bits.
+                            period_cnt <= period_cnt + 1'b1;
+|
+halcheck: *W,POIASG (./uart_tx_engine.v,124|0): The result of addition operation may lead to a potential overflow in module/design-unit dut.
+halcheck: (./uart_tx_engine.v,124): LHS operand 'period_cnt' is 4 bit(s), RHS operand 'period_cnt + 1'b1' is 5 bit(s).
+halcheck: (./uart_tx_engine.v,124): Increase the size of LHS by 1 bit(s).
+                            period_cnt <= period_cnt + 1'b1;
+|
+halcheck: *W,PADMSB (./uart_tx_engine.v,124|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                            period_cnt <= period_cnt + 1'b1;
+|
+halcheck: *W,UELOPR (./uart_tx_engine.v,124|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit dut.
+halcheck: (./uart_tx_engine.v,124): LHS operand 'period_cnt' is 4 bits, RHS operand '1'b1' is 1 bits.
+                            period_cnt <= period_cnt + 1'b1;
+|
+halcheck: *W,POIASG (./uart_tx_engine.v,137|0): The result of addition operation may lead to a potential overflow in module/design-unit dut.
+halcheck: (./uart_tx_engine.v,137): LHS operand 'period_cnt' is 4 bit(s), RHS operand 'period_cnt + 1'b1' is 5 bit(s).
+halcheck: (./uart_tx_engine.v,137): Increase the size of LHS by 1 bit(s).
+                            period_cnt <= period_cnt + 1'b1;
+|
+halcheck: *W,PADMSB (./uart_tx_engine.v,137|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                            period_cnt <= period_cnt + 1'b1;
+|
+halcheck: *W,UELOPR (./uart_tx_engine.v,137|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit dut.
+halcheck: (./uart_tx_engine.v,137): LHS operand 'period_cnt' is 4 bits, RHS operand '1'b1' is 1 bits.
+                            period_cnt <= period_cnt + 1'b1;
+|
+halcheck: *W,POIASG (./uart_tx_engine.v,150|0): The result of addition operation may lead to a potential overflow in module/design-unit dut.
+halcheck: (./uart_tx_engine.v,150): LHS operand 'period_cnt' is 4 bit(s), RHS operand 'period_cnt + 1'b1' is 5 bit(s).
+halcheck: (./uart_tx_engine.v,150): Increase the size of LHS by 1 bit(s).
+                            period_cnt <= period_cnt + 1'b1;
+|
+halcheck: *W,PADMSB (./uart_tx_engine.v,150|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                            period_cnt <= period_cnt + 1'b1;
+|
+halcheck: *W,UELOPR (./uart_tx_engine.v,150|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit dut.
+halcheck: (./uart_tx_engine.v,150): LHS operand 'period_cnt' is 4 bits, RHS operand '1'b1' is 1 bits.
+                            period_cnt <= period_cnt + 1'b1;
+|
+halcheck: *W,POIASG (./uart_tx_engine.v,163|0): The result of addition operation may lead to a potential overflow in module/design-unit dut.
+halcheck: (./uart_tx_engine.v,163): LHS operand 'period_cnt' is 4 bit(s), RHS operand 'period_cnt + 1'b1' is 5 bit(s).
+halcheck: (./uart_tx_engine.v,163): Increase the size of LHS by 1 bit(s).
+                            period_cnt <= period_cnt + 1'b1;
+|
+halcheck: *W,PADMSB (./uart_tx_engine.v,163|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                            period_cnt <= period_cnt + 1'b1;
+|
+halcheck: *W,UELOPR (./uart_tx_engine.v,163|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit dut.
+halcheck: (./uart_tx_engine.v,163): LHS operand 'period_cnt' is 4 bits, RHS operand '1'b1' is 1 bits.
+                    if (!fifo_empty) begin
+|
+halcheck: *N,ALOWID (./uart_tx_engine.v,84|0): Signal/variable name 'fifo_empty' does not follow the active-low naming convention : should end with '_n'.
+    always @(*) begin
+|
+halcheck: *W,NOBLKN (./uart_tx_engine.v,174|0): Each block should be labeled with a meaningful name.
+    wire [7:0] mask = (8'hFF >> (4'd7 - nbits_m1));
+|
+halcheck: *W,REVROP (./uart_tx_engine.v,57|0): Register 'nbits_m1' is being read/assigned outside the process in which it was assigned using a blocking assignment.
+halcheck: (./uart_tx_engine.v,47): Assigned using blocking assignment in this process.
+    reg [7:0] test_data;
+|
+halcheck: *W,URDREG (./tb.v,47|0): Local register variable 'test_data' is not read, but is assigned at least once in module 'tb_uart_tx_engine'.
+    reg [7:0] expected_mask;
+|
+halcheck: *W,URAREG (./tb.v,49|0): Local register variable 'expected_mask' defined in module 'tb_uart_tx_engine' is unused (neither read nor assigned).
+    reg expected_bit;
+|
+halcheck: *W,URAREG (./tb.v,52|0): Local register variable 'expected_bit' defined in module 'tb_uart_tx_engine' is unused (neither read nor assigned).
+    integer directed_count;
+|
+halcheck: *W,URDINT (./tb.v,36|0): Integer 'directed_count' defined in module 'tb_uart_tx_engine' does not drive any object, but is assigned at least once.
+    integer j;
+|
+halcheck: *W,URAINT (./tb.v,40|0): Integer variable 'j' defined in module 'tb_uart_tx_engine' is unused (neither read nor assigned).
+    integer frame_timeout;
+|
+halcheck: *W,URAINT (./tb.v,56|0): Integer variable 'frame_timeout' defined in module 'tb_uart_tx_engine' is unused (neither read nor assigned).
+module tb_uart_tx_engine;
+|
+halcheck: *W,MULTMS (./tb.v,4|0): Multiple timescales exist in the design.
+halcheck: (./tb.v,4): Module 'tb_uart_tx_engine' has timeunit/timeprecesion in 1ns/1fs.
+halcheck: (./uart_tx_engine.v,8): Module 'uart_tx_engine' has timeunit/timeprecesion in 1ns/1ps.
+halcheck: Total errors   = 24.
+halcheck: Total warnings = 406.
+
+  ==========================================================================
+Performing synthesizability checks 
+
+cfe64: 15.20.s086..-(): (c) Copyright 1995 - 2020 Cadence Design Systems, Inc.
+cfe64 Build : Mon Dec  7 22:53:08 IST 2020 ldvopt223
+halsynth: Loading design snapshot....
+halsynth: Traversing design hierarchy....
+                    tx_busy  <= 1'b0;
+|
+halsynth: *W,MULNBA (./uart_tx_engine.v,83|0): In module 'uart_tx_engine', register 'tx_busy' has multiple non-blocking assignments.
+                        tx_busy    <= 1'b1;
+|
+halsynth: (./uart_tx_engine.v,87|0): Source HDL information for the error/warning mentioned above.
+            fifo_rd_en <= 1'b0;
+|
+halsynth: *W,MULNBA (./uart_tx_engine.v,77|0): In module 'uart_tx_engine', register 'fifo_rd_en' has multiple non-blocking assignments.
+                        fifo_rd_en <= 1'b1;
+|
+halsynth: (./uart_tx_engine.v,85|0): Source HDL information for the error/warning mentioned above.
+            case (state)
+|
+halsynth: *N,FSMIDN (./uart_tx_engine.v,79|0): In module/design-unit 'uart_tx_engine', FSM for state register 'state' has been recognized.
+    always @(posedge clk or negedge rst_n) begin
+|
+halsynth: *W,BADFSM (./uart_tx_engine.v,67|0): In module/design-unit 'uart_tx_engine', FSM for state register 'state' does not adhere to modeling style guidelines.
+                ST_START: begin
+|
+halsynth: *W,TRNMBT (./uart_tx_engine.v,99|0): For the specified state '1', the state value changes by more than one bits on transition to state(s): 2.
+                            state      <= ST_DATA;
+|
+halsynth: (./uart_tx_engine.v,105|0): Source HDL information for the error/warning mentioned above.
+                ST_DATA: begin
+|
+halsynth: *W,TRNMBT (./uart_tx_engine.v,113|0): For the specified state '2', the state value changes by more than one bits on transition to state(s): 4.
+                                state <= parity_en ? ST_PARITY : ST_STOP1;
+|
+halsynth: (./uart_tx_engine.v,119|0): Source HDL information for the error/warning mentioned above.
+                ST_PARITY: begin
+|
+halsynth: *W,TRNMBT (./uart_tx_engine.v,130|0): For the specified state '3', the state value changes by more than one bits on transition to state(s): 4.
+                            state      <= ST_STOP1;
+|
+halsynth: (./uart_tx_engine.v,135|0): Source HDL information for the error/warning mentioned above.
+                ST_STOP2: begin
+|
+halsynth: *W,TRNMBT (./uart_tx_engine.v,156|0): For the specified state '5', the state value changes by more than one bits on transition to state(s): 0.
+                            state      <= ST_IDLE;
+|
+halsynth: (./uart_tx_engine.v,161|0): Source HDL information for the error/warning mentioned above.
+module uart_tx_engine (
+|
+halsynth: *W,EXTFSM (./uart_tx_engine.v,8|0): Extraneous logic present in module/design-unit 'uart_tx_engine' that encodes an FSM.
+    initial begin
+|
+halsynth: *W,INIUSP (./tb.v,87|0): Module tb_uart_tx_engine has an initial block or a variable declaration assignment, which is ignored by synthesis tools.
+    initial begin
+|
+halsynth: *W,INIUSP (./tb.v,98|0): Module tb_uart_tx_engine has an initial block or a variable declaration assignment, which is ignored by synthesis tools.
+    initial begin
+|
+halsynth: *W,INIUSP (./tb.v,616|0): Module tb_uart_tx_engine has an initial block or a variable declaration assignment, which is ignored by synthesis tools.
+halsynth: Total errors   = 0.
+halsynth: Total warnings = 11.
+
+  ==========================================================================
+Performing structural checks 
+
+halstruct(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+visadev(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+    wire [7:0] mask = (8'hFF >> (4'd7 - nbits_m1));
+|
+halstruct: *W,SHFTNC (./uart_tx_engine.v,57|0): Shift by non-constant.
+            tick_div = ~tick_div;
+|
+halstruct: *W,FFWASR (./tb.v,109|0): Flip-flop 'tick_div' does not have any asynchronous set or reset.
+            tick_div = ~tick_div;
+|
+halstruct: *W,NEFLOP (./tb.v,109|0): Flip-flop 'tick_div' is triggered at the negative edge of clock 'clk'.
+            tick_div = ~tick_div;
+|
+halstruct: *W,CLKINP (./tb.v,109|0): In module 'tb_uart_tx_engine', clock signal 'clk' for flip-flop 'tick_div' is not an input.
+            tick_div = ~tick_div;
+|
+halstruct: *W,CLKNPI (./tb.v,109|0): Flip-flop 'tb_uart_tx_engine.tick_div' has clock 'clk' which is not derived from primary input.
+halstruct: (./tb.v,9): Derived from local variable 'clk'.
+            baud_tick_x16 = tick_div;
+|
+halstruct: *W,FFWASR (./tb.v,110|0): Flip-flop 'baud_tick_x16' does not have any asynchronous set or reset.
+            baud_tick_x16 = tick_div;
+|
+halstruct: *W,NEFLOP (./tb.v,110|0): Flip-flop 'baud_tick_x16' is triggered at the negative edge of clock 'clk'.
+module uart_tx_engine (
+|
+halstruct: *W,SYNASN (./uart_tx_engine.v,8|0): The module/design-unit 'uart_tx_engine' contains synchronous as well as asynchronous logic.
+halstruct: (./uart_tx_engine.v,178): One instance/occurence of asynchronous logic at 'tb_uart_tx_engine.dut.tx_idle_line'.
+halstruct: (./uart_tx_engine.v,168): One instance/occurence of synchronous logic at 'tb_uart_tx_engine.dut.state'.
+    uart_tx_engine dut (
+|
+halstruct: *E,UNCONI (./tb.v,61|0): Input port 'clk' of entity/module 'uart_tx_engine' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_uart_tx_engine.dut'.
+halstruct: (./tb.v,61): 'clk' mapped to actual expression 'clk' which is undriven.
+    uart_tx_engine dut (
+|
+halstruct: *E,UNCONI (./tb.v,61|0): Input port 'rst_n' of entity/module 'uart_tx_engine' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_uart_tx_engine.dut'.
+halstruct: (./tb.v,61): 'rst_n' mapped to actual expression 'rst_n' which is undriven.
+    uart_tx_engine dut (
+|
+halstruct: *E,UNCONI (./tb.v,61|0): Input port 'word_len' of entity/module 'uart_tx_engine' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_uart_tx_engine.dut'.
+halstruct: (./tb.v,61): 'word_len[1:0]' mapped to actual expression 'word_len' which is undriven.
+    uart_tx_engine dut (
+|
+halstruct: *E,UNCONI (./tb.v,61|0): Input port 'stop_bits2' of entity/module 'uart_tx_engine' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_uart_tx_engine.dut'.
+halstruct: (./tb.v,61): 'stop_bits2' mapped to actual expression 'stop_bits2' which is undriven.
+    uart_tx_engine dut (
+|
+halstruct: *E,UNCONI (./tb.v,61|0): Input port 'parity_en' of entity/module 'uart_tx_engine' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_uart_tx_engine.dut'.
+halstruct: (./tb.v,61): 'parity_en' mapped to actual expression 'parity_en' which is undriven.
+    uart_tx_engine dut (
+|
+halstruct: *E,UNCONI (./tb.v,61|0): Input port 'parity_even' of entity/module 'uart_tx_engine' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_uart_tx_engine.dut'.
+halstruct: (./tb.v,61): 'parity_even' mapped to actual expression 'parity_even' which is undriven.
+    uart_tx_engine dut (
+|
+halstruct: *E,UNCONI (./tb.v,61|0): Input port 'parity_stick' of entity/module 'uart_tx_engine' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_uart_tx_engine.dut'.
+halstruct: (./tb.v,61): 'parity_stick' mapped to actual expression 'parity_stick' which is undriven.
+    uart_tx_engine dut (
+|
+halstruct: *E,UNCONI (./tb.v,61|0): Input port 'break_ctrl' of entity/module 'uart_tx_engine' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_uart_tx_engine.dut'.
+halstruct: (./tb.v,61): 'break_ctrl' mapped to actual expression 'break_ctrl' which is undriven.
+    uart_tx_engine dut (
+|
+halstruct: *E,UNCONI (./tb.v,61|0): Input port 'fifo_rd_data' of entity/module 'uart_tx_engine' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_uart_tx_engine.dut'.
+halstruct: (./tb.v,61): 'fifo_rd_data[7:0]' mapped to actual expression 'fifo_rd_data' which is undriven.
+    uart_tx_engine dut (
+|
+halstruct: *E,UNCONI (./tb.v,61|0): Input port 'fifo_empty' of entity/module 'uart_tx_engine' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_uart_tx_engine.dut'.
+halstruct: (./tb.v,61): 'fifo_empty' mapped to actual expression 'fifo_empty' which is undriven.
+    uart_tx_engine dut (
+|
+halstruct: *W,UNCONO (./tb.v,61|0): Port 'fifo_rd_en' (which is being used as an output) of entity/module 'uart_tx_engine' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_uart_tx_engine.dut'.
+    uart_tx_engine dut (
+|
+halstruct: *W,UNCONO (./tb.v,61|0): Port 'tx_serial' (which is being used as an output) of entity/module 'uart_tx_engine' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_uart_tx_engine.dut'.
+    uart_tx_engine dut (
+|
+halstruct: *W,UNCONO (./tb.v,61|0): Port 'tx_busy' (which is being used as an output) of entity/module 'uart_tx_engine' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_uart_tx_engine.dut'.
+    uart_tx_engine dut (
+|
+halstruct: *W,UNCONO (./tb.v,61|0): Port 'tx_idle_line' (which is being used as an output) of entity/module 'uart_tx_engine' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_uart_tx_engine.dut'.
+        tx_serial = break_ctrl ? 1'b0 : line_out;
+|
+halstruct: *W,SYNPRT (./uart_tx_engine.v,175|0): Output port 'tx_serial' is assigned asynchronously.
+    assign tx_idle_line = (state == ST_IDLE) && fifo_empty && !break_ctrl;
+|
+halstruct: *W,SYNPRT (./uart_tx_engine.v,178|0): Output port 'tx_idle_line' is assigned asynchronously.
+                default: state <= ST_IDLE;
+|
+halstruct: *W,MRSTDT (./uart_tx_engine.v,168|0): Design uses a mix of both synchronous and asynchronous set/reset.
+halstruct: (./uart_tx_engine.v,168): One instance of latch/flip-flop using asynchronous logic is: tb_uart_tx_engine.dut.state.
+halstruct: (./tb.v,110): One instance of latch/flip-flop using synchronous logic is: tb_uart_tx_engine.baud_tick_x16.
+                default: state <= ST_IDLE;
+|
+halstruct: *N,FFASRT (./uart_tx_engine.v,168|0): Flip-flop 'state' has an asynchronous reset 'rst_n'.
+    input  wire       clk,
+|
+halstruct: *N,CLKINF (./uart_tx_engine.v,9|0): Signal 'tb_uart_tx_engine.dut.clk' was inferred as clock.
+halstruct: (./uart_tx_engine.v,9): Clock source is signal 'tb_uart_tx_engine.dut.clk'.
+halstruct: (./uart_tx_engine.v,168): Drives the flip-flop 'tb_uart_tx_engine.dut.state'.
+                default: state <= ST_IDLE;
+|
+halstruct: *W,ACNCPI (./uart_tx_engine.v,168|0): Asynchronous reset 'rst_n' of latch/flip-flop 'tb_uart_tx_engine.dut.state' is not controllable from primary inputs.
+                default: state <= ST_IDLE;
+|
+halstruct: *W,CLKNPI (./uart_tx_engine.v,168|0): Flip-flop 'tb_uart_tx_engine.dut.state' has clock 'clk' which is not derived from primary input.
+halstruct: (./tb.v,9): Derived from local variable 'clk'.
+                                bit_idx <= bit_idx + 1'b1;
+|
+halstruct: *N,FFASRT (./uart_tx_engine.v,121|0): Flip-flop 'bit_idx' has an asynchronous reset 'rst_n'.
+                        shift_reg  <= fifo_rd_data;
+|
+halstruct: *N,FFASRT (./uart_tx_engine.v,86|0): Flip-flop 'shift_reg' has an asynchronous reset 'rst_n'.
+                    line_out <= 1'b1;
+|
+halstruct: *N,FFASRT (./uart_tx_engine.v,157|0): Flip-flop 'line_out' has an asynchronous set 'rst_n'.
+                    tx_busy  <= 1'b0;
+|
+halstruct: *N,FFASRT (./uart_tx_engine.v,83|0): Flip-flop 'tx_busy' has an asynchronous reset 'rst_n'.
+            fifo_rd_en <= 1'b0;
+|
+halstruct: *N,FFASRT (./uart_tx_engine.v,77|0): Flip-flop 'fifo_rd_en' has an asynchronous reset 'rst_n'.
+                            period_cnt <= period_cnt + 1'b1;
+|
+halstruct: *N,FFASRT (./uart_tx_engine.v,163|0): Flip-flop 'period_cnt' has an asynchronous reset 'rst_n'.
+module tb_uart_tx_engine;
+|
+halstruct: *W,ATLGLC (./tb.v,4|0): Glue logic inferred in top-level module/design-unit 'tb_uart_tx_engine'.
+halstruct: (./tb.v,109): HDL-statement inferred as glue logic.
+halstruct: (./tb.v,110): HDL-statement inferred as glue logic.
+module tb_uart_tx_engine;
+|
+halstruct: *N,NUMDFF (./tb.v,4|0): Number of single-bit D flip-flops present in the hierarchy is 24.
+halstruct: Design facts generated in 'hal.design_facts'.
+halstruct: Total errors   = 10.
+halstruct: Total warnings = 18.
+
+  ==========================================================================
+
+Analysis summary :
+
+ Errors   : (34)
+  METAEQ (8)      TCLKED (16)     UNCONI (10)    
+
+ Warnings : (435)
+  ACNCPI (1)      ATLGLC (1)      BADFSM (1)      BADSYS (44)    
+  BLKSQB (4)      CLKINP (1)      CLKNPI (2)      CONDSZ (1)     
+  DIFFMN (1)      EMPSTM (14)     EXTFSM (1)      FFWASR (2)     
+  IMPDTC (33)     INIUSP (3)      INTTOB (31)     LRGOPR (1)     
+  MAXLEN (8)      MRSTDT (1)      MULNBA (2)      MULTMS (1)     
+  MXUANS (5)      NBGEND (6)      NEEDIO (1)      NEFLOP (2)     
+  NEQPRM (42)     NOBLKN (8)      NUMSUF (1)      PADMSB (6)     
+  POIASG (6)      RDBFAS (1)      REVROP (5)      RPTVAR (1)     
+  SEPLIN (3)      SHFTNC (1)      STYVAL (22)     SYNASN (1)     
+  SYNPRT (2)      TRNMBT (4)      TRUNCZ (33)     TSETGV (52)    
+  TUSEGV (61)     UEASTR (1)      UELOPR (6)      ULCMPE (1)     
+  UNCONO (4)      URAINT (2)      URAREG (3)      URDINT (1)     
+  URDREG (1)     
+
+ Notes    : (17)
+  ALOWID (1)      CDNOTE (2)      CLKINF (1)      FFASRT (7)     
+  FSMIDN (1)      IDLENG (3)      NUMDFF (1)      PRTCNT (1)     
+
+Analysis complete.
+
+ ==========================================================================
+
+To analyze results, run following command :
+    ncbrowse -64bit -cdslib /home/ragesh/Documents/vlsid/sim/uart_tx_engine/cds.lib -sortby severity -sortby category -sortby tag hal.log
+
