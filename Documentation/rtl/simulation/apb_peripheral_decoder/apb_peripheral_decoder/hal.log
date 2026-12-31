@@ -1,0 +1,1585 @@
+hal(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+hal: Options:   -cdslib /home/ragesh/Documents/vlsid/simulation/apb_peripheral_decoder/cds.lib -logfile hal.log worklib.tb_apb_peripheral_decoder:module.
+hal: Snapshot:  worklib.tb_apb_peripheral_decoder:module.
+hal: Workspace: /home/ragesh/Documents/vlsid/simulation/apb_peripheral_decoder.
+hal: Date: Thu Dec 31 14:28:09 IST 2026.
+
+hal: Running on elaborated SNAPSHOT.....
+
+  ==========================================================================
+Performing lint checks 
+
+halcheck(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+visadev(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+module tb_apb_peripheral_decoder;
+|
+halcheck: *N,IDLENG (./tb.v,4|0): Identifier name 'tb_apb_peripheral_decoder' is not of appropriate length (4 to 16 characters).
+`timescale 1ns/1fs
+|
+halcheck: *N,CDNOTE (./tb.v,2|0): The compiler directive '`timescale' is used in the RTL.
+module tb_apb_peripheral_decoder;
+|
+halcheck: *W,DIFFMN (./tb.v,4|0): Module name 'tb_apb_peripheral_decoder' differs from file name 'tb.v'.
+module tb_apb_peripheral_decoder;
+|
+halcheck: *W,NEEDIO (./tb.v,4|0): Top-level module 'tb_apb_peripheral_decoder' has no inputs/outputs/inouts.
+    wire [31:0] PRDATA;
+|
+halcheck: *W,LCVARN (./tb.v,16|0): Net name 'PRDATA' uses uppercase characters.
+    wire [31:0] PRDATA;
+|
+halcheck: *W,STYVAL (./tb.v,16|0): Numeric value '31' used for identifier 'PRDATA'. Use constants to avoid portability issues.
+    wire        PREADY;
+|
+halcheck: *W,LCVARN (./tb.v,17|0): Net name 'PREADY' uses uppercase characters.
+    wire        PSLVERR;
+|
+halcheck: *W,LCVARN (./tb.v,18|0): Net name 'PSLVERR' uses uppercase characters.
+    reg [31:0] PADDR;
+|
+halcheck: *W,LCVARN (./tb.v,9|0): Register name 'PADDR' uses uppercase characters.
+    reg [31:0] PADDR;
+|
+halcheck: *W,STYVAL (./tb.v,9|0): Numeric value '31' used for identifier 'PADDR'. Use constants to avoid portability issues.
+    reg        PSEL;
+|
+halcheck: *W,LCVARN (./tb.v,10|0): Register name 'PSEL' uses uppercase characters.
+    reg        PENABLE;
+|
+halcheck: *W,LCVARN (./tb.v,11|0): Register name 'PENABLE' uses uppercase characters.
+    reg [31:0] timer_prdata;
+|
+halcheck: *W,STYVAL (./tb.v,31|0): Numeric value '31' used for identifier 'timer_prdata'. Use constants to avoid portability issues.
+    reg [31:0] gpio_prdata;
+|
+halcheck: *W,STYVAL (./tb.v,35|0): Numeric value '31' used for identifier 'gpio_prdata'. Use constants to avoid portability issues.
+    reg [31:0] spi_prdata;
+|
+halcheck: *W,STYVAL (./tb.v,39|0): Numeric value '31' used for identifier 'spi_prdata'. Use constants to avoid portability issues.
+    reg [31:0] uart0_prdata;
+|
+halcheck: *W,STYVAL (./tb.v,43|0): Numeric value '31' used for identifier 'uart0_prdata'. Use constants to avoid portability issues.
+    reg [31:0] uart1_prdata;
+|
+halcheck: *W,STYVAL (./tb.v,47|0): Numeric value '31' used for identifier 'uart1_prdata'. Use constants to avoid portability issues.
+    reg [31:0] clint_prdata;
+|
+halcheck: *W,STYVAL (./tb.v,51|0): Numeric value '31' used for identifier 'clint_prdata'. Use constants to avoid portability issues.
+    reg [31:0] plic_prdata;
+|
+halcheck: *W,STYVAL (./tb.v,55|0): Numeric value '31' used for identifier 'plic_prdata'. Use constants to avoid portability issues.
+    reg [6:0] expected_select;
+|
+halcheck: *W,STYVAL (./tb.v,118|0): Numeric value '6' used for identifier 'expected_select'. Use constants to avoid portability issues.
+    initial begin
+|
+halcheck: *W,NOBLKN (./tb.v,213|0): Each block should be labeled with a meaningful name.
+        PADDR = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,221|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_apb_peripheral_decoder.
+        PSEL = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,222|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_apb_peripheral_decoder.
+        PSEL = 0;
+|
+halcheck: *W,INTTOB (./tb.v,222|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_apb_peripheral_decoder.
+        PSEL = 0;
+|
+halcheck: *W,TRUNCZ (./tb.v,222|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_apb_peripheral_decoder.
+        PENABLE = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,223|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_apb_peripheral_decoder.
+        PENABLE = 0;
+|
+halcheck: *W,INTTOB (./tb.v,223|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_apb_peripheral_decoder.
+        PENABLE = 0;
+|
+halcheck: *W,TRUNCZ (./tb.v,223|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_apb_peripheral_decoder.
+        timer_pready = 1;
+|
+halcheck: *W,IMPDTC (./tb.v,227|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_apb_peripheral_decoder.
+        timer_pready = 1;
+|
+halcheck: *W,INTTOB (./tb.v,227|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_apb_peripheral_decoder.
+        timer_pready = 1;
+|
+halcheck: *W,TRUNCZ (./tb.v,227|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_apb_peripheral_decoder.
+        timer_pslverr = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,228|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_apb_peripheral_decoder.
+        timer_pslverr = 0;
+|
+halcheck: *W,INTTOB (./tb.v,228|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_apb_peripheral_decoder.
+        timer_pslverr = 0;
+|
+halcheck: *W,TRUNCZ (./tb.v,228|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_apb_peripheral_decoder.
+        gpio_pready = 1;
+|
+halcheck: *W,IMPDTC (./tb.v,232|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_apb_peripheral_decoder.
+        gpio_pready = 1;
+|
+halcheck: *W,INTTOB (./tb.v,232|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_apb_peripheral_decoder.
+        gpio_pready = 1;
+|
+halcheck: *W,TRUNCZ (./tb.v,232|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_apb_peripheral_decoder.
+        gpio_pslverr = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,233|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_apb_peripheral_decoder.
+        gpio_pslverr = 0;
+|
+halcheck: *W,INTTOB (./tb.v,233|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_apb_peripheral_decoder.
+        gpio_pslverr = 0;
+|
+halcheck: *W,TRUNCZ (./tb.v,233|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_apb_peripheral_decoder.
+        spi_pready = 1;
+|
+halcheck: *W,IMPDTC (./tb.v,237|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_apb_peripheral_decoder.
+        spi_pready = 1;
+|
+halcheck: *W,INTTOB (./tb.v,237|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_apb_peripheral_decoder.
+        spi_pready = 1;
+|
+halcheck: *W,TRUNCZ (./tb.v,237|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_apb_peripheral_decoder.
+        spi_pslverr = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,238|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_apb_peripheral_decoder.
+        spi_pslverr = 0;
+|
+halcheck: *W,INTTOB (./tb.v,238|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_apb_peripheral_decoder.
+        spi_pslverr = 0;
+|
+halcheck: *W,TRUNCZ (./tb.v,238|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_apb_peripheral_decoder.
+        uart0_pready = 1;
+|
+halcheck: *W,IMPDTC (./tb.v,242|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_apb_peripheral_decoder.
+        uart0_pready = 1;
+|
+halcheck: *W,INTTOB (./tb.v,242|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_apb_peripheral_decoder.
+        uart0_pready = 1;
+|
+halcheck: *W,TRUNCZ (./tb.v,242|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_apb_peripheral_decoder.
+        uart0_pslverr = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,243|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_apb_peripheral_decoder.
+        uart0_pslverr = 0;
+|
+halcheck: *W,INTTOB (./tb.v,243|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_apb_peripheral_decoder.
+        uart0_pslverr = 0;
+|
+halcheck: *W,TRUNCZ (./tb.v,243|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_apb_peripheral_decoder.
+        uart1_pready = 1;
+|
+halcheck: *W,IMPDTC (./tb.v,247|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_apb_peripheral_decoder.
+        uart1_pready = 1;
+|
+halcheck: *W,INTTOB (./tb.v,247|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_apb_peripheral_decoder.
+        uart1_pready = 1;
+|
+halcheck: *W,TRUNCZ (./tb.v,247|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_apb_peripheral_decoder.
+        uart1_pslverr = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,248|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_apb_peripheral_decoder.
+        uart1_pslverr = 0;
+|
+halcheck: *W,INTTOB (./tb.v,248|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_apb_peripheral_decoder.
+        uart1_pslverr = 0;
+|
+halcheck: *W,TRUNCZ (./tb.v,248|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_apb_peripheral_decoder.
+        clint_pready = 1;
+|
+halcheck: *W,IMPDTC (./tb.v,252|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_apb_peripheral_decoder.
+        clint_pready = 1;
+|
+halcheck: *W,INTTOB (./tb.v,252|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_apb_peripheral_decoder.
+        clint_pready = 1;
+|
+halcheck: *W,TRUNCZ (./tb.v,252|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_apb_peripheral_decoder.
+        clint_pslverr = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,253|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_apb_peripheral_decoder.
+        clint_pslverr = 0;
+|
+halcheck: *W,INTTOB (./tb.v,253|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_apb_peripheral_decoder.
+        clint_pslverr = 0;
+|
+halcheck: *W,TRUNCZ (./tb.v,253|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_apb_peripheral_decoder.
+        plic_pready = 1;
+|
+halcheck: *W,IMPDTC (./tb.v,257|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_apb_peripheral_decoder.
+        plic_pready = 1;
+|
+halcheck: *W,INTTOB (./tb.v,257|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_apb_peripheral_decoder.
+        plic_pready = 1;
+|
+halcheck: *W,TRUNCZ (./tb.v,257|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_apb_peripheral_decoder.
+        plic_pslverr = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,258|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_apb_peripheral_decoder.
+        plic_pslverr = 0;
+|
+halcheck: *W,INTTOB (./tb.v,258|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_apb_peripheral_decoder.
+        plic_pslverr = 0;
+|
+halcheck: *W,TRUNCZ (./tb.v,258|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_apb_peripheral_decoder.
+        #10;
+|
+halcheck: *W,EMPSTM (./tb.v,260|0): Module 'tb_apb_peripheral_decoder' contains an empty statement.
+        $display("\n========================================");
+|
+halcheck: *W,BADSYS (./tb.v,262|0): System task $display in module 'tb_apb_peripheral_decoder' is ignored.
+        $display(" APB PERIPHERAL DECODER TESTBENCH");
+|
+halcheck: *W,BADSYS (./tb.v,263|0): System task $display in module 'tb_apb_peripheral_decoder' is ignored.
+        $display("========================================");
+|
+halcheck: *W,BADSYS (./tb.v,264|0): System task $display in module 'tb_apb_peripheral_decoder' is ignored.
+        $display("\n--- TIMER TEST ---");
+|
+halcheck: *W,BADSYS (./tb.v,269|0): System task $display in module 'tb_apb_peripheral_decoder' is ignored.
+        check_peripheral(
+|
+halcheck: *W,NEQPRM (./tb.v,271|0): Size mismatch between formal 'test_name' and actual '"Timer base address"' parameters of function 'check_peripheral'.
+halcheck: (./tb.v,147): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,273): Actual parameter '"Timer base address"' is of 144 bit(s).
+halcheck: (./tb.v,271): Actual parameter will be padded with 656 bit(s).
+        check_response(
+|
+halcheck: *W,NEQPRM (./tb.v,275|0): Size mismatch between formal 'test_name' and actual '"Timer response"' parameters of function 'check_response'.
+halcheck: (./tb.v,195): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,277): Actual parameter '"Timer response"' is of 112 bit(s).
+halcheck: (./tb.v,275): Actual parameter will be padded with 688 bit(s).
+        check_peripheral(
+|
+halcheck: *W,NEQPRM (./tb.v,279|0): Size mismatch between formal 'test_name' and actual '"Timer end address"' parameters of function 'check_peripheral'.
+halcheck: (./tb.v,147): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,281): Actual parameter '"Timer end address"' is of 136 bit(s).
+halcheck: (./tb.v,279): Actual parameter will be padded with 664 bit(s).
+        $display("\n--- GPIO TEST ---");
+|
+halcheck: *W,BADSYS (./tb.v,286|0): System task $display in module 'tb_apb_peripheral_decoder' is ignored.
+        check_peripheral(
+|
+halcheck: *W,NEQPRM (./tb.v,288|0): Size mismatch between formal 'test_name' and actual '"GPIO base address"' parameters of function 'check_peripheral'.
+halcheck: (./tb.v,147): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,290): Actual parameter '"GPIO base address"' is of 136 bit(s).
+halcheck: (./tb.v,288): Actual parameter will be padded with 664 bit(s).
+        check_response(
+|
+halcheck: *W,NEQPRM (./tb.v,292|0): Size mismatch between formal 'test_name' and actual '"GPIO response"' parameters of function 'check_response'.
+halcheck: (./tb.v,195): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,294): Actual parameter '"GPIO response"' is of 104 bit(s).
+halcheck: (./tb.v,292): Actual parameter will be padded with 696 bit(s).
+        check_peripheral(
+|
+halcheck: *W,NEQPRM (./tb.v,296|0): Size mismatch between formal 'test_name' and actual '"GPIO end address"' parameters of function 'check_peripheral'.
+halcheck: (./tb.v,147): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,298): Actual parameter '"GPIO end address"' is of 128 bit(s).
+halcheck: (./tb.v,296): Actual parameter will be padded with 672 bit(s).
+        $display("\n--- SPI TEST ---");
+|
+halcheck: *W,BADSYS (./tb.v,303|0): System task $display in module 'tb_apb_peripheral_decoder' is ignored.
+        check_peripheral(
+|
+halcheck: *W,NEQPRM (./tb.v,305|0): Size mismatch between formal 'test_name' and actual '"SPI base address"' parameters of function 'check_peripheral'.
+halcheck: (./tb.v,147): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,307): Actual parameter '"SPI base address"' is of 128 bit(s).
+halcheck: (./tb.v,305): Actual parameter will be padded with 672 bit(s).
+        check_response(
+|
+halcheck: *W,NEQPRM (./tb.v,309|0): Size mismatch between formal 'test_name' and actual '"SPI response"' parameters of function 'check_response'.
+halcheck: (./tb.v,195): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,311): Actual parameter '"SPI response"' is of 96 bit(s).
+halcheck: (./tb.v,309): Actual parameter will be padded with 704 bit(s).
+        check_peripheral(
+|
+halcheck: *W,NEQPRM (./tb.v,313|0): Size mismatch between formal 'test_name' and actual '"SPI end address"' parameters of function 'check_peripheral'.
+halcheck: (./tb.v,147): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,315): Actual parameter '"SPI end address"' is of 120 bit(s).
+halcheck: (./tb.v,313): Actual parameter will be padded with 680 bit(s).
+        $display("\n--- UART0 TEST ---");
+|
+halcheck: *W,BADSYS (./tb.v,320|0): System task $display in module 'tb_apb_peripheral_decoder' is ignored.
+        check_peripheral(
+|
+halcheck: *W,NEQPRM (./tb.v,322|0): Size mismatch between formal 'test_name' and actual '"UART0 base address"' parameters of function 'check_peripheral'.
+halcheck: (./tb.v,147): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,324): Actual parameter '"UART0 base address"' is of 144 bit(s).
+halcheck: (./tb.v,322): Actual parameter will be padded with 656 bit(s).
+        check_response(
+|
+halcheck: *W,NEQPRM (./tb.v,326|0): Size mismatch between formal 'test_name' and actual '"UART0 response"' parameters of function 'check_response'.
+halcheck: (./tb.v,195): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,328): Actual parameter '"UART0 response"' is of 112 bit(s).
+halcheck: (./tb.v,326): Actual parameter will be padded with 688 bit(s).
+        check_peripheral(
+|
+halcheck: *W,NEQPRM (./tb.v,330|0): Size mismatch between formal 'test_name' and actual '"UART0 end address"' parameters of function 'check_peripheral'.
+halcheck: (./tb.v,147): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,332): Actual parameter '"UART0 end address"' is of 136 bit(s).
+halcheck: (./tb.v,330): Actual parameter will be padded with 664 bit(s).
+        $display("\n--- UART1 TEST ---");
+|
+halcheck: *W,BADSYS (./tb.v,337|0): System task $display in module 'tb_apb_peripheral_decoder' is ignored.
+        check_peripheral(
+|
+halcheck: *W,NEQPRM (./tb.v,339|0): Size mismatch between formal 'test_name' and actual '"UART1 base address"' parameters of function 'check_peripheral'.
+halcheck: (./tb.v,147): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,341): Actual parameter '"UART1 base address"' is of 144 bit(s).
+halcheck: (./tb.v,339): Actual parameter will be padded with 656 bit(s).
+        check_response(
+|
+halcheck: *W,NEQPRM (./tb.v,343|0): Size mismatch between formal 'test_name' and actual '"UART1 response"' parameters of function 'check_response'.
+halcheck: (./tb.v,195): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,345): Actual parameter '"UART1 response"' is of 112 bit(s).
+halcheck: (./tb.v,343): Actual parameter will be padded with 688 bit(s).
+        check_peripheral(
+|
+halcheck: *W,NEQPRM (./tb.v,347|0): Size mismatch between formal 'test_name' and actual '"UART1 end address"' parameters of function 'check_peripheral'.
+halcheck: (./tb.v,147): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,349): Actual parameter '"UART1 end address"' is of 136 bit(s).
+halcheck: (./tb.v,347): Actual parameter will be padded with 664 bit(s).
+        $display("\n--- CLINT TEST ---");
+|
+halcheck: *W,BADSYS (./tb.v,354|0): System task $display in module 'tb_apb_peripheral_decoder' is ignored.
+        check_peripheral(
+|
+halcheck: *W,NEQPRM (./tb.v,356|0): Size mismatch between formal 'test_name' and actual '"CLINT base address"' parameters of function 'check_peripheral'.
+halcheck: (./tb.v,147): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,358): Actual parameter '"CLINT base address"' is of 144 bit(s).
+halcheck: (./tb.v,356): Actual parameter will be padded with 656 bit(s).
+        check_response(
+|
+halcheck: *W,NEQPRM (./tb.v,360|0): Size mismatch between formal 'test_name' and actual '"CLINT response"' parameters of function 'check_response'.
+halcheck: (./tb.v,195): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,362): Actual parameter '"CLINT response"' is of 112 bit(s).
+halcheck: (./tb.v,360): Actual parameter will be padded with 688 bit(s).
+        check_peripheral(
+|
+halcheck: *W,NEQPRM (./tb.v,364|0): Size mismatch between formal 'test_name' and actual '"CLINT end address"' parameters of function 'check_peripheral'.
+halcheck: (./tb.v,147): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,366): Actual parameter '"CLINT end address"' is of 136 bit(s).
+halcheck: (./tb.v,364): Actual parameter will be padded with 664 bit(s).
+        $display("\n--- PLIC LOW REGION TEST ---");
+|
+halcheck: *W,BADSYS (./tb.v,371|0): System task $display in module 'tb_apb_peripheral_decoder' is ignored.
+        check_peripheral(
+|
+halcheck: *W,NEQPRM (./tb.v,373|0): Size mismatch between formal 'test_name' and actual '"PLIC base address"' parameters of function 'check_peripheral'.
+halcheck: (./tb.v,147): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,375): Actual parameter '"PLIC base address"' is of 136 bit(s).
+halcheck: (./tb.v,373): Actual parameter will be padded with 664 bit(s).
+        check_response(
+|
+halcheck: *W,NEQPRM (./tb.v,377|0): Size mismatch between formal 'test_name' and actual '"PLIC response"' parameters of function 'check_response'.
+halcheck: (./tb.v,195): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,379): Actual parameter '"PLIC response"' is of 104 bit(s).
+halcheck: (./tb.v,377): Actual parameter will be padded with 696 bit(s).
+        check_peripheral(
+|
+halcheck: *W,NEQPRM (./tb.v,381|0): Size mismatch between formal 'test_name' and actual '"PLIC low region end...' parameters of function 'check_peripheral'.
+halcheck: (./tb.v,147): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,383): Actual parameter '"PLIC low region end...' is of 152 bit(s).
+halcheck: (./tb.v,381): Actual parameter will be padded with 648 bit(s).
+        $display("\n--- PLIC CONTEXT TEST ---");
+|
+halcheck: *W,BADSYS (./tb.v,388|0): System task $display in module 'tb_apb_peripheral_decoder' is ignored.
+        check_peripheral(
+|
+halcheck: *W,NEQPRM (./tb.v,390|0): Size mismatch between formal 'test_name' and actual '"PLIC context base"' parameters of function 'check_peripheral'.
+halcheck: (./tb.v,147): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,392): Actual parameter '"PLIC context base"' is of 136 bit(s).
+halcheck: (./tb.v,390): Actual parameter will be padded with 664 bit(s).
+        check_peripheral(
+|
+halcheck: *W,NEQPRM (./tb.v,394|0): Size mismatch between formal 'test_name' and actual '"PLIC context end"' parameters of function 'check_peripheral'.
+halcheck: (./tb.v,147): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,396): Actual parameter '"PLIC context end"' is of 128 bit(s).
+halcheck: (./tb.v,394): Actual parameter will be padded with 672 bit(s).
+        $display("\n--- UNMAPPED ADDRESS TEST ---");
+|
+halcheck: *W,BADSYS (./tb.v,401|0): System task $display in module 'tb_apb_peripheral_decoder' is ignored.
+        check_peripheral(
+|
+halcheck: *W,NEQPRM (./tb.v,403|0): Size mismatch between formal 'test_name' and actual '"Address zero unmapp...' parameters of function 'check_peripheral'.
+halcheck: (./tb.v,147): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,405): Actual parameter '"Address zero unmapp...' is of 168 bit(s).
+halcheck: (./tb.v,403): Actual parameter will be padded with 632 bit(s).
+        check_peripheral(
+|
+halcheck: *W,NEQPRM (./tb.v,407|0): Size mismatch between formal 'test_name' and actual '"Address after PLIC ...' parameters of function 'check_peripheral'.
+halcheck: (./tb.v,147): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,409): Actual parameter '"Address after PLIC ...' is of 232 bit(s).
+halcheck: (./tb.v,407): Actual parameter will be padded with 568 bit(s).
+        check_peripheral(
+|
+halcheck: *W,NEQPRM (./tb.v,411|0): Size mismatch between formal 'test_name' and actual '"Address after PLIC ...' parameters of function 'check_peripheral'.
+halcheck: (./tb.v,147): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,413): Actual parameter '"Address after PLIC ...' is of 208 bit(s).
+halcheck: (./tb.v,411): Actual parameter will be padded with 592 bit(s).
+        check_peripheral(
+|
+halcheck: *W,NEQPRM (./tb.v,415|0): Size mismatch between formal 'test_name' and actual '"Outside peripheral ...' parameters of function 'check_peripheral'.
+halcheck: (./tb.v,147): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,417): Actual parameter '"Outside peripheral ...' is of 176 bit(s).
+halcheck: (./tb.v,415): Actual parameter will be padded with 624 bit(s).
+        #5;
+|
+halcheck: *W,EMPSTM (./tb.v,420|0): Module 'tb_apb_peripheral_decoder' contains an empty statement.
+        check(PRDATA === 32'h00000000,
+|
+halcheck: *E,METAEQ (./tb.v,422|0): In module 'tb_apb_peripheral_decoder', the === comparison operator is not supported.
+        check(PRDATA === 32'h00000000,
+|
+halcheck: *W,NEQPRM (./tb.v,422|0): Size mismatch between formal 'test_name' and actual '"Unmapped PRDATA is ...' parameters of function 'check'.
+halcheck: (./tb.v,125): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,423): Actual parameter '"Unmapped PRDATA is ...' is of 184 bit(s).
+halcheck: (./tb.v,422): Actual parameter will be padded with 616 bit(s).
+        check(PREADY === 1'b1,
+|
+halcheck: *E,METAEQ (./tb.v,425|0): In module 'tb_apb_peripheral_decoder', the === comparison operator is not supported.
+        check(PREADY === 1'b1,
+|
+halcheck: *W,NEQPRM (./tb.v,425|0): Size mismatch between formal 'test_name' and actual '"Unmapped PREADY is ...' parameters of function 'check'.
+halcheck: (./tb.v,125): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,426): Actual parameter '"Unmapped PREADY is ...' is of 184 bit(s).
+halcheck: (./tb.v,425): Actual parameter will be padded with 616 bit(s).
+        check(PSLVERR === 1'b1,
+|
+halcheck: *E,METAEQ (./tb.v,428|0): In module 'tb_apb_peripheral_decoder', the === comparison operator is not supported.
+        check(PSLVERR === 1'b1,
+|
+halcheck: *W,NEQPRM (./tb.v,428|0): Size mismatch between formal 'test_name' and actual '"Unmapped PSLVERR as...' parameters of function 'check'.
+halcheck: (./tb.v,125): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,429): Actual parameter '"Unmapped PSLVERR as...' is of 200 bit(s).
+halcheck: (./tb.v,428): Actual parameter will be padded with 600 bit(s).
+        $display("\n--- PSEL DISABLED TEST ---");
+|
+halcheck: *W,BADSYS (./tb.v,434|0): System task $display in module 'tb_apb_peripheral_decoder' is ignored.
+        PSEL = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,437|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_apb_peripheral_decoder.
+        PSEL = 0;
+|
+halcheck: *W,INTTOB (./tb.v,437|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_apb_peripheral_decoder.
+        PSEL = 0;
+|
+halcheck: *W,TRUNCZ (./tb.v,437|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_apb_peripheral_decoder.
+        PENABLE = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,438|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_apb_peripheral_decoder.
+        PENABLE = 0;
+|
+halcheck: *W,INTTOB (./tb.v,438|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_apb_peripheral_decoder.
+        PENABLE = 0;
+|
+halcheck: *W,TRUNCZ (./tb.v,438|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_apb_peripheral_decoder.
+        #5;
+|
+halcheck: *W,EMPSTM (./tb.v,440|0): Module 'tb_apb_peripheral_decoder' contains an empty statement.
+        check(
+|
+halcheck: *E,METAEQ (./tb.v,442|0): In module 'tb_apb_peripheral_decoder', the === comparison operator is not supported.
+        check(
+|
+halcheck: *W,NEQPRM (./tb.v,442|0): Size mismatch between formal 'test_name' and actual '"No peripheral selec...' parameters of function 'check'.
+halcheck: (./tb.v,125): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,446): Actual parameter '"No peripheral selec...' is of 312 bit(s).
+halcheck: (./tb.v,442): Actual parameter will be padded with 488 bit(s).
+        check(PRDATA === 32'h00000000,
+|
+halcheck: *E,METAEQ (./tb.v,448|0): In module 'tb_apb_peripheral_decoder', the === comparison operator is not supported.
+        check(PRDATA === 32'h00000000,
+|
+halcheck: *W,NEQPRM (./tb.v,448|0): Size mismatch between formal 'test_name' and actual '"PRDATA zero when PS...' parameters of function 'check'.
+halcheck: (./tb.v,125): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,449): Actual parameter '"PRDATA zero when PS...' is of 200 bit(s).
+halcheck: (./tb.v,448): Actual parameter will be padded with 600 bit(s).
+        check(PREADY === 1'b1,
+|
+halcheck: *E,METAEQ (./tb.v,451|0): In module 'tb_apb_peripheral_decoder', the === comparison operator is not supported.
+        check(PREADY === 1'b1,
+|
+halcheck: *W,NEQPRM (./tb.v,451|0): Size mismatch between formal 'test_name' and actual '"Default PREADY when...' parameters of function 'check'.
+halcheck: (./tb.v,125): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,452): Actual parameter '"Default PREADY when...' is of 224 bit(s).
+halcheck: (./tb.v,451): Actual parameter will be padded with 576 bit(s).
+        check(PSLVERR === 1'b0,
+|
+halcheck: *E,METAEQ (./tb.v,454|0): In module 'tb_apb_peripheral_decoder', the === comparison operator is not supported.
+        check(PSLVERR === 1'b0,
+|
+halcheck: *W,NEQPRM (./tb.v,454|0): Size mismatch between formal 'test_name' and actual '"No error when PSEL ...' parameters of function 'check'.
+halcheck: (./tb.v,125): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,455): Actual parameter '"No error when PSEL ...' is of 176 bit(s).
+halcheck: (./tb.v,454): Actual parameter will be padded with 624 bit(s).
+        $display("\n--- WAIT STATE TEST ---");
+|
+halcheck: *W,BADSYS (./tb.v,460|0): System task $display in module 'tb_apb_peripheral_decoder' is ignored.
+        PSEL = 1;
+|
+halcheck: *W,IMPDTC (./tb.v,462|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_apb_peripheral_decoder.
+        PSEL = 1;
+|
+halcheck: *W,INTTOB (./tb.v,462|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_apb_peripheral_decoder.
+        PSEL = 1;
+|
+halcheck: *W,TRUNCZ (./tb.v,462|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_apb_peripheral_decoder.
+        PENABLE = 1;
+|
+halcheck: *W,IMPDTC (./tb.v,463|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_apb_peripheral_decoder.
+        PENABLE = 1;
+|
+halcheck: *W,INTTOB (./tb.v,463|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_apb_peripheral_decoder.
+        PENABLE = 1;
+|
+halcheck: *W,TRUNCZ (./tb.v,463|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_apb_peripheral_decoder.
+        timer_pready = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,466|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_apb_peripheral_decoder.
+        timer_pready = 0;
+|
+halcheck: *W,INTTOB (./tb.v,466|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_apb_peripheral_decoder.
+        timer_pready = 0;
+|
+halcheck: *W,TRUNCZ (./tb.v,466|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_apb_peripheral_decoder.
+        #5;
+|
+halcheck: *W,EMPSTM (./tb.v,468|0): Module 'tb_apb_peripheral_decoder' contains an empty statement.
+        check(PREADY === 1'b0,
+|
+halcheck: *E,METAEQ (./tb.v,470|0): In module 'tb_apb_peripheral_decoder', the === comparison operator is not supported.
+        check(PREADY === 1'b0,
+|
+halcheck: *W,NEQPRM (./tb.v,470|0): Size mismatch between formal 'test_name' and actual '"Timer wait state pr...' parameters of function 'check'.
+halcheck: (./tb.v,125): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,471): Actual parameter '"Timer wait state pr...' is of 216 bit(s).
+halcheck: (./tb.v,470): Actual parameter will be padded with 584 bit(s).
+        timer_pready = 1;
+|
+halcheck: *W,IMPDTC (./tb.v,473|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_apb_peripheral_decoder.
+        timer_pready = 1;
+|
+halcheck: *W,INTTOB (./tb.v,473|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_apb_peripheral_decoder.
+        timer_pready = 1;
+|
+halcheck: *W,TRUNCZ (./tb.v,473|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_apb_peripheral_decoder.
+        #5;
+|
+halcheck: *W,EMPSTM (./tb.v,475|0): Module 'tb_apb_peripheral_decoder' contains an empty statement.
+        check(PREADY === 1'b1,
+|
+halcheck: *E,METAEQ (./tb.v,477|0): In module 'tb_apb_peripheral_decoder', the === comparison operator is not supported.
+        check(PREADY === 1'b1,
+|
+halcheck: *W,NEQPRM (./tb.v,477|0): Size mismatch between formal 'test_name' and actual '"Timer ready propaga...' parameters of function 'check'.
+halcheck: (./tb.v,125): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,478): Actual parameter '"Timer ready propaga...' is of 176 bit(s).
+halcheck: (./tb.v,477): Actual parameter will be padded with 624 bit(s).
+        $display("\n--- ERROR PROPAGATION TEST ---");
+|
+halcheck: *W,BADSYS (./tb.v,483|0): System task $display in module 'tb_apb_peripheral_decoder' is ignored.
+        timer_pslverr = 1;
+|
+halcheck: *W,IMPDTC (./tb.v,485|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_apb_peripheral_decoder.
+        timer_pslverr = 1;
+|
+halcheck: *W,INTTOB (./tb.v,485|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_apb_peripheral_decoder.
+        timer_pslverr = 1;
+|
+halcheck: *W,TRUNCZ (./tb.v,485|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_apb_peripheral_decoder.
+        #5;
+|
+halcheck: *W,EMPSTM (./tb.v,487|0): Module 'tb_apb_peripheral_decoder' contains an empty statement.
+        check(PSLVERR === 1'b1,
+|
+halcheck: *E,METAEQ (./tb.v,489|0): In module 'tb_apb_peripheral_decoder', the === comparison operator is not supported.
+        check(PSLVERR === 1'b1,
+|
+halcheck: *W,NEQPRM (./tb.v,489|0): Size mismatch between formal 'test_name' and actual '"Timer PSLVERR propa...' parameters of function 'check'.
+halcheck: (./tb.v,125): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,490): Actual parameter '"Timer PSLVERR propa...' is of 192 bit(s).
+halcheck: (./tb.v,489): Actual parameter will be padded with 608 bit(s).
+        timer_pslverr = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,492|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_apb_peripheral_decoder.
+        timer_pslverr = 0;
+|
+halcheck: *W,INTTOB (./tb.v,492|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_apb_peripheral_decoder.
+        timer_pslverr = 0;
+|
+halcheck: *W,TRUNCZ (./tb.v,492|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_apb_peripheral_decoder.
+        gpio_pslverr = 1;
+|
+halcheck: *W,IMPDTC (./tb.v,496|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_apb_peripheral_decoder.
+        gpio_pslverr = 1;
+|
+halcheck: *W,INTTOB (./tb.v,496|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_apb_peripheral_decoder.
+        gpio_pslverr = 1;
+|
+halcheck: *W,TRUNCZ (./tb.v,496|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_apb_peripheral_decoder.
+        #5;
+|
+halcheck: *W,EMPSTM (./tb.v,498|0): Module 'tb_apb_peripheral_decoder' contains an empty statement.
+        check(PSLVERR === 1'b1,
+|
+halcheck: *E,METAEQ (./tb.v,500|0): In module 'tb_apb_peripheral_decoder', the === comparison operator is not supported.
+        check(PSLVERR === 1'b1,
+|
+halcheck: *W,NEQPRM (./tb.v,500|0): Size mismatch between formal 'test_name' and actual '"GPIO PSLVERR propag...' parameters of function 'check'.
+halcheck: (./tb.v,125): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,501): Actual parameter '"GPIO PSLVERR propag...' is of 184 bit(s).
+halcheck: (./tb.v,500): Actual parameter will be padded with 616 bit(s).
+        gpio_pslverr = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,503|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_apb_peripheral_decoder.
+        gpio_pslverr = 0;
+|
+halcheck: *W,INTTOB (./tb.v,503|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_apb_peripheral_decoder.
+        gpio_pslverr = 0;
+|
+halcheck: *W,TRUNCZ (./tb.v,503|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_apb_peripheral_decoder.
+        $display("\n--- APB ENABLE TEST ---");
+|
+halcheck: *W,BADSYS (./tb.v,508|0): System task $display in module 'tb_apb_peripheral_decoder' is ignored.
+        PSEL = 1;
+|
+halcheck: *W,IMPDTC (./tb.v,511|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_apb_peripheral_decoder.
+        PSEL = 1;
+|
+halcheck: *W,INTTOB (./tb.v,511|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_apb_peripheral_decoder.
+        PSEL = 1;
+|
+halcheck: *W,TRUNCZ (./tb.v,511|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_apb_peripheral_decoder.
+        PENABLE = 0;
+|
+halcheck: *W,IMPDTC (./tb.v,512|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_apb_peripheral_decoder.
+        PENABLE = 0;
+|
+halcheck: *W,INTTOB (./tb.v,512|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_apb_peripheral_decoder.
+        PENABLE = 0;
+|
+halcheck: *W,TRUNCZ (./tb.v,512|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_apb_peripheral_decoder.
+        #5;
+|
+halcheck: *W,EMPSTM (./tb.v,514|0): Module 'tb_apb_peripheral_decoder' contains an empty statement.
+        check(spi_psel === 1'b1,
+|
+halcheck: *E,METAEQ (./tb.v,516|0): In module 'tb_apb_peripheral_decoder', the === comparison operator is not supported.
+        check(spi_psel === 1'b1,
+|
+halcheck: *W,NEQPRM (./tb.v,516|0): Size mismatch between formal 'test_name' and actual '"SPI selected during...' parameters of function 'check'.
+halcheck: (./tb.v,125): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,517): Actual parameter '"SPI selected during...' is of 248 bit(s).
+halcheck: (./tb.v,516): Actual parameter will be padded with 552 bit(s).
+        PENABLE = 1;
+|
+halcheck: *W,IMPDTC (./tb.v,519|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_apb_peripheral_decoder.
+        PENABLE = 1;
+|
+halcheck: *W,INTTOB (./tb.v,519|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_apb_peripheral_decoder.
+        PENABLE = 1;
+|
+halcheck: *W,TRUNCZ (./tb.v,519|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_apb_peripheral_decoder.
+        #5;
+|
+halcheck: *W,EMPSTM (./tb.v,521|0): Module 'tb_apb_peripheral_decoder' contains an empty statement.
+        check(spi_psel === 1'b1,
+|
+halcheck: *E,METAEQ (./tb.v,523|0): In module 'tb_apb_peripheral_decoder', the === comparison operator is not supported.
+        check(spi_psel === 1'b1,
+|
+halcheck: *W,NEQPRM (./tb.v,523|0): Size mismatch between formal 'test_name' and actual '"SPI selected during...' parameters of function 'check'.
+halcheck: (./tb.v,125): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,524): Actual parameter '"SPI selected during...' is of 256 bit(s).
+halcheck: (./tb.v,523): Actual parameter will be padded with 544 bit(s).
+        $display("\n--- PLIC GAP TEST ---");
+|
+halcheck: *W,BADSYS (./tb.v,529|0): System task $display in module 'tb_apb_peripheral_decoder' is ignored.
+        PSEL = 1;
+|
+halcheck: *W,IMPDTC (./tb.v,532|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_apb_peripheral_decoder.
+        PSEL = 1;
+|
+halcheck: *W,INTTOB (./tb.v,532|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_apb_peripheral_decoder.
+        PSEL = 1;
+|
+halcheck: *W,TRUNCZ (./tb.v,532|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_apb_peripheral_decoder.
+        #5;
+|
+halcheck: *W,EMPSTM (./tb.v,534|0): Module 'tb_apb_peripheral_decoder' contains an empty statement.
+        check(
+|
+halcheck: *E,METAEQ (./tb.v,536|0): In module 'tb_apb_peripheral_decoder', the === comparison operator is not supported.
+        check(
+|
+halcheck: *W,NEQPRM (./tb.v,536|0): Size mismatch between formal 'test_name' and actual '"PLIC unused address...' parameters of function 'check'.
+halcheck: (./tb.v,125): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,540): Actual parameter '"PLIC unused address...' is of 280 bit(s).
+halcheck: (./tb.v,536): Actual parameter will be padded with 520 bit(s).
+        PENABLE = 1;
+|
+halcheck: *W,IMPDTC (./tb.v,542|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_apb_peripheral_decoder.
+        PENABLE = 1;
+|
+halcheck: *W,INTTOB (./tb.v,542|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_apb_peripheral_decoder.
+        PENABLE = 1;
+|
+halcheck: *W,TRUNCZ (./tb.v,542|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_apb_peripheral_decoder.
+        #5;
+|
+halcheck: *W,EMPSTM (./tb.v,544|0): Module 'tb_apb_peripheral_decoder' contains an empty statement.
+        check(PSLVERR === 1'b1,
+|
+halcheck: *E,METAEQ (./tb.v,546|0): In module 'tb_apb_peripheral_decoder', the === comparison operator is not supported.
+        check(PSLVERR === 1'b1,
+|
+halcheck: *W,NEQPRM (./tb.v,546|0): Size mismatch between formal 'test_name' and actual '"PLIC gap produces P...' parameters of function 'check'.
+halcheck: (./tb.v,125): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,547): Actual parameter '"PLIC gap produces P...' is of 200 bit(s).
+halcheck: (./tb.v,546): Actual parameter will be padded with 600 bit(s).
+        $display("\n--- RANDOMIZED TEST ---");
+|
+halcheck: *W,BADSYS (./tb.v,552|0): System task $display in module 'tb_apb_peripheral_decoder' is ignored.
+            PSEL = 1;
+|
+halcheck: *W,IMPDTC (./tb.v,558|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_apb_peripheral_decoder.
+            PSEL = 1;
+|
+halcheck: *W,INTTOB (./tb.v,558|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_apb_peripheral_decoder.
+            PSEL = 1;
+|
+halcheck: *W,TRUNCZ (./tb.v,558|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_apb_peripheral_decoder.
+            PENABLE = $random;
+|
+halcheck: *W,UEASTR (./tb.v,559|0): Unequal length operands in assignment in module/design-unit tb_apb_peripheral_decoder. Length of RHS is greater than LHS.
+halcheck: (./tb.v,559): LHS 'PENABLE' (unsigned) - 1 bit(s), RHS '$random' (unsigned) - 32 bit(s). 31 most significant bit(s) will be lost.
+            PENABLE = $random;
+|
+halcheck: *W,BADSYS (./tb.v,559|0): System task $random in module 'tb_apb_peripheral_decoder' is ignored.
+            PADDR = $random;
+|
+halcheck: *W,BADSYS (./tb.v,560|0): System task $random in module 'tb_apb_peripheral_decoder' is ignored.
+            #2;
+|
+halcheck: *W,EMPSTM (./tb.v,562|0): Module 'tb_apb_peripheral_decoder' contains an empty statement.
+            if (timer_psel) selected_count = selected_count + 1;
+|
+halcheck: *W,NBGEND (./tb.v,567|0): Missing begin/end statement in the 'if' block.
+            if (timer_psel) selected_count = selected_count + 1;
+|
+halcheck: *W,SEPLIN (./tb.v,567|0): Use a separate line for each HDL statement.
+            if (gpio_psel)  selected_count = selected_count + 1;
+|
+halcheck: *W,NBGEND (./tb.v,568|0): Missing begin/end statement in the 'if' block.
+            if (gpio_psel)  selected_count = selected_count + 1;
+|
+halcheck: *W,SEPLIN (./tb.v,568|0): Use a separate line for each HDL statement.
+            if (spi_psel)   selected_count = selected_count + 1;
+|
+halcheck: *W,NBGEND (./tb.v,569|0): Missing begin/end statement in the 'if' block.
+            if (spi_psel)   selected_count = selected_count + 1;
+|
+halcheck: *W,SEPLIN (./tb.v,569|0): Use a separate line for each HDL statement.
+            if (uart0_psel) selected_count = selected_count + 1;
+|
+halcheck: *W,NBGEND (./tb.v,570|0): Missing begin/end statement in the 'if' block.
+            if (uart0_psel) selected_count = selected_count + 1;
+|
+halcheck: *W,SEPLIN (./tb.v,570|0): Use a separate line for each HDL statement.
+            if (uart1_psel) selected_count = selected_count + 1;
+|
+halcheck: *W,NBGEND (./tb.v,571|0): Missing begin/end statement in the 'if' block.
+            if (uart1_psel) selected_count = selected_count + 1;
+|
+halcheck: *W,SEPLIN (./tb.v,571|0): Use a separate line for each HDL statement.
+            if (clint_psel) selected_count = selected_count + 1;
+|
+halcheck: *W,NBGEND (./tb.v,572|0): Missing begin/end statement in the 'if' block.
+            if (clint_psel) selected_count = selected_count + 1;
+|
+halcheck: *W,SEPLIN (./tb.v,572|0): Use a separate line for each HDL statement.
+            if (plic_psel)  selected_count = selected_count + 1;
+|
+halcheck: *W,NBGEND (./tb.v,573|0): Missing begin/end statement in the 'if' block.
+            if (plic_psel)  selected_count = selected_count + 1;
+|
+halcheck: *W,SEPLIN (./tb.v,573|0): Use a separate line for each HDL statement.
+            check(selected_count <= 1,
+|
+halcheck: *W,NEQPRM (./tb.v,575|0): Size mismatch between formal 'test_name' and actual '"Random one-hot deco...' parameters of function 'check'.
+halcheck: (./tb.v,125): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,576): Actual parameter '"Random one-hot deco...' is of 224 bit(s).
+halcheck: (./tb.v,575): Actual parameter will be padded with 576 bit(s).
+        $display("\n========================================");
+|
+halcheck: *W,BADSYS (./tb.v,585|0): System task $display in module 'tb_apb_peripheral_decoder' is ignored.
+        $display("       TESTBENCH SUMMARY");
+|
+halcheck: *W,BADSYS (./tb.v,586|0): System task $display in module 'tb_apb_peripheral_decoder' is ignored.
+        $display("========================================");
+|
+halcheck: *W,BADSYS (./tb.v,587|0): System task $display in module 'tb_apb_peripheral_decoder' is ignored.
+        $display("Total tests  : %0d", total_tests);
+|
+halcheck: *W,BADSYS (./tb.v,589|0): System task $display in module 'tb_apb_peripheral_decoder' is ignored.
+        $display("Passed tests : %0d", passed_tests);
+|
+halcheck: *W,BADSYS (./tb.v,590|0): System task $display in module 'tb_apb_peripheral_decoder' is ignored.
+        $display("Failed tests : %0d", failed_tests);
+|
+halcheck: *W,BADSYS (./tb.v,591|0): System task $display in module 'tb_apb_peripheral_decoder' is ignored.
+        $display("Random tests : %0d", random_tests);
+|
+halcheck: *W,BADSYS (./tb.v,592|0): System task $display in module 'tb_apb_peripheral_decoder' is ignored.
+        if (failed_tests == 0)
+|
+halcheck: *W,NBGEND (./tb.v,594|0): Missing begin/end statement in the 'if' block.
+            $display("\n*** ALL TESTS PASSED ***");
+|
+halcheck: *W,BADSYS (./tb.v,595|0): System task $display in module 'tb_apb_peripheral_decoder' is ignored.
+            $display("\n*** TESTBENCH FAILED ***");
+|
+halcheck: *W,BADSYS (./tb.v,597|0): System task $display in module 'tb_apb_peripheral_decoder' is ignored.
+        $display("========================================");
+|
+halcheck: *W,BADSYS (./tb.v,599|0): System task $display in module 'tb_apb_peripheral_decoder' is ignored.
+        #20;
+|
+halcheck: *W,EMPSTM (./tb.v,601|0): Module 'tb_apb_peripheral_decoder' contains an empty statement.
+        $finish;
+|
+halcheck: *W,BADSYS (./tb.v,602|0): System task $finish in module 'tb_apb_peripheral_decoder' is ignored.
+    initial begin
+|
+halcheck: *W,NOBLKN (./tb.v,609|0): Each block should be labeled with a meaningful name.
+        #1000000;
+|
+halcheck: *W,EMPSTM (./tb.v,610|0): Module 'tb_apb_peripheral_decoder' contains an empty statement.
+        $display("[FAIL] Simulation watchdog timeout");
+|
+halcheck: *W,BADSYS (./tb.v,611|0): System task $display in module 'tb_apb_peripheral_decoder' is ignored.
+        $finish;
+|
+halcheck: *W,BADSYS (./tb.v,612|0): System task $finish in module 'tb_apb_peripheral_decoder' is ignored.
+        input [8*100-1:0] test_name;
+|
+halcheck: *W,STYVAL (./tb.v,125|0): Numeric value '8' used for identifier 'test_name'. Use constants to avoid portability issues.
+            if (condition === 1'b1) begin
+|
+halcheck: *E,METAEQ (./tb.v,129|0): In module 'tb_apb_peripheral_decoder', the === comparison operator is not supported.
+                $display("[PASS] %0s", test_name);
+|
+halcheck: *W,BADSYS (./tb.v,131|0): System task $display in module 'tb_apb_peripheral_decoder' is ignored.
+                $display("[FAIL] %0s at time %0t",
+|
+halcheck: *W,BADSYS (./tb.v,135|0): System task $display in module 'tb_apb_peripheral_decoder' is ignored.
+            total_tests = total_tests + 1;
+|
+halcheck: *W,TSETGV (./tb.v,127|0): Task 'check' in module 'tb_apb_peripheral_decoder' assigns a value to global variable 'total_tests'.
+            total_tests = total_tests + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,127|0): Task 'check' in module 'tb_apb_peripheral_decoder' uses global variable 'total_tests'.
+                passed_tests = passed_tests + 1;
+|
+halcheck: *W,TSETGV (./tb.v,130|0): Task 'check' in module 'tb_apb_peripheral_decoder' assigns a value to global variable 'passed_tests'.
+                passed_tests = passed_tests + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,130|0): Task 'check' in module 'tb_apb_peripheral_decoder' uses global variable 'passed_tests'.
+                failed_tests = failed_tests + 1;
+|
+halcheck: *W,TSETGV (./tb.v,134|0): Task 'check' in module 'tb_apb_peripheral_decoder' assigns a value to global variable 'failed_tests'.
+                failed_tests = failed_tests + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,134|0): Task 'check' in module 'tb_apb_peripheral_decoder' uses global variable 'failed_tests'.
+        input [31:0] address;
+|
+halcheck: *W,STYVAL (./tb.v,145|0): Numeric value '31' used for identifier 'address'. Use constants to avoid portability issues.
+        input [6:0] expected;
+|
+halcheck: *W,STYVAL (./tb.v,146|0): Numeric value '6' used for identifier 'expected'. Use constants to avoid portability issues.
+        input [8*100-1:0] test_name;
+|
+halcheck: *W,STYVAL (./tb.v,147|0): Numeric value '8' used for identifier 'test_name'. Use constants to avoid portability issues.
+        reg [6:0] actual;
+|
+halcheck: *W,STYVAL (./tb.v,149|0): Numeric value '6' used for identifier 'actual'. Use constants to avoid portability issues.
+            #5;
+|
+halcheck: *W,EMPSTM (./tb.v,155|0): Module 'tb_apb_peripheral_decoder' contains an empty statement.
+            check(actual === expected, test_name);
+|
+halcheck: *E,METAEQ (./tb.v,167|0): In module 'tb_apb_peripheral_decoder', the === comparison operator is not supported.
+            if (timer_psel) selected_count = selected_count + 1;
+|
+halcheck: *W,NBGEND (./tb.v,171|0): Missing begin/end statement in the 'if' block.
+            if (timer_psel) selected_count = selected_count + 1;
+|
+halcheck: *W,SEPLIN (./tb.v,171|0): Use a separate line for each HDL statement.
+            if (gpio_psel)  selected_count = selected_count + 1;
+|
+halcheck: *W,NBGEND (./tb.v,172|0): Missing begin/end statement in the 'if' block.
+            if (gpio_psel)  selected_count = selected_count + 1;
+|
+halcheck: *W,SEPLIN (./tb.v,172|0): Use a separate line for each HDL statement.
+            if (spi_psel)   selected_count = selected_count + 1;
+|
+halcheck: *W,NBGEND (./tb.v,173|0): Missing begin/end statement in the 'if' block.
+            if (spi_psel)   selected_count = selected_count + 1;
+|
+halcheck: *W,SEPLIN (./tb.v,173|0): Use a separate line for each HDL statement.
+            if (uart0_psel) selected_count = selected_count + 1;
+|
+halcheck: *W,NBGEND (./tb.v,174|0): Missing begin/end statement in the 'if' block.
+            if (uart0_psel) selected_count = selected_count + 1;
+|
+halcheck: *W,SEPLIN (./tb.v,174|0): Use a separate line for each HDL statement.
+            if (uart1_psel) selected_count = selected_count + 1;
+|
+halcheck: *W,NBGEND (./tb.v,175|0): Missing begin/end statement in the 'if' block.
+            if (uart1_psel) selected_count = selected_count + 1;
+|
+halcheck: *W,SEPLIN (./tb.v,175|0): Use a separate line for each HDL statement.
+            if (clint_psel) selected_count = selected_count + 1;
+|
+halcheck: *W,NBGEND (./tb.v,176|0): Missing begin/end statement in the 'if' block.
+            if (clint_psel) selected_count = selected_count + 1;
+|
+halcheck: *W,SEPLIN (./tb.v,176|0): Use a separate line for each HDL statement.
+            if (plic_psel)  selected_count = selected_count + 1;
+|
+halcheck: *W,NBGEND (./tb.v,177|0): Missing begin/end statement in the 'if' block.
+            if (plic_psel)  selected_count = selected_count + 1;
+|
+halcheck: *W,SEPLIN (./tb.v,177|0): Use a separate line for each HDL statement.
+            if (expected != 7'b0000000)
+|
+halcheck: *W,NBGEND (./tb.v,179|0): Missing begin/end statement in the 'if' block.
+                check(selected_count == 1,
+|
+halcheck: *W,NEQPRM (./tb.v,180|0): Size mismatch between formal 'test_name' and actual '"One-hot selection c...' parameters of function 'check'.
+halcheck: (./tb.v,125): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,181): Actual parameter '"One-hot selection c...' is of 184 bit(s).
+halcheck: (./tb.v,180): Actual parameter will be padded with 616 bit(s).
+                check(selected_count == 0,
+|
+halcheck: *W,NEQPRM (./tb.v,183|0): Size mismatch between formal 'test_name' and actual '"No peripheral selec...' parameters of function 'check'.
+halcheck: (./tb.v,125): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,184): Actual parameter '"No peripheral selec...' is of 224 bit(s).
+halcheck: (./tb.v,183): Actual parameter will be padded with 576 bit(s).
+            PADDR = address;
+|
+halcheck: *W,TSETGV (./tb.v,151|0): Task 'check_peripheral' in module 'tb_apb_peripheral_decoder' assigns a value to global variable 'PADDR'.
+            PSEL = 1'b1;
+|
+halcheck: *W,TSETGV (./tb.v,152|0): Task 'check_peripheral' in module 'tb_apb_peripheral_decoder' assigns a value to global variable 'PSEL'.
+            PENABLE = 1'b0;
+|
+halcheck: *W,TSETGV (./tb.v,153|0): Task 'check_peripheral' in module 'tb_apb_peripheral_decoder' assigns a value to global variable 'PENABLE'.
+            actual = {
+|
+halcheck: *W,TUSEGV (./tb.v,157|0): Task 'check_peripheral' in module 'tb_apb_peripheral_decoder' uses global variable 'plic_psel'.
+            actual = {
+|
+halcheck: *W,TUSEGV (./tb.v,157|0): Task 'check_peripheral' in module 'tb_apb_peripheral_decoder' uses global variable 'clint_psel'.
+            actual = {
+|
+halcheck: *W,TUSEGV (./tb.v,157|0): Task 'check_peripheral' in module 'tb_apb_peripheral_decoder' uses global variable 'uart1_psel'.
+            actual = {
+|
+halcheck: *W,TUSEGV (./tb.v,157|0): Task 'check_peripheral' in module 'tb_apb_peripheral_decoder' uses global variable 'uart0_psel'.
+            actual = {
+|
+halcheck: *W,TUSEGV (./tb.v,157|0): Task 'check_peripheral' in module 'tb_apb_peripheral_decoder' uses global variable 'spi_psel'.
+            actual = {
+|
+halcheck: *W,TUSEGV (./tb.v,157|0): Task 'check_peripheral' in module 'tb_apb_peripheral_decoder' uses global variable 'gpio_psel'.
+            actual = {
+|
+halcheck: *W,TUSEGV (./tb.v,157|0): Task 'check_peripheral' in module 'tb_apb_peripheral_decoder' uses global variable 'timer_psel'.
+            actual = {
+|
+halcheck: *E,METAEQ (./tb.v,157|0): In module 'tb_apb_peripheral_decoder', the === comparison operator is not supported.
+            selected_count = 0;
+|
+halcheck: *W,TSETGV (./tb.v,169|0): Task 'check_peripheral' in module 'tb_apb_peripheral_decoder' assigns a value to global variable 'selected_count'.
+            if (timer_psel) selected_count = selected_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,171|0): Task 'check_peripheral' in module 'tb_apb_peripheral_decoder' uses global variable 'timer_psel'.
+            if (timer_psel) selected_count = selected_count + 1;
+|
+halcheck: *W,TSETGV (./tb.v,171|0): Task 'check_peripheral' in module 'tb_apb_peripheral_decoder' assigns a value to global variable 'selected_count'.
+            if (timer_psel) selected_count = selected_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,171|0): Task 'check_peripheral' in module 'tb_apb_peripheral_decoder' uses global variable 'selected_count'.
+            if (gpio_psel)  selected_count = selected_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,172|0): Task 'check_peripheral' in module 'tb_apb_peripheral_decoder' uses global variable 'gpio_psel'.
+            if (gpio_psel)  selected_count = selected_count + 1;
+|
+halcheck: *W,TSETGV (./tb.v,172|0): Task 'check_peripheral' in module 'tb_apb_peripheral_decoder' assigns a value to global variable 'selected_count'.
+            if (gpio_psel)  selected_count = selected_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,172|0): Task 'check_peripheral' in module 'tb_apb_peripheral_decoder' uses global variable 'selected_count'.
+            if (spi_psel)   selected_count = selected_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,173|0): Task 'check_peripheral' in module 'tb_apb_peripheral_decoder' uses global variable 'spi_psel'.
+            if (spi_psel)   selected_count = selected_count + 1;
+|
+halcheck: *W,TSETGV (./tb.v,173|0): Task 'check_peripheral' in module 'tb_apb_peripheral_decoder' assigns a value to global variable 'selected_count'.
+            if (spi_psel)   selected_count = selected_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,173|0): Task 'check_peripheral' in module 'tb_apb_peripheral_decoder' uses global variable 'selected_count'.
+            if (uart0_psel) selected_count = selected_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,174|0): Task 'check_peripheral' in module 'tb_apb_peripheral_decoder' uses global variable 'uart0_psel'.
+            if (uart0_psel) selected_count = selected_count + 1;
+|
+halcheck: *W,TSETGV (./tb.v,174|0): Task 'check_peripheral' in module 'tb_apb_peripheral_decoder' assigns a value to global variable 'selected_count'.
+            if (uart0_psel) selected_count = selected_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,174|0): Task 'check_peripheral' in module 'tb_apb_peripheral_decoder' uses global variable 'selected_count'.
+            if (uart1_psel) selected_count = selected_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,175|0): Task 'check_peripheral' in module 'tb_apb_peripheral_decoder' uses global variable 'uart1_psel'.
+            if (uart1_psel) selected_count = selected_count + 1;
+|
+halcheck: *W,TSETGV (./tb.v,175|0): Task 'check_peripheral' in module 'tb_apb_peripheral_decoder' assigns a value to global variable 'selected_count'.
+            if (uart1_psel) selected_count = selected_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,175|0): Task 'check_peripheral' in module 'tb_apb_peripheral_decoder' uses global variable 'selected_count'.
+            if (clint_psel) selected_count = selected_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,176|0): Task 'check_peripheral' in module 'tb_apb_peripheral_decoder' uses global variable 'clint_psel'.
+            if (clint_psel) selected_count = selected_count + 1;
+|
+halcheck: *W,TSETGV (./tb.v,176|0): Task 'check_peripheral' in module 'tb_apb_peripheral_decoder' assigns a value to global variable 'selected_count'.
+            if (clint_psel) selected_count = selected_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,176|0): Task 'check_peripheral' in module 'tb_apb_peripheral_decoder' uses global variable 'selected_count'.
+            if (plic_psel)  selected_count = selected_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,177|0): Task 'check_peripheral' in module 'tb_apb_peripheral_decoder' uses global variable 'plic_psel'.
+            if (plic_psel)  selected_count = selected_count + 1;
+|
+halcheck: *W,TSETGV (./tb.v,177|0): Task 'check_peripheral' in module 'tb_apb_peripheral_decoder' assigns a value to global variable 'selected_count'.
+            if (plic_psel)  selected_count = selected_count + 1;
+|
+halcheck: *W,TUSEGV (./tb.v,177|0): Task 'check_peripheral' in module 'tb_apb_peripheral_decoder' uses global variable 'selected_count'.
+                check(selected_count == 1,
+|
+halcheck: *W,NEQPRM (./tb.v,180|0): Size mismatch between formal 'test_name' and actual '"One-hot selection c...' parameters of function 'check'.
+halcheck: (./tb.v,125): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,181): Actual parameter '"One-hot selection c...' is of 184 bit(s).
+halcheck: (./tb.v,180): Actual parameter will be padded with 616 bit(s).
+                check(selected_count == 1,
+|
+halcheck: *W,TUSEGV (./tb.v,180|0): Task 'check_peripheral' in module 'tb_apb_peripheral_decoder' uses global variable 'selected_count'.
+                check(selected_count == 0,
+|
+halcheck: *W,NEQPRM (./tb.v,183|0): Size mismatch between formal 'test_name' and actual '"No peripheral selec...' parameters of function 'check'.
+halcheck: (./tb.v,125): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,184): Actual parameter '"No peripheral selec...' is of 224 bit(s).
+halcheck: (./tb.v,183): Actual parameter will be padded with 576 bit(s).
+                check(selected_count == 0,
+|
+halcheck: *W,TUSEGV (./tb.v,183|0): Task 'check_peripheral' in module 'tb_apb_peripheral_decoder' uses global variable 'selected_count'.
+        input [31:0] expected_data;
+|
+halcheck: *W,STYVAL (./tb.v,192|0): Numeric value '31' used for identifier 'expected_data'. Use constants to avoid portability issues.
+        input [8*100-1:0] test_name;
+|
+halcheck: *W,STYVAL (./tb.v,195|0): Numeric value '8' used for identifier 'test_name'. Use constants to avoid portability issues.
+            #5;
+|
+halcheck: *W,EMPSTM (./tb.v,197|0): Module 'tb_apb_peripheral_decoder' contains an empty statement.
+            check(PRDATA === expected_data,
+|
+halcheck: *W,LRGOPR (./tb.v,199|0): Arithmetic or relational operation performed on large operands in module/design-unit tb_apb_peripheral_decoder.
+            check(PRDATA === expected_data,
+|
+halcheck: *E,METAEQ (./tb.v,199|0): In module 'tb_apb_peripheral_decoder', the === comparison operator is not supported.
+            check(PRDATA === expected_data,
+|
+halcheck: *W,NEQPRM (./tb.v,199|0): Size mismatch between formal 'test_name' and actual '"PRDATA response che...' parameters of function 'check'.
+halcheck: (./tb.v,125): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,200): Actual parameter '"PRDATA response che...' is of 168 bit(s).
+halcheck: (./tb.v,199): Actual parameter will be padded with 632 bit(s).
+            check(PREADY === expected_ready,
+|
+halcheck: *E,METAEQ (./tb.v,202|0): In module 'tb_apb_peripheral_decoder', the === comparison operator is not supported.
+            check(PREADY === expected_ready,
+|
+halcheck: *W,NEQPRM (./tb.v,202|0): Size mismatch between formal 'test_name' and actual '"PREADY response che...' parameters of function 'check'.
+halcheck: (./tb.v,125): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,203): Actual parameter '"PREADY response che...' is of 168 bit(s).
+halcheck: (./tb.v,202): Actual parameter will be padded with 632 bit(s).
+            check(PSLVERR === expected_error,
+|
+halcheck: *E,METAEQ (./tb.v,205|0): In module 'tb_apb_peripheral_decoder', the === comparison operator is not supported.
+            check(PRDATA === expected_data,
+|
+halcheck: *W,NEQPRM (./tb.v,199|0): Size mismatch between formal 'test_name' and actual '"PRDATA response che...' parameters of function 'check'.
+halcheck: (./tb.v,125): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,200): Actual parameter '"PRDATA response che...' is of 168 bit(s).
+halcheck: (./tb.v,199): Actual parameter will be padded with 632 bit(s).
+            check(PRDATA === expected_data,
+|
+halcheck: *W,TUSEGV (./tb.v,199|0): Task 'check_response' in module 'tb_apb_peripheral_decoder' uses global variable 'PRDATA'.
+            check(PREADY === expected_ready,
+|
+halcheck: *W,NEQPRM (./tb.v,202|0): Size mismatch between formal 'test_name' and actual '"PREADY response che...' parameters of function 'check'.
+halcheck: (./tb.v,125): Formal parameter 'test_name' is of 800 bit(s).
+halcheck: (./tb.v,203): Actual parameter '"PREADY response che...' is of 168 bit(s).
+halcheck: (./tb.v,202): Actual parameter will be padded with 632 bit(s).
+            check(PREADY === expected_ready,
+|
+halcheck: *W,TUSEGV (./tb.v,202|0): Task 'check_response' in module 'tb_apb_peripheral_decoder' uses global variable 'PREADY'.
+            check(PSLVERR === expected_error,
+|
+halcheck: *W,TUSEGV (./tb.v,205|0): Task 'check_response' in module 'tb_apb_peripheral_decoder' uses global variable 'PSLVERR'.
+    apb_peripheral_decoder dut (
+|
+halcheck: *N,IDLENG (./tb.v,62|0): Identifier name 'dut' is not of appropriate length (4 to 16 characters).
+module apb_peripheral_decoder #(
+|
+halcheck: *N,IDLENG (./apb_peripheral_decoder.v,40|0): Identifier name 'apb_peripheral_decoder' is not of appropriate length (4 to 16 characters).
+`timescale 1ns/1fs
+|
+halcheck: *N,CDNOTE (./apb_peripheral_decoder.v,1|0): The compiler directive '`timescale' is used in the RTL.
+module apb_peripheral_decoder #(
+|
+halcheck: *N,PRTCNT (./apb_peripheral_decoder.v,40|0): Module/Entity 'apb_peripheral_decoder' contains '34' ports.
+halcheck: (./apb_peripheral_decoder.v,40): Number of Input ports: 24.
+halcheck: (./apb_peripheral_decoder.v,40): Number of Output ports: 10.
+    input      [31:0] PADDR,
+|
+halcheck: *W,STYVAL (./apb_peripheral_decoder.v,67|0): Numeric value '31' used for identifier 'PADDR'. Use constants to avoid portability issues.
+    output reg [31:0] PRDATA,
+|
+halcheck: *W,STYVAL (./apb_peripheral_decoder.v,71|0): Numeric value '31' used for identifier 'PRDATA'. Use constants to avoid portability issues.
+    input [31:0] timer_prdata,
+|
+halcheck: *W,STYVAL (./apb_peripheral_decoder.v,83|0): Numeric value '31' used for identifier 'timer_prdata'. Use constants to avoid portability issues.
+    input [31:0] gpio_prdata,
+|
+halcheck: *W,STYVAL (./apb_peripheral_decoder.v,87|0): Numeric value '31' used for identifier 'gpio_prdata'. Use constants to avoid portability issues.
+    input [31:0] spi_prdata,
+|
+halcheck: *W,STYVAL (./apb_peripheral_decoder.v,91|0): Numeric value '31' used for identifier 'spi_prdata'. Use constants to avoid portability issues.
+    input [31:0] uart0_prdata,
+|
+halcheck: *W,STYVAL (./apb_peripheral_decoder.v,95|0): Numeric value '31' used for identifier 'uart0_prdata'. Use constants to avoid portability issues.
+    input [31:0] uart1_prdata,
+|
+halcheck: *W,STYVAL (./apb_peripheral_decoder.v,99|0): Numeric value '31' used for identifier 'uart1_prdata'. Use constants to avoid portability issues.
+    input [31:0] clint_prdata,
+|
+halcheck: *W,STYVAL (./apb_peripheral_decoder.v,103|0): Numeric value '31' used for identifier 'clint_prdata'. Use constants to avoid portability issues.
+    input [31:0] plic_prdata,
+|
+halcheck: *W,STYVAL (./apb_peripheral_decoder.v,107|0): Numeric value '31' used for identifier 'plic_prdata'. Use constants to avoid portability issues.
+    input      [31:0] PADDR,
+|
+halcheck: *W,LCVARN (./apb_peripheral_decoder.v,67|0): Net name 'PADDR' uses uppercase characters.
+    input             PSEL,
+|
+halcheck: *W,LCVARN (./apb_peripheral_decoder.v,68|0): Net name 'PSEL' uses uppercase characters.
+    input             PENABLE,
+|
+halcheck: *W,LCVARN (./apb_peripheral_decoder.v,69|0): Net name 'PENABLE' uses uppercase characters.
+    wire [31:0] plic_context_base =
+|
+halcheck: *W,STYVAL (./apb_peripheral_decoder.v,145|0): Numeric value '31' used for identifier 'plic_context_base'. Use constants to avoid portability issues.
+    output reg [31:0] PRDATA,
+|
+halcheck: *W,LCVARN (./apb_peripheral_decoder.v,71|0): Register name 'PRDATA' uses uppercase characters.
+    output reg        PREADY,
+|
+halcheck: *W,LCVARN (./apb_peripheral_decoder.v,72|0): Register name 'PREADY' uses uppercase characters.
+    output reg        PSLVERR,
+|
+halcheck: *W,LCVARN (./apb_peripheral_decoder.v,73|0): Register name 'PSLVERR' uses uppercase characters.
+    parameter [31:0] PLIC_CONTEXT_SIZE = 32'h0000_0008
+|
+halcheck: *N,IDLENG (./apb_peripheral_decoder.v,65|0): Identifier name 'PLIC_CONTEXT_SIZE' is not of appropriate length (4 to 16 characters).
+    always @(*) begin
+|
+halcheck: *W,NOBLKN (./apb_peripheral_decoder.v,186|0): Each block should be labeled with a meaningful name.
+            if (timer_hit)
+|
+halcheck: *W,NBGEND (./apb_peripheral_decoder.v,199|0): Missing begin/end statement in the 'if' block.
+            else if (gpio_hit)
+|
+halcheck: *W,NBGEND (./apb_peripheral_decoder.v,202|0): Missing begin/end statement in the 'if' block.
+            else if (spi_hit)
+|
+halcheck: *W,NBGEND (./apb_peripheral_decoder.v,205|0): Missing begin/end statement in the 'if' block.
+            else if (uart0_hit)
+|
+halcheck: *W,NBGEND (./apb_peripheral_decoder.v,208|0): Missing begin/end statement in the 'if' block.
+            else if (uart1_hit)
+|
+halcheck: *W,NBGEND (./apb_peripheral_decoder.v,211|0): Missing begin/end statement in the 'if' block.
+            else if (clint_hit)
+|
+halcheck: *W,NBGEND (./apb_peripheral_decoder.v,214|0): Missing begin/end statement in the 'if' block.
+            else if (plic_hit)
+|
+halcheck: *W,NBGEND (./apb_peripheral_decoder.v,217|0): Missing begin/end statement in the 'if' block.
+    always @(*) begin
+|
+halcheck: *W,NOBLKN (./apb_peripheral_decoder.v,228|0): Each block should be labeled with a meaningful name.
+        if (timer_psel) begin
+|
+halcheck: *W,REVROP (./apb_peripheral_decoder.v,235|0): Register 'timer_psel' is being read/assigned outside the process in which it was assigned using a blocking assignment.
+halcheck: (./apb_peripheral_decoder.v,186): Assigned using blocking assignment in this process.
+        else if (gpio_psel) begin
+|
+halcheck: *W,REVROP (./apb_peripheral_decoder.v,242|0): Register 'gpio_psel' is being read/assigned outside the process in which it was assigned using a blocking assignment.
+halcheck: (./apb_peripheral_decoder.v,186): Assigned using blocking assignment in this process.
+        else if (spi_psel) begin
+|
+halcheck: *W,REVROP (./apb_peripheral_decoder.v,249|0): Register 'spi_psel' is being read/assigned outside the process in which it was assigned using a blocking assignment.
+halcheck: (./apb_peripheral_decoder.v,186): Assigned using blocking assignment in this process.
+        else if (uart0_psel) begin
+|
+halcheck: *W,REVROP (./apb_peripheral_decoder.v,256|0): Register 'uart0_psel' is being read/assigned outside the process in which it was assigned using a blocking assignment.
+halcheck: (./apb_peripheral_decoder.v,186): Assigned using blocking assignment in this process.
+        else if (uart1_psel) begin
+|
+halcheck: *W,REVROP (./apb_peripheral_decoder.v,263|0): Register 'uart1_psel' is being read/assigned outside the process in which it was assigned using a blocking assignment.
+halcheck: (./apb_peripheral_decoder.v,186): Assigned using blocking assignment in this process.
+        else if (clint_psel) begin
+|
+halcheck: *W,REVROP (./apb_peripheral_decoder.v,270|0): Register 'clint_psel' is being read/assigned outside the process in which it was assigned using a blocking assignment.
+halcheck: (./apb_peripheral_decoder.v,186): Assigned using blocking assignment in this process.
+        else if (plic_psel) begin
+|
+halcheck: *W,REVROP (./apb_peripheral_decoder.v,277|0): Register 'plic_psel' is being read/assigned outside the process in which it was assigned using a blocking assignment.
+halcheck: (./apb_peripheral_decoder.v,186): Assigned using blocking assignment in this process.
+        (PADDR >= TIMER_BASE) &&
+|
+halcheck: *W,LRGOPR (./apb_peripheral_decoder.v,117|0): Arithmetic or relational operation performed on large operands in module/design-unit dut.
+        (PADDR <  (TIMER_BASE + TIMER_SIZE));
+|
+halcheck: *W,LRGOPR (./apb_peripheral_decoder.v,118|0): Arithmetic or relational operation performed on large operands in module/design-unit dut.
+        (PADDR >= GPIO_BASE) &&
+|
+halcheck: *W,LRGOPR (./apb_peripheral_decoder.v,121|0): Arithmetic or relational operation performed on large operands in module/design-unit dut.
+        (PADDR <  (GPIO_BASE + GPIO_SIZE));
+|
+halcheck: *W,LRGOPR (./apb_peripheral_decoder.v,122|0): Arithmetic or relational operation performed on large operands in module/design-unit dut.
+        (PADDR >= SPI_BASE) &&
+|
+halcheck: *W,LRGOPR (./apb_peripheral_decoder.v,125|0): Arithmetic or relational operation performed on large operands in module/design-unit dut.
+        (PADDR <  (SPI_BASE + SPI_SIZE));
+|
+halcheck: *W,LRGOPR (./apb_peripheral_decoder.v,126|0): Arithmetic or relational operation performed on large operands in module/design-unit dut.
+        (PADDR >= UART0_BASE) &&
+|
+halcheck: *W,LRGOPR (./apb_peripheral_decoder.v,129|0): Arithmetic or relational operation performed on large operands in module/design-unit dut.
+        (PADDR <  (UART0_BASE + UART0_SIZE));
+|
+halcheck: *W,LRGOPR (./apb_peripheral_decoder.v,130|0): Arithmetic or relational operation performed on large operands in module/design-unit dut.
+        (PADDR >= UART1_BASE) &&
+|
+halcheck: *W,LRGOPR (./apb_peripheral_decoder.v,133|0): Arithmetic or relational operation performed on large operands in module/design-unit dut.
+        (PADDR <  (UART1_BASE + UART1_SIZE));
+|
+halcheck: *W,LRGOPR (./apb_peripheral_decoder.v,134|0): Arithmetic or relational operation performed on large operands in module/design-unit dut.
+        (PADDR >= CLINT_BASE) &&
+|
+halcheck: *W,LRGOPR (./apb_peripheral_decoder.v,137|0): Arithmetic or relational operation performed on large operands in module/design-unit dut.
+        (PADDR <  (CLINT_BASE + CLINT_SIZE));
+|
+halcheck: *W,LRGOPR (./apb_peripheral_decoder.v,138|0): Arithmetic or relational operation performed on large operands in module/design-unit dut.
+        (PADDR >= PLIC_BASE) &&
+|
+halcheck: *W,LRGOPR (./apb_peripheral_decoder.v,159|0): Arithmetic or relational operation performed on large operands in module/design-unit dut.
+        (PADDR <  (PLIC_BASE + PLIC_LOW_SIZE));
+|
+halcheck: *W,LRGOPR (./apb_peripheral_decoder.v,160|0): Arithmetic or relational operation performed on large operands in module/design-unit dut.
+        (PADDR >= plic_context_base) &&
+|
+halcheck: *W,LRGOPR (./apb_peripheral_decoder.v,172|0): Arithmetic or relational operation performed on large operands in module/design-unit dut.
+        (PADDR <  (plic_context_base + PLIC_CONTEXT_SIZE));
+|
+halcheck: *W,LRGOPR (./apb_peripheral_decoder.v,173|0): Arithmetic or relational operation performed on large operands in module/design-unit dut.
+    reg [6:0] expected_select;
+|
+halcheck: *W,URAREG (./tb.v,118|0): Local register variable 'expected_select' defined in module 'tb_apb_peripheral_decoder' is unused (neither read nor assigned).
+halcheck: Total errors   = 21.
+halcheck: Total warnings = 350.
+
+  ==========================================================================
+Performing synthesizability checks 
+
+cfe64: 15.20.s086..-(): (c) Copyright 1995 - 2020 Cadence Design Systems, Inc.
+cfe64 Build : Mon Dec  7 22:53:08 IST 2020 ldvopt223
+halsynth: Loading design snapshot....
+halsynth: Traversing design hierarchy....
+    output reg [31:0] PRDATA,
+|
+halsynth: *W,MULBAS (./apb_peripheral_decoder.v,71|0): In module 'apb_peripheral_decoder', register 'PRDATA' has multiple blocking assignments.
+        PRDATA  = 32'h0000_0000;
+|
+halsynth: (./apb_peripheral_decoder.v,230|0): Source HDL information for the error/warning mentioned above.
+            PRDATA  = timer_prdata;
+|
+halsynth: (./apb_peripheral_decoder.v,237|0): Source HDL information for the error/warning mentioned above.
+            PRDATA  = gpio_prdata;
+|
+halsynth: (./apb_peripheral_decoder.v,244|0): Source HDL information for the error/warning mentioned above.
+            PRDATA  = spi_prdata;
+|
+halsynth: (./apb_peripheral_decoder.v,251|0): Source HDL information for the error/warning mentioned above.
+            PRDATA  = uart0_prdata;
+|
+halsynth: (./apb_peripheral_decoder.v,258|0): Source HDL information for the error/warning mentioned above.
+            PRDATA  = uart1_prdata;
+|
+halsynth: (./apb_peripheral_decoder.v,265|0): Source HDL information for the error/warning mentioned above.
+    output reg        PREADY,
+|
+halsynth: *W,MULBAS (./apb_peripheral_decoder.v,72|0): In module 'apb_peripheral_decoder', register 'PREADY' has multiple blocking assignments.
+        PREADY  = 1'b1;
+|
+halsynth: (./apb_peripheral_decoder.v,231|0): Source HDL information for the error/warning mentioned above.
+            PREADY  = timer_pready;
+|
+halsynth: (./apb_peripheral_decoder.v,238|0): Source HDL information for the error/warning mentioned above.
+            PREADY  = gpio_pready;
+|
+halsynth: (./apb_peripheral_decoder.v,245|0): Source HDL information for the error/warning mentioned above.
+            PREADY  = spi_pready;
+|
+halsynth: (./apb_peripheral_decoder.v,252|0): Source HDL information for the error/warning mentioned above.
+            PREADY  = uart0_pready;
+|
+halsynth: (./apb_peripheral_decoder.v,259|0): Source HDL information for the error/warning mentioned above.
+            PREADY  = uart1_pready;
+|
+halsynth: (./apb_peripheral_decoder.v,266|0): Source HDL information for the error/warning mentioned above.
+    output reg        PSLVERR,
+|
+halsynth: *W,MULBAS (./apb_peripheral_decoder.v,73|0): In module 'apb_peripheral_decoder', register 'PSLVERR' has multiple blocking assignments.
+        PSLVERR = 1'b0;
+|
+halsynth: (./apb_peripheral_decoder.v,232|0): Source HDL information for the error/warning mentioned above.
+            PSLVERR = timer_pslverr;
+|
+halsynth: (./apb_peripheral_decoder.v,239|0): Source HDL information for the error/warning mentioned above.
+            PSLVERR = gpio_pslverr;
+|
+halsynth: (./apb_peripheral_decoder.v,246|0): Source HDL information for the error/warning mentioned above.
+            PSLVERR = spi_pslverr;
+|
+halsynth: (./apb_peripheral_decoder.v,253|0): Source HDL information for the error/warning mentioned above.
+            PSLVERR = uart0_pslverr;
+|
+halsynth: (./apb_peripheral_decoder.v,260|0): Source HDL information for the error/warning mentioned above.
+            PSLVERR = uart1_pslverr;
+|
+halsynth: (./apb_peripheral_decoder.v,267|0): Source HDL information for the error/warning mentioned above.
+    initial begin
+|
+halsynth: *W,INIUSP (./tb.v,213|0): Module tb_apb_peripheral_decoder has an initial block or a variable declaration assignment, which is ignored by synthesis tools.
+    initial begin
+|
+halsynth: *W,INIUSP (./tb.v,609|0): Module tb_apb_peripheral_decoder has an initial block or a variable declaration assignment, which is ignored by synthesis tools.
+halsynth: Total errors   = 0.
+halsynth: Total warnings = 5.
+
+  ==========================================================================
+Performing structural checks 
+
+halstruct(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+visadev(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+    apb_peripheral_decoder dut (
+|
+halstruct: *E,UNCONI (./tb.v,62|0): Input port 'PADDR' of entity/module 'apb_peripheral_decoder' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_apb_peripheral_decoder.dut'.
+halstruct: (./tb.v,62): 'PADDR[31:0]' mapped to actual expression 'PADDR' which is undriven.
+    apb_peripheral_decoder dut (
+|
+halstruct: *E,UNCONI (./tb.v,62|0): Input port 'PSEL' of entity/module 'apb_peripheral_decoder' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_apb_peripheral_decoder.dut'.
+halstruct: (./tb.v,62): 'PSEL' mapped to actual expression 'PSEL' which is undriven.
+    apb_peripheral_decoder dut (
+|
+halstruct: *E,UNCONI (./tb.v,62|0): Input port 'PENABLE' of entity/module 'apb_peripheral_decoder' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_apb_peripheral_decoder.dut'.
+halstruct: (./tb.v,62): 'PENABLE' mapped to actual expression 'PENABLE' which is undriven.
+    apb_peripheral_decoder dut (
+|
+halstruct: *W,UNCONO (./tb.v,62|0): Port 'PRDATA' (which is being used as an output) of entity/module 'apb_peripheral_decoder' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_apb_peripheral_decoder.dut'.
+    apb_peripheral_decoder dut (
+|
+halstruct: *W,UNCONO (./tb.v,62|0): Port 'PREADY' (which is being used as an output) of entity/module 'apb_peripheral_decoder' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_apb_peripheral_decoder.dut'.
+    apb_peripheral_decoder dut (
+|
+halstruct: *W,UNCONO (./tb.v,62|0): Port 'PSLVERR' (which is being used as an output) of entity/module 'apb_peripheral_decoder' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_apb_peripheral_decoder.dut'.
+    apb_peripheral_decoder dut (
+|
+halstruct: *W,UNCONO (./tb.v,62|0): Port 'timer_psel' (which is being used as an output) of entity/module 'apb_peripheral_decoder' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_apb_peripheral_decoder.dut'.
+    apb_peripheral_decoder dut (
+|
+halstruct: *W,UNCONO (./tb.v,62|0): Port 'gpio_psel' (which is being used as an output) of entity/module 'apb_peripheral_decoder' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_apb_peripheral_decoder.dut'.
+    apb_peripheral_decoder dut (
+|
+halstruct: *W,UNCONO (./tb.v,62|0): Port 'spi_psel' (which is being used as an output) of entity/module 'apb_peripheral_decoder' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_apb_peripheral_decoder.dut'.
+    apb_peripheral_decoder dut (
+|
+halstruct: *W,UNCONO (./tb.v,62|0): Port 'uart0_psel' (which is being used as an output) of entity/module 'apb_peripheral_decoder' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_apb_peripheral_decoder.dut'.
+    apb_peripheral_decoder dut (
+|
+halstruct: *W,UNCONO (./tb.v,62|0): Port 'uart1_psel' (which is being used as an output) of entity/module 'apb_peripheral_decoder' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_apb_peripheral_decoder.dut'.
+    apb_peripheral_decoder dut (
+|
+halstruct: *W,UNCONO (./tb.v,62|0): Port 'clint_psel' (which is being used as an output) of entity/module 'apb_peripheral_decoder' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_apb_peripheral_decoder.dut'.
+    apb_peripheral_decoder dut (
+|
+halstruct: *W,UNCONO (./tb.v,62|0): Port 'plic_psel' (which is being used as an output) of entity/module 'apb_peripheral_decoder' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_apb_peripheral_decoder.dut'.
+    apb_peripheral_decoder dut (
+|
+halstruct: *E,UNCONI (./tb.v,62|0): Input port 'timer_prdata' of entity/module 'apb_peripheral_decoder' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_apb_peripheral_decoder.dut'.
+halstruct: (./tb.v,62): 'timer_prdata[31:0]' mapped to actual expression 'timer_prdata' which is undriven.
+    apb_peripheral_decoder dut (
+|
+halstruct: *E,UNCONI (./tb.v,62|0): Input port 'timer_pready' of entity/module 'apb_peripheral_decoder' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_apb_peripheral_decoder.dut'.
+halstruct: (./tb.v,62): 'timer_pready' mapped to actual expression 'timer_pready' which is undriven.
+    apb_peripheral_decoder dut (
+|
+halstruct: *E,UNCONI (./tb.v,62|0): Input port 'timer_pslverr' of entity/module 'apb_peripheral_decoder' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_apb_peripheral_decoder.dut'.
+halstruct: (./tb.v,62): 'timer_pslverr' mapped to actual expression 'timer_pslverr' which is undriven.
+    apb_peripheral_decoder dut (
+|
+halstruct: *E,UNCONI (./tb.v,62|0): Input port 'gpio_prdata' of entity/module 'apb_peripheral_decoder' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_apb_peripheral_decoder.dut'.
+halstruct: (./tb.v,62): 'gpio_prdata[31:0]' mapped to actual expression 'gpio_prdata' which is undriven.
+    apb_peripheral_decoder dut (
+|
+halstruct: *E,UNCONI (./tb.v,62|0): Input port 'gpio_pready' of entity/module 'apb_peripheral_decoder' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_apb_peripheral_decoder.dut'.
+halstruct: (./tb.v,62): 'gpio_pready' mapped to actual expression 'gpio_pready' which is undriven.
+    apb_peripheral_decoder dut (
+|
+halstruct: *E,UNCONI (./tb.v,62|0): Input port 'gpio_pslverr' of entity/module 'apb_peripheral_decoder' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_apb_peripheral_decoder.dut'.
+halstruct: (./tb.v,62): 'gpio_pslverr' mapped to actual expression 'gpio_pslverr' which is undriven.
+    apb_peripheral_decoder dut (
+|
+halstruct: *E,UNCONI (./tb.v,62|0): Input port 'spi_prdata' of entity/module 'apb_peripheral_decoder' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_apb_peripheral_decoder.dut'.
+halstruct: (./tb.v,62): 'spi_prdata[31:0]' mapped to actual expression 'spi_prdata' which is undriven.
+    apb_peripheral_decoder dut (
+|
+halstruct: *E,UNCONI (./tb.v,62|0): Input port 'spi_pready' of entity/module 'apb_peripheral_decoder' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_apb_peripheral_decoder.dut'.
+halstruct: (./tb.v,62): 'spi_pready' mapped to actual expression 'spi_pready' which is undriven.
+    apb_peripheral_decoder dut (
+|
+halstruct: *E,UNCONI (./tb.v,62|0): Input port 'spi_pslverr' of entity/module 'apb_peripheral_decoder' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_apb_peripheral_decoder.dut'.
+halstruct: (./tb.v,62): 'spi_pslverr' mapped to actual expression 'spi_pslverr' which is undriven.
+    apb_peripheral_decoder dut (
+|
+halstruct: *E,UNCONI (./tb.v,62|0): Input port 'uart0_prdata' of entity/module 'apb_peripheral_decoder' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_apb_peripheral_decoder.dut'.
+halstruct: (./tb.v,62): 'uart0_prdata[31:0]' mapped to actual expression 'uart0_prdata' which is undriven.
+    apb_peripheral_decoder dut (
+|
+halstruct: *E,UNCONI (./tb.v,62|0): Input port 'uart0_pready' of entity/module 'apb_peripheral_decoder' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_apb_peripheral_decoder.dut'.
+halstruct: (./tb.v,62): 'uart0_pready' mapped to actual expression 'uart0_pready' which is undriven.
+    apb_peripheral_decoder dut (
+|
+halstruct: *E,UNCONI (./tb.v,62|0): Input port 'uart0_pslverr' of entity/module 'apb_peripheral_decoder' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_apb_peripheral_decoder.dut'.
+halstruct: (./tb.v,62): 'uart0_pslverr' mapped to actual expression 'uart0_pslverr' which is undriven.
+    apb_peripheral_decoder dut (
+|
+halstruct: *E,UNCONI (./tb.v,62|0): Input port 'uart1_prdata' of entity/module 'apb_peripheral_decoder' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_apb_peripheral_decoder.dut'.
+halstruct: (./tb.v,62): 'uart1_prdata[31:0]' mapped to actual expression 'uart1_prdata' which is undriven.
+    apb_peripheral_decoder dut (
+|
+halstruct: *E,UNCONI (./tb.v,62|0): Input port 'uart1_pready' of entity/module 'apb_peripheral_decoder' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_apb_peripheral_decoder.dut'.
+halstruct: (./tb.v,62): 'uart1_pready' mapped to actual expression 'uart1_pready' which is undriven.
+    apb_peripheral_decoder dut (
+|
+halstruct: *E,UNCONI (./tb.v,62|0): Input port 'uart1_pslverr' of entity/module 'apb_peripheral_decoder' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_apb_peripheral_decoder.dut'.
+halstruct: (./tb.v,62): 'uart1_pslverr' mapped to actual expression 'uart1_pslverr' which is undriven.
+    apb_peripheral_decoder dut (
+|
+halstruct: *E,UNCONI (./tb.v,62|0): Input port 'clint_prdata' of entity/module 'apb_peripheral_decoder' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_apb_peripheral_decoder.dut'.
+halstruct: (./tb.v,62): 'clint_prdata[31:0]' mapped to actual expression 'clint_prdata' which is undriven.
+    apb_peripheral_decoder dut (
+|
+halstruct: *E,UNCONI (./tb.v,62|0): Input port 'clint_pready' of entity/module 'apb_peripheral_decoder' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_apb_peripheral_decoder.dut'.
+halstruct: (./tb.v,62): 'clint_pready' mapped to actual expression 'clint_pready' which is undriven.
+    apb_peripheral_decoder dut (
+|
+halstruct: *E,UNCONI (./tb.v,62|0): Input port 'clint_pslverr' of entity/module 'apb_peripheral_decoder' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_apb_peripheral_decoder.dut'.
+halstruct: (./tb.v,62): 'clint_pslverr' mapped to actual expression 'clint_pslverr' which is undriven.
+    apb_peripheral_decoder dut (
+|
+halstruct: *E,UNCONI (./tb.v,62|0): Input port 'plic_prdata' of entity/module 'apb_peripheral_decoder' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_apb_peripheral_decoder.dut'.
+halstruct: (./tb.v,62): 'plic_prdata[31:0]' mapped to actual expression 'plic_prdata' which is undriven.
+    apb_peripheral_decoder dut (
+|
+halstruct: *E,UNCONI (./tb.v,62|0): Input port 'plic_pready' of entity/module 'apb_peripheral_decoder' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_apb_peripheral_decoder.dut'.
+halstruct: (./tb.v,62): 'plic_pready' mapped to actual expression 'plic_pready' which is undriven.
+    apb_peripheral_decoder dut (
+|
+halstruct: *E,UNCONI (./tb.v,62|0): Input port 'plic_pslverr' of entity/module 'apb_peripheral_decoder' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_apb_peripheral_decoder.dut'.
+halstruct: (./tb.v,62): 'plic_pslverr' mapped to actual expression 'plic_pslverr' which is undriven.
+            PRDATA  = uart1_prdata;
+|
+halstruct: *W,SYNPRT (./apb_peripheral_decoder.v,265|0): Output port 'PRDATA' is assigned asynchronously.
+            PREADY  = uart1_pready;
+|
+halstruct: *W,SYNPRT (./apb_peripheral_decoder.v,266|0): Output port 'PREADY' is assigned asynchronously.
+            PSLVERR = uart1_pslverr;
+|
+halstruct: *W,SYNPRT (./apb_peripheral_decoder.v,267|0): Output port 'PSLVERR' is assigned asynchronously.
+        timer_psel = 1'b0;
+|
+halstruct: *W,SYNPRT (./apb_peripheral_decoder.v,188|0): Output port 'timer_psel' is assigned asynchronously.
+        gpio_psel  = 1'b0;
+|
+halstruct: *W,SYNPRT (./apb_peripheral_decoder.v,189|0): Output port 'gpio_psel' is assigned asynchronously.
+        spi_psel   = 1'b0;
+|
+halstruct: *W,SYNPRT (./apb_peripheral_decoder.v,190|0): Output port 'spi_psel' is assigned asynchronously.
+        uart0_psel = 1'b0;
+|
+halstruct: *W,SYNPRT (./apb_peripheral_decoder.v,191|0): Output port 'uart0_psel' is assigned asynchronously.
+        uart1_psel = 1'b0;
+|
+halstruct: *W,SYNPRT (./apb_peripheral_decoder.v,192|0): Output port 'uart1_psel' is assigned asynchronously.
+        clint_psel = 1'b0;
+|
+halstruct: *W,SYNPRT (./apb_peripheral_decoder.v,193|0): Output port 'clint_psel' is assigned asynchronously.
+        plic_psel  = 1'b0;
+|
+halstruct: *W,SYNPRT (./apb_peripheral_decoder.v,194|0): Output port 'plic_psel' is assigned asynchronously.
+module tb_apb_peripheral_decoder;
+|
+halstruct: *N,NUMDFF (./tb.v,4|0): Number of single-bit D flip-flops present in the hierarchy is 0.
+halstruct: Design facts generated in 'hal.design_facts'.
+halstruct: Total errors   = 24.
+halstruct: Total warnings = 20.
+
+  ==========================================================================
+
+Analysis summary :
+
+ Errors   : (45)
+  METAEQ (21)     UNCONI (24)    
+
+ Warnings : (375)
+  BADSYS (35)     DIFFMN (1)      EMPSTM (16)     IMPDTC (33)    
+  INIUSP (2)      INTTOB (32)     LCVARN (12)     LRGOPR (17)    
+  MULBAS (3)      NBGEND (23)     NEEDIO (1)      NEQPRM (51)    
+  NOBLKN (4)      REVROP (7)      SEPLIN (14)     STYVAL (27)    
+  SYNPRT (10)     TRUNCZ (32)     TSETGV (14)     TUSEGV (29)    
+  UEASTR (1)      UNCONO (10)     URAREG (1)     
+
+ Notes    : (8)
+  CDNOTE (2)      IDLENG (4)      NUMDFF (1)      PRTCNT (1)     
+
+Analysis complete.
+
+ ==========================================================================
+
+To analyze results, run following command :
+    ncbrowse -64bit -cdslib /home/ragesh/Documents/vlsid/simulation/apb_peripheral_decoder/cds.lib -sortby severity -sortby category -sortby tag hal.log
+

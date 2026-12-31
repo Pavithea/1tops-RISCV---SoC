@@ -1,0 +1,1139 @@
+ncsim(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+
+-------------------------------------
+Relinquished control to SimVision...
+ncsim> 
+ncsim> database -open waves -into waves.shm -default
+Created default SHM database waves
+ncsim> probe -create -shm tb_apb_peripheral_decoder.PADDR tb_apb_peripheral_decoder.PENABLE tb_apb_peripheral_decoder.PRDATA tb_apb_peripheral_decoder.PREADY tb_apb_peripheral_decoder.PSEL tb_apb_peripheral_decoder.PSLVERR tb_apb_peripheral_decoder.clint_prdata tb_apb_peripheral_decoder.clint_pready tb_apb_peripheral_decoder.clint_psel tb_apb_peripheral_decoder.clint_pslverr tb_apb_peripheral_decoder.expected_select tb_apb_peripheral_decoder.failed_tests tb_apb_peripheral_decoder.gpio_prdata tb_apb_peripheral_decoder.gpio_pready tb_apb_peripheral_decoder.gpio_psel tb_apb_peripheral_decoder.gpio_pslverr tb_apb_peripheral_decoder.i tb_apb_peripheral_decoder.passed_tests tb_apb_peripheral_decoder.plic_prdata tb_apb_peripheral_decoder.plic_pready tb_apb_peripheral_decoder.plic_psel tb_apb_peripheral_decoder.plic_pslverr tb_apb_peripheral_decoder.random_tests tb_apb_peripheral_decoder.selected_count tb_apb_peripheral_decoder.spi_prdata tb_apb_peripheral_decoder.spi_pready tb_apb_peripheral_decoder.spi_psel tb_apb_peripheral_decoder.spi_pslverr tb_apb_peripheral_decoder.timer_prdata tb_apb_peripheral_decoder.timer_pready tb_apb_peripheral_decoder.timer_psel tb_apb_peripheral_decoder.timer_pslverr tb_apb_peripheral_decoder.total_tests tb_apb_peripheral_decoder.uart0_prdata tb_apb_peripheral_decoder.uart0_pready tb_apb_peripheral_decoder.uart0_psel tb_apb_peripheral_decoder.uart0_pslverr tb_apb_peripheral_decoder.uart1_prdata tb_apb_peripheral_decoder.uart1_pready tb_apb_peripheral_decoder.uart1_psel tb_apb_peripheral_decoder.uart1_pslverr
+Created probe 1
+ncsim> run
+
+========================================
+ APB PERIPHERAL DECODER TESTBENCH
+========================================
+
+--- TIMER TEST ---
+[PASS] Timer base address
+[PASS] One-hot selection check
+[PASS] PRDATA response check
+[PASS] PREADY response check
+[PASS] Timer response
+[PASS] Timer end address
+[PASS] One-hot selection check
+
+--- GPIO TEST ---
+[PASS] GPIO base address
+[PASS] One-hot selection check
+[PASS] PRDATA response check
+[PASS] PREADY response check
+[PASS] GPIO response
+[PASS] GPIO end address
+[PASS] One-hot selection check
+
+--- SPI TEST ---
+[PASS] SPI base address
+[PASS] One-hot selection check
+[PASS] PRDATA response check
+[PASS] PREADY response check
+[PASS] SPI response
+[PASS] SPI end address
+[PASS] One-hot selection check
+
+--- UART0 TEST ---
+[PASS] UART0 base address
+[PASS] One-hot selection check
+[PASS] PRDATA response check
+[PASS] PREADY response check
+[PASS] UART0 response
+[PASS] UART0 end address
+[PASS] One-hot selection check
+
+--- UART1 TEST ---
+[PASS] UART1 base address
+[PASS] One-hot selection check
+[PASS] PRDATA response check
+[PASS] PREADY response check
+[PASS] UART1 response
+[PASS] UART1 end address
+[PASS] One-hot selection check
+
+--- CLINT TEST ---
+[PASS] CLINT base address
+[PASS] One-hot selection check
+[PASS] PRDATA response check
+[PASS] PREADY response check
+[PASS] CLINT response
+[PASS] CLINT end address
+[PASS] One-hot selection check
+
+--- PLIC LOW REGION TEST ---
+[PASS] PLIC base address
+[PASS] One-hot selection check
+[PASS] PRDATA response check
+[PASS] PREADY response check
+[PASS] PLIC response
+[PASS] PLIC low region end
+[PASS] One-hot selection check
+
+--- PLIC CONTEXT TEST ---
+[PASS] PLIC context base
+[PASS] One-hot selection check
+[PASS] PLIC context end
+[PASS] One-hot selection check
+
+--- UNMAPPED ADDRESS TEST ---
+[PASS] Address zero unmapped
+[PASS] No peripheral selected check
+[PASS] Address after PLIC low region
+[PASS] No peripheral selected check
+[PASS] Address after PLIC context
+[PASS] No peripheral selected check
+[PASS] Outside peripheral map
+[PASS] No peripheral selected check
+[PASS] Unmapped PRDATA is zero
+[PASS] Unmapped PREADY is high
+[PASS] Unmapped PSLVERR asserted
+
+--- PSEL DISABLED TEST ---
+[PASS] No peripheral selected when PSEL is low
+[PASS] PRDATA zero when PSEL low
+[PASS] Default PREADY when PSEL low
+[PASS] No error when PSEL low
+
+--- WAIT STATE TEST ---
+[PASS] Timer wait state propagated
+[PASS] Timer ready propagated
+
+--- ERROR PROPAGATION TEST ---
+[PASS] Timer PSLVERR propagated
+[PASS] GPIO PSLVERR propagated
+
+--- APB ENABLE TEST ---
+[PASS] SPI selected during setup phase
+[PASS] SPI selected during access phase
+
+--- PLIC GAP TEST ---
+[PASS] PLIC unused address gap not decoded
+[PASS] PLIC gap produces PSLVERR
+
+--- RANDOMIZED TEST ---
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+[PASS] Random one-hot decoder check
+
+========================================
+       TESTBENCH SUMMARY
+========================================
+Total tests  : 1076
+Passed tests : 1076
+Failed tests : 0
+Random tests : 1000
+
+*** ALL TESTS PASSED ***
+========================================
+Simulation complete via $finish(1) at time 2215 NS + 0
+./tb.v:602         $finish;
+ncsim> ^C
+ncsim> exit
+...Regained control from SimVision
+-------------------------------------
+ncsim: Memory Usage - 38.6M program + 295.2M data = 333.9M total (337.4M Peak)
+ncsim: CPU Usage - 0.4s system + 0.2s user = 0.6s total (85.8s, 0.6% cpu)
