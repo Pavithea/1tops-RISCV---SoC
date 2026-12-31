@@ -1,0 +1,2149 @@
+hal(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+hal: Options:   -cdslib /home/ragesh/Documents/vlsid/sim/uart_rx_engine/cds.lib -logfile hal.log worklib.tb_uart_rx_engine:module.
+hal: Snapshot:  worklib.tb_uart_rx_engine:module.
+hal: Workspace: /home/ragesh/Documents/vlsid/sim/uart_rx_engine.
+hal: Date: Thu Dec 31 15:54:49 IST 2026.
+
+hal: Running on elaborated SNAPSHOT.....
+
+  ==========================================================================
+Performing lint checks 
+
+halcheck(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+visadev(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+module tb_uart_rx_engine;
+|
+halcheck: *N,IDLENG (./tb_uart_rx_engine.v,4|0): Identifier name 'tb_uart_rx_engine' is not of appropriate length (4 to 16 characters).
+`timescale 1ns/1fs
+|
+halcheck: *N,CDNOTE (./tb_uart_rx_engine.v,2|0): The compiler directive '`timescale' is used in the RTL.
+            $display("------------------------------------------------------------");
+|
+halcheck: *W,MAXLEN (./tb_uart_rx_engine.v,352|0): The HDL source line is 85 characters, which exceeds the recommended length of 80 characters.
+            $display("------------------------------------------------------------");
+|
+halcheck: *W,MAXLEN (./tb_uart_rx_engine.v,440|0): The HDL source line is 85 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_uart_rx_engine.v,521|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_uart_rx_engine.v,523|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("------------------------------------------------------------");
+|
+halcheck: *W,MAXLEN (./tb_uart_rx_engine.v,739|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("------------------------------------------------------------");
+|
+halcheck: *W,MAXLEN (./tb_uart_rx_engine.v,744|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_uart_rx_engine.v,767|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_uart_rx_engine.v,769|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_uart_rx_engine.v,782|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+module tb_uart_rx_engine;
+|
+halcheck: *W,NEEDIO (./tb_uart_rx_engine.v,4|0): Top-level module 'tb_uart_rx_engine' has no inputs/outputs/inouts.
+    wire [7:0] fifo_wr_data;
+|
+halcheck: *W,STYVAL (./tb_uart_rx_engine.v,21|0): Numeric value '7' used for identifier 'fifo_wr_data'. Use constants to avoid portability issues.
+    reg [1:0] word_len;
+|
+halcheck: *W,STYVAL (./tb_uart_rx_engine.v,15|0): Numeric value '1' used for identifier 'word_len'. Use constants to avoid portability issues.
+    reg [7:0] expected_data;
+|
+halcheck: *W,STYVAL (./tb_uart_rx_engine.v,45|0): Numeric value '7' used for identifier 'expected_data'. Use constants to avoid portability issues.
+    reg [7:0] random_data;
+|
+halcheck: *W,STYVAL (./tb_uart_rx_engine.v,53|0): Numeric value '7' used for identifier 'random_data'. Use constants to avoid portability issues.
+    initial begin
+|
+halcheck: *W,NOBLKN (./tb_uart_rx_engine.v,91|0): Each block should be labeled with a meaningful name.
+        clk = 0;
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,92|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        clk = 0;
+|
+halcheck: *W,INTTOB (./tb_uart_rx_engine.v,92|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_rx_engine.
+        clk = 0;
+|
+halcheck: *W,TRUNCZ (./tb_uart_rx_engine.v,92|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_rx_engine.
+        forever #5 clk = ~clk;
+|
+halcheck: *W,SEPLIN (./tb_uart_rx_engine.v,93|0): Use a separate line for each HDL statement.
+    always @(negedge clk) begin
+|
+halcheck: *W,NOBLKN (./tb_uart_rx_engine.v,100|0): Each block should be labeled with a meaningful name.
+        if (!rst_n)
+|
+halcheck: *W,NBGEND (./tb_uart_rx_engine.v,101|0): Missing begin/end statement in the 'if' block.
+    always @(posedge clk) begin
+|
+halcheck: *W,NOBLKN (./tb_uart_rx_engine.v,224|0): Each block should be labeled with a meaningful name.
+        #1;
+|
+halcheck: *W,EMPSTM (./tb_uart_rx_engine.v,225|0): Module 'tb_uart_rx_engine' contains an empty statement.
+            received_count = received_count + 1;
+|
+halcheck: *W,BLKSQB (./tb_uart_rx_engine.v,229|0): Blocking assignment encountered in a sequential block.
+            test_count = test_count + 1;
+|
+halcheck: *W,BLKSQB (./tb_uart_rx_engine.v,231|0): Blocking assignment encountered in a sequential block.
+            if (expected_valid &&
+|
+halcheck: *E,METAEQ (./tb_uart_rx_engine.v,233|0): In module 'tb_uart_rx_engine', the === comparison operator is not supported.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,BLKSQB (./tb_uart_rx_engine.v,239|0): Blocking assignment encountered in a sequential block.
+                $display(
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,241|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,BLKSQB (./tb_uart_rx_engine.v,252|0): Blocking assignment encountered in a sequential block.
+                $display(
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,254|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+                $display(
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,259|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+                $display(
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,267|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+    initial begin
+|
+halcheck: *W,NOBLKN (./tb_uart_rx_engine.v,478|0): Each block should be labeled with a meaningful name.
+        rst_n = 0;
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,483|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        rst_n = 0;
+|
+halcheck: *W,INTTOB (./tb_uart_rx_engine.v,483|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_rx_engine.
+        rst_n = 0;
+|
+halcheck: *W,TRUNCZ (./tb_uart_rx_engine.v,483|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_rx_engine.
+        baud_tick_x16 = 0;
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,485|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        baud_tick_x16 = 0;
+|
+halcheck: *W,INTTOB (./tb_uart_rx_engine.v,485|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_rx_engine.
+        baud_tick_x16 = 0;
+|
+halcheck: *W,TRUNCZ (./tb_uart_rx_engine.v,485|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_rx_engine.
+        rx_serial = 1;
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,486|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        rx_serial = 1;
+|
+halcheck: *W,INTTOB (./tb_uart_rx_engine.v,486|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_rx_engine.
+        rx_serial = 1;
+|
+halcheck: *W,TRUNCZ (./tb_uart_rx_engine.v,486|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_rx_engine.
+        stop_bits2 = 0;
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,489|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        stop_bits2 = 0;
+|
+halcheck: *W,INTTOB (./tb_uart_rx_engine.v,489|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_rx_engine.
+        stop_bits2 = 0;
+|
+halcheck: *W,TRUNCZ (./tb_uart_rx_engine.v,489|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_rx_engine.
+        parity_en = 0;
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,491|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        parity_en = 0;
+|
+halcheck: *W,INTTOB (./tb_uart_rx_engine.v,491|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_rx_engine.
+        parity_en = 0;
+|
+halcheck: *W,TRUNCZ (./tb_uart_rx_engine.v,491|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_rx_engine.
+        parity_even = 0;
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,492|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        parity_even = 0;
+|
+halcheck: *W,INTTOB (./tb_uart_rx_engine.v,492|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_rx_engine.
+        parity_even = 0;
+|
+halcheck: *W,TRUNCZ (./tb_uart_rx_engine.v,492|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_rx_engine.
+        parity_stick = 0;
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,493|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        parity_stick = 0;
+|
+halcheck: *W,INTTOB (./tb_uart_rx_engine.v,493|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_rx_engine.
+        parity_stick = 0;
+|
+halcheck: *W,TRUNCZ (./tb_uart_rx_engine.v,493|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_rx_engine.
+        expected_valid = 0;
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,505|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        expected_valid = 0;
+|
+halcheck: *W,INTTOB (./tb_uart_rx_engine.v,505|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_rx_engine.
+        expected_valid = 0;
+|
+halcheck: *W,TRUNCZ (./tb_uart_rx_engine.v,505|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_rx_engine.
+        expected_data = 0;
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,507|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        expected_data = 0;
+|
+halcheck: *W,TRUNCZ (./tb_uart_rx_engine.v,507|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_rx_engine.
+        expected_parity_error = 0;
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,508|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        expected_parity_error = 0;
+|
+halcheck: *W,INTTOB (./tb_uart_rx_engine.v,508|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_rx_engine.
+        expected_parity_error = 0;
+|
+halcheck: *W,TRUNCZ (./tb_uart_rx_engine.v,508|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_rx_engine.
+        expected_framing_error = 0;
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,509|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        expected_framing_error = 0;
+|
+halcheck: *W,INTTOB (./tb_uart_rx_engine.v,509|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_rx_engine.
+        expected_framing_error = 0;
+|
+halcheck: *W,TRUNCZ (./tb_uart_rx_engine.v,509|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_rx_engine.
+        expected_break_detect = 0;
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,510|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        expected_break_detect = 0;
+|
+halcheck: *W,INTTOB (./tb_uart_rx_engine.v,510|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_rx_engine.
+        expected_break_detect = 0;
+|
+halcheck: *W,TRUNCZ (./tb_uart_rx_engine.v,510|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_rx_engine.
+        if ($value$plusargs("SEED=%d", initial_seed))
+|
+halcheck: *W,NBGEND (./tb_uart_rx_engine.v,514|0): Missing begin/end statement in the 'if' block.
+        if ($value$plusargs("SEED=%d", initial_seed))
+|
+halcheck: *W,CONDSZ (./tb_uart_rx_engine.v,514|0): Expression in condition does not result in a single bit value in module/design-unit tb_uart_rx_engine.
+        if ($value$plusargs("SEED=%d", initial_seed))
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,514|0): System task $value$plusargs in module 'tb_uart_rx_engine' is ignored.
+            $display("Using command-line seed: %0d", initial_seed);
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,515|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+            $display("Using default seed: %0d", initial_seed);
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,517|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,521|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+        $display(" UART RX ENGINE UNIT VERIFICATION");
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,522|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,523|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+        rx_serial = 1;
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,533|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        rx_serial = 1;
+|
+halcheck: *W,INTTOB (./tb_uart_rx_engine.v,533|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_rx_engine.
+        rx_serial = 1;
+|
+halcheck: *W,TRUNCZ (./tb_uart_rx_engine.v,533|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_rx_engine.
+        repeat (20) wait_baud_tick;
+|
+halcheck: *W,SEPLIN (./tb_uart_rx_engine.v,535|0): Use a separate line for each HDL statement.
+        if ((received_count == 0) &&
+|
+halcheck: *W,MXUANS (./tb_uart_rx_engine.v,539|0): Expression '(received_count ...' in module/design-unit tb_uart_rx_engine has both signed and unsigned variables/constants.
+halcheck: (./tb_uart_rx_engine.v,539): Variable 'received_count' is signed.
+halcheck: (./tb_uart_rx_engine.v,539): Variable 'fifo_wr_en' is unsigned.
+            (fifo_wr_en == 0)) begin
+|
+halcheck: *W,ULCMPE (./tb_uart_rx_engine.v,540|0): Unequal length operands in equality operator encountered (padding produces incorrect result) in module/design-unit tb_uart_rx_engine. LHS operand is 1 bits, RHS operand is 32 bits.
+            $display("[PASS] IDLE_LINE_NO_RECEPTION");
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,544|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+            $display("[FAIL] IDLE_LINE_NO_RECEPTION");
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,550|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,561|0): Size mismatch between formal 'two_stops' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,292): Formal parameter 'two_stops' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,563): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,561): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,561|0): Size mismatch between formal 'enable_parity' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,293): Formal parameter 'enable_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,563): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,561): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,561|0): Size mismatch between formal 'even_mode' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,294): Formal parameter 'even_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,563): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,561): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,561|0): Size mismatch between formal 'stick_mode' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,295): Formal parameter 'stick_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,563): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,561): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,561|0): Size mismatch between formal 'bad_parity' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,297): Formal parameter 'bad_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,564): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,561): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,561|0): Size mismatch between formal 'bad_stop' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,298): Formal parameter 'bad_stop' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,564): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,561): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,561|0): Size mismatch between formal 'test_name' and actual '"8BIT_NO_PARITY"' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,300): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_uart_rx_engine.v,565): Actual parameter '"8BIT_NO_PARITY"' is of 112 bit(s).
+halcheck: (./tb_uart_rx_engine.v,561): Actual parameter will be padded with 272 bit(s).
+        send_uart_frame(
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,561|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,571|0): Size mismatch between formal 'two_stops' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,292): Formal parameter 'two_stops' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,573): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,571): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,571|0): Size mismatch between formal 'enable_parity' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,293): Formal parameter 'enable_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,573): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,571): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,571|0): Size mismatch between formal 'even_mode' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,294): Formal parameter 'even_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,573): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,571): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,571|0): Size mismatch between formal 'stick_mode' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,295): Formal parameter 'stick_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,573): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,571): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,571|0): Size mismatch between formal 'bad_parity' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,297): Formal parameter 'bad_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,574): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,571): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,571|0): Size mismatch between formal 'bad_stop' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,298): Formal parameter 'bad_stop' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,574): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,571): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,571|0): Size mismatch between formal 'test_name' and actual '"5BIT_NO_PARITY"' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,300): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_uart_rx_engine.v,575): Actual parameter '"5BIT_NO_PARITY"' is of 112 bit(s).
+halcheck: (./tb_uart_rx_engine.v,571): Actual parameter will be padded with 272 bit(s).
+        send_uart_frame(
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,571|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,578|0): Size mismatch between formal 'two_stops' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,292): Formal parameter 'two_stops' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,580): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,578): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,578|0): Size mismatch between formal 'enable_parity' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,293): Formal parameter 'enable_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,580): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,578): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,578|0): Size mismatch between formal 'even_mode' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,294): Formal parameter 'even_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,580): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,578): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,578|0): Size mismatch between formal 'stick_mode' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,295): Formal parameter 'stick_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,580): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,578): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,578|0): Size mismatch between formal 'bad_parity' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,297): Formal parameter 'bad_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,581): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,578): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,578|0): Size mismatch between formal 'bad_stop' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,298): Formal parameter 'bad_stop' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,581): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,578): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,578|0): Size mismatch between formal 'test_name' and actual '"6BIT_NO_PARITY"' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,300): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_uart_rx_engine.v,582): Actual parameter '"6BIT_NO_PARITY"' is of 112 bit(s).
+halcheck: (./tb_uart_rx_engine.v,578): Actual parameter will be padded with 272 bit(s).
+        send_uart_frame(
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,578|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,585|0): Size mismatch between formal 'two_stops' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,292): Formal parameter 'two_stops' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,587): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,585): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,585|0): Size mismatch between formal 'enable_parity' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,293): Formal parameter 'enable_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,587): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,585): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,585|0): Size mismatch between formal 'even_mode' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,294): Formal parameter 'even_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,587): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,585): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,585|0): Size mismatch between formal 'stick_mode' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,295): Formal parameter 'stick_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,587): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,585): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,585|0): Size mismatch between formal 'bad_parity' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,297): Formal parameter 'bad_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,588): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,585): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,585|0): Size mismatch between formal 'bad_stop' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,298): Formal parameter 'bad_stop' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,588): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,585): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,585|0): Size mismatch between formal 'test_name' and actual '"7BIT_NO_PARITY"' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,300): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_uart_rx_engine.v,589): Actual parameter '"7BIT_NO_PARITY"' is of 112 bit(s).
+halcheck: (./tb_uart_rx_engine.v,585): Actual parameter will be padded with 272 bit(s).
+        send_uart_frame(
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,585|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,592|0): Size mismatch between formal 'two_stops' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,292): Formal parameter 'two_stops' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,594): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,592): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,592|0): Size mismatch between formal 'enable_parity' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,293): Formal parameter 'enable_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,594): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,592): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,592|0): Size mismatch between formal 'even_mode' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,294): Formal parameter 'even_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,594): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,592): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,592|0): Size mismatch between formal 'stick_mode' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,295): Formal parameter 'stick_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,594): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,592): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,592|0): Size mismatch between formal 'bad_parity' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,297): Formal parameter 'bad_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,595): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,592): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,592|0): Size mismatch between formal 'bad_stop' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,298): Formal parameter 'bad_stop' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,595): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,592): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,592|0): Size mismatch between formal 'test_name' and actual '"8BIT_NO_PARITY_2"' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,300): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_uart_rx_engine.v,596): Actual parameter '"8BIT_NO_PARITY_2"' is of 128 bit(s).
+halcheck: (./tb_uart_rx_engine.v,592): Actual parameter will be padded with 256 bit(s).
+        send_uart_frame(
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,592|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,602|0): Size mismatch between formal 'two_stops' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,292): Formal parameter 'two_stops' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,604): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,602): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,602|0): Size mismatch between formal 'enable_parity' and actual '1' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,293): Formal parameter 'enable_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,604): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,602): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,602|0): Size mismatch between formal 'even_mode' and actual '1' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,294): Formal parameter 'even_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,604): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,602): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,602|0): Size mismatch between formal 'stick_mode' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,295): Formal parameter 'stick_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,604): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,602): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,602|0): Size mismatch between formal 'bad_parity' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,297): Formal parameter 'bad_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,605): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,602): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,602|0): Size mismatch between formal 'bad_stop' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,298): Formal parameter 'bad_stop' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,605): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,602): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,602|0): Size mismatch between formal 'test_name' and actual '"8BIT_EVEN_PARITY"' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,300): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_uart_rx_engine.v,606): Actual parameter '"8BIT_EVEN_PARITY"' is of 128 bit(s).
+halcheck: (./tb_uart_rx_engine.v,602): Actual parameter will be padded with 256 bit(s).
+        send_uart_frame(
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,602|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        send_uart_frame(
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,602|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,612|0): Size mismatch between formal 'two_stops' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,292): Formal parameter 'two_stops' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,614): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,612): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,612|0): Size mismatch between formal 'enable_parity' and actual '1' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,293): Formal parameter 'enable_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,614): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,612): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,612|0): Size mismatch between formal 'even_mode' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,294): Formal parameter 'even_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,614): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,612): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,612|0): Size mismatch between formal 'stick_mode' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,295): Formal parameter 'stick_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,614): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,612): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,612|0): Size mismatch between formal 'bad_parity' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,297): Formal parameter 'bad_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,615): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,612): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,612|0): Size mismatch between formal 'bad_stop' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,298): Formal parameter 'bad_stop' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,615): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,612): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,612|0): Size mismatch between formal 'test_name' and actual '"8BIT_ODD_PARITY"' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,300): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_uart_rx_engine.v,616): Actual parameter '"8BIT_ODD_PARITY"' is of 120 bit(s).
+halcheck: (./tb_uart_rx_engine.v,612): Actual parameter will be padded with 264 bit(s).
+        send_uart_frame(
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,612|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        send_uart_frame(
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,612|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,622|0): Size mismatch between formal 'two_stops' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,292): Formal parameter 'two_stops' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,624): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,622): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,622|0): Size mismatch between formal 'enable_parity' and actual '1' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,293): Formal parameter 'enable_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,624): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,622): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,622|0): Size mismatch between formal 'even_mode' and actual '1' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,294): Formal parameter 'even_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,624): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,622): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,622|0): Size mismatch between formal 'stick_mode' and actual '1' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,295): Formal parameter 'stick_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,624): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,622): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,622|0): Size mismatch between formal 'bad_parity' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,297): Formal parameter 'bad_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,625): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,622): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,622|0): Size mismatch between formal 'bad_stop' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,298): Formal parameter 'bad_stop' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,625): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,622): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,622|0): Size mismatch between formal 'test_name' and actual '"STICK_SPACE_PARITY"' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,300): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_uart_rx_engine.v,626): Actual parameter '"STICK_SPACE_PARITY"' is of 144 bit(s).
+halcheck: (./tb_uart_rx_engine.v,622): Actual parameter will be padded with 240 bit(s).
+        send_uart_frame(
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,622|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        send_uart_frame(
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,622|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,632|0): Size mismatch between formal 'two_stops' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,292): Formal parameter 'two_stops' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,634): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,632): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,632|0): Size mismatch between formal 'enable_parity' and actual '1' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,293): Formal parameter 'enable_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,634): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,632): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,632|0): Size mismatch between formal 'even_mode' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,294): Formal parameter 'even_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,634): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,632): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,632|0): Size mismatch between formal 'stick_mode' and actual '1' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,295): Formal parameter 'stick_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,634): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,632): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,632|0): Size mismatch between formal 'bad_parity' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,297): Formal parameter 'bad_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,635): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,632): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,632|0): Size mismatch between formal 'bad_stop' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,298): Formal parameter 'bad_stop' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,635): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,632): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,632|0): Size mismatch between formal 'test_name' and actual '"STICK_MARK_PARITY"' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,300): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_uart_rx_engine.v,636): Actual parameter '"STICK_MARK_PARITY"' is of 136 bit(s).
+halcheck: (./tb_uart_rx_engine.v,632): Actual parameter will be padded with 248 bit(s).
+        send_uart_frame(
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,632|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        send_uart_frame(
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,632|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,642|0): Size mismatch between formal 'two_stops' and actual '1' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,292): Formal parameter 'two_stops' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,644): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,642): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,642|0): Size mismatch between formal 'enable_parity' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,293): Formal parameter 'enable_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,644): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,642): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,642|0): Size mismatch between formal 'even_mode' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,294): Formal parameter 'even_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,644): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,642): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,642|0): Size mismatch between formal 'stick_mode' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,295): Formal parameter 'stick_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,644): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,642): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,642|0): Size mismatch between formal 'bad_parity' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,297): Formal parameter 'bad_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,645): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,642): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,642|0): Size mismatch between formal 'bad_stop' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,298): Formal parameter 'bad_stop' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,645): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,642): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,642|0): Size mismatch between formal 'test_name' and actual '"TWO_STOP_BITS"' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,300): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_uart_rx_engine.v,646): Actual parameter '"TWO_STOP_BITS"' is of 104 bit(s).
+halcheck: (./tb_uart_rx_engine.v,642): Actual parameter will be padded with 280 bit(s).
+        send_uart_frame(
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,642|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        send_uart_frame(
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,642|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,652|0): Size mismatch between formal 'two_stops' and actual '1' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,292): Formal parameter 'two_stops' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,654): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,652): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,652|0): Size mismatch between formal 'enable_parity' and actual '1' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,293): Formal parameter 'enable_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,654): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,652): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,652|0): Size mismatch between formal 'even_mode' and actual '1' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,294): Formal parameter 'even_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,654): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,652): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,652|0): Size mismatch between formal 'stick_mode' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,295): Formal parameter 'stick_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,654): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,652): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,652|0): Size mismatch between formal 'bad_parity' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,297): Formal parameter 'bad_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,655): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,652): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,652|0): Size mismatch between formal 'bad_stop' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,298): Formal parameter 'bad_stop' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,655): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,652): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,652|0): Size mismatch between formal 'test_name' and actual '"EVEN_PARITY_TWO_STO...' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,300): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_uart_rx_engine.v,656): Actual parameter '"EVEN_PARITY_TWO_STO...' is of 168 bit(s).
+halcheck: (./tb_uart_rx_engine.v,652): Actual parameter will be padded with 216 bit(s).
+        send_uart_frame(
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,652|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        send_uart_frame(
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,652|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,662|0): Size mismatch between formal 'two_stops' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,292): Formal parameter 'two_stops' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,664): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,662): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,662|0): Size mismatch between formal 'enable_parity' and actual '1' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,293): Formal parameter 'enable_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,664): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,662): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,662|0): Size mismatch between formal 'even_mode' and actual '1' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,294): Formal parameter 'even_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,664): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,662): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,662|0): Size mismatch between formal 'stick_mode' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,295): Formal parameter 'stick_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,664): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,662): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,662|0): Size mismatch between formal 'bad_parity' and actual '1' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,297): Formal parameter 'bad_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,665): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,662): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,662|0): Size mismatch between formal 'bad_stop' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,298): Formal parameter 'bad_stop' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,665): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,662): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,662|0): Size mismatch between formal 'test_name' and actual '"PARITY_ERROR_TEST"' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,300): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_uart_rx_engine.v,666): Actual parameter '"PARITY_ERROR_TEST"' is of 136 bit(s).
+halcheck: (./tb_uart_rx_engine.v,662): Actual parameter will be padded with 248 bit(s).
+        send_uart_frame(
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,662|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        send_uart_frame(
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,662|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,672|0): Size mismatch between formal 'two_stops' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,292): Formal parameter 'two_stops' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,674): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,672): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,672|0): Size mismatch between formal 'enable_parity' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,293): Formal parameter 'enable_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,674): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,672): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,672|0): Size mismatch between formal 'even_mode' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,294): Formal parameter 'even_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,674): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,672): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,672|0): Size mismatch between formal 'stick_mode' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,295): Formal parameter 'stick_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,674): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,672): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,672|0): Size mismatch between formal 'bad_parity' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,297): Formal parameter 'bad_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,675): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,672): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,672|0): Size mismatch between formal 'bad_stop' and actual '1' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,298): Formal parameter 'bad_stop' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,675): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,672): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,672|0): Size mismatch between formal 'test_name' and actual '"FRAMING_ERROR_TEST"' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,300): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_uart_rx_engine.v,676): Actual parameter '"FRAMING_ERROR_TEST"' is of 144 bit(s).
+halcheck: (./tb_uart_rx_engine.v,672): Actual parameter will be padded with 240 bit(s).
+        send_uart_frame(
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,672|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        send_uart_frame(
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,672|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,682|0): Size mismatch between formal 'two_stops' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,292): Formal parameter 'two_stops' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,684): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,682): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,682|0): Size mismatch between formal 'enable_parity' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,293): Formal parameter 'enable_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,684): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,682): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,682|0): Size mismatch between formal 'even_mode' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,294): Formal parameter 'even_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,684): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,682): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,682|0): Size mismatch between formal 'stick_mode' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,295): Formal parameter 'stick_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,684): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,682): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,682|0): Size mismatch between formal 'bad_parity' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,297): Formal parameter 'bad_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,685): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,682): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,682|0): Size mismatch between formal 'bad_stop' and actual '1' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,298): Formal parameter 'bad_stop' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,685): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,682): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,682|0): Size mismatch between formal 'test_name' and actual '"BREAK_DETECTION"' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,300): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_uart_rx_engine.v,686): Actual parameter '"BREAK_DETECTION"' is of 120 bit(s).
+halcheck: (./tb_uart_rx_engine.v,682): Actual parameter will be padded with 264 bit(s).
+        send_uart_frame(
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,682|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        send_uart_frame(
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,682|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,692|0): Size mismatch between formal 'two_stops' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,292): Formal parameter 'two_stops' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,694): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,692): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,692|0): Size mismatch between formal 'enable_parity' and actual '1' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,293): Formal parameter 'enable_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,694): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,692): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,692|0): Size mismatch between formal 'even_mode' and actual '1' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,294): Formal parameter 'even_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,694): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,692): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,692|0): Size mismatch between formal 'stick_mode' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,295): Formal parameter 'stick_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,694): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,692): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,692|0): Size mismatch between formal 'bad_parity' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,297): Formal parameter 'bad_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,695): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,692): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,692|0): Size mismatch between formal 'bad_stop' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,298): Formal parameter 'bad_stop' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,695): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,692): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,692|0): Size mismatch between formal 'test_name' and actual '"5BIT_EVEN_PARITY"' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,300): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_uart_rx_engine.v,696): Actual parameter '"5BIT_EVEN_PARITY"' is of 128 bit(s).
+halcheck: (./tb_uart_rx_engine.v,692): Actual parameter will be padded with 256 bit(s).
+        send_uart_frame(
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,692|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        send_uart_frame(
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,692|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,702|0): Size mismatch between formal 'two_stops' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,292): Formal parameter 'two_stops' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,704): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,702): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,702|0): Size mismatch between formal 'enable_parity' and actual '1' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,293): Formal parameter 'enable_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,704): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,702): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,702|0): Size mismatch between formal 'even_mode' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,294): Formal parameter 'even_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,704): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,702): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,702|0): Size mismatch between formal 'stick_mode' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,295): Formal parameter 'stick_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,704): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,702): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,702|0): Size mismatch between formal 'bad_parity' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,297): Formal parameter 'bad_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,705): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,702): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,702|0): Size mismatch between formal 'bad_stop' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,298): Formal parameter 'bad_stop' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,705): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,702): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,702|0): Size mismatch between formal 'test_name' and actual '"6BIT_ODD_PARITY"' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,300): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_uart_rx_engine.v,706): Actual parameter '"6BIT_ODD_PARITY"' is of 120 bit(s).
+halcheck: (./tb_uart_rx_engine.v,702): Actual parameter will be padded with 264 bit(s).
+        send_uart_frame(
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,702|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        send_uart_frame(
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,702|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,712|0): Size mismatch between formal 'two_stops' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,292): Formal parameter 'two_stops' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,714): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,712): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,712|0): Size mismatch between formal 'enable_parity' and actual '1' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,293): Formal parameter 'enable_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,714): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,712): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,712|0): Size mismatch between formal 'even_mode' and actual '1' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,294): Formal parameter 'even_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,714): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,712): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,712|0): Size mismatch between formal 'stick_mode' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,295): Formal parameter 'stick_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,714): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,712): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,712|0): Size mismatch between formal 'bad_parity' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,297): Formal parameter 'bad_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,715): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,712): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,712|0): Size mismatch between formal 'bad_stop' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,298): Formal parameter 'bad_stop' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,715): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,712): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,712|0): Size mismatch between formal 'test_name' and actual '"7BIT_EVEN_PARITY"' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,300): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_uart_rx_engine.v,716): Actual parameter '"7BIT_EVEN_PARITY"' is of 128 bit(s).
+halcheck: (./tb_uart_rx_engine.v,712): Actual parameter will be padded with 256 bit(s).
+        send_uart_frame(
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,712|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        send_uart_frame(
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,712|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,722|0): Size mismatch between formal 'two_stops' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,292): Formal parameter 'two_stops' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,724): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,722): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,722|0): Size mismatch between formal 'enable_parity' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,293): Formal parameter 'enable_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,724): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,722): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,722|0): Size mismatch between formal 'even_mode' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,294): Formal parameter 'even_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,724): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,722): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,722|0): Size mismatch between formal 'stick_mode' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,295): Formal parameter 'stick_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,724): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,722): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,722|0): Size mismatch between formal 'bad_parity' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,297): Formal parameter 'bad_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,725): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,722): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,722|0): Size mismatch between formal 'bad_stop' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,298): Formal parameter 'bad_stop' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,725): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,722): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,722|0): Size mismatch between formal 'test_name' and actual '"BACK_TO_BACK_FRAME_...' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,300): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_uart_rx_engine.v,726): Actual parameter '"BACK_TO_BACK_FRAME_...' is of 160 bit(s).
+halcheck: (./tb_uart_rx_engine.v,722): Actual parameter will be padded with 224 bit(s).
+        send_uart_frame(
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,722|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,729|0): Size mismatch between formal 'two_stops' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,292): Formal parameter 'two_stops' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,731): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,729): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,729|0): Size mismatch between formal 'enable_parity' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,293): Formal parameter 'enable_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,731): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,729): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,729|0): Size mismatch between formal 'even_mode' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,294): Formal parameter 'even_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,731): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,729): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,729|0): Size mismatch between formal 'stick_mode' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,295): Formal parameter 'stick_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,731): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,729): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,729|0): Size mismatch between formal 'bad_parity' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,297): Formal parameter 'bad_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,732): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,729): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,729|0): Size mismatch between formal 'bad_stop' and actual '0' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,298): Formal parameter 'bad_stop' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,732): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,729): 31 most significant bit(s) of the actual parameter will be lost.
+        send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,729|0): Size mismatch between formal 'test_name' and actual '"BACK_TO_BACK_FRAME_...' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,300): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_uart_rx_engine.v,733): Actual parameter '"BACK_TO_BACK_FRAME_...' is of 160 bit(s).
+halcheck: (./tb_uart_rx_engine.v,729): Actual parameter will be padded with 224 bit(s).
+        send_uart_frame(
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,729|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+        $display("------------------------------------------------------------");
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,739|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+        $display(
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,740|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+        $display("------------------------------------------------------------");
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,744|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+            random_data = $random(seed);
+|
+halcheck: *W,UEASTR (./tb_uart_rx_engine.v,748|0): Unequal length operands in assignment in module/design-unit tb_uart_rx_engine. Length of RHS is greater than LHS.
+halcheck: (./tb_uart_rx_engine.v,748): LHS 'random_data' (unsigned) - 8 bit(s), RHS '$random(seed)' (unsigned) - 32 bit(s). 24 most significant bit(s) will be lost.
+            random_data = $random(seed);
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,748|0): System task $random in module 'tb_uart_rx_engine' is ignored.
+            send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,750|0): Size mismatch between formal 'length' and actual '$random(seed)' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,291): Formal parameter 'length' is of 2 bit(s).
+halcheck: (./tb_uart_rx_engine.v,752): Actual parameter '$random(seed)' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,750): 30 most significant bit(s) of the actual parameter will be lost.
+            send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,750|0): Size mismatch between formal 'two_stops' and actual '$random(seed)' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,292): Formal parameter 'two_stops' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,753): Actual parameter '$random(seed)' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,750): 31 most significant bit(s) of the actual parameter will be lost.
+            send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,750|0): Size mismatch between formal 'enable_parity' and actual '$random(seed)' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,293): Formal parameter 'enable_parity' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,754): Actual parameter '$random(seed)' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,750): 31 most significant bit(s) of the actual parameter will be lost.
+            send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,750|0): Size mismatch between formal 'even_mode' and actual '$random(seed)' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,294): Formal parameter 'even_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,755): Actual parameter '$random(seed)' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,750): 31 most significant bit(s) of the actual parameter will be lost.
+            send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,750|0): Size mismatch between formal 'stick_mode' and actual '$random(seed)' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,295): Formal parameter 'stick_mode' is of 1 bit(s).
+halcheck: (./tb_uart_rx_engine.v,756): Actual parameter '$random(seed)' is of 32 bit(s).
+halcheck: (./tb_uart_rx_engine.v,750): 31 most significant bit(s) of the actual parameter will be lost.
+            send_uart_frame(
+|
+halcheck: *W,NEQPRM (./tb_uart_rx_engine.v,750|0): Size mismatch between formal 'test_name' and actual '"RANDOM_UART_FRAME"' parameters of function 'send_uart_frame'.
+halcheck: (./tb_uart_rx_engine.v,300): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_uart_rx_engine.v,759): Actual parameter '"RANDOM_UART_FRAME"' is of 136 bit(s).
+halcheck: (./tb_uart_rx_engine.v,750): Actual parameter will be padded with 248 bit(s).
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,767|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+        $display(" UART_RX_ENGINE UNIT TEST SUMMARY");
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,768|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,769|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+        $display("Directed frames : %0d", expected_count - random_count);
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,771|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+        $display("Random frames   : %0d", random_count);
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,772|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+        $display("Total tests     : %0d", test_count);
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,774|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+        $display("Received frames : %0d", received_count);
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,775|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+        $display("Pass count      : %0d", pass_count);
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,777|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+        $display("Fail count      : %0d", fail_count);
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,778|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+        $display("Initial seed    : %0d", initial_seed);
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,780|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,782|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+            $display("[PASS] UART_RX_ENGINE UNIT SIGNOFF");
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,788|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+            $display("* TEST PASS *");
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,789|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+            $finish;
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,791|0): System task $finish in module 'tb_uart_rx_engine' is ignored.
+            $display("[FAIL] UART_RX_ENGINE UNIT SIGNOFF");
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,795|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+            $display("* TEST FAIL *");
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,796|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+            $finish(1);
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,798|0): System task $finish in module 'tb_uart_rx_engine' is ignored.
+        input [1:0] length;
+|
+halcheck: *W,STYVAL (./tb_uart_rx_engine.v,111|0): Numeric value '1' used for identifier 'length'. Use constants to avoid portability issues.
+        input [7:0] data;
+|
+halcheck: *W,STYVAL (./tb_uart_rx_engine.v,127|0): Numeric value '7' used for identifier 'data'. Use constants to avoid portability issues.
+        input [1:0] length;
+|
+halcheck: *W,STYVAL (./tb_uart_rx_engine.v,128|0): Numeric value '1' used for identifier 'length'. Use constants to avoid portability issues.
+            parity_value = 0;
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,138|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+            parity_value = 0;
+|
+halcheck: *W,INTTOB (./tb_uart_rx_engine.v,138|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_rx_engine.
+            parity_value = 0;
+|
+halcheck: *W,TRUNCZ (./tb_uart_rx_engine.v,138|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_rx_engine.
+            if (stick_mode)
+|
+halcheck: *W,NBGEND (./tb_uart_rx_engine.v,143|0): Missing begin/end statement in the 'if' block.
+                parity_value = parity_value ^ data[n];
+|
+halcheck: *W,RPTVAR (./tb_uart_rx_engine.v,141|0): Variable 'parity_value' is used repeatedly in the statement inside the loop body.
+            rst_n = 0;
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,158|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+            rst_n = 0;
+|
+halcheck: *W,INTTOB (./tb_uart_rx_engine.v,158|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_rx_engine.
+            rst_n = 0;
+|
+halcheck: *W,TRUNCZ (./tb_uart_rx_engine.v,158|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_rx_engine.
+            rx_serial = 1;
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,159|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+            rx_serial = 1;
+|
+halcheck: *W,INTTOB (./tb_uart_rx_engine.v,159|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_rx_engine.
+            rx_serial = 1;
+|
+halcheck: *W,TRUNCZ (./tb_uart_rx_engine.v,159|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_rx_engine.
+            expected_valid = 0;
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,161|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+            expected_valid = 0;
+|
+halcheck: *W,INTTOB (./tb_uart_rx_engine.v,161|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_rx_engine.
+            expected_valid = 0;
+|
+halcheck: *W,TRUNCZ (./tb_uart_rx_engine.v,161|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_rx_engine.
+            repeat (4) @(posedge clk);
+|
+halcheck: *W,SEPLIN (./tb_uart_rx_engine.v,163|0): Use a separate line for each HDL statement.
+            #1;
+|
+halcheck: *W,EMPSTM (./tb_uart_rx_engine.v,165|0): Module 'tb_uart_rx_engine' contains an empty statement.
+            if ((fifo_wr_en === 1'b0) &&
+|
+halcheck: *E,METAEQ (./tb_uart_rx_engine.v,169|0): In module 'tb_uart_rx_engine', the === comparison operator is not supported.
+                $display("[PASS] ASYNCHRONOUS_RESET");
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,179|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+                $display("[FAIL] ASYNCHRONOUS_RESET");
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,185|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+            rst_n = 1;
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,189|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+            rst_n = 1;
+|
+halcheck: *W,INTTOB (./tb_uart_rx_engine.v,189|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_rx_engine.
+            rst_n = 1;
+|
+halcheck: *W,TRUNCZ (./tb_uart_rx_engine.v,189|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_rx_engine.
+            @(negedge clk);
+|
+halcheck: *E,TCLKED (./tb_uart_rx_engine.v,156|0): Negedge of signal 'clk' used in task 'apply_reset'.
+            @(negedge clk);
+|
+halcheck: *W,TUSEGV (./tb_uart_rx_engine.v,156|0): Task 'apply_reset' in module 'tb_uart_rx_engine' uses global variable 'clk'.
+            rst_n = 0;
+|
+halcheck: *W,TSETGV (./tb_uart_rx_engine.v,158|0): Task 'apply_reset' in module 'tb_uart_rx_engine' assigns a value to global variable 'rst_n'.
+            rx_serial = 1;
+|
+halcheck: *W,TSETGV (./tb_uart_rx_engine.v,159|0): Task 'apply_reset' in module 'tb_uart_rx_engine' assigns a value to global variable 'rx_serial'.
+            expected_valid = 0;
+|
+halcheck: *W,TSETGV (./tb_uart_rx_engine.v,161|0): Task 'apply_reset' in module 'tb_uart_rx_engine' assigns a value to global variable 'expected_valid'.
+            repeat (4) @(posedge clk);
+|
+halcheck: *E,TCLKED (./tb_uart_rx_engine.v,163|0): Posedge of signal 'clk' used in task 'apply_reset'.
+            repeat (4) @(posedge clk);
+|
+halcheck: *W,TUSEGV (./tb_uart_rx_engine.v,163|0): Task 'apply_reset' in module 'tb_uart_rx_engine' uses global variable 'clk'.
+            test_count = test_count + 1;
+|
+halcheck: *W,TSETGV (./tb_uart_rx_engine.v,167|0): Task 'apply_reset' in module 'tb_uart_rx_engine' assigns a value to global variable 'test_count'.
+            test_count = test_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_uart_rx_engine.v,167|0): Task 'apply_reset' in module 'tb_uart_rx_engine' uses global variable 'test_count'.
+            if ((fifo_wr_en === 1'b0) &&
+|
+halcheck: *W,TUSEGV (./tb_uart_rx_engine.v,169|0): Task 'apply_reset' in module 'tb_uart_rx_engine' uses global variable 'fifo_wr_en'.
+            if ((fifo_wr_en === 1'b0) &&
+|
+halcheck: *W,TUSEGV (./tb_uart_rx_engine.v,169|0): Task 'apply_reset' in module 'tb_uart_rx_engine' uses global variable 'parity_error'.
+            if ((fifo_wr_en === 1'b0) &&
+|
+halcheck: *W,TUSEGV (./tb_uart_rx_engine.v,169|0): Task 'apply_reset' in module 'tb_uart_rx_engine' uses global variable 'framing_error'.
+            if ((fifo_wr_en === 1'b0) &&
+|
+halcheck: *W,TUSEGV (./tb_uart_rx_engine.v,169|0): Task 'apply_reset' in module 'tb_uart_rx_engine' uses global variable 'break_detect'.
+            if ((fifo_wr_en === 1'b0) &&
+|
+halcheck: *W,TUSEGV (./tb_uart_rx_engine.v,169|0): Task 'apply_reset' in module 'tb_uart_rx_engine' uses global variable 'state'.
+            if ((fifo_wr_en === 1'b0) &&
+|
+halcheck: *W,TUSEGV (./tb_uart_rx_engine.v,169|0): Task 'apply_reset' in module 'tb_uart_rx_engine' uses global variable 'rx_sync0'.
+            if ((fifo_wr_en === 1'b0) &&
+|
+halcheck: *W,TUSEGV (./tb_uart_rx_engine.v,169|0): Task 'apply_reset' in module 'tb_uart_rx_engine' uses global variable 'rx_sync1'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TSETGV (./tb_uart_rx_engine.v,177|0): Task 'apply_reset' in module 'tb_uart_rx_engine' assigns a value to global variable 'pass_count'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_uart_rx_engine.v,177|0): Task 'apply_reset' in module 'tb_uart_rx_engine' uses global variable 'pass_count'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TSETGV (./tb_uart_rx_engine.v,183|0): Task 'apply_reset' in module 'tb_uart_rx_engine' assigns a value to global variable 'fail_count'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_uart_rx_engine.v,183|0): Task 'apply_reset' in module 'tb_uart_rx_engine' uses global variable 'fail_count'.
+            @(negedge clk);
+|
+halcheck: *E,TCLKED (./tb_uart_rx_engine.v,188|0): Negedge of signal 'clk' used in task 'apply_reset'.
+            @(negedge clk);
+|
+halcheck: *W,TUSEGV (./tb_uart_rx_engine.v,188|0): Task 'apply_reset' in module 'tb_uart_rx_engine' uses global variable 'clk'.
+            rst_n = 1;
+|
+halcheck: *W,TSETGV (./tb_uart_rx_engine.v,189|0): Task 'apply_reset' in module 'tb_uart_rx_engine' assigns a value to global variable 'rst_n'.
+            #1;
+|
+halcheck: *W,EMPSTM (./tb_uart_rx_engine.v,199|0): Module 'tb_uart_rx_engine' contains an empty statement.
+            @(posedge baud_tick_x16);
+|
+halcheck: *E,TCLKED (./tb_uart_rx_engine.v,198|0): Posedge of signal 'baud_tick_x16' used in task 'wait_baud_tick'.
+            @(posedge baud_tick_x16);
+|
+halcheck: *W,TUSEGV (./tb_uart_rx_engine.v,198|0): Task 'wait_baud_tick' in module 'tb_uart_rx_engine' uses global variable 'baud_tick_x16'.
+            @(negedge clk);
+|
+halcheck: *E,TCLKED (./tb_uart_rx_engine.v,213|0): Negedge of signal 'clk' used in task 'send_bit'.
+            @(negedge clk);
+|
+halcheck: *W,TUSEGV (./tb_uart_rx_engine.v,213|0): Task 'send_bit' in module 'tb_uart_rx_engine' uses global variable 'clk'.
+            rx_serial = bit_value;
+|
+halcheck: *W,TSETGV (./tb_uart_rx_engine.v,214|0): Task 'send_bit' in module 'tb_uart_rx_engine' assigns a value to global variable 'rx_serial'.
+        input [7:0] data;
+|
+halcheck: *W,STYVAL (./tb_uart_rx_engine.v,290|0): Numeric value '7' used for identifier 'data'. Use constants to avoid portability issues.
+        input [1:0] length;
+|
+halcheck: *W,STYVAL (./tb_uart_rx_engine.v,291|0): Numeric value '1' used for identifier 'length'. Use constants to avoid portability issues.
+        input [8*48-1:0] test_name;
+|
+halcheck: *W,STYVAL (./tb_uart_rx_engine.v,300|0): Numeric value '8' used for identifier 'test_name'. Use constants to avoid portability issues.
+            expected_data = data & (8'hFF >> (8-bits));
+|
+halcheck: *W,MXUANS (./tb_uart_rx_engine.v,326|0): Expression 'data & (8'hff >>...' in module/design-unit tb_uart_rx_engine has both signed and unsigned variables/constants.
+halcheck: (./tb_uart_rx_engine.v,326): Variable 'bits' is signed.
+halcheck: (./tb_uart_rx_engine.v,326): Constant '8'hff' is unsigned.
+halcheck: (./tb_uart_rx_engine.v,326): Variable 'data' is unsigned.
+            expected_valid = 1;
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,348|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+            expected_valid = 1;
+|
+halcheck: *W,INTTOB (./tb_uart_rx_engine.v,348|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_rx_engine.
+            expected_valid = 1;
+|
+halcheck: *W,TRUNCZ (./tb_uart_rx_engine.v,348|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_rx_engine.
+            $display("------------------------------------------------------------");
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,352|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+            $display("Sending frame: %0s", test_name);
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,353|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+            $display(
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,354|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+            if (enable_parity)
+|
+halcheck: *W,NBGEND (./tb_uart_rx_engine.v,378|0): Missing begin/end statement in the 'if' block.
+            if (two_stops)
+|
+halcheck: *W,NBGEND (./tb_uart_rx_engine.v,390|0): Missing begin/end statement in the 'if' block.
+            repeat (10) wait_baud_tick;
+|
+halcheck: *W,SEPLIN (./tb_uart_rx_engine.v,400|0): Use a separate line for each HDL statement.
+            if (received_count != expected_count) begin
+|
+halcheck: *W,LRGOPR (./tb_uart_rx_engine.v,405|0): Arithmetic or relational operation performed on large operands in module/design-unit tb_uart_rx_engine.
+                $display(
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,410|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+                $display(
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,420|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+            expected_valid = 0;
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,426|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+            expected_valid = 0;
+|
+halcheck: *W,INTTOB (./tb_uart_rx_engine.v,426|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_rx_engine.
+            expected_valid = 0;
+|
+halcheck: *W,TRUNCZ (./tb_uart_rx_engine.v,426|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_rx_engine.
+            @(negedge clk);
+|
+halcheck: *E,TCLKED (./tb_uart_rx_engine.v,312|0): Negedge of signal 'clk' used in task 'send_uart_frame'.
+            @(negedge clk);
+|
+halcheck: *W,TUSEGV (./tb_uart_rx_engine.v,312|0): Task 'send_uart_frame' in module 'tb_uart_rx_engine' uses global variable 'clk'.
+            word_len     = length;
+|
+halcheck: *W,TSETGV (./tb_uart_rx_engine.v,314|0): Task 'send_uart_frame' in module 'tb_uart_rx_engine' assigns a value to global variable 'word_len'.
+            stop_bits2   = two_stops;
+|
+halcheck: *W,TSETGV (./tb_uart_rx_engine.v,315|0): Task 'send_uart_frame' in module 'tb_uart_rx_engine' assigns a value to global variable 'stop_bits2'.
+            parity_en    = enable_parity;
+|
+halcheck: *W,TSETGV (./tb_uart_rx_engine.v,317|0): Task 'send_uart_frame' in module 'tb_uart_rx_engine' assigns a value to global variable 'parity_en'.
+            parity_even  = even_mode;
+|
+halcheck: *W,TSETGV (./tb_uart_rx_engine.v,318|0): Task 'send_uart_frame' in module 'tb_uart_rx_engine' assigns a value to global variable 'parity_even'.
+            parity_stick = stick_mode;
+|
+halcheck: *W,TSETGV (./tb_uart_rx_engine.v,319|0): Task 'send_uart_frame' in module 'tb_uart_rx_engine' assigns a value to global variable 'parity_stick'.
+            expected_data = data & (8'hFF >> (8-bits));
+|
+halcheck: *W,TSETGV (./tb_uart_rx_engine.v,326|0): Task 'send_uart_frame' in module 'tb_uart_rx_engine' assigns a value to global variable 'expected_data'.
+            received_parity_bit = parity_value ^ bad_parity;
+|
+halcheck: *W,TSETGV (./tb_uart_rx_engine.v,335|0): Task 'send_uart_frame' in module 'tb_uart_rx_engine' assigns a value to global variable 'received_parity_bit'.
+            expected_parity_error =
+|
+halcheck: *W,TSETGV (./tb_uart_rx_engine.v,337|0): Task 'send_uart_frame' in module 'tb_uart_rx_engine' assigns a value to global variable 'expected_parity_error'.
+            expected_framing_error = bad_stop;
+|
+halcheck: *W,TSETGV (./tb_uart_rx_engine.v,340|0): Task 'send_uart_frame' in module 'tb_uart_rx_engine' assigns a value to global variable 'expected_framing_error'.
+            expected_break_detect =
+|
+halcheck: *W,TSETGV (./tb_uart_rx_engine.v,342|0): Task 'send_uart_frame' in module 'tb_uart_rx_engine' assigns a value to global variable 'expected_break_detect'.
+            expected_break_detect =
+|
+halcheck: *W,TUSEGV (./tb_uart_rx_engine.v,342|0): Task 'send_uart_frame' in module 'tb_uart_rx_engine' uses global variable 'expected_data'.
+            expected_break_detect =
+|
+halcheck: *W,TUSEGV (./tb_uart_rx_engine.v,342|0): Task 'send_uart_frame' in module 'tb_uart_rx_engine' uses global variable 'received_parity_bit'.
+            expected_valid = 1;
+|
+halcheck: *W,TSETGV (./tb_uart_rx_engine.v,348|0): Task 'send_uart_frame' in module 'tb_uart_rx_engine' assigns a value to global variable 'expected_valid'.
+            expected_count = expected_count + 1;
+|
+halcheck: *W,TSETGV (./tb_uart_rx_engine.v,350|0): Task 'send_uart_frame' in module 'tb_uart_rx_engine' assigns a value to global variable 'expected_count'.
+            expected_count = expected_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_uart_rx_engine.v,350|0): Task 'send_uart_frame' in module 'tb_uart_rx_engine' uses global variable 'expected_count'.
+                send_bit(received_parity_bit);
+|
+halcheck: *W,TUSEGV (./tb_uart_rx_engine.v,379|0): Task 'send_uart_frame' in module 'tb_uart_rx_engine' uses global variable 'received_parity_bit'.
+            @(negedge clk);
+|
+halcheck: *E,TCLKED (./tb_uart_rx_engine.v,396|0): Negedge of signal 'clk' used in task 'send_uart_frame'.
+            @(negedge clk);
+|
+halcheck: *W,TUSEGV (./tb_uart_rx_engine.v,396|0): Task 'send_uart_frame' in module 'tb_uart_rx_engine' uses global variable 'clk'.
+            rx_serial = 1'b1;
+|
+halcheck: *W,TSETGV (./tb_uart_rx_engine.v,397|0): Task 'send_uart_frame' in module 'tb_uart_rx_engine' assigns a value to global variable 'rx_serial'.
+            if (received_count != expected_count) begin
+|
+halcheck: *W,TUSEGV (./tb_uart_rx_engine.v,405|0): Task 'send_uart_frame' in module 'tb_uart_rx_engine' uses global variable 'received_count'.
+            if (received_count != expected_count) begin
+|
+halcheck: *W,TUSEGV (./tb_uart_rx_engine.v,405|0): Task 'send_uart_frame' in module 'tb_uart_rx_engine' uses global variable 'expected_count'.
+                test_count = test_count + 1;
+|
+halcheck: *W,TSETGV (./tb_uart_rx_engine.v,407|0): Task 'send_uart_frame' in module 'tb_uart_rx_engine' assigns a value to global variable 'test_count'.
+                test_count = test_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_uart_rx_engine.v,407|0): Task 'send_uart_frame' in module 'tb_uart_rx_engine' uses global variable 'test_count'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TSETGV (./tb_uart_rx_engine.v,408|0): Task 'send_uart_frame' in module 'tb_uart_rx_engine' assigns a value to global variable 'fail_count'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_uart_rx_engine.v,408|0): Task 'send_uart_frame' in module 'tb_uart_rx_engine' uses global variable 'fail_count'.
+                test_count = test_count + 1;
+|
+halcheck: *W,TSETGV (./tb_uart_rx_engine.v,417|0): Task 'send_uart_frame' in module 'tb_uart_rx_engine' assigns a value to global variable 'test_count'.
+                test_count = test_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_uart_rx_engine.v,417|0): Task 'send_uart_frame' in module 'tb_uart_rx_engine' uses global variable 'test_count'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TSETGV (./tb_uart_rx_engine.v,418|0): Task 'send_uart_frame' in module 'tb_uart_rx_engine' assigns a value to global variable 'pass_count'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_uart_rx_engine.v,418|0): Task 'send_uart_frame' in module 'tb_uart_rx_engine' uses global variable 'pass_count'.
+            expected_valid = 0;
+|
+halcheck: *W,TSETGV (./tb_uart_rx_engine.v,426|0): Task 'send_uart_frame' in module 'tb_uart_rx_engine' assigns a value to global variable 'expected_valid'.
+    task check_false_start;
+|
+halcheck: *N,IDLENG (./tb_uart_rx_engine.v,434|0): Identifier name 'check_false_start' is not of appropriate length (4 to 16 characters).
+            $display("------------------------------------------------------------");
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,440|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+            $display("Testing false start / short glitch");
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,441|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+            rx_serial = 0;
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,446|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+            rx_serial = 0;
+|
+halcheck: *W,INTTOB (./tb_uart_rx_engine.v,446|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_rx_engine.
+            rx_serial = 0;
+|
+halcheck: *W,TRUNCZ (./tb_uart_rx_engine.v,446|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_rx_engine.
+            repeat (4) wait_baud_tick;
+|
+halcheck: *W,SEPLIN (./tb_uart_rx_engine.v,450|0): Use a separate line for each HDL statement.
+            rx_serial = 1;
+|
+halcheck: *W,IMPDTC (./tb_uart_rx_engine.v,453|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_rx_engine.
+            rx_serial = 1;
+|
+halcheck: *W,INTTOB (./tb_uart_rx_engine.v,453|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_rx_engine.
+            rx_serial = 1;
+|
+halcheck: *W,TRUNCZ (./tb_uart_rx_engine.v,453|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_rx_engine.
+            repeat (20) wait_baud_tick;
+|
+halcheck: *W,SEPLIN (./tb_uart_rx_engine.v,455|0): Use a separate line for each HDL statement.
+            if (received_count == previous_count) begin
+|
+halcheck: *W,LRGOPR (./tb_uart_rx_engine.v,459|0): Arithmetic or relational operation performed on large operands in module/design-unit tb_uart_rx_engine.
+                $display("[PASS] FALSE_START_REJECTION");
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,463|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+                $display("[FAIL] FALSE_START_REJECTION");
+|
+halcheck: *W,BADSYS (./tb_uart_rx_engine.v,469|0): System task $display in module 'tb_uart_rx_engine' is ignored.
+            previous_count = received_count;
+|
+halcheck: *W,TUSEGV (./tb_uart_rx_engine.v,443|0): Task 'check_false_start' in module 'tb_uart_rx_engine' uses global variable 'received_count'.
+            @(negedge clk);
+|
+halcheck: *E,TCLKED (./tb_uart_rx_engine.v,445|0): Negedge of signal 'clk' used in task 'check_false_start'.
+            @(negedge clk);
+|
+halcheck: *W,TUSEGV (./tb_uart_rx_engine.v,445|0): Task 'check_false_start' in module 'tb_uart_rx_engine' uses global variable 'clk'.
+            rx_serial = 0;
+|
+halcheck: *W,TSETGV (./tb_uart_rx_engine.v,446|0): Task 'check_false_start' in module 'tb_uart_rx_engine' assigns a value to global variable 'rx_serial'.
+            @(negedge clk);
+|
+halcheck: *E,TCLKED (./tb_uart_rx_engine.v,452|0): Negedge of signal 'clk' used in task 'check_false_start'.
+            @(negedge clk);
+|
+halcheck: *W,TUSEGV (./tb_uart_rx_engine.v,452|0): Task 'check_false_start' in module 'tb_uart_rx_engine' uses global variable 'clk'.
+            rx_serial = 1;
+|
+halcheck: *W,TSETGV (./tb_uart_rx_engine.v,453|0): Task 'check_false_start' in module 'tb_uart_rx_engine' assigns a value to global variable 'rx_serial'.
+            test_count = test_count + 1;
+|
+halcheck: *W,TSETGV (./tb_uart_rx_engine.v,457|0): Task 'check_false_start' in module 'tb_uart_rx_engine' assigns a value to global variable 'test_count'.
+            test_count = test_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_uart_rx_engine.v,457|0): Task 'check_false_start' in module 'tb_uart_rx_engine' uses global variable 'test_count'.
+            if (received_count == previous_count) begin
+|
+halcheck: *W,TUSEGV (./tb_uart_rx_engine.v,459|0): Task 'check_false_start' in module 'tb_uart_rx_engine' uses global variable 'received_count'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TSETGV (./tb_uart_rx_engine.v,461|0): Task 'check_false_start' in module 'tb_uart_rx_engine' assigns a value to global variable 'pass_count'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_uart_rx_engine.v,461|0): Task 'check_false_start' in module 'tb_uart_rx_engine' uses global variable 'pass_count'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TSETGV (./tb_uart_rx_engine.v,467|0): Task 'check_false_start' in module 'tb_uart_rx_engine' assigns a value to global variable 'fail_count'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_uart_rx_engine.v,467|0): Task 'check_false_start' in module 'tb_uart_rx_engine' uses global variable 'fail_count'.
+    uart_rx_engine dut (
+|
+halcheck: *N,IDLENG (./tb_uart_rx_engine.v,66|0): Identifier name 'dut' is not of appropriate length (4 to 16 characters).
+`timescale 1ns/1ps
+|
+halcheck: *N,CDNOTE (./uart_rx_engine.v,10|0): The compiler directive '`timescale' is used in the RTL.
+                                            : (parity_even ? xor_parity : ~xor_parity);
+|
+halcheck: *W,MAXLEN (./uart_rx_engine.v,75|0): The HDL source line is 87 characters, which exceeds the recommended length of 80 characters.
+                        if (sample_cnt == 4'd6 || sample_cnt == 4'd7 || sample_cnt == 4'd8)
+|
+halcheck: *W,MAXLEN (./uart_rx_engine.v,128|0): The HDL source line is 91 characters, which exceeds the recommended length of 80 characters.
+                        if (sample_cnt == 4'd6 || sample_cnt == 4'd7 || sample_cnt == 4'd8)
+|
+halcheck: *W,MAXLEN (./uart_rx_engine.v,149|0): The HDL source line is 91 characters, which exceeds the recommended length of 80 characters.
+module uart_rx_engine (
+|
+halcheck: *N,PRTCNT (./uart_rx_engine.v,11|0): Module/Entity 'uart_rx_engine' contains '14' ports.
+halcheck: (./uart_rx_engine.v,11): Number of Input ports: 9.
+halcheck: (./uart_rx_engine.v,11): Number of Output ports: 5.
+    input  wire [1:0] word_len,
+|
+halcheck: *W,STYVAL (./uart_rx_engine.v,19|0): Numeric value '1' used for identifier 'word_len'. Use constants to avoid portability issues.
+    output reg  [7:0] fifo_wr_data,
+|
+halcheck: *W,STYVAL (./uart_rx_engine.v,26|0): Numeric value '7' used for identifier 'fifo_wr_data'. Use constants to avoid portability issues.
+    wire [7:0] mask        = (8'hFF >> (4'd7 - nbits_m1));
+|
+halcheck: *W,STYVAL (./uart_rx_engine.v,72|0): Numeric value '7' used for identifier 'mask'. Use constants to avoid portability issues.
+    reg [2:0] state;
+|
+halcheck: *W,STYVAL (./uart_rx_engine.v,55|0): Numeric value '2' used for identifier 'state'. Use constants to avoid portability issues.
+    reg [3:0] sample_cnt;
+|
+halcheck: *W,STYVAL (./uart_rx_engine.v,56|0): Numeric value '3' used for identifier 'sample_cnt'. Use constants to avoid portability issues.
+    reg [3:0] bit_idx;
+|
+halcheck: *W,STYVAL (./uart_rx_engine.v,57|0): Numeric value '3' used for identifier 'bit_idx'. Use constants to avoid portability issues.
+    reg [7:0] shift_reg;
+|
+halcheck: *W,STYVAL (./uart_rx_engine.v,58|0): Numeric value '7' used for identifier 'shift_reg'. Use constants to avoid portability issues.
+    reg [1:0] vote_sum;
+|
+halcheck: *W,STYVAL (./uart_rx_engine.v,59|0): Numeric value '1' used for identifier 'vote_sum'. Use constants to avoid portability issues.
+    reg [3:0] nbits_m1;
+|
+halcheck: *W,NUMSUF (./uart_rx_engine.v,60|0): Identifier 'nbits_m1' has a numeric value suffix.
+    reg [3:0] nbits_m1;
+|
+halcheck: *W,STYVAL (./uart_rx_engine.v,60|0): Numeric value '3' used for identifier 'nbits_m1'. Use constants to avoid portability issues.
+    always @(posedge clk or negedge rst_n) begin
+|
+halcheck: *W,NOBLKN (./uart_rx_engine.v,38|0): Each block should be labeled with a meaningful name.
+    always @(*) begin
+|
+halcheck: *W,NOBLKN (./uart_rx_engine.v,63|0): Each block should be labeled with a meaningful name.
+    always @(posedge clk or negedge rst_n) begin
+|
+halcheck: *W,NOBLKN (./uart_rx_engine.v,77|0): Each block should be labeled with a meaningful name.
+                            sample_cnt <= sample_cnt + 1'b1;
+|
+halcheck: *W,POIASG (./uart_rx_engine.v,120|0): The result of addition operation may lead to a potential overflow in module/design-unit dut.
+halcheck: (./uart_rx_engine.v,120): LHS operand 'sample_cnt' is 4 bit(s), RHS operand 'sample_cnt + 1'b1' is 5 bit(s).
+halcheck: (./uart_rx_engine.v,120): Increase the size of LHS by 1 bit(s).
+                            sample_cnt <= sample_cnt + 1'b1;
+|
+halcheck: *W,PADMSB (./uart_rx_engine.v,120|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                            sample_cnt <= sample_cnt + 1'b1;
+|
+halcheck: *W,UELOPR (./uart_rx_engine.v,120|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit dut.
+halcheck: (./uart_rx_engine.v,120): LHS operand 'sample_cnt' is 4 bits, RHS operand '1'b1' is 1 bits.
+                        if (sample_cnt == 4'd6 || sample_cnt == 4'd7 || sample_cnt == 4'd8)
+|
+halcheck: *W,NBGEND (./uart_rx_engine.v,128|0): Missing begin/end statement in the 'if' block.
+                            vote_sum <= vote_sum + rx_sync1;
+|
+halcheck: *W,POIASG (./uart_rx_engine.v,129|0): The result of addition operation may lead to a potential overflow in module/design-unit dut.
+halcheck: (./uart_rx_engine.v,129): LHS operand 'vote_sum' is 2 bit(s), RHS operand 'vote_sum + rx_sync1' is 3 bit(s).
+halcheck: (./uart_rx_engine.v,129): Increase the size of LHS by 1 bit(s).
+                            vote_sum <= vote_sum + rx_sync1;
+|
+halcheck: *W,UELOPR (./uart_rx_engine.v,129|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit dut.
+halcheck: (./uart_rx_engine.v,129): LHS operand 'vote_sum' is 2 bits, RHS operand 'rx_sync1' is 1 bits.
+                            if (bit_idx == nbits_m1) begin
+|
+halcheck: *W,REVROP (./uart_rx_engine.v,135|0): Register 'nbits_m1' is being read/assigned outside the process in which it was assigned using a blocking assignment.
+halcheck: (./uart_rx_engine.v,63): Assigned using blocking assignment in this process.
+                                bit_idx <= bit_idx + 1'b1;
+|
+halcheck: *W,POIASG (./uart_rx_engine.v,138|0): The result of addition operation may lead to a potential overflow in module/design-unit dut.
+halcheck: (./uart_rx_engine.v,138): LHS operand 'bit_idx' is 4 bit(s), RHS operand 'bit_idx + 1'b1' is 5 bit(s).
+halcheck: (./uart_rx_engine.v,138): Increase the size of LHS by 1 bit(s).
+                                bit_idx <= bit_idx + 1'b1;
+|
+halcheck: *W,PADMSB (./uart_rx_engine.v,138|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                                bit_idx <= bit_idx + 1'b1;
+|
+halcheck: *W,UELOPR (./uart_rx_engine.v,138|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit dut.
+halcheck: (./uart_rx_engine.v,138): LHS operand 'bit_idx' is 4 bits, RHS operand '1'b1' is 1 bits.
+                            sample_cnt <= sample_cnt + 1'b1;
+|
+halcheck: *W,POIASG (./uart_rx_engine.v,141|0): The result of addition operation may lead to a potential overflow in module/design-unit dut.
+halcheck: (./uart_rx_engine.v,141): LHS operand 'sample_cnt' is 4 bit(s), RHS operand 'sample_cnt + 1'b1' is 5 bit(s).
+halcheck: (./uart_rx_engine.v,141): Increase the size of LHS by 1 bit(s).
+                            sample_cnt <= sample_cnt + 1'b1;
+|
+halcheck: *W,PADMSB (./uart_rx_engine.v,141|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                            sample_cnt <= sample_cnt + 1'b1;
+|
+halcheck: *W,UELOPR (./uart_rx_engine.v,141|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit dut.
+halcheck: (./uart_rx_engine.v,141): LHS operand 'sample_cnt' is 4 bits, RHS operand '1'b1' is 1 bits.
+                        if (sample_cnt == 4'd6 || sample_cnt == 4'd7 || sample_cnt == 4'd8)
+|
+halcheck: *W,NBGEND (./uart_rx_engine.v,149|0): Missing begin/end statement in the 'if' block.
+                            vote_sum <= vote_sum + rx_sync1;
+|
+halcheck: *W,POIASG (./uart_rx_engine.v,150|0): The result of addition operation may lead to a potential overflow in module/design-unit dut.
+halcheck: (./uart_rx_engine.v,150): LHS operand 'vote_sum' is 2 bit(s), RHS operand 'vote_sum + rx_sync1' is 3 bit(s).
+halcheck: (./uart_rx_engine.v,150): Increase the size of LHS by 1 bit(s).
+                            vote_sum <= vote_sum + rx_sync1;
+|
+halcheck: *W,UELOPR (./uart_rx_engine.v,150|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit dut.
+halcheck: (./uart_rx_engine.v,150): LHS operand 'vote_sum' is 2 bits, RHS operand 'rx_sync1' is 1 bits.
+                            sample_cnt <= sample_cnt + 1'b1;
+|
+halcheck: *W,POIASG (./uart_rx_engine.v,158|0): The result of addition operation may lead to a potential overflow in module/design-unit dut.
+halcheck: (./uart_rx_engine.v,158): LHS operand 'sample_cnt' is 4 bit(s), RHS operand 'sample_cnt + 1'b1' is 5 bit(s).
+halcheck: (./uart_rx_engine.v,158): Increase the size of LHS by 1 bit(s).
+                            sample_cnt <= sample_cnt + 1'b1;
+|
+halcheck: *W,PADMSB (./uart_rx_engine.v,158|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                            sample_cnt <= sample_cnt + 1'b1;
+|
+halcheck: *W,UELOPR (./uart_rx_engine.v,158|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit dut.
+halcheck: (./uart_rx_engine.v,158): LHS operand 'sample_cnt' is 4 bits, RHS operand '1'b1' is 1 bits.
+            if (parity_en && (sampled_parity_bit != exp_parity))
+|
+halcheck: *W,NBGEND (./uart_rx_engine.v,171|0): Missing begin/end statement in the 'if' block.
+                if ((shift_reg & mask) == 8'h00 &&
+|
+halcheck: *W,NBGEND (./uart_rx_engine.v,175|0): Missing begin/end statement in the 'if' block.
+            sample_cnt <= sample_cnt + 1'b1;
+|
+halcheck: *W,POIASG (./uart_rx_engine.v,184|0): The result of addition operation may lead to a potential overflow in module/design-unit dut.
+halcheck: (./uart_rx_engine.v,184): LHS operand 'sample_cnt' is 4 bit(s), RHS operand 'sample_cnt + 1'b1' is 5 bit(s).
+halcheck: (./uart_rx_engine.v,184): Increase the size of LHS by 1 bit(s).
+            sample_cnt <= sample_cnt + 1'b1;
+|
+halcheck: *W,PADMSB (./uart_rx_engine.v,184|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+            sample_cnt <= sample_cnt + 1'b1;
+|
+halcheck: *W,UELOPR (./uart_rx_engine.v,184|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit dut.
+halcheck: (./uart_rx_engine.v,184): LHS operand 'sample_cnt' is 4 bits, RHS operand '1'b1' is 1 bits.
+                            sample_cnt <= sample_cnt + 1'b1;
+|
+halcheck: *W,POIASG (./uart_rx_engine.v,198|0): The result of addition operation may lead to a potential overflow in module/design-unit dut.
+halcheck: (./uart_rx_engine.v,198): LHS operand 'sample_cnt' is 4 bit(s), RHS operand 'sample_cnt + 1'b1' is 5 bit(s).
+halcheck: (./uart_rx_engine.v,198): Increase the size of LHS by 1 bit(s).
+                            sample_cnt <= sample_cnt + 1'b1;
+|
+halcheck: *W,PADMSB (./uart_rx_engine.v,198|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                            sample_cnt <= sample_cnt + 1'b1;
+|
+halcheck: *W,UELOPR (./uart_rx_engine.v,198|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit dut.
+halcheck: (./uart_rx_engine.v,198): LHS operand 'sample_cnt' is 4 bits, RHS operand '1'b1' is 1 bits.
+    wire [7:0] mask        = (8'hFF >> (4'd7 - nbits_m1));
+|
+halcheck: *W,REVROP (./uart_rx_engine.v,72|0): Register 'nbits_m1' is being read/assigned outside the process in which it was assigned using a blocking assignment.
+halcheck: (./uart_rx_engine.v,63): Assigned using blocking assignment in this process.
+    reg expected_parity_bit;
+|
+halcheck: *W,URAREG (./tb_uart_rx_engine.v,50|0): Local register variable 'expected_parity_bit' defined in module 'tb_uart_rx_engine' is unused (neither read nor assigned).
+    integer directed_count;
+|
+halcheck: *W,URDINT (./tb_uart_rx_engine.v,35|0): Integer 'directed_count' defined in module 'tb_uart_rx_engine' does not drive any object, but is assigned at least once.
+    integer data_bits;
+|
+halcheck: *W,URAINT (./tb_uart_rx_engine.v,55|0): Integer variable 'data_bits' defined in module 'tb_uart_rx_engine' is unused (neither read nor assigned).
+    integer k;
+|
+halcheck: *W,URAINT (./tb_uart_rx_engine.v,56|0): Integer variable 'k' defined in module 'tb_uart_rx_engine' is unused (neither read nor assigned).
+module tb_uart_rx_engine;
+|
+halcheck: *W,MULTMS (./tb_uart_rx_engine.v,4|0): Multiple timescales exist in the design.
+halcheck: (./tb_uart_rx_engine.v,4): Module 'tb_uart_rx_engine' has timeunit/timeprecesion in 1ns/1fs.
+halcheck: (./uart_rx_engine.v,11): Module 'uart_rx_engine' has timeunit/timeprecesion in 1ns/1ps.
+halcheck: Total errors   = 11.
+halcheck: Total warnings = 446.
+
+  ==========================================================================
+Performing synthesizability checks 
+
+cfe64: 15.20.s086..-(): (c) Copyright 1995 - 2020 Cadence Design Systems, Inc.
+cfe64 Build : Mon Dec  7 22:53:08 IST 2020 ldvopt223
+halsynth: Loading design snapshot....
+halsynth: Traversing design hierarchy....
+                            vote_sum <= vote_sum + rx_sync1;
+|
+halsynth: *W,MULNBA (./uart_rx_engine.v,129|0): In module 'uart_rx_engine', register 'vote_sum' has multiple non-blocking assignments to same parts.
+                            vote_sum   <= 2'd0;
+|
+halsynth: (./uart_rx_engine.v,133|0): Source HDL information for the error/warning mentioned above.
+                            vote_sum <= vote_sum + rx_sync1;
+|
+halsynth: *W,MULNBA (./uart_rx_engine.v,150|0): In module 'uart_rx_engine', register 'vote_sum' has multiple non-blocking assignments to same parts.
+                            vote_sum   <= 2'd0;
+|
+halsynth: (./uart_rx_engine.v,154|0): Source HDL information for the error/warning mentioned above.
+            fifo_wr_en    <= 1'b0;
+|
+halsynth: *W,MULNBA (./uart_rx_engine.v,91|0): In module 'uart_rx_engine', register 'fifo_wr_en' has multiple non-blocking assignments.
+            fifo_wr_en   <= 1'b1;
+|
+halsynth: (./uart_rx_engine.v,170|0): Source HDL information for the error/warning mentioned above.
+            parity_error  <= 1'b0;
+|
+halsynth: *W,MULNBA (./uart_rx_engine.v,92|0): In module 'uart_rx_engine', register 'parity_error' has multiple non-blocking assignments.
+                parity_error <= 1'b1;
+|
+halsynth: (./uart_rx_engine.v,172|0): Source HDL information for the error/warning mentioned above.
+            framing_error <= 1'b0;
+|
+halsynth: *W,MULNBA (./uart_rx_engine.v,93|0): In module 'uart_rx_engine', register 'framing_error' has multiple non-blocking assignments.
+                framing_error <= 1'b1;
+|
+halsynth: (./uart_rx_engine.v,174|0): Source HDL information for the error/warning mentioned above.
+            break_detect  <= 1'b0;
+|
+halsynth: *W,MULNBA (./uart_rx_engine.v,94|0): In module 'uart_rx_engine', register 'break_detect' has multiple non-blocking assignments.
+                    break_detect <= 1'b1;
+|
+halsynth: (./uart_rx_engine.v,177|0): Source HDL information for the error/warning mentioned above.
+            case (state)
+|
+halsynth: *N,FSMIDN (./uart_rx_engine.v,96|0): In module/design-unit 'uart_rx_engine', FSM for state register 'state' has been recognized.
+    always @(posedge clk or negedge rst_n) begin
+|
+halsynth: *W,BADFSM (./uart_rx_engine.v,77|0): In module/design-unit 'uart_rx_engine', FSM for state register 'state' does not adhere to modeling style guidelines.
+                ST_START: begin
+|
+halsynth: *W,TRNMBT (./uart_rx_engine.v,109|0): For the specified state '1', the state value changes by more than one bits on transition to state(s): 2.
+                            state      <= ST_DATA;
+|
+halsynth: (./uart_rx_engine.v,118|0): Source HDL information for the error/warning mentioned above.
+                ST_DATA: begin
+|
+halsynth: *W,TRNMBT (./uart_rx_engine.v,126|0): For the specified state '2', the state value changes by more than one bits on transition to state(s): 4.
+                                state <= parity_en ? ST_PARITY : ST_STOP1;
+|
+halsynth: (./uart_rx_engine.v,136|0): Source HDL information for the error/warning mentioned above.
+                ST_PARITY: begin
+|
+halsynth: *W,TRNMBT (./uart_rx_engine.v,147|0): For the specified state '3', the state value changes by more than one bits on transition to state(s): 4.
+                            state      <= ST_STOP1;
+|
+halsynth: (./uart_rx_engine.v,156|0): Source HDL information for the error/warning mentioned above.
+                ST_STOP2: begin
+|
+halsynth: *W,TRNMBT (./uart_rx_engine.v,192|0): For the specified state '5', the state value changes by more than one bits on transition to state(s): 0.
+                            state      <= ST_IDLE;
+|
+halsynth: (./uart_rx_engine.v,196|0): Source HDL information for the error/warning mentioned above.
+module uart_rx_engine (
+|
+halsynth: *W,EXTFSM (./uart_rx_engine.v,11|0): Extraneous logic present in module/design-unit 'uart_rx_engine' that encodes an FSM.
+    initial begin
+|
+halsynth: *W,INIUSP (./tb_uart_rx_engine.v,91|0): Module tb_uart_rx_engine has an initial block or a variable declaration assignment, which is ignored by synthesis tools.
+    initial begin
+|
+halsynth: *W,INIUSP (./tb_uart_rx_engine.v,478|0): Module tb_uart_rx_engine has an initial block or a variable declaration assignment, which is ignored by synthesis tools.
+    always @(negedge clk) begin
+|
+halsynth: *W,EDGMIX (./tb_uart_rx_engine.v,100|0): Both edges of clock signal 'clk' used in module 'tb_uart_rx_engine'.
+    always @(negedge clk) begin
+|
+halsynth: (./tb_uart_rx_engine.v,100|0): Source HDL information for the error/warning mentioned above.
+    always @(posedge clk) begin
+|
+halsynth: (./tb_uart_rx_engine.v,224|0): Source HDL information for the error/warning mentioned above.
+        #1;
+|
+halsynth: *W,IGNDLY (./tb_uart_rx_engine.v,225|0): Lumped delay in module 'tb_uart_rx_engine' is ignored.
+halsynth: Total errors   = 0.
+halsynth: Total warnings = 16.
+
+  ==========================================================================
+Performing structural checks 
+
+halstruct(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+visadev(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+    wire [7:0] mask        = (8'hFF >> (4'd7 - nbits_m1));
+|
+halstruct: *W,SHFTNC (./uart_rx_engine.v,72|0): Shift by non-constant.
+            baud_tick_x16 <= ~baud_tick_x16;
+|
+halstruct: *W,FFWASR (./tb_uart_rx_engine.v,104|0): Flip-flop 'baud_tick_x16' does not have any asynchronous set or reset.
+            baud_tick_x16 <= ~baud_tick_x16;
+|
+halstruct: *W,NEFLOP (./tb_uart_rx_engine.v,104|0): Flip-flop 'baud_tick_x16' is triggered at the negative edge of clock 'clk'.
+            baud_tick_x16 <= ~baud_tick_x16;
+|
+halstruct: *W,CLKINP (./tb_uart_rx_engine.v,104|0): In module 'tb_uart_rx_engine', clock signal 'clk' for flip-flop 'baud_tick_x16' is not an input.
+            baud_tick_x16 <= ~baud_tick_x16;
+|
+halstruct: *W,CLKNPI (./tb_uart_rx_engine.v,104|0): Flip-flop 'tb_uart_rx_engine.baud_tick_x16' has clock 'clk' which is not derived from primary input.
+halstruct: (./tb_uart_rx_engine.v,9): Derived from local variable 'clk'.
+            received_count = received_count + 1;
+|
+halstruct: *N,INFNOT (./tb_uart_rx_engine.v,229|0): Ignoring flipflop 'received_count' with no fanout to module/design-unit outputs or child instances.
+            test_count = test_count + 1;
+|
+halstruct: *N,INFNOT (./tb_uart_rx_engine.v,231|0): Ignoring flipflop 'test_count' with no fanout to module/design-unit outputs or child instances.
+                pass_count = pass_count + 1;
+|
+halstruct: *N,INFNOT (./tb_uart_rx_engine.v,239|0): Ignoring flipflop 'pass_count' with no fanout to module/design-unit outputs or child instances.
+                fail_count = fail_count + 1;
+|
+halstruct: *N,INFNOT (./tb_uart_rx_engine.v,252|0): Ignoring flipflop 'fail_count' with no fanout to module/design-unit outputs or child instances.
+module uart_rx_engine (
+|
+halstruct: *W,SYNASN (./uart_rx_engine.v,11|0): The module/design-unit 'uart_rx_engine' contains synchronous as well as asynchronous logic.
+halstruct: (./uart_rx_engine.v,73): One instance/occurence of asynchronous logic at 'tb_uart_rx_engine.dut.xor_parity'.
+halstruct: (./uart_rx_engine.v,43): One instance/occurence of synchronous logic at 'tb_uart_rx_engine.dut.rx_sync0'.
+    uart_rx_engine dut (
+|
+halstruct: *E,UNCONI (./tb_uart_rx_engine.v,66|0): Input port 'clk' of entity/module 'uart_rx_engine' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_uart_rx_engine.dut'.
+halstruct: (./tb_uart_rx_engine.v,66): 'clk' mapped to actual expression 'clk' which is undriven.
+    uart_rx_engine dut (
+|
+halstruct: *E,UNCONI (./tb_uart_rx_engine.v,66|0): Input port 'rst_n' of entity/module 'uart_rx_engine' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_uart_rx_engine.dut'.
+halstruct: (./tb_uart_rx_engine.v,66): 'rst_n' mapped to actual expression 'rst_n' which is undriven.
+    uart_rx_engine dut (
+|
+halstruct: *E,UNCONI (./tb_uart_rx_engine.v,66|0): Input port 'rx_serial' of entity/module 'uart_rx_engine' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_uart_rx_engine.dut'.
+halstruct: (./tb_uart_rx_engine.v,66): 'rx_serial' mapped to actual expression 'rx_serial' which is undriven.
+    uart_rx_engine dut (
+|
+halstruct: *E,UNCONI (./tb_uart_rx_engine.v,66|0): Input port 'word_len' of entity/module 'uart_rx_engine' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_uart_rx_engine.dut'.
+halstruct: (./tb_uart_rx_engine.v,66): 'word_len[1:0]' mapped to actual expression 'word_len' which is undriven.
+    uart_rx_engine dut (
+|
+halstruct: *E,UNCONI (./tb_uart_rx_engine.v,66|0): Input port 'stop_bits2' of entity/module 'uart_rx_engine' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_uart_rx_engine.dut'.
+halstruct: (./tb_uart_rx_engine.v,66): 'stop_bits2' mapped to actual expression 'stop_bits2' which is undriven.
+    uart_rx_engine dut (
+|
+halstruct: *E,UNCONI (./tb_uart_rx_engine.v,66|0): Input port 'parity_en' of entity/module 'uart_rx_engine' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_uart_rx_engine.dut'.
+halstruct: (./tb_uart_rx_engine.v,66): 'parity_en' mapped to actual expression 'parity_en' which is undriven.
+    uart_rx_engine dut (
+|
+halstruct: *E,UNCONI (./tb_uart_rx_engine.v,66|0): Input port 'parity_even' of entity/module 'uart_rx_engine' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_uart_rx_engine.dut'.
+halstruct: (./tb_uart_rx_engine.v,66): 'parity_even' mapped to actual expression 'parity_even' which is undriven.
+    uart_rx_engine dut (
+|
+halstruct: *E,UNCONI (./tb_uart_rx_engine.v,66|0): Input port 'parity_stick' of entity/module 'uart_rx_engine' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_uart_rx_engine.dut'.
+halstruct: (./tb_uart_rx_engine.v,66): 'parity_stick' mapped to actual expression 'parity_stick' which is undriven.
+            rx_sync0 <= rx_serial;
+|
+halstruct: *W,MRSTDT (./uart_rx_engine.v,43|0): Design uses a mix of both synchronous and asynchronous set/reset.
+halstruct: (./uart_rx_engine.v,43): One instance of latch/flip-flop using asynchronous logic is: tb_uart_rx_engine.dut.rx_sync0.
+halstruct: (./tb_uart_rx_engine.v,104): One instance of latch/flip-flop using synchronous logic is: tb_uart_rx_engine.baud_tick_x16.
+            rx_sync0 <= rx_serial;
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,43|0): Flip-flop 'rx_sync0' has an asynchronous set 'rst_n'.
+    input  wire clk,
+|
+halstruct: *N,CLKINF (./uart_rx_engine.v,12|0): Signal 'tb_uart_rx_engine.dut.clk' was inferred as clock.
+halstruct: (./uart_rx_engine.v,12): Clock source is signal 'tb_uart_rx_engine.dut.clk'.
+halstruct: (./uart_rx_engine.v,43): Drives the flip-flop 'tb_uart_rx_engine.dut.rx_sync0'.
+            rx_sync0 <= rx_serial;
+|
+halstruct: *W,ACNCPI (./uart_rx_engine.v,43|0): Asynchronous set 'rst_n' of latch/flip-flop 'tb_uart_rx_engine.dut.rx_sync0' is not controllable from primary inputs.
+            rx_sync0 <= rx_serial;
+|
+halstruct: *W,CLKNPI (./uart_rx_engine.v,43|0): Flip-flop 'tb_uart_rx_engine.dut.rx_sync0' has clock 'clk' which is not derived from primary input.
+halstruct: (./tb_uart_rx_engine.v,9): Derived from local variable 'clk'.
+            rx_sync1 <= rx_sync0;
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,44|0): Flip-flop 'rx_sync1' has an asynchronous set 'rst_n'.
+                default: state <= ST_IDLE;
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,203|0): Flip-flop 'state' has an asynchronous reset 'rst_n'.
+                            sample_cnt <= sample_cnt + 1'b1;
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,198|0): Flip-flop 'sample_cnt' has an asynchronous reset 'rst_n'.
+                                bit_idx <= bit_idx + 1'b1;
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,138|0): Flip-flop 'bit_idx' has an asynchronous reset 'rst_n'.
+                            shift_reg[bit_idx[2:0]] <= (vote_sum >= 2'd2);
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,132|0): Flip-flop 'shift_reg[0]' has an asynchronous reset 'rst_n'.
+                            shift_reg[bit_idx[2:0]] <= (vote_sum >= 2'd2);
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,132|0): Flip-flop 'shift_reg[1]' has an asynchronous reset 'rst_n'.
+                            shift_reg[bit_idx[2:0]] <= (vote_sum >= 2'd2);
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,132|0): Flip-flop 'shift_reg[2]' has an asynchronous reset 'rst_n'.
+                            shift_reg[bit_idx[2:0]] <= (vote_sum >= 2'd2);
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,132|0): Flip-flop 'shift_reg[3]' has an asynchronous reset 'rst_n'.
+                            shift_reg[bit_idx[2:0]] <= (vote_sum >= 2'd2);
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,132|0): Flip-flop 'shift_reg[4]' has an asynchronous reset 'rst_n'.
+                            shift_reg[bit_idx[2:0]] <= (vote_sum >= 2'd2);
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,132|0): Flip-flop 'shift_reg[5]' has an asynchronous reset 'rst_n'.
+                            shift_reg[bit_idx[2:0]] <= (vote_sum >= 2'd2);
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,132|0): Flip-flop 'shift_reg[6]' has an asynchronous reset 'rst_n'.
+                            shift_reg[bit_idx[2:0]] <= (vote_sum >= 2'd2);
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,132|0): Flip-flop 'shift_reg[7]' has an asynchronous reset 'rst_n'.
+                            vote_sum <= vote_sum + rx_sync1;
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,150|0): Flip-flop 'vote_sum' has an asynchronous reset 'rst_n'.
+                            sampled_parity_bit <= (vote_sum >= 2'd2);
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,153|0): Flip-flop 'sampled_parity_bit' has an asynchronous reset 'rst_n'.
+            fifo_wr_data <= shift_reg & mask;
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,169|0): Flip-flop 'fifo_wr_data' has an asynchronous reset 'rst_n'.
+            fifo_wr_en    <= 1'b0;
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,91|0): Flip-flop 'fifo_wr_en' has an asynchronous reset 'rst_n'.
+            parity_error  <= 1'b0;
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,92|0): Flip-flop 'parity_error' has an asynchronous reset 'rst_n'.
+            framing_error <= 1'b0;
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,93|0): Flip-flop 'framing_error' has an asynchronous reset 'rst_n'.
+            break_detect  <= 1'b0;
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,94|0): Flip-flop 'break_detect' has an asynchronous reset 'rst_n'.
+module tb_uart_rx_engine;
+|
+halstruct: *W,ATLGLC (./tb_uart_rx_engine.v,4|0): Glue logic inferred in top-level module/design-unit 'tb_uart_rx_engine'.
+halstruct: (./tb_uart_rx_engine.v,104): HDL-statement inferred as glue logic.
+halstruct: (./tb_uart_rx_engine.v,229): HDL-statement inferred as glue logic.
+halstruct: (./tb_uart_rx_engine.v,231): HDL-statement inferred as glue logic.
+halstruct: (./tb_uart_rx_engine.v,239): HDL-statement inferred as glue logic.
+halstruct: (./tb_uart_rx_engine.v,252): HDL-statement inferred as glue logic.
+module tb_uart_rx_engine;
+|
+halstruct: *N,NUMDFF (./tb_uart_rx_engine.v,4|0): Number of single-bit D flip-flops present in the hierarchy is 37.
+halstruct: Design facts generated in 'hal.design_facts'.
+halstruct: Total errors   = 8.
+halstruct: Total warnings = 10.
+
+  ==========================================================================
+
+Analysis summary :
+
+ Errors   : (19)
+  METAEQ (2)      TCLKED (9)      UNCONI (8)     
+
+ Warnings : (472)
+  ACNCPI (1)      ATLGLC (1)      BADFSM (1)      BADSYS (44)    
+  BLKSQB (4)      CLKINP (1)      CLKNPI (2)      CONDSZ (1)     
+  EDGMIX (1)      EMPSTM (3)      EXTFSM (1)      FFWASR (1)     
+  IGNDLY (1)      IMPDTC (54)     INIUSP (2)      INTTOB (22)    
+  LRGOPR (2)      MAXLEN (12)     MRSTDT (1)      MULNBA (6)     
+  MULTMS (1)      MXUANS (2)      NBGEND (9)      NEEDIO (1)     
+  NEFLOP (1)      NEQPRM (139)    NOBLKN (7)      NUMSUF (1)     
+  PADMSB (6)      POIASG (8)      REVROP (2)      RPTVAR (1)     
+  SEPLIN (6)      SHFTNC (1)      STYVAL (19)     SYNASN (1)     
+  TRNMBT (4)      TRUNCZ (23)     TSETGV (31)     TUSEGV (34)    
+  UEASTR (1)      UELOPR (8)      ULCMPE (1)      URAINT (2)     
+  URAREG (1)      URDINT (1)     
+
+ Notes    : (33)
+  CDNOTE (2)      CLKINF (1)      FFASRT (20)     FSMIDN (1)     
+  IDLENG (3)      INFNOT (4)      NUMDFF (1)      PRTCNT (1)     
+
+Analysis complete.
+
+ ==========================================================================
+
+To analyze results, run following command :
+    ncbrowse -64bit -cdslib /home/ragesh/Documents/vlsid/sim/uart_rx_engine/cds.lib -sortby severity -sortby category -sortby tag hal.log
+

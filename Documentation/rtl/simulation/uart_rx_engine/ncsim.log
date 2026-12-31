@@ -1,0 +1,634 @@
+ncsim(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+
+-------------------------------------
+Relinquished control to SimVision...
+ncsim> 
+ncsim> database -open waves -into waves.shm -default
+Created default SHM database waves
+ncsim> probe -create -shm tb_uart_rx_engine.baud_tick_x16 tb_uart_rx_engine.break_detect tb_uart_rx_engine.clk tb_uart_rx_engine.data_bits tb_uart_rx_engine.directed_count tb_uart_rx_engine.expected_break_detect tb_uart_rx_engine.expected_count tb_uart_rx_engine.expected_data tb_uart_rx_engine.expected_framing_error tb_uart_rx_engine.expected_parity_bit tb_uart_rx_engine.expected_parity_error tb_uart_rx_engine.expected_valid tb_uart_rx_engine.fail_count tb_uart_rx_engine.fifo_wr_data tb_uart_rx_engine.fifo_wr_en tb_uart_rx_engine.framing_error tb_uart_rx_engine.i tb_uart_rx_engine.initial_seed tb_uart_rx_engine.k tb_uart_rx_engine.parity_en tb_uart_rx_engine.parity_error tb_uart_rx_engine.parity_even tb_uart_rx_engine.parity_stick tb_uart_rx_engine.pass_count tb_uart_rx_engine.random_count tb_uart_rx_engine.random_data tb_uart_rx_engine.received_count tb_uart_rx_engine.received_parity_bit tb_uart_rx_engine.rst_n tb_uart_rx_engine.rx_serial tb_uart_rx_engine.seed tb_uart_rx_engine.stop_bits2 tb_uart_rx_engine.test_count tb_uart_rx_engine.word_len
+Created probe 1
+ncsim> run
+Using default seed: 1
+============================================================
+ UART RX ENGINE UNIT VERIFICATION
+============================================================
+[PASS] ASYNCHRONOUS_RESET
+[PASS] IDLE_LINE_NO_RECEPTION
+------------------------------------------------------------
+Testing false start / short glitch
+[PASS] FALSE_START_REJECTION
+------------------------------------------------------------
+Sending frame: 8BIT_NO_PARITY
+Data=a5 Bits=8 Parity=0 Even=0 Stick=0 Stops=1
+[PASS] RX_FRAME_1 DATA=a5 PE=0 FE=0 BREAK=0
+[PASS] 8BIT_NO_PARITY: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: 5BIT_NO_PARITY
+Data=1b Bits=5 Parity=0 Even=0 Stick=0 Stops=1
+[PASS] RX_FRAME_2 DATA=1b PE=0 FE=0 BREAK=0
+[PASS] 5BIT_NO_PARITY: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: 6BIT_NO_PARITY
+Data=2d Bits=6 Parity=0 Even=0 Stick=0 Stops=1
+[PASS] RX_FRAME_3 DATA=2d PE=0 FE=0 BREAK=0
+[PASS] 6BIT_NO_PARITY: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: 7BIT_NO_PARITY
+Data=55 Bits=7 Parity=0 Even=0 Stick=0 Stops=1
+[PASS] RX_FRAME_4 DATA=55 PE=0 FE=0 BREAK=0
+[PASS] 7BIT_NO_PARITY: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: 8BIT_NO_PARITY_2
+Data=96 Bits=8 Parity=0 Even=0 Stick=0 Stops=1
+[PASS] RX_FRAME_5 DATA=96 PE=0 FE=0 BREAK=0
+[PASS] 8BIT_NO_PARITY_2: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: 8BIT_EVEN_PARITY
+Data=a5 Bits=8 Parity=1 Even=1 Stick=0 Stops=1
+[PASS] RX_FRAME_6 DATA=a5 PE=0 FE=0 BREAK=0
+[PASS] 8BIT_EVEN_PARITY: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: 8BIT_ODD_PARITY
+Data=a5 Bits=8 Parity=1 Even=0 Stick=0 Stops=1
+[PASS] RX_FRAME_7 DATA=a5 PE=0 FE=0 BREAK=0
+[PASS] 8BIT_ODD_PARITY: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: STICK_SPACE_PARITY
+Data=3c Bits=8 Parity=1 Even=1 Stick=1 Stops=1
+[PASS] RX_FRAME_8 DATA=3c PE=0 FE=0 BREAK=0
+[PASS] STICK_SPACE_PARITY: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: STICK_MARK_PARITY
+Data=3c Bits=8 Parity=1 Even=0 Stick=1 Stops=1
+[PASS] RX_FRAME_9 DATA=3c PE=0 FE=0 BREAK=0
+[PASS] STICK_MARK_PARITY: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: TWO_STOP_BITS
+Data=c3 Bits=8 Parity=0 Even=0 Stick=0 Stops=2
+[PASS] RX_FRAME_10 DATA=c3 PE=0 FE=0 BREAK=0
+[PASS] TWO_STOP_BITS: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: EVEN_PARITY_TWO_STOPS
+Data=69 Bits=8 Parity=1 Even=1 Stick=0 Stops=2
+[PASS] RX_FRAME_11 DATA=69 PE=0 FE=0 BREAK=0
+[PASS] EVEN_PARITY_TWO_STOPS: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: PARITY_ERROR_TEST
+Data=a5 Bits=8 Parity=1 Even=1 Stick=0 Stops=1
+[PASS] RX_FRAME_12 DATA=a5 PE=1 FE=0 BREAK=0
+[PASS] PARITY_ERROR_TEST: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: FRAMING_ERROR_TEST
+Data=55 Bits=8 Parity=0 Even=0 Stick=0 Stops=1
+[PASS] RX_FRAME_13 DATA=55 PE=0 FE=1 BREAK=0
+[PASS] FRAMING_ERROR_TEST: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: BREAK_DETECTION
+Data=00 Bits=8 Parity=0 Even=0 Stick=0 Stops=1
+[PASS] RX_FRAME_14 DATA=00 PE=0 FE=1 BREAK=1
+[PASS] BREAK_DETECTION: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: 5BIT_EVEN_PARITY
+Data=1f Bits=5 Parity=1 Even=1 Stick=0 Stops=1
+[PASS] RX_FRAME_15 DATA=1f PE=0 FE=0 BREAK=0
+[PASS] 5BIT_EVEN_PARITY: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: 6BIT_ODD_PARITY
+Data=2a Bits=6 Parity=1 Even=0 Stick=0 Stops=1
+[PASS] RX_FRAME_16 DATA=2a PE=0 FE=0 BREAK=0
+[PASS] 6BIT_ODD_PARITY: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: 7BIT_EVEN_PARITY
+Data=55 Bits=7 Parity=1 Even=1 Stick=0 Stops=1
+[PASS] RX_FRAME_17 DATA=55 PE=0 FE=0 BREAK=0
+[PASS] 7BIT_EVEN_PARITY: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: BACK_TO_BACK_FRAME_1
+Data=aa Bits=8 Parity=0 Even=0 Stick=0 Stops=1
+[PASS] RX_FRAME_18 DATA=aa PE=0 FE=0 BREAK=0
+[PASS] BACK_TO_BACK_FRAME_1: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: BACK_TO_BACK_FRAME_2
+Data=55 Bits=8 Parity=0 Even=0 Stick=0 Stops=1
+[PASS] RX_FRAME_19 DATA=55 PE=0 FE=0 BREAK=0
+[PASS] BACK_TO_BACK_FRAME_2: RECEIVE_COUNT
+------------------------------------------------------------
+Starting 100 randomized UART RX tests
+------------------------------------------------------------
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=00 Bits=5 Parity=0 Even=0 Stick=1 Stops=1
+[PASS] RX_FRAME_20 DATA=00 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=c6 Bits=8 Parity=1 Even=1 Stick=1 Stops=2
+[PASS] RX_FRAME_21 DATA=c6 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=7e Bits=6 Parity=1 Even=0 Stick=1 Stops=2
+[PASS] RX_FRAME_22 DATA=3e PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=3c Bits=6 Parity=0 Even=0 Stick=1 Stops=2
+[PASS] RX_FRAME_23 DATA=3c PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=11 Bits=6 Parity=1 Even=1 Stick=1 Stops=1
+[PASS] RX_FRAME_24 DATA=11 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=66 Bits=7 Parity=1 Even=1 Stick=1 Stops=2
+[PASS] RX_FRAME_25 DATA=66 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=c3 Bits=8 Parity=0 Even=0 Stick=0 Stops=1
+[PASS] RX_FRAME_26 DATA=c3 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=a7 Bits=7 Parity=0 Even=0 Stick=0 Stops=2
+[PASS] RX_FRAME_27 DATA=27 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=19 Bits=5 Parity=1 Even=1 Stick=0 Stops=1
+[PASS] RX_FRAME_28 DATA=19 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=e5 Bits=6 Parity=0 Even=1 Stick=0 Stops=2
+[PASS] RX_FRAME_29 DATA=25 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=07 Bits=7 Parity=1 Even=0 Stick=0 Stops=2
+[PASS] RX_FRAME_30 DATA=07 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=37 Bits=8 Parity=1 Even=0 Stick=1 Stops=2
+[PASS] RX_FRAME_31 DATA=37 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=44 Bits=7 Parity=1 Even=1 Stick=0 Stops=1
+[PASS] RX_FRAME_32 DATA=44 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=22 Bits=8 Parity=0 Even=1 Stick=1 Stops=2
+[PASS] RX_FRAME_33 DATA=22 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=b0 Bits=7 Parity=0 Even=0 Stick=0 Stops=1
+[PASS] RX_FRAME_34 DATA=30 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=e7 Bits=7 Parity=0 Even=1 Stick=0 Stops=1
+[PASS] RX_FRAME_35 DATA=67 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=27 Bits=5 Parity=0 Even=0 Stick=1 Stops=2
+[PASS] RX_FRAME_36 DATA=07 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=e6 Bits=8 Parity=0 Even=0 Stick=0 Stops=2
+[PASS] RX_FRAME_37 DATA=e6 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=7d Bits=6 Parity=0 Even=1 Stick=0 Stops=1
+[PASS] RX_FRAME_38 DATA=3d PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=a9 Bits=7 Parity=0 Even=1 Stick=0 Stops=1
+[PASS] RX_FRAME_39 DATA=29 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=f2 Bits=5 Parity=1 Even=1 Stick=1 Stops=2
+[PASS] RX_FRAME_40 DATA=12 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=95 Bits=5 Parity=1 Even=1 Stick=0 Stops=1
+[PASS] RX_FRAME_41 DATA=15 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=e7 Bits=8 Parity=0 Even=0 Stick=1 Stops=1
+[PASS] RX_FRAME_42 DATA=e7 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=c9 Bits=8 Parity=1 Even=0 Stick=0 Stops=1
+[PASS] RX_FRAME_43 DATA=c9 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=0e Bits=7 Parity=1 Even=1 Stick=0 Stops=2
+[PASS] RX_FRAME_44 DATA=0e PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=3f Bits=6 Parity=0 Even=0 Stick=1 Stops=1
+[PASS] RX_FRAME_45 DATA=3f PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=f3 Bits=7 Parity=1 Even=1 Stick=0 Stops=2
+[PASS] RX_FRAME_46 DATA=73 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=a9 Bits=6 Parity=0 Even=1 Stick=0 Stops=2
+[PASS] RX_FRAME_47 DATA=29 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=13 Bits=7 Parity=1 Even=1 Stick=1 Stops=1
+[PASS] RX_FRAME_48 DATA=13 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=14 Bits=5 Parity=0 Even=0 Stick=0 Stops=1
+[PASS] RX_FRAME_49 DATA=14 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=54 Bits=5 Parity=1 Even=0 Stick=0 Stops=2
+[PASS] RX_FRAME_50 DATA=14 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=e7 Bits=7 Parity=0 Even=0 Stick=0 Stops=1
+[PASS] RX_FRAME_51 DATA=67 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=22 Bits=8 Parity=0 Even=0 Stick=0 Stops=2
+[PASS] RX_FRAME_52 DATA=22 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=30 Bits=7 Parity=0 Even=1 Stick=1 Stops=2
+[PASS] RX_FRAME_53 DATA=30 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=f8 Bits=5 Parity=1 Even=0 Stick=1 Stops=1
+[PASS] RX_FRAME_54 DATA=18 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=da Bits=6 Parity=1 Even=0 Stick=1 Stops=2
+[PASS] RX_FRAME_55 DATA=1a PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=a0 Bits=8 Parity=0 Even=1 Stick=0 Stops=2
+[PASS] RX_FRAME_56 DATA=a0 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=cd Bits=5 Parity=1 Even=0 Stick=0 Stops=1
+[PASS] RX_FRAME_57 DATA=0d PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=ef Bits=7 Parity=0 Even=0 Stick=1 Stops=1
+[PASS] RX_FRAME_58 DATA=6f PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=77 Bits=7 Parity=1 Even=0 Stick=1 Stops=2
+[PASS] RX_FRAME_59 DATA=77 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=4a Bits=6 Parity=1 Even=1 Stick=0 Stops=1
+[PASS] RX_FRAME_60 DATA=0a PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=d9 Bits=5 Parity=0 Even=0 Stick=0 Stops=2
+[PASS] RX_FRAME_61 DATA=19 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=b4 Bits=7 Parity=0 Even=0 Stick=0 Stops=2
+[PASS] RX_FRAME_62 DATA=34 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=8e Bits=5 Parity=0 Even=1 Stick=1 Stops=2
+[PASS] RX_FRAME_63 DATA=0e PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=b4 Bits=7 Parity=0 Even=0 Stick=1 Stops=2
+[PASS] RX_FRAME_64 DATA=34 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=e0 Bits=5 Parity=1 Even=1 Stick=0 Stops=2
+[PASS] RX_FRAME_65 DATA=00 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=d8 Bits=7 Parity=0 Even=1 Stick=0 Stops=2
+[PASS] RX_FRAME_66 DATA=58 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=6d Bits=8 Parity=0 Even=1 Stick=0 Stops=1
+[PASS] RX_FRAME_67 DATA=6d PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=1d Bits=8 Parity=1 Even=1 Stick=1 Stops=1
+[PASS] RX_FRAME_68 DATA=1d PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=63 Bits=7 Parity=1 Even=1 Stick=0 Stops=2
+[PASS] RX_FRAME_69 DATA=63 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=08 Bits=7 Parity=1 Even=1 Stick=0 Stops=1
+[PASS] RX_FRAME_70 DATA=08 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=e2 Bits=8 Parity=0 Even=1 Stick=0 Stops=2
+[PASS] RX_FRAME_71 DATA=e2 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=ac Bits=7 Parity=1 Even=0 Stick=1 Stops=2
+[PASS] RX_FRAME_72 DATA=2c PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=84 Bits=6 Parity=1 Even=0 Stick=1 Stops=2
+[PASS] RX_FRAME_73 DATA=04 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=78 Bits=8 Parity=0 Even=0 Stick=1 Stops=2
+[PASS] RX_FRAME_74 DATA=78 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=9a Bits=8 Parity=1 Even=0 Stick=0 Stops=1
+[PASS] RX_FRAME_75 DATA=9a PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=05 Bits=6 Parity=0 Even=1 Stick=1 Stops=1
+[PASS] RX_FRAME_76 DATA=05 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=1c Bits=5 Parity=0 Even=0 Stick=1 Stops=2
+[PASS] RX_FRAME_77 DATA=1c PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=ad Bits=7 Parity=0 Even=1 Stick=0 Stops=2
+[PASS] RX_FRAME_78 DATA=2d PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=e3 Bits=7 Parity=1 Even=0 Stick=0 Stops=1
+[PASS] RX_FRAME_79 DATA=63 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=45 Bits=8 Parity=1 Even=1 Stick=0 Stops=2
+[PASS] RX_FRAME_80 DATA=45 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=26 Bits=6 Parity=0 Even=0 Stick=1 Stops=2
+[PASS] RX_FRAME_81 DATA=26 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=a4 Bits=6 Parity=1 Even=1 Stick=1 Stops=1
+[PASS] RX_FRAME_82 DATA=24 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=cd Bits=5 Parity=1 Even=0 Stick=1 Stops=2
+[PASS] RX_FRAME_83 DATA=0d PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=5c Bits=5 Parity=0 Even=0 Stick=1 Stops=2
+[PASS] RX_FRAME_84 DATA=1c PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=97 Bits=6 Parity=0 Even=0 Stick=1 Stops=2
+[PASS] RX_FRAME_85 DATA=17 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=5a Bits=7 Parity=0 Even=0 Stick=0 Stops=1
+[PASS] RX_FRAME_86 DATA=5a PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=aa Bits=7 Parity=0 Even=1 Stick=0 Stops=2
+[PASS] RX_FRAME_87 DATA=2a PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=c0 Bits=8 Parity=1 Even=1 Stick=1 Stops=2
+[PASS] RX_FRAME_88 DATA=c0 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=88 Bits=5 Parity=1 Even=1 Stick=1 Stops=1
+[PASS] RX_FRAME_89 DATA=08 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=b8 Bits=7 Parity=1 Even=0 Stick=1 Stops=2
+[PASS] RX_FRAME_90 DATA=38 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=f2 Bits=5 Parity=0 Even=1 Stick=1 Stops=2
+[PASS] RX_FRAME_91 DATA=12 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=8e Bits=6 Parity=1 Even=1 Stick=1 Stops=2
+[PASS] RX_FRAME_92 DATA=0e PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=cd Bits=5 Parity=1 Even=0 Stick=1 Stops=1
+[PASS] RX_FRAME_93 DATA=0d PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=da Bits=5 Parity=1 Even=0 Stick=0 Stops=2
+[PASS] RX_FRAME_94 DATA=1a PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=7f Bits=6 Parity=0 Even=1 Stick=1 Stops=2
+[PASS] RX_FRAME_95 DATA=3f PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=fd Bits=7 Parity=0 Even=0 Stick=1 Stops=2
+[PASS] RX_FRAME_96 DATA=7d PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=e1 Bits=8 Parity=1 Even=1 Stick=1 Stops=1
+[PASS] RX_FRAME_97 DATA=e1 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=ba Bits=7 Parity=0 Even=0 Stick=0 Stops=1
+[PASS] RX_FRAME_98 DATA=3a PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=33 Bits=6 Parity=1 Even=1 Stick=0 Stops=2
+[PASS] RX_FRAME_99 DATA=33 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=3a Bits=8 Parity=0 Even=0 Stick=0 Stops=1
+[PASS] RX_FRAME_100 DATA=3a PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=3b Bits=7 Parity=0 Even=1 Stick=1 Stops=2
+[PASS] RX_FRAME_101 DATA=3b PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=36 Bits=5 Parity=0 Even=1 Stick=1 Stops=2
+[PASS] RX_FRAME_102 DATA=16 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=f6 Bits=8 Parity=1 Even=0 Stick=1 Stops=1
+[PASS] RX_FRAME_103 DATA=f6 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=9f Bits=6 Parity=1 Even=0 Stick=0 Stops=1
+[PASS] RX_FRAME_104 DATA=1f PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=fe Bits=6 Parity=0 Even=0 Stick=0 Stops=1
+[PASS] RX_FRAME_105 DATA=3e PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=7b Bits=8 Parity=1 Even=1 Stick=0 Stops=2
+[PASS] RX_FRAME_106 DATA=7b PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=18 Bits=6 Parity=1 Even=0 Stick=1 Stops=2
+[PASS] RX_FRAME_107 DATA=18 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=4e Bits=5 Parity=0 Even=0 Stick=0 Stops=1
+[PASS] RX_FRAME_108 DATA=0e PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=07 Bits=6 Parity=0 Even=1 Stick=1 Stops=1
+[PASS] RX_FRAME_109 DATA=07 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=ce Bits=7 Parity=1 Even=1 Stick=1 Stops=2
+[PASS] RX_FRAME_110 DATA=4e PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=12 Bits=6 Parity=1 Even=0 Stick=0 Stops=2
+[PASS] RX_FRAME_111 DATA=12 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=2a Bits=8 Parity=1 Even=1 Stick=1 Stops=2
+[PASS] RX_FRAME_112 DATA=2a PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=61 Bits=6 Parity=1 Even=1 Stick=1 Stops=2
+[PASS] RX_FRAME_113 DATA=21 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=b4 Bits=6 Parity=1 Even=1 Stick=1 Stops=2
+[PASS] RX_FRAME_114 DATA=34 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=a5 Bits=5 Parity=0 Even=1 Stick=0 Stops=2
+[PASS] RX_FRAME_115 DATA=05 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=2c Bits=6 Parity=1 Even=0 Stick=1 Stops=1
+[PASS] RX_FRAME_116 DATA=2c PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=18 Bits=7 Parity=0 Even=0 Stick=1 Stops=1
+[PASS] RX_FRAME_117 DATA=18 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=7c Bits=5 Parity=0 Even=0 Stick=1 Stops=1
+[PASS] RX_FRAME_118 DATA=1c PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+------------------------------------------------------------
+Sending frame: RANDOM_UART_FRAME
+Data=61 Bits=7 Parity=0 Even=0 Stick=1 Stops=1
+[PASS] RX_FRAME_119 DATA=61 PE=0 FE=0 BREAK=0
+[PASS] RANDOM_UART_FRAME: RECEIVE_COUNT
+============================================================
+ UART_RX_ENGINE UNIT TEST SUMMARY
+============================================================
+Directed frames : 19
+Random frames   : 100
+Total tests     : 241
+Received frames : 119
+Pass count      : 241
+Fail count      : 0
+Initial seed    : 1
+============================================================
+[PASS] UART_RX_ENGINE UNIT SIGNOFF
+* TEST PASS *
+Simulation complete via $finish(1) at time 391441 NS + 0
+./tb_uart_rx_engine.v:791             $finish;
+ncsim> ncsim: Memory Usage - 38.6M program + 294.3M data = 333.0M total (335.8M Peak)
+ncsim: CPU Usage - 0.5s system + 0.3s user = 0.7s total (109.5s, 0.7% cpu)
