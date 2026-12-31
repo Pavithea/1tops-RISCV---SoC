@@ -1,0 +1,35 @@
+ncsim(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+
+-------------------------------------
+Relinquished control to SimVision...
+ncsim> 
+ncsim> database -open waves -into waves.shm -default
+Created default SHM database waves
+ncsim> probe -create -shm tb_uart16550_core.break_ctrl tb_uart16550_core.clk tb_uart16550_core.decoded_start tb_uart16550_core.decoded_stop tb_uart16550_core.decoded_tx_byte tb_uart16550_core.divisor tb_uart16550_core.failed_tests tb_uart16550_core.i tb_uart16550_core.loopback_en tb_uart16550_core.parity_en tb_uart16550_core.parity_even tb_uart16550_core.parity_stick tb_uart16550_core.passed_tests tb_uart16550_core.received_byte tb_uart16550_core.rst_n tb_uart16550_core.rx_at_trigger tb_uart16550_core.rx_break_detect tb_uart16550_core.rx_fifo_count tb_uart16550_core.rx_fifo_empty tb_uart16550_core.rx_fifo_full tb_uart16550_core.rx_fifo_reset tb_uart16550_core.rx_framing_error tb_uart16550_core.rx_overrun_error tb_uart16550_core.rx_parity_error tb_uart16550_core.rx_rd_data tb_uart16550_core.rx_rd_en tb_uart16550_core.rx_trigger_level tb_uart16550_core.stop_bits2 tb_uart16550_core.timeout_count tb_uart16550_core.total_tests tb_uart16550_core.transmitted_byte tb_uart16550_core.tx_fifo_count tb_uart16550_core.tx_fifo_empty tb_uart16550_core.tx_fifo_full tb_uart16550_core.tx_fifo_reset tb_uart16550_core.tx_idle_line tb_uart16550_core.tx_wr_data tb_uart16550_core.tx_wr_en tb_uart16550_core.uart_rxd tb_uart16550_core.uart_txd tb_uart16550_core.word_len
+Created probe 1
+ncsim> run
+
+====================================================
+       UART16550 CORE TESTBENCH STARTED
+====================================================
+
+---- TEST 1: RESET AND DEFAULT STATUS ----
+[PASS] TXD idle high after reset | Actual=1 Expected=1
+[PASS] TX FIFO empty after reset | Actual=1 Expected=1
+[PASS] TX FIFO not full after reset | Actual=0 Expected=0
+[PASS] TX FIFO count after reset | Actual=0x00000000 Expected=0x00000000
+[PASS] RX FIFO empty after reset | Actual=1 Expected=1
+[PASS] RX FIFO not full after reset | Actual=0 Expected=0
+[PASS] RX FIFO count after reset | Actual=0x00000000 Expected=0x00000000
+[PASS] TX idle after reset | Actual=1 Expected=1
+
+---- TEST 2: TX SERIAL TRANSMISSION ----
+
+[FATAL] Simulation timeout!
+Total tests  : 8
+Passed tests : 8
+Failed tests : 0
+Simulation complete via $finish(1) at time 50 MS + 0
+./tb_uart16550_core.v:771         $finish;
+ncsim> ncsim: Memory Usage - 38.6M program + 295.7M data = 334.3M total (337.1M Peak)
+ncsim: CPU Usage - 0.8s system + 1.1s user = 1.9s total (105.6s, 1.8% cpu)

@@ -1,0 +1,2100 @@
+hal(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+hal: Options:   -cdslib /home/ragesh/Documents/vlsid/sim/uart16550_core/cds.lib -logfile hal.log worklib.tb_uart16550_core:module.
+hal: Snapshot:  worklib.tb_uart16550_core:module.
+hal: Workspace: /home/ragesh/Documents/vlsid/sim/uart16550_core.
+hal: Date: Thu Dec 31 16:25:11 IST 2026.
+
+hal: Running on elaborated SNAPSHOT.....
+
+  ==========================================================================
+Performing lint checks 
+
+halcheck(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+visadev(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+module tb_uart16550_core;
+|
+halcheck: *N,IDLENG (./tb_uart16550_core.v,31|0): Identifier name 'tb_uart16550_core' is not of appropriate length (4 to 16 characters).
+`timescale 1ns/1ps
+|
+halcheck: *N,CDNOTE (./tb_uart16550_core.v,2|0): The compiler directive '`timescale' is used in the RTL.
+                    {27'h0, tx_fifo_count},
+|
+halcheck: *W,BITUNS (./tb_uart16550_core.v,482|0): Not all bits of constant '27'h0' are explicitly specified.
+halcheck: (./tb_uart16550_core.v,482): Constant extended by 23 bits to -> 27'b(00000000000000000000000)0000.
+                    {27'h0, rx_fifo_count},
+|
+halcheck: *W,BITUNS (./tb_uart16550_core.v,493|0): Not all bits of constant '27'h0' are explicitly specified.
+halcheck: (./tb_uart16550_core.v,493): Constant extended by 23 bits to -> 27'b(00000000000000000000000)0000.
+                    {24'h0, decoded_tx_byte},
+|
+halcheck: *W,BITUNS (./tb_uart16550_core.v,525|0): Not all bits of constant '24'h0' are explicitly specified.
+halcheck: (./tb_uart16550_core.v,525): Constant extended by 20 bits to -> 24'b(00000000000000000000)0000.
+                    {24'h0, transmitted_byte},
+|
+halcheck: *W,BITUNS (./tb_uart16550_core.v,526|0): Not all bits of constant '24'h0' are explicitly specified.
+halcheck: (./tb_uart16550_core.v,526): Constant extended by 20 bits to -> 24'b(00000000000000000000)0000.
+                    {27'h0, rx_fifo_count},
+|
+halcheck: *W,BITUNS (./tb_uart16550_core.v,559|0): Not all bits of constant '27'h0' are explicitly specified.
+halcheck: (./tb_uart16550_core.v,559): Constant extended by 23 bits to -> 27'b(00000000000000000000000)0000.
+                    {27'h0, rx_fifo_count},
+|
+halcheck: *W,BITUNS (./tb_uart16550_core.v,592|0): Not all bits of constant '27'h0' are explicitly specified.
+halcheck: (./tb_uart16550_core.v,592): Constant extended by 23 bits to -> 27'b(00000000000000000000000)0000.
+                    {27'h0, rx_fifo_count},
+|
+halcheck: *W,BITUNS (./tb_uart16550_core.v,623|0): Not all bits of constant '27'h0' are explicitly specified.
+halcheck: (./tb_uart16550_core.v,623): Constant extended by 23 bits to -> 27'b(00000000000000000000000)0000.
+                    {27'h0, rx_fifo_count},
+|
+halcheck: *W,BITUNS (./tb_uart16550_core.v,668|0): Not all bits of constant '27'h0' are explicitly specified.
+halcheck: (./tb_uart16550_core.v,668): Constant extended by 23 bits to -> 27'b(00000000000000000000000)0000.
+                    {27'h0, tx_fifo_count},
+|
+halcheck: *W,BITUNS (./tb_uart16550_core.v,688|0): Not all bits of constant '27'h0' are explicitly specified.
+halcheck: (./tb_uart16550_core.v,688): Constant extended by 23 bits to -> 27'b(00000000000000000000000)0000.
+                    {27'h0, tx_fifo_count},
+|
+halcheck: *W,BITUNS (./tb_uart16550_core.v,704|0): Not all bits of constant '27'h0' are explicitly specified.
+halcheck: (./tb_uart16550_core.v,704): Constant extended by 23 bits to -> 27'b(00000000000000000000000)0000.
+module tb_uart16550_core;
+|
+halcheck: *W,NEEDIO (./tb_uart16550_core.v,31|0): Top-level module 'tb_uart16550_core' has no inputs/outputs/inouts.
+    wire [4:0] tx_fifo_count;
+|
+halcheck: *W,STYVAL (./tb_uart16550_core.v,76|0): Numeric value '4' used for identifier 'tx_fifo_count'. Use constants to avoid portability issues.
+    wire [7:0] rx_rd_data;
+|
+halcheck: *W,STYVAL (./tb_uart16550_core.v,79|0): Numeric value '7' used for identifier 'rx_rd_data'. Use constants to avoid portability issues.
+    wire [4:0] rx_fifo_count;
+|
+halcheck: *W,STYVAL (./tb_uart16550_core.v,82|0): Numeric value '4' used for identifier 'rx_fifo_count'. Use constants to avoid portability issues.
+    reg [15:0] divisor;
+|
+halcheck: *W,STYVAL (./tb_uart16550_core.v,49|0): Numeric value '15' used for identifier 'divisor'. Use constants to avoid portability issues.
+    reg [1:0] word_len;
+|
+halcheck: *W,STYVAL (./tb_uart16550_core.v,51|0): Numeric value '1' used for identifier 'word_len'. Use constants to avoid portability issues.
+    reg [4:0] rx_trigger_level;
+|
+halcheck: *W,STYVAL (./tb_uart16550_core.v,62|0): Numeric value '4' used for identifier 'rx_trigger_level'. Use constants to avoid portability issues.
+    reg [7:0] tx_wr_data;
+|
+halcheck: *W,STYVAL (./tb_uart16550_core.v,64|0): Numeric value '7' used for identifier 'tx_wr_data'. Use constants to avoid portability issues.
+    reg [7:0] received_byte;
+|
+halcheck: *W,STYVAL (./tb_uart16550_core.v,149|0): Numeric value '7' used for identifier 'received_byte'. Use constants to avoid portability issues.
+    reg [7:0] transmitted_byte;
+|
+halcheck: *W,STYVAL (./tb_uart16550_core.v,150|0): Numeric value '7' used for identifier 'transmitted_byte'. Use constants to avoid portability issues.
+    reg [7:0] decoded_tx_byte;
+|
+halcheck: *W,STYVAL (./tb_uart16550_core.v,152|0): Numeric value '7' used for identifier 'decoded_tx_byte'. Use constants to avoid portability issues.
+    parameter FIFO_DEPTH = 16;
+|
+halcheck: *W,PRMVAL (./tb_uart16550_core.v,33|0): Bit width not specified for parameter 'FIFO_DEPTH'.
+    parameter FIFO_DEPTH = 16;
+|
+halcheck: *W,PRMBSE (./tb_uart16550_core.v,33|0): Base not specified for parameter 'FIFO_DEPTH'.
+    initial begin
+|
+halcheck: *W,NOBLKN (./tb_uart16550_core.v,41|0): Each block should be labeled with a meaningful name.
+        forever #5 clk = ~clk;
+|
+halcheck: *W,SEPLIN (./tb_uart16550_core.v,43|0): Use a separate line for each HDL statement.
+    initial begin
+|
+halcheck: *W,NOBLKN (./tb_uart16550_core.v,428|0): Each block should be labeled with a meaningful name.
+        $display("");
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,434|0): System task $display in module 'tb_uart16550_core' is ignored.
+        $display("====================================================");
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,435|0): System task $display in module 'tb_uart16550_core' is ignored.
+        $display("       UART16550 CORE TESTBENCH STARTED");
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,436|0): System task $display in module 'tb_uart16550_core' is ignored.
+        $display("====================================================");
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,437|0): System task $display in module 'tb_uart16550_core' is ignored.
+        $display("");
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,467|0): System task $display in module 'tb_uart16550_core' is ignored.
+        $display("---- TEST 1: RESET AND DEFAULT STATUS ----");
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,468|0): System task $display in module 'tb_uart16550_core' is ignored.
+        check_bit("TXD idle high after reset",
+|
+halcheck: *W,NEQPRM (./tb_uart16550_core.v,472|0): Size mismatch between formal 'test_name' and actual '"TXD idle high after...' parameters of function 'check_bit'.
+halcheck: (./tb_uart16550_core.v,183): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_uart16550_core.v,472): Actual parameter '"TXD idle high after...' is of 200 bit(s).
+halcheck: (./tb_uart16550_core.v,472): Actual parameter will be padded with 56 bit(s).
+        check_bit("TX FIFO empty after reset",
+|
+halcheck: *W,NEQPRM (./tb_uart16550_core.v,475|0): Size mismatch between formal 'test_name' and actual '"TX FIFO empty after...' parameters of function 'check_bit'.
+halcheck: (./tb_uart16550_core.v,183): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_uart16550_core.v,475): Actual parameter '"TX FIFO empty after...' is of 200 bit(s).
+halcheck: (./tb_uart16550_core.v,475): Actual parameter will be padded with 56 bit(s).
+        check_bit("TX FIFO not full after reset",
+|
+halcheck: *W,NEQPRM (./tb_uart16550_core.v,478|0): Size mismatch between formal 'test_name' and actual '"TX FIFO not full af...' parameters of function 'check_bit'.
+halcheck: (./tb_uart16550_core.v,183): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_uart16550_core.v,478): Actual parameter '"TX FIFO not full af...' is of 224 bit(s).
+halcheck: (./tb_uart16550_core.v,478): Actual parameter will be padded with 32 bit(s).
+        check_value("TX FIFO count after reset",
+|
+halcheck: *W,NEQPRM (./tb_uart16550_core.v,481|0): Size mismatch between formal 'test_name' and actual '"TX FIFO count after...' parameters of function 'check_value'.
+halcheck: (./tb_uart16550_core.v,160): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_uart16550_core.v,481): Actual parameter '"TX FIFO count after...' is of 200 bit(s).
+halcheck: (./tb_uart16550_core.v,481): Actual parameter will be padded with 56 bit(s).
+        check_bit("RX FIFO empty after reset",
+|
+halcheck: *W,NEQPRM (./tb_uart16550_core.v,486|0): Size mismatch between formal 'test_name' and actual '"RX FIFO empty after...' parameters of function 'check_bit'.
+halcheck: (./tb_uart16550_core.v,183): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_uart16550_core.v,486): Actual parameter '"RX FIFO empty after...' is of 200 bit(s).
+halcheck: (./tb_uart16550_core.v,486): Actual parameter will be padded with 56 bit(s).
+        check_bit("RX FIFO not full after reset",
+|
+halcheck: *W,NEQPRM (./tb_uart16550_core.v,489|0): Size mismatch between formal 'test_name' and actual '"RX FIFO not full af...' parameters of function 'check_bit'.
+halcheck: (./tb_uart16550_core.v,183): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_uart16550_core.v,489): Actual parameter '"RX FIFO not full af...' is of 224 bit(s).
+halcheck: (./tb_uart16550_core.v,489): Actual parameter will be padded with 32 bit(s).
+        check_value("RX FIFO count after reset",
+|
+halcheck: *W,NEQPRM (./tb_uart16550_core.v,492|0): Size mismatch between formal 'test_name' and actual '"RX FIFO count after...' parameters of function 'check_value'.
+halcheck: (./tb_uart16550_core.v,160): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_uart16550_core.v,492): Actual parameter '"RX FIFO count after...' is of 200 bit(s).
+halcheck: (./tb_uart16550_core.v,492): Actual parameter will be padded with 56 bit(s).
+        check_bit("TX idle after reset",
+|
+halcheck: *W,NEQPRM (./tb_uart16550_core.v,497|0): Size mismatch between formal 'test_name' and actual '"TX idle after reset...' parameters of function 'check_bit'.
+halcheck: (./tb_uart16550_core.v,183): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_uart16550_core.v,497): Actual parameter '"TX idle after reset...' is of 152 bit(s).
+halcheck: (./tb_uart16550_core.v,497): Actual parameter will be padded with 104 bit(s).
+        $display("");
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,503|0): System task $display in module 'tb_uart16550_core' is ignored.
+        $display("---- TEST 2: TX SERIAL TRANSMISSION ----");
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,504|0): System task $display in module 'tb_uart16550_core' is ignored.
+        check_bit("TX start bit is low",
+|
+halcheck: *W,NEQPRM (./tb_uart16550_core.v,521|0): Size mismatch between formal 'test_name' and actual '"TX start bit is low...' parameters of function 'check_bit'.
+halcheck: (./tb_uart16550_core.v,183): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_uart16550_core.v,521): Actual parameter '"TX start bit is low...' is of 152 bit(s).
+halcheck: (./tb_uart16550_core.v,521): Actual parameter will be padded with 104 bit(s).
+        check_value("TX transmitted data byte",
+|
+halcheck: *W,NEQPRM (./tb_uart16550_core.v,524|0): Size mismatch between formal 'test_name' and actual '"TX transmitted data...' parameters of function 'check_value'.
+halcheck: (./tb_uart16550_core.v,160): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_uart16550_core.v,524): Actual parameter '"TX transmitted data...' is of 192 bit(s).
+halcheck: (./tb_uart16550_core.v,524): Actual parameter will be padded with 64 bit(s).
+        check_bit("TX stop bit is high",
+|
+halcheck: *W,NEQPRM (./tb_uart16550_core.v,529|0): Size mismatch between formal 'test_name' and actual '"TX stop bit is high...' parameters of function 'check_bit'.
+halcheck: (./tb_uart16550_core.v,183): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_uart16550_core.v,529): Actual parameter '"TX stop bit is high...' is of 152 bit(s).
+halcheck: (./tb_uart16550_core.v,529): Actual parameter will be padded with 104 bit(s).
+        $display("");
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,543|0): System task $display in module 'tb_uart16550_core' is ignored.
+        $display("---- TEST 3: RX SERIAL RECEPTION ----");
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,544|0): System task $display in module 'tb_uart16550_core' is ignored.
+        check_bit("RX FIFO becomes non-empty",
+|
+halcheck: *W,NEQPRM (./tb_uart16550_core.v,555|0): Size mismatch between formal 'test_name' and actual '"RX FIFO becomes non...' parameters of function 'check_bit'.
+halcheck: (./tb_uart16550_core.v,183): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_uart16550_core.v,555): Actual parameter '"RX FIFO becomes non...' is of 200 bit(s).
+halcheck: (./tb_uart16550_core.v,555): Actual parameter will be padded with 56 bit(s).
+        check_value("RX FIFO count after one byte",
+|
+halcheck: *W,NEQPRM (./tb_uart16550_core.v,558|0): Size mismatch between formal 'test_name' and actual '"RX FIFO count after...' parameters of function 'check_value'.
+halcheck: (./tb_uart16550_core.v,160): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_uart16550_core.v,558): Actual parameter '"RX FIFO count after...' is of 224 bit(s).
+halcheck: (./tb_uart16550_core.v,558): Actual parameter will be padded with 32 bit(s).
+        rx_read_check("RX received byte 3C",
+|
+halcheck: *W,NEQPRM (./tb_uart16550_core.v,563|0): Size mismatch between formal 'test_name' and actual '"RX received byte 3C...' parameters of function 'rx_read_check'.
+halcheck: (./tb_uart16550_core.v,321): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_uart16550_core.v,563): Actual parameter '"RX received byte 3C...' is of 152 bit(s).
+halcheck: (./tb_uart16550_core.v,563): Actual parameter will be padded with 104 bit(s).
+        repeat (3) @(posedge clk);
+|
+halcheck: *W,SEPLIN (./tb_uart16550_core.v,566|0): Use a separate line for each HDL statement.
+        $display("");
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,574|0): System task $display in module 'tb_uart16550_core' is ignored.
+        $display("---- TEST 4: INTERNAL LOOPBACK ----");
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,575|0): System task $display in module 'tb_uart16550_core' is ignored.
+        check_bit("External TXD high in loopback",
+|
+halcheck: *W,NEQPRM (./tb_uart16550_core.v,582|0): Size mismatch between formal 'test_name' and actual '"External TXD high i...' parameters of function 'check_bit'.
+halcheck: (./tb_uart16550_core.v,183): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_uart16550_core.v,582): Actual parameter '"External TXD high i...' is of 232 bit(s).
+halcheck: (./tb_uart16550_core.v,582): Actual parameter will be padded with 24 bit(s).
+        check_value("Loopback RX FIFO count",
+|
+halcheck: *W,NEQPRM (./tb_uart16550_core.v,591|0): Size mismatch between formal 'test_name' and actual '"Loopback RX FIFO co...' parameters of function 'check_value'.
+halcheck: (./tb_uart16550_core.v,160): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_uart16550_core.v,591): Actual parameter '"Loopback RX FIFO co...' is of 176 bit(s).
+halcheck: (./tb_uart16550_core.v,591): Actual parameter will be padded with 80 bit(s).
+        rx_read_check("Loopback received byte 96",
+|
+halcheck: *W,NEQPRM (./tb_uart16550_core.v,596|0): Size mismatch between formal 'test_name' and actual '"Loopback received b...' parameters of function 'rx_read_check'.
+halcheck: (./tb_uart16550_core.v,321): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_uart16550_core.v,596): Actual parameter '"Loopback received b...' is of 200 bit(s).
+halcheck: (./tb_uart16550_core.v,596): Actual parameter will be padded with 56 bit(s).
+        check_bit("Loopback TX idle",
+|
+halcheck: *W,NEQPRM (./tb_uart16550_core.v,601|0): Size mismatch between formal 'test_name' and actual '"Loopback TX idle"' parameters of function 'check_bit'.
+halcheck: (./tb_uart16550_core.v,183): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_uart16550_core.v,601): Actual parameter '"Loopback TX idle"' is of 128 bit(s).
+halcheck: (./tb_uart16550_core.v,601): Actual parameter will be padded with 128 bit(s).
+        $display("");
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,609|0): System task $display in module 'tb_uart16550_core' is ignored.
+        $display("---- TEST 5: RX FIFO TRIGGER LEVEL ----");
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,610|0): System task $display in module 'tb_uart16550_core' is ignored.
+        check_value("RX FIFO contains two bytes",
+|
+halcheck: *W,NEQPRM (./tb_uart16550_core.v,622|0): Size mismatch between formal 'test_name' and actual '"RX FIFO contains tw...' parameters of function 'check_value'.
+halcheck: (./tb_uart16550_core.v,160): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_uart16550_core.v,622): Actual parameter '"RX FIFO contains tw...' is of 208 bit(s).
+halcheck: (./tb_uart16550_core.v,622): Actual parameter will be padded with 48 bit(s).
+        rx_read_check("RX FIFO first byte",
+|
+halcheck: *W,NEQPRM (./tb_uart16550_core.v,630|0): Size mismatch between formal 'test_name' and actual '"RX FIFO first byte"' parameters of function 'rx_read_check'.
+halcheck: (./tb_uart16550_core.v,321): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_uart16550_core.v,630): Actual parameter '"RX FIFO first byte"' is of 144 bit(s).
+halcheck: (./tb_uart16550_core.v,630): Actual parameter will be padded with 112 bit(s).
+        check_bit("RX trigger deasserted below threshold",
+|
+halcheck: *W,NEQPRM (./tb_uart16550_core.v,633|0): Size mismatch between formal 'test_name' and actual '"RX trigger deassert...' parameters of function 'check_bit'.
+halcheck: (./tb_uart16550_core.v,183): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_uart16550_core.v,633): Actual parameter '"RX trigger deassert...' is of 296 bit(s).
+halcheck: (./tb_uart16550_core.v,633): 40 most significant bit(s) of the actual parameter will be lost.
+        rx_read_check("RX FIFO second byte",
+|
+halcheck: *W,NEQPRM (./tb_uart16550_core.v,636|0): Size mismatch between formal 'test_name' and actual '"RX FIFO second byte...' parameters of function 'rx_read_check'.
+halcheck: (./tb_uart16550_core.v,321): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_uart16550_core.v,636): Actual parameter '"RX FIFO second byte...' is of 152 bit(s).
+halcheck: (./tb_uart16550_core.v,636): Actual parameter will be padded with 104 bit(s).
+        check_bit("RX FIFO empty after two reads",
+|
+halcheck: *W,NEQPRM (./tb_uart16550_core.v,639|0): Size mismatch between formal 'test_name' and actual '"RX FIFO empty after...' parameters of function 'check_bit'.
+halcheck: (./tb_uart16550_core.v,183): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_uart16550_core.v,639): Actual parameter '"RX FIFO empty after...' is of 232 bit(s).
+halcheck: (./tb_uart16550_core.v,639): Actual parameter will be padded with 24 bit(s).
+        $display("");
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,645|0): System task $display in module 'tb_uart16550_core' is ignored.
+        $display("---- TEST 6: RX FIFO RESET ----");
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,646|0): System task $display in module 'tb_uart16550_core' is ignored.
+        check_bit("RX FIFO contains data before reset",
+|
+halcheck: *W,NEQPRM (./tb_uart16550_core.v,653|0): Size mismatch between formal 'test_name' and actual '"RX FIFO contains da...' parameters of function 'check_bit'.
+halcheck: (./tb_uart16550_core.v,183): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_uart16550_core.v,653): Actual parameter '"RX FIFO contains da...' is of 272 bit(s).
+halcheck: (./tb_uart16550_core.v,653): 16 most significant bit(s) of the actual parameter will be lost.
+        repeat (3) @(posedge clk);
+|
+halcheck: *W,SEPLIN (./tb_uart16550_core.v,662|0): Use a separate line for each HDL statement.
+        check_bit("RX FIFO empty after reset pulse",
+|
+halcheck: *W,NEQPRM (./tb_uart16550_core.v,664|0): Size mismatch between formal 'test_name' and actual '"RX FIFO empty after...' parameters of function 'check_bit'.
+halcheck: (./tb_uart16550_core.v,183): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_uart16550_core.v,664): Actual parameter '"RX FIFO empty after...' is of 248 bit(s).
+halcheck: (./tb_uart16550_core.v,664): Actual parameter will be padded with 8 bit(s).
+        check_value("RX FIFO count cleared",
+|
+halcheck: *W,NEQPRM (./tb_uart16550_core.v,667|0): Size mismatch between formal 'test_name' and actual '"RX FIFO count clear...' parameters of function 'check_value'.
+halcheck: (./tb_uart16550_core.v,160): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_uart16550_core.v,667): Actual parameter '"RX FIFO count clear...' is of 168 bit(s).
+halcheck: (./tb_uart16550_core.v,667): Actual parameter will be padded with 88 bit(s).
+        $display("");
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,675|0): System task $display in module 'tb_uart16550_core' is ignored.
+        $display("---- TEST 7: TX FIFO RESET ----");
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,676|0): System task $display in module 'tb_uart16550_core' is ignored.
+        check_value("TX FIFO count before reset",
+|
+halcheck: *W,NEQPRM (./tb_uart16550_core.v,687|0): Size mismatch between formal 'test_name' and actual '"TX FIFO count befor...' parameters of function 'check_value'.
+halcheck: (./tb_uart16550_core.v,160): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_uart16550_core.v,687): Actual parameter '"TX FIFO count befor...' is of 208 bit(s).
+halcheck: (./tb_uart16550_core.v,687): Actual parameter will be padded with 48 bit(s).
+        repeat (3) @(posedge clk);
+|
+halcheck: *W,SEPLIN (./tb_uart16550_core.v,698|0): Use a separate line for each HDL statement.
+        check_bit("TX FIFO empty after reset pulse",
+|
+halcheck: *W,NEQPRM (./tb_uart16550_core.v,700|0): Size mismatch between formal 'test_name' and actual '"TX FIFO empty after...' parameters of function 'check_bit'.
+halcheck: (./tb_uart16550_core.v,183): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_uart16550_core.v,700): Actual parameter '"TX FIFO empty after...' is of 248 bit(s).
+halcheck: (./tb_uart16550_core.v,700): Actual parameter will be padded with 8 bit(s).
+        check_value("TX FIFO count cleared",
+|
+halcheck: *W,NEQPRM (./tb_uart16550_core.v,703|0): Size mismatch between formal 'test_name' and actual '"TX FIFO count clear...' parameters of function 'check_value'.
+halcheck: (./tb_uart16550_core.v,160): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_uart16550_core.v,703): Actual parameter '"TX FIFO count clear...' is of 168 bit(s).
+halcheck: (./tb_uart16550_core.v,703): Actual parameter will be padded with 88 bit(s).
+        $display("");
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,711|0): System task $display in module 'tb_uart16550_core' is ignored.
+        $display("---- TEST 8: RX ERROR OUTPUTS ----");
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,712|0): System task $display in module 'tb_uart16550_core' is ignored.
+        check_bit("No parity error for normal 8N1 frame",
+|
+halcheck: *W,NEQPRM (./tb_uart16550_core.v,720|0): Size mismatch between formal 'test_name' and actual '"No parity error for...' parameters of function 'check_bit'.
+halcheck: (./tb_uart16550_core.v,183): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_uart16550_core.v,720): Actual parameter '"No parity error for...' is of 288 bit(s).
+halcheck: (./tb_uart16550_core.v,720): 32 most significant bit(s) of the actual parameter will be lost.
+        check_bit("No framing error for normal 8N1 frame",
+|
+halcheck: *W,NEQPRM (./tb_uart16550_core.v,723|0): Size mismatch between formal 'test_name' and actual '"No framing error fo...' parameters of function 'check_bit'.
+halcheck: (./tb_uart16550_core.v,183): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_uart16550_core.v,723): Actual parameter '"No framing error fo...' is of 296 bit(s).
+halcheck: (./tb_uart16550_core.v,723): 40 most significant bit(s) of the actual parameter will be lost.
+        check_bit("No break detected for normal 8N1 frame",
+|
+halcheck: *W,NEQPRM (./tb_uart16550_core.v,726|0): Size mismatch between formal 'test_name' and actual '"No break detected f...' parameters of function 'check_bit'.
+halcheck: (./tb_uart16550_core.v,183): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_uart16550_core.v,726): Actual parameter '"No break detected f...' is of 304 bit(s).
+halcheck: (./tb_uart16550_core.v,726): 48 most significant bit(s) of the actual parameter will be lost.
+        check_bit("No overrun for normal RX frame",
+|
+halcheck: *W,NEQPRM (./tb_uart16550_core.v,729|0): Size mismatch between formal 'test_name' and actual '"No overrun for norm...' parameters of function 'check_bit'.
+halcheck: (./tb_uart16550_core.v,183): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_uart16550_core.v,729): Actual parameter '"No overrun for norm...' is of 240 bit(s).
+halcheck: (./tb_uart16550_core.v,729): Actual parameter will be padded with 16 bit(s).
+        rx_read_check("RX normal frame data",
+|
+halcheck: *W,NEQPRM (./tb_uart16550_core.v,732|0): Size mismatch between formal 'test_name' and actual '"RX normal frame dat...' parameters of function 'rx_read_check'.
+halcheck: (./tb_uart16550_core.v,321): Formal parameter 'test_name' is of 256 bit(s).
+halcheck: (./tb_uart16550_core.v,732): Actual parameter '"RX normal frame dat...' is of 160 bit(s).
+halcheck: (./tb_uart16550_core.v,732): Actual parameter will be padded with 96 bit(s).
+        repeat (5) @(posedge clk);
+|
+halcheck: *W,SEPLIN (./tb_uart16550_core.v,738|0): Use a separate line for each HDL statement.
+        $display("");
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,740|0): System task $display in module 'tb_uart16550_core' is ignored.
+        $display("====================================================");
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,741|0): System task $display in module 'tb_uart16550_core' is ignored.
+        $display("          UART16550 CORE TEST SUMMARY");
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,742|0): System task $display in module 'tb_uart16550_core' is ignored.
+        $display("====================================================");
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,743|0): System task $display in module 'tb_uart16550_core' is ignored.
+        $display("Total tests  : %0d", total_tests);
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,744|0): System task $display in module 'tb_uart16550_core' is ignored.
+        $display("Passed tests : %0d", passed_tests);
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,745|0): System task $display in module 'tb_uart16550_core' is ignored.
+        $display("Failed tests : %0d", failed_tests);
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,746|0): System task $display in module 'tb_uart16550_core' is ignored.
+        $display("====================================================");
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,747|0): System task $display in module 'tb_uart16550_core' is ignored.
+        if (failed_tests == 0)
+|
+halcheck: *W,NBGEND (./tb_uart16550_core.v,749|0): Missing begin/end statement in the 'if' block.
+            $display("              ALL TESTS PASSED");
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,750|0): System task $display in module 'tb_uart16550_core' is ignored.
+            $display("              TEST FAILED");
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,752|0): System task $display in module 'tb_uart16550_core' is ignored.
+        $display("====================================================");
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,754|0): System task $display in module 'tb_uart16550_core' is ignored.
+        $finish;
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,756|0): System task $finish in module 'tb_uart16550_core' is ignored.
+    initial begin
+|
+halcheck: *W,NOBLKN (./tb_uart16550_core.v,762|0): Each block should be labeled with a meaningful name.
+        #50000000;
+|
+halcheck: *W,EMPSTM (./tb_uart16550_core.v,763|0): Module 'tb_uart16550_core' contains an empty statement.
+        $display("");
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,765|0): System task $display in module 'tb_uart16550_core' is ignored.
+        $display("[FATAL] Simulation timeout!");
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,766|0): System task $display in module 'tb_uart16550_core' is ignored.
+        $display("Total tests  : %0d", total_tests);
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,767|0): System task $display in module 'tb_uart16550_core' is ignored.
+        $display("Passed tests : %0d", passed_tests);
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,768|0): System task $display in module 'tb_uart16550_core' is ignored.
+        $display("Failed tests : %0d", failed_tests);
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,769|0): System task $display in module 'tb_uart16550_core' is ignored.
+        $finish;
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,771|0): System task $finish in module 'tb_uart16550_core' is ignored.
+        input [255:0] test_name;
+|
+halcheck: *W,STYVAL (./tb_uart16550_core.v,160|0): Numeric value '255' used for identifier 'test_name'. Use constants to avoid portability issues.
+        input [31:0] actual;
+|
+halcheck: *W,STYVAL (./tb_uart16550_core.v,161|0): Numeric value '31' used for identifier 'actual'. Use constants to avoid portability issues.
+        input [31:0] expected;
+|
+halcheck: *W,STYVAL (./tb_uart16550_core.v,162|0): Numeric value '31' used for identifier 'expected'. Use constants to avoid portability issues.
+        input [31:0] mask;
+|
+halcheck: *W,STYVAL (./tb_uart16550_core.v,163|0): Numeric value '31' used for identifier 'mask'. Use constants to avoid portability issues.
+            if ((actual & mask) === (expected & mask)) begin
+|
+halcheck: *W,LRGOPR (./tb_uart16550_core.v,167|0): Arithmetic or relational operation performed on large operands in module/design-unit tb_uart16550_core.
+            if ((actual & mask) === (expected & mask)) begin
+|
+halcheck: *E,METAEQ (./tb_uart16550_core.v,167|0): In module 'tb_uart16550_core', the === comparison operator is not supported.
+                $display("[PASS] %0s | Actual=0x%08h Expected=0x%08h",
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,170|0): System task $display in module 'tb_uart16550_core' is ignored.
+                $display("[FAIL] %0s | Actual=0x%08h Expected=0x%08h",
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,176|0): System task $display in module 'tb_uart16550_core' is ignored.
+            total_tests = total_tests + 1;
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,165|0): Task 'check_value' in module 'tb_uart16550_core' assigns a value to global variable 'total_tests'.
+            total_tests = total_tests + 1;
+|
+halcheck: *W,TUSEGV (./tb_uart16550_core.v,165|0): Task 'check_value' in module 'tb_uart16550_core' uses global variable 'total_tests'.
+                passed_tests = passed_tests + 1;
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,168|0): Task 'check_value' in module 'tb_uart16550_core' assigns a value to global variable 'passed_tests'.
+                passed_tests = passed_tests + 1;
+|
+halcheck: *W,TUSEGV (./tb_uart16550_core.v,168|0): Task 'check_value' in module 'tb_uart16550_core' uses global variable 'passed_tests'.
+                failed_tests = failed_tests + 1;
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,174|0): Task 'check_value' in module 'tb_uart16550_core' assigns a value to global variable 'failed_tests'.
+                failed_tests = failed_tests + 1;
+|
+halcheck: *W,TUSEGV (./tb_uart16550_core.v,174|0): Task 'check_value' in module 'tb_uart16550_core' uses global variable 'failed_tests'.
+        input [255:0] test_name;
+|
+halcheck: *W,STYVAL (./tb_uart16550_core.v,183|0): Numeric value '255' used for identifier 'test_name'. Use constants to avoid portability issues.
+            if (actual === expected) begin
+|
+halcheck: *E,METAEQ (./tb_uart16550_core.v,189|0): In module 'tb_uart16550_core', the === comparison operator is not supported.
+                $display("[PASS] %0s | Actual=%b Expected=%b",
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,192|0): System task $display in module 'tb_uart16550_core' is ignored.
+                $display("[FAIL] %0s | Actual=%b Expected=%b",
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,198|0): System task $display in module 'tb_uart16550_core' is ignored.
+            total_tests = total_tests + 1;
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,187|0): Task 'check_bit' in module 'tb_uart16550_core' assigns a value to global variable 'total_tests'.
+            total_tests = total_tests + 1;
+|
+halcheck: *W,TUSEGV (./tb_uart16550_core.v,187|0): Task 'check_bit' in module 'tb_uart16550_core' uses global variable 'total_tests'.
+                passed_tests = passed_tests + 1;
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,190|0): Task 'check_bit' in module 'tb_uart16550_core' assigns a value to global variable 'passed_tests'.
+                passed_tests = passed_tests + 1;
+|
+halcheck: *W,TUSEGV (./tb_uart16550_core.v,190|0): Task 'check_bit' in module 'tb_uart16550_core' uses global variable 'passed_tests'.
+                failed_tests = failed_tests + 1;
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,196|0): Task 'check_bit' in module 'tb_uart16550_core' assigns a value to global variable 'failed_tests'.
+                failed_tests = failed_tests + 1;
+|
+halcheck: *W,TUSEGV (./tb_uart16550_core.v,196|0): Task 'check_bit' in module 'tb_uart16550_core' uses global variable 'failed_tests'.
+                @(posedge DUT.baud_tick_x16);
+|
+halcheck: *E,TCLKED (./tb_uart16550_core.v,215|0): Posedge of signal 'baud_tick_x16' used in task 'wait_x16_ticks'.
+                @(posedge DUT.baud_tick_x16);
+|
+halcheck: *W,TUSEGV (./tb_uart16550_core.v,215|0): Task 'wait_x16_ticks' in module 'tb_uart16550_core' uses global variable 'baud_tick_x16'.
+            repeat (5) @(posedge clk);
+|
+halcheck: *W,SEPLIN (./tb_uart16550_core.v,250|0): Use a separate line for each HDL statement.
+            repeat (5) @(posedge clk);
+|
+halcheck: *W,SEPLIN (./tb_uart16550_core.v,255|0): Use a separate line for each HDL statement.
+            @(negedge clk);
+|
+halcheck: *E,TCLKED (./tb_uart16550_core.v,224|0): Negedge of signal 'clk' used in task 'apply_reset'.
+            @(negedge clk);
+|
+halcheck: *W,TUSEGV (./tb_uart16550_core.v,224|0): Task 'apply_reset' in module 'tb_uart16550_core' uses global variable 'clk'.
+            rst_n = 1'b0;
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,226|0): Task 'apply_reset' in module 'tb_uart16550_core' assigns a value to global variable 'rst_n'.
+            divisor          = 16'd1;
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,228|0): Task 'apply_reset' in module 'tb_uart16550_core' assigns a value to global variable 'divisor'.
+            word_len         = 2'b11;  // 8 data bits
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,230|0): Task 'apply_reset' in module 'tb_uart16550_core' assigns a value to global variable 'word_len'.
+            stop_bits2       = 1'b0;   // 1 stop bit
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,231|0): Task 'apply_reset' in module 'tb_uart16550_core' assigns a value to global variable 'stop_bits2'.
+            parity_en        = 1'b0;
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,232|0): Task 'apply_reset' in module 'tb_uart16550_core' assigns a value to global variable 'parity_en'.
+            parity_even      = 1'b0;
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,233|0): Task 'apply_reset' in module 'tb_uart16550_core' assigns a value to global variable 'parity_even'.
+            parity_stick     = 1'b0;
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,234|0): Task 'apply_reset' in module 'tb_uart16550_core' assigns a value to global variable 'parity_stick'.
+            break_ctrl       = 1'b0;
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,235|0): Task 'apply_reset' in module 'tb_uart16550_core' assigns a value to global variable 'break_ctrl'.
+            loopback_en      = 1'b0;
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,237|0): Task 'apply_reset' in module 'tb_uart16550_core' assigns a value to global variable 'loopback_en'.
+            tx_fifo_reset    = 1'b0;
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,239|0): Task 'apply_reset' in module 'tb_uart16550_core' assigns a value to global variable 'tx_fifo_reset'.
+            rx_fifo_reset    = 1'b0;
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,240|0): Task 'apply_reset' in module 'tb_uart16550_core' assigns a value to global variable 'rx_fifo_reset'.
+            rx_trigger_level = 5'd1;
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,241|0): Task 'apply_reset' in module 'tb_uart16550_core' assigns a value to global variable 'rx_trigger_level'.
+            tx_wr_data       = 8'h00;
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,243|0): Task 'apply_reset' in module 'tb_uart16550_core' assigns a value to global variable 'tx_wr_data'.
+            tx_wr_en         = 1'b0;
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,244|0): Task 'apply_reset' in module 'tb_uart16550_core' assigns a value to global variable 'tx_wr_en'.
+            rx_rd_en         = 1'b0;
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,246|0): Task 'apply_reset' in module 'tb_uart16550_core' assigns a value to global variable 'rx_rd_en'.
+            uart_rxd         = 1'b1;
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,248|0): Task 'apply_reset' in module 'tb_uart16550_core' assigns a value to global variable 'uart_rxd'.
+            repeat (5) @(posedge clk);
+|
+halcheck: *E,TCLKED (./tb_uart16550_core.v,250|0): Posedge of signal 'clk' used in task 'apply_reset'.
+            repeat (5) @(posedge clk);
+|
+halcheck: *W,TUSEGV (./tb_uart16550_core.v,250|0): Task 'apply_reset' in module 'tb_uart16550_core' uses global variable 'clk'.
+            @(negedge clk);
+|
+halcheck: *E,TCLKED (./tb_uart16550_core.v,252|0): Negedge of signal 'clk' used in task 'apply_reset'.
+            @(negedge clk);
+|
+halcheck: *W,TUSEGV (./tb_uart16550_core.v,252|0): Task 'apply_reset' in module 'tb_uart16550_core' uses global variable 'clk'.
+            rst_n = 1'b1;
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,253|0): Task 'apply_reset' in module 'tb_uart16550_core' assigns a value to global variable 'rst_n'.
+            repeat (5) @(posedge clk);
+|
+halcheck: *E,TCLKED (./tb_uart16550_core.v,255|0): Posedge of signal 'clk' used in task 'apply_reset'.
+            repeat (5) @(posedge clk);
+|
+halcheck: *W,TUSEGV (./tb_uart16550_core.v,255|0): Task 'apply_reset' in module 'tb_uart16550_core' uses global variable 'clk'.
+        input [7:0] data;
+|
+halcheck: *W,STYVAL (./tb_uart16550_core.v,263|0): Numeric value '7' used for identifier 'data'. Use constants to avoid portability issues.
+            @(negedge clk);
+|
+halcheck: *E,TCLKED (./tb_uart16550_core.v,265|0): Negedge of signal 'clk' used in task 'tx_write_byte'.
+            @(negedge clk);
+|
+halcheck: *W,TUSEGV (./tb_uart16550_core.v,265|0): Task 'tx_write_byte' in module 'tb_uart16550_core' uses global variable 'clk'.
+            tx_wr_data = data;
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,267|0): Task 'tx_write_byte' in module 'tb_uart16550_core' assigns a value to global variable 'tx_wr_data'.
+            tx_wr_en   = 1'b1;
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,268|0): Task 'tx_write_byte' in module 'tb_uart16550_core' assigns a value to global variable 'tx_wr_en'.
+            @(negedge clk);
+|
+halcheck: *E,TCLKED (./tb_uart16550_core.v,270|0): Negedge of signal 'clk' used in task 'tx_write_byte'.
+            @(negedge clk);
+|
+halcheck: *W,TUSEGV (./tb_uart16550_core.v,270|0): Task 'tx_write_byte' in module 'tb_uart16550_core' uses global variable 'clk'.
+            tx_wr_en   = 1'b0;
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,272|0): Task 'tx_write_byte' in module 'tb_uart16550_core' assigns a value to global variable 'tx_wr_en'.
+            tx_wr_data = 8'h00;
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,273|0): Task 'tx_write_byte' in module 'tb_uart16550_core' assigns a value to global variable 'tx_wr_data'.
+        input [7:0] data;
+|
+halcheck: *W,STYVAL (./tb_uart16550_core.v,288|0): Numeric value '7' used for identifier 'data'. Use constants to avoid portability issues.
+            uart_rxd = 1'b1;
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,292|0): Task 'send_rx_byte' in module 'tb_uart16550_core' assigns a value to global variable 'uart_rxd'.
+            uart_rxd = 1'b0;
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,296|0): Task 'send_rx_byte' in module 'tb_uart16550_core' assigns a value to global variable 'uart_rxd'.
+                uart_rxd = data[bit_number];
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,304|0): Task 'send_rx_byte' in module 'tb_uart16550_core' assigns a value to global variable 'uart_rxd'.
+            uart_rxd = 1'b1;
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,309|0): Task 'send_rx_byte' in module 'tb_uart16550_core' assigns a value to global variable 'uart_rxd'.
+        input [255:0] test_name;
+|
+halcheck: *W,STYVAL (./tb_uart16550_core.v,321|0): Numeric value '255' used for identifier 'test_name'. Use constants to avoid portability issues.
+        input [7:0] expected_data;
+|
+halcheck: *W,STYVAL (./tb_uart16550_core.v,322|0): Numeric value '7' used for identifier 'expected_data'. Use constants to avoid portability issues.
+            if (rx_fifo_empty === 1'b1) begin
+|
+halcheck: *E,METAEQ (./tb_uart16550_core.v,324|0): In module 'tb_uart16550_core', the === comparison operator is not supported.
+                $display("[FAIL] %0s | RX FIFO is empty",
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,328|0): System task $display in module 'tb_uart16550_core' is ignored.
+            if (rx_fifo_empty === 1'b1) begin
+|
+halcheck: *W,TUSEGV (./tb_uart16550_core.v,324|0): Task 'rx_read_check' in module 'tb_uart16550_core' uses global variable 'rx_fifo_empty'.
+                total_tests = total_tests + 1;
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,325|0): Task 'rx_read_check' in module 'tb_uart16550_core' assigns a value to global variable 'total_tests'.
+                total_tests = total_tests + 1;
+|
+halcheck: *W,TUSEGV (./tb_uart16550_core.v,325|0): Task 'rx_read_check' in module 'tb_uart16550_core' uses global variable 'total_tests'.
+                failed_tests = failed_tests + 1;
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,326|0): Task 'rx_read_check' in module 'tb_uart16550_core' assigns a value to global variable 'failed_tests'.
+                failed_tests = failed_tests + 1;
+|
+halcheck: *W,TUSEGV (./tb_uart16550_core.v,326|0): Task 'rx_read_check' in module 'tb_uart16550_core' uses global variable 'failed_tests'.
+                check_value(test_name,
+|
+halcheck: *W,TUSEGV (./tb_uart16550_core.v,332|0): Task 'rx_read_check' in module 'tb_uart16550_core' uses global variable 'rx_rd_data'.
+                @(negedge clk);
+|
+halcheck: *E,TCLKED (./tb_uart16550_core.v,337|0): Negedge of signal 'clk' used in task 'rx_read_check'.
+                @(negedge clk);
+|
+halcheck: *W,TUSEGV (./tb_uart16550_core.v,337|0): Task 'rx_read_check' in module 'tb_uart16550_core' uses global variable 'clk'.
+                rx_rd_en = 1'b1;
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,338|0): Task 'rx_read_check' in module 'tb_uart16550_core' assigns a value to global variable 'rx_rd_en'.
+                @(negedge clk);
+|
+halcheck: *E,TCLKED (./tb_uart16550_core.v,340|0): Negedge of signal 'clk' used in task 'rx_read_check'.
+                @(negedge clk);
+|
+halcheck: *W,TUSEGV (./tb_uart16550_core.v,340|0): Task 'rx_read_check' in module 'tb_uart16550_core' uses global variable 'clk'.
+                rx_rd_en = 1'b0;
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,341|0): Task 'rx_read_check' in module 'tb_uart16550_core' assigns a value to global variable 'rx_rd_en'.
+            while ((rx_fifo_empty !== 1'b0) && count < 100000) begin
+|
+halcheck: *W,MXUANS (./tb_uart16550_core.v,354|0): Expression '(rx_fifo_empty !...' in module/design-unit tb_uart16550_core has both signed and unsigned variables/constants.
+halcheck: (./tb_uart16550_core.v,354): Variable 'count' is signed.
+halcheck: (./tb_uart16550_core.v,354): Constant '1'b0' is unsigned.
+halcheck: (./tb_uart16550_core.v,354): Variable 'rx_fifo_empty' is unsigned.
+            while ((rx_fifo_empty !== 1'b0) && count < 100000) begin
+|
+halcheck: *E,METAEQ (./tb_uart16550_core.v,354|0): In module 'tb_uart16550_core', the !== comparison operator is not supported.
+                $display("[FAIL] Timeout waiting for RX FIFO data");
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,360|0): System task $display in module 'tb_uart16550_core' is ignored.
+            while ((rx_fifo_empty !== 1'b0) && count < 100000) begin
+|
+halcheck: *W,TUSEGV (./tb_uart16550_core.v,354|0): Task 'wait_rx_data' in module 'tb_uart16550_core' uses global variable 'rx_fifo_empty'.
+                @(posedge clk);
+|
+halcheck: *E,TCLKED (./tb_uart16550_core.v,355|0): Posedge of signal 'clk' used in task 'wait_rx_data'.
+                @(posedge clk);
+|
+halcheck: *W,TUSEGV (./tb_uart16550_core.v,355|0): Task 'wait_rx_data' in module 'tb_uart16550_core' uses global variable 'clk'.
+                total_tests = total_tests + 1;
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,361|0): Task 'wait_rx_data' in module 'tb_uart16550_core' assigns a value to global variable 'total_tests'.
+                total_tests = total_tests + 1;
+|
+halcheck: *W,TUSEGV (./tb_uart16550_core.v,361|0): Task 'wait_rx_data' in module 'tb_uart16550_core' uses global variable 'total_tests'.
+                failed_tests = failed_tests + 1;
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,362|0): Task 'wait_rx_data' in module 'tb_uart16550_core' assigns a value to global variable 'failed_tests'.
+                failed_tests = failed_tests + 1;
+|
+halcheck: *W,TUSEGV (./tb_uart16550_core.v,362|0): Task 'wait_rx_data' in module 'tb_uart16550_core' uses global variable 'failed_tests'.
+        output [7:0] data;
+|
+halcheck: *W,STYVAL (./tb_uart16550_core.v,374|0): Numeric value '7' used for identifier 'data'. Use constants to avoid portability issues.
+            @(negedge uart_txd);
+|
+halcheck: *E,TCLKED (./tb_uart16550_core.v,383|0): Negedge of signal 'uart_txd' used in task 'decode_tx_frame'.
+            @(negedge uart_txd);
+|
+halcheck: *W,TUSEGV (./tb_uart16550_core.v,383|0): Task 'decode_tx_frame' in module 'tb_uart16550_core' uses global variable 'uart_txd'.
+            start_value = uart_txd;
+|
+halcheck: *W,TUSEGV (./tb_uart16550_core.v,387|0): Task 'decode_tx_frame' in module 'tb_uart16550_core' uses global variable 'uart_txd'.
+                data[bit_number] = uart_txd;
+|
+halcheck: *W,TUSEGV (./tb_uart16550_core.v,395|0): Task 'decode_tx_frame' in module 'tb_uart16550_core' uses global variable 'uart_txd'.
+            stop_value = uart_txd;
+|
+halcheck: *W,TUSEGV (./tb_uart16550_core.v,400|0): Task 'decode_tx_frame' in module 'tb_uart16550_core' uses global variable 'uart_txd'.
+            while ((tx_idle_line !== 1'b1) && count < 100000) begin
+|
+halcheck: *W,MXUANS (./tb_uart16550_core.v,412|0): Expression '(tx_idle_line !=...' in module/design-unit tb_uart16550_core has both signed and unsigned variables/constants.
+halcheck: (./tb_uart16550_core.v,412): Variable 'count' is signed.
+halcheck: (./tb_uart16550_core.v,412): Constant '1'b1' is unsigned.
+halcheck: (./tb_uart16550_core.v,412): Variable 'tx_idle_line' is unsigned.
+            while ((tx_idle_line !== 1'b1) && count < 100000) begin
+|
+halcheck: *E,METAEQ (./tb_uart16550_core.v,412|0): In module 'tb_uart16550_core', the !== comparison operator is not supported.
+                $display("[FAIL] Timeout waiting for TX idle");
+|
+halcheck: *W,BADSYS (./tb_uart16550_core.v,418|0): System task $display in module 'tb_uart16550_core' is ignored.
+            while ((tx_idle_line !== 1'b1) && count < 100000) begin
+|
+halcheck: *W,TUSEGV (./tb_uart16550_core.v,412|0): Task 'wait_tx_idle' in module 'tb_uart16550_core' uses global variable 'tx_idle_line'.
+                @(posedge clk);
+|
+halcheck: *E,TCLKED (./tb_uart16550_core.v,413|0): Posedge of signal 'clk' used in task 'wait_tx_idle'.
+                @(posedge clk);
+|
+halcheck: *W,TUSEGV (./tb_uart16550_core.v,413|0): Task 'wait_tx_idle' in module 'tb_uart16550_core' uses global variable 'clk'.
+                total_tests = total_tests + 1;
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,419|0): Task 'wait_tx_idle' in module 'tb_uart16550_core' assigns a value to global variable 'total_tests'.
+                total_tests = total_tests + 1;
+|
+halcheck: *W,TUSEGV (./tb_uart16550_core.v,419|0): Task 'wait_tx_idle' in module 'tb_uart16550_core' uses global variable 'total_tests'.
+                failed_tests = failed_tests + 1;
+|
+halcheck: *W,TSETGV (./tb_uart16550_core.v,420|0): Task 'wait_tx_idle' in module 'tb_uart16550_core' assigns a value to global variable 'failed_tests'.
+                failed_tests = failed_tests + 1;
+|
+halcheck: *W,TUSEGV (./tb_uart16550_core.v,420|0): Task 'wait_tx_idle' in module 'tb_uart16550_core' uses global variable 'failed_tests'.
+    ) DUT (
+|
+halcheck: *W,LCVARN (./tb_uart16550_core.v,97|0): Module instance name 'DUT' uses uppercase characters.
+    ) DUT (
+|
+halcheck: *N,IDLENG (./tb_uart16550_core.v,97|0): Identifier name 'DUT' is not of appropriate length (4 to 16 characters).
+`timescale 1ns/1ps
+|
+halcheck: *N,CDNOTE (./uart16550_core.v,9|0): The compiler directive '`timescale' is used in the RTL.
+    // ---------------- per-byte RX error pulses (tag the byte just pushed) ----------------
+|
+halcheck: *W,MAXLEN (./uart16550_core.v,51|0): The HDL source line is 92 characters, which exceeds the recommended length of 80 characters.
+    output wire         rx_overrun_error,  // fifo was full when a new byte completed
+|
+halcheck: *W,MAXLEN (./uart16550_core.v,55|0): The HDL source line is 85 characters, which exceeds the recommended length of 80 characters.
+module uart16550_core #(
+|
+halcheck: *N,PRTCNT (./uart16550_core.v,10|0): Module/Entity 'uart16550_core' contains '31' ports.
+halcheck: (./uart16550_core.v,10): Number of Input ports: 17.
+halcheck: (./uart16550_core.v,10): Number of Output ports: 14.
+    sync_fifo #(.WIDTH(8), .DEPTH(FIFO_DEPTH)) u_tx_fifo (
+|
+halcheck: *W,UNCONN (./uart16550_core.v,79|0): Output port 'at_or_above_trigger' defined in design-unit 'sync_fifo' is not connected in its instance 'u_tx_fifo'.
+        .trigger_level  (5'd1),
+|
+halcheck: *W,IPRTEX (./uart16550_core.v,89|0): A constant is used in a port expression.
+    uart_tx_engine u_tx_engine (
+|
+halcheck: *W,UNCONN (./uart16550_core.v,94|0): Output port 'tx_busy' defined in design-unit 'uart_tx_engine' is not connected in its instance 'u_tx_engine'.
+        .wr_en          (rx_fifo_wr_en & !rx_fifo_full),
+|
+halcheck: *W,EXPIPC (./uart16550_core.v,147|0): Formal port 'wr_en' of instance 'u_rx_fifo' is connected to an expression.
+    input  wire [15:0] divisor,
+|
+halcheck: *W,STYVAL (./uart16550_core.v,17|0): Numeric value '15' used for identifier 'divisor'. Use constants to avoid portability issues.
+    input  wire [1:0]  word_len,
+|
+halcheck: *W,STYVAL (./uart16550_core.v,20|0): Numeric value '1' used for identifier 'word_len'. Use constants to avoid portability issues.
+    input  wire [4:0]  rx_trigger_level,
+|
+halcheck: *W,STYVAL (./uart16550_core.v,33|0): Numeric value '4' used for identifier 'rx_trigger_level'. Use constants to avoid portability issues.
+    input  wire [7:0]  tx_wr_data,
+|
+halcheck: *W,STYVAL (./uart16550_core.v,36|0): Numeric value '7' used for identifier 'tx_wr_data'. Use constants to avoid portability issues.
+    output wire [4:0]   tx_fifo_count,
+|
+halcheck: *W,STYVAL (./uart16550_core.v,40|0): Numeric value '4' used for identifier 'tx_fifo_count'. Use constants to avoid portability issues.
+    output wire [7:0]  rx_rd_data,
+|
+halcheck: *W,STYVAL (./uart16550_core.v,44|0): Numeric value '7' used for identifier 'rx_rd_data'. Use constants to avoid portability issues.
+    output wire [4:0]   rx_fifo_count,
+|
+halcheck: *W,STYVAL (./uart16550_core.v,48|0): Numeric value '4' used for identifier 'rx_fifo_count'. Use constants to avoid portability issues.
+    wire [7:0] tx_fifo_rd_data;
+|
+halcheck: *W,STYVAL (./uart16550_core.v,75|0): Numeric value '7' used for identifier 'tx_fifo_rd_data'. Use constants to avoid portability issues.
+    wire [7:0] rx_fifo_wr_data;
+|
+halcheck: *W,STYVAL (./uart16550_core.v,121|0): Numeric value '7' used for identifier 'rx_fifo_wr_data'. Use constants to avoid portability issues.
+    parameter integer FIFO_DEPTH = 16
+|
+halcheck: *W,PRMBSE (./uart16550_core.v,11|0): Base not specified for parameter 'FIFO_DEPTH'.
+module uart_baud_gen_dyn (
+|
+halcheck: *N,IDLENG (./uart_baud_gen_dyn.v,9|0): Identifier name 'uart_baud_gen_dyn' is not of appropriate length (4 to 16 characters).
+`timescale 1ns/1ps
+|
+halcheck: *N,CDNOTE (./uart_baud_gen_dyn.v,8|0): The compiler directive '`timescale' is used in the RTL.
+module uart_baud_gen_dyn (
+|
+halcheck: *N,PRTCNT (./uart_baud_gen_dyn.v,9|0): Module/Entity 'uart_baud_gen_dyn' contains '5' ports.
+halcheck: (./uart_baud_gen_dyn.v,9): Number of Input ports: 3.
+halcheck: (./uart_baud_gen_dyn.v,9): Number of Output ports: 2.
+    input  wire [15:0] divisor,       // DLM:DLL, 16-bit divisor latch value
+|
+halcheck: *W,STYVAL (./uart_baud_gen_dyn.v,13|0): Numeric value '15' used for identifier 'divisor'. Use constants to avoid portability issues.
+    wire [15:0] eff_divisor = (divisor == 16'd0) ? 16'd1 : divisor;
+|
+halcheck: *W,STYVAL (./uart_baud_gen_dyn.v,19|0): Numeric value '15' used for identifier 'eff_divisor'. Use constants to avoid portability issues.
+    reg [15:0] div_cnt;
+|
+halcheck: *W,STYVAL (./uart_baud_gen_dyn.v,21|0): Numeric value '15' used for identifier 'div_cnt'. Use constants to avoid portability issues.
+    reg [3:0]  x16_cnt;
+|
+halcheck: *W,STYVAL (./uart_baud_gen_dyn.v,22|0): Numeric value '3' used for identifier 'x16_cnt'. Use constants to avoid portability issues.
+    always @(posedge clk or negedge rst_n) begin
+|
+halcheck: *W,NOBLKN (./uart_baud_gen_dyn.v,24|0): Each block should be labeled with a meaningful name.
+            if (div_cnt >= eff_divisor - 1'b1) begin
+|
+halcheck: *W,PADMSB (./uart_baud_gen_dyn.v,29|0): Constant '1'b1' will be left-padded by 15 '0' bits.
+            if (div_cnt >= eff_divisor - 1'b1) begin
+|
+halcheck: *W,LRGOPR (./uart_baud_gen_dyn.v,29|0): Arithmetic or relational operation performed on large operands in module/design-unit u_baud.
+            if (div_cnt >= eff_divisor - 1'b1) begin
+|
+halcheck: *W,UELOPR (./uart_baud_gen_dyn.v,29|0): Unequal length operand in bit/arithmetic operator MINUS in module/design-unit u_baud.
+halcheck: (./uart_baud_gen_dyn.v,29): LHS operand 'eff_divisor' is 16 bits, RHS operand '1'b1' is 1 bits.
+                div_cnt       <= div_cnt + 1'b1;
+|
+halcheck: *W,POIASG (./uart_baud_gen_dyn.v,33|0): The result of addition operation may lead to a potential overflow in module/design-unit u_baud.
+halcheck: (./uart_baud_gen_dyn.v,33): LHS operand 'div_cnt' is 16 bit(s), RHS operand 'div_cnt + 1'b1' is 17 bit(s).
+halcheck: (./uart_baud_gen_dyn.v,33): Increase the size of LHS by 1 bit(s).
+                div_cnt       <= div_cnt + 1'b1;
+|
+halcheck: *W,PADMSB (./uart_baud_gen_dyn.v,33|0): Constant '1'b1' will be left-padded by 15 '0' bits.
+                div_cnt       <= div_cnt + 1'b1;
+|
+halcheck: *W,LRGOPR (./uart_baud_gen_dyn.v,33|0): Arithmetic or relational operation performed on large operands in module/design-unit u_baud.
+                div_cnt       <= div_cnt + 1'b1;
+|
+halcheck: *W,UELOPR (./uart_baud_gen_dyn.v,33|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit u_baud.
+halcheck: (./uart_baud_gen_dyn.v,33): LHS operand 'div_cnt' is 16 bits, RHS operand '1'b1' is 1 bits.
+    always @(posedge clk or negedge rst_n) begin
+|
+halcheck: *W,NOBLKN (./uart_baud_gen_dyn.v,39|0): Each block should be labeled with a meaningful name.
+                    x16_cnt <= x16_cnt + 1'b1;
+|
+halcheck: *W,POIASG (./uart_baud_gen_dyn.v,50|0): The result of addition operation may lead to a potential overflow in module/design-unit u_baud.
+halcheck: (./uart_baud_gen_dyn.v,50): LHS operand 'x16_cnt' is 4 bit(s), RHS operand 'x16_cnt + 1'b1' is 5 bit(s).
+halcheck: (./uart_baud_gen_dyn.v,50): Increase the size of LHS by 1 bit(s).
+                    x16_cnt <= x16_cnt + 1'b1;
+|
+halcheck: *W,PADMSB (./uart_baud_gen_dyn.v,50|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                    x16_cnt <= x16_cnt + 1'b1;
+|
+halcheck: *W,UELOPR (./uart_baud_gen_dyn.v,50|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit u_baud.
+halcheck: (./uart_baud_gen_dyn.v,50): LHS operand 'x16_cnt' is 4 bits, RHS operand '1'b1' is 1 bits.
+    wire [15:0] eff_divisor = (divisor == 16'd0) ? 16'd1 : divisor;
+|
+halcheck: *W,LRGOPR (./uart_baud_gen_dyn.v,19|0): Arithmetic or relational operation performed on large operands in module/design-unit u_baud.
+`timescale 1ns/1ps
+|
+halcheck: *N,CDNOTE (./sync_fifo.v,7|0): The compiler directive '`timescale' is used in the RTL.
+module sync_fifo #(
+|
+halcheck: *N,PRTCNT (./sync_fifo.v,8|0): Module/Entity 'sync_fifo' contains '12' ports.
+halcheck: (./sync_fifo.v,8): Number of Input ports: 7.
+halcheck: (./sync_fifo.v,8): Number of Output ports: 5.
+    parameter integer DEPTH = 16
+|
+halcheck: *W,PRMBSE (./sync_fifo.v,10|0): Base not specified for parameter 'DEPTH'.
+    always @(posedge clk or negedge rst_n) begin
+|
+halcheck: *W,NOBLKN (./sync_fifo.v,35|0): Each block should be labeled with a meaningful name.
+                wr_ptr      <= wr_ptr + 1'b1;
+|
+halcheck: *W,POIASG (./sync_fifo.v,47|0): The result of addition operation may lead to a potential overflow in module/design-unit u_tx_fifo.
+halcheck: (./sync_fifo.v,47): LHS operand 'wr_ptr' is 4 bit(s), RHS operand 'wr_ptr + 1'b1' is 5 bit(s).
+halcheck: (./sync_fifo.v,47): Increase the size of LHS by 1 bit(s).
+                wr_ptr      <= wr_ptr + 1'b1;
+|
+halcheck: *W,PADMSB (./sync_fifo.v,47|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                wr_ptr      <= wr_ptr + 1'b1;
+|
+halcheck: *W,UELOPR (./sync_fifo.v,47|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit u_tx_fifo.
+halcheck: (./sync_fifo.v,47): LHS operand 'wr_ptr' is 4 bits, RHS operand '1'b1' is 1 bits.
+            if (do_read)
+|
+halcheck: *W,NBGEND (./sync_fifo.v,49|0): Missing begin/end statement in the 'if' block.
+                rd_ptr <= rd_ptr + 1'b1;
+|
+halcheck: *W,POIASG (./sync_fifo.v,50|0): The result of addition operation may lead to a potential overflow in module/design-unit u_tx_fifo.
+halcheck: (./sync_fifo.v,50): LHS operand 'rd_ptr' is 4 bit(s), RHS operand 'rd_ptr + 1'b1' is 5 bit(s).
+halcheck: (./sync_fifo.v,50): Increase the size of LHS by 1 bit(s).
+                rd_ptr <= rd_ptr + 1'b1;
+|
+halcheck: *W,PADMSB (./sync_fifo.v,50|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                rd_ptr <= rd_ptr + 1'b1;
+|
+halcheck: *W,UELOPR (./sync_fifo.v,50|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit u_tx_fifo.
+halcheck: (./sync_fifo.v,50): LHS operand 'rd_ptr' is 4 bits, RHS operand '1'b1' is 1 bits.
+                2'b10: fill_count <= fill_count + 1'b1;
+|
+halcheck: *W,POIASG (./sync_fifo.v,53|0): The result of addition operation may lead to a potential overflow in module/design-unit u_tx_fifo.
+halcheck: (./sync_fifo.v,53): LHS operand 'fill_count' is 5 bit(s), RHS operand 'fill_count + 1'b1' is 6 bit(s).
+halcheck: (./sync_fifo.v,53): Increase the size of LHS by 1 bit(s).
+                2'b10: fill_count <= fill_count + 1'b1;
+|
+halcheck: *W,PADMSB (./sync_fifo.v,53|0): Constant '1'b1' will be left-padded by 4 '0' bits.
+                2'b10: fill_count <= fill_count + 1'b1;
+|
+halcheck: *W,UELOPR (./sync_fifo.v,53|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit u_tx_fifo.
+halcheck: (./sync_fifo.v,53): LHS operand 'fill_count' is 5 bits, RHS operand '1'b1' is 1 bits.
+                2'b01: fill_count <= fill_count - 1'b1;
+|
+halcheck: *W,PADMSB (./sync_fifo.v,54|0): Constant '1'b1' will be left-padded by 4 '0' bits.
+                2'b01: fill_count <= fill_count - 1'b1;
+|
+halcheck: *W,UELOPR (./sync_fifo.v,54|0): Unequal length operand in bit/arithmetic operator MINUS in module/design-unit u_tx_fifo.
+halcheck: (./sync_fifo.v,54): LHS operand 'fill_count' is 5 bits, RHS operand '1'b1' is 1 bits.
+    assign full                = (fill_count == DEPTH);
+|
+halcheck: *W,ULCMPE (./sync_fifo.v,61|0): Unequal length operands in equality operator encountered (padding produces incorrect result) in module/design-unit u_tx_fifo. LHS operand is 5 bits, RHS operand is 32 bits.
+    assign empty               = (fill_count == 0);
+|
+halcheck: *W,ULCMPE (./sync_fifo.v,62|0): Unequal length operands in equality operator encountered (padding produces incorrect result) in module/design-unit u_tx_fifo. LHS operand is 5 bits, RHS operand is 32 bits.
+`timescale 1ns/1ps
+|
+halcheck: *N,CDNOTE (./uart_tx_engine.v,7|0): The compiler directive '`timescale' is used in the RTL.
+    output wire          tx_idle_line  // combined idle status (no frame, no break)
+|
+halcheck: *W,MAXLEN (./uart_tx_engine.v,29|0): The HDL source line is 83 characters, which exceeds the recommended length of 80 characters.
+module uart_tx_engine (
+|
+halcheck: *N,PRTCNT (./uart_tx_engine.v,8|0): Module/Entity 'uart_tx_engine' contains '15' ports.
+halcheck: (./uart_tx_engine.v,8): Number of Input ports: 11.
+halcheck: (./uart_tx_engine.v,8): Number of Output ports: 4.
+    input  wire [1:0] word_len,     // 00=5,01=6,10=7,11=8 data bits
+|
+halcheck: *W,STYVAL (./uart_tx_engine.v,15|0): Numeric value '1' used for identifier 'word_len'. Use constants to avoid portability issues.
+    input  wire [7:0] fifo_rd_data,
+|
+halcheck: *W,STYVAL (./uart_tx_engine.v,23|0): Numeric value '7' used for identifier 'fifo_rd_data'. Use constants to avoid portability issues.
+    wire [7:0] mask = (8'hFF >> (4'd7 - nbits_m1));
+|
+halcheck: *W,STYVAL (./uart_tx_engine.v,57|0): Numeric value '7' used for identifier 'mask'. Use constants to avoid portability issues.
+    reg [2:0] state;
+|
+halcheck: *W,STYVAL (./uart_tx_engine.v,39|0): Numeric value '2' used for identifier 'state'. Use constants to avoid portability issues.
+    reg [3:0] bit_idx;
+|
+halcheck: *W,STYVAL (./uart_tx_engine.v,40|0): Numeric value '3' used for identifier 'bit_idx'. Use constants to avoid portability issues.
+    reg [7:0] shift_reg;
+|
+halcheck: *W,STYVAL (./uart_tx_engine.v,41|0): Numeric value '7' used for identifier 'shift_reg'. Use constants to avoid portability issues.
+    reg [3:0] nbits_m1;     // (data bits - 1)
+|
+halcheck: *W,NUMSUF (./uart_tx_engine.v,42|0): Identifier 'nbits_m1' has a numeric value suffix.
+    reg [3:0] nbits_m1;     // (data bits - 1)
+|
+halcheck: *W,STYVAL (./uart_tx_engine.v,42|0): Numeric value '3' used for identifier 'nbits_m1'. Use constants to avoid portability issues.
+    reg [3:0] period_cnt;   // local per-bit counter, 0..15, reset every new bit
+|
+halcheck: *W,STYVAL (./uart_tx_engine.v,45|0): Numeric value '3' used for identifier 'period_cnt'. Use constants to avoid portability issues.
+    always @(*) begin
+|
+halcheck: *W,NOBLKN (./uart_tx_engine.v,47|0): Each block should be labeled with a meaningful name.
+    always @(*) begin
+|
+halcheck: *W,NOBLKN (./uart_tx_engine.v,60|0): Each block should be labeled with a meaningful name.
+        if (parity_stick)
+|
+halcheck: *W,NBGEND (./uart_tx_engine.v,61|0): Missing begin/end statement in the 'if' block.
+    always @(posedge clk or negedge rst_n) begin
+|
+halcheck: *W,NOBLKN (./uart_tx_engine.v,67|0): Each block should be labeled with a meaningful name.
+                            period_cnt <= period_cnt + 1'b1;
+|
+halcheck: *W,POIASG (./uart_tx_engine.v,107|0): The result of addition operation may lead to a potential overflow in module/design-unit u_tx_engine.
+halcheck: (./uart_tx_engine.v,107): LHS operand 'period_cnt' is 4 bit(s), RHS operand 'period_cnt + 1'b1' is 5 bit(s).
+halcheck: (./uart_tx_engine.v,107): Increase the size of LHS by 1 bit(s).
+                            period_cnt <= period_cnt + 1'b1;
+|
+halcheck: *W,PADMSB (./uart_tx_engine.v,107|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                            period_cnt <= period_cnt + 1'b1;
+|
+halcheck: *W,UELOPR (./uart_tx_engine.v,107|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit u_tx_engine.
+halcheck: (./uart_tx_engine.v,107): LHS operand 'period_cnt' is 4 bits, RHS operand '1'b1' is 1 bits.
+                            if (bit_idx >= nbits_m1) begin
+|
+halcheck: *W,REVROP (./uart_tx_engine.v,118|0): Register 'nbits_m1' is being read/assigned outside the process in which it was assigned using a blocking assignment.
+halcheck: (./uart_tx_engine.v,47): Assigned using blocking assignment in this process.
+                                bit_idx <= bit_idx + 1'b1;
+|
+halcheck: *W,POIASG (./uart_tx_engine.v,121|0): The result of addition operation may lead to a potential overflow in module/design-unit u_tx_engine.
+halcheck: (./uart_tx_engine.v,121): LHS operand 'bit_idx' is 4 bit(s), RHS operand 'bit_idx + 1'b1' is 5 bit(s).
+halcheck: (./uart_tx_engine.v,121): Increase the size of LHS by 1 bit(s).
+                                bit_idx <= bit_idx + 1'b1;
+|
+halcheck: *W,PADMSB (./uart_tx_engine.v,121|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                                bit_idx <= bit_idx + 1'b1;
+|
+halcheck: *W,UELOPR (./uart_tx_engine.v,121|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit u_tx_engine.
+halcheck: (./uart_tx_engine.v,121): LHS operand 'bit_idx' is 4 bits, RHS operand '1'b1' is 1 bits.
+                            period_cnt <= period_cnt + 1'b1;
+|
+halcheck: *W,POIASG (./uart_tx_engine.v,124|0): The result of addition operation may lead to a potential overflow in module/design-unit u_tx_engine.
+halcheck: (./uart_tx_engine.v,124): LHS operand 'period_cnt' is 4 bit(s), RHS operand 'period_cnt + 1'b1' is 5 bit(s).
+halcheck: (./uart_tx_engine.v,124): Increase the size of LHS by 1 bit(s).
+                            period_cnt <= period_cnt + 1'b1;
+|
+halcheck: *W,PADMSB (./uart_tx_engine.v,124|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                            period_cnt <= period_cnt + 1'b1;
+|
+halcheck: *W,UELOPR (./uart_tx_engine.v,124|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit u_tx_engine.
+halcheck: (./uart_tx_engine.v,124): LHS operand 'period_cnt' is 4 bits, RHS operand '1'b1' is 1 bits.
+                            period_cnt <= period_cnt + 1'b1;
+|
+halcheck: *W,POIASG (./uart_tx_engine.v,137|0): The result of addition operation may lead to a potential overflow in module/design-unit u_tx_engine.
+halcheck: (./uart_tx_engine.v,137): LHS operand 'period_cnt' is 4 bit(s), RHS operand 'period_cnt + 1'b1' is 5 bit(s).
+halcheck: (./uart_tx_engine.v,137): Increase the size of LHS by 1 bit(s).
+                            period_cnt <= period_cnt + 1'b1;
+|
+halcheck: *W,PADMSB (./uart_tx_engine.v,137|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                            period_cnt <= period_cnt + 1'b1;
+|
+halcheck: *W,UELOPR (./uart_tx_engine.v,137|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit u_tx_engine.
+halcheck: (./uart_tx_engine.v,137): LHS operand 'period_cnt' is 4 bits, RHS operand '1'b1' is 1 bits.
+                            period_cnt <= period_cnt + 1'b1;
+|
+halcheck: *W,POIASG (./uart_tx_engine.v,150|0): The result of addition operation may lead to a potential overflow in module/design-unit u_tx_engine.
+halcheck: (./uart_tx_engine.v,150): LHS operand 'period_cnt' is 4 bit(s), RHS operand 'period_cnt + 1'b1' is 5 bit(s).
+halcheck: (./uart_tx_engine.v,150): Increase the size of LHS by 1 bit(s).
+                            period_cnt <= period_cnt + 1'b1;
+|
+halcheck: *W,PADMSB (./uart_tx_engine.v,150|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                            period_cnt <= period_cnt + 1'b1;
+|
+halcheck: *W,UELOPR (./uart_tx_engine.v,150|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit u_tx_engine.
+halcheck: (./uart_tx_engine.v,150): LHS operand 'period_cnt' is 4 bits, RHS operand '1'b1' is 1 bits.
+                            period_cnt <= period_cnt + 1'b1;
+|
+halcheck: *W,POIASG (./uart_tx_engine.v,163|0): The result of addition operation may lead to a potential overflow in module/design-unit u_tx_engine.
+halcheck: (./uart_tx_engine.v,163): LHS operand 'period_cnt' is 4 bit(s), RHS operand 'period_cnt + 1'b1' is 5 bit(s).
+halcheck: (./uart_tx_engine.v,163): Increase the size of LHS by 1 bit(s).
+                            period_cnt <= period_cnt + 1'b1;
+|
+halcheck: *W,PADMSB (./uart_tx_engine.v,163|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                            period_cnt <= period_cnt + 1'b1;
+|
+halcheck: *W,UELOPR (./uart_tx_engine.v,163|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit u_tx_engine.
+halcheck: (./uart_tx_engine.v,163): LHS operand 'period_cnt' is 4 bits, RHS operand '1'b1' is 1 bits.
+                    if (!fifo_empty) begin
+|
+halcheck: *N,ALOWID (./uart_tx_engine.v,84|0): Signal/variable name 'fifo_empty' does not follow the active-low naming convention : should end with '_n'.
+    always @(*) begin
+|
+halcheck: *W,NOBLKN (./uart_tx_engine.v,174|0): Each block should be labeled with a meaningful name.
+    wire [7:0] mask = (8'hFF >> (4'd7 - nbits_m1));
+|
+halcheck: *W,REVROP (./uart_tx_engine.v,57|0): Register 'nbits_m1' is being read/assigned outside the process in which it was assigned using a blocking assignment.
+halcheck: (./uart_tx_engine.v,47): Assigned using blocking assignment in this process.
+`timescale 1ns/1ps
+|
+halcheck: *N,CDNOTE (./uart_rx_engine.v,10|0): The compiler directive '`timescale' is used in the RTL.
+                                            : (parity_even ? xor_parity : ~xor_parity);
+|
+halcheck: *W,MAXLEN (./uart_rx_engine.v,75|0): The HDL source line is 87 characters, which exceeds the recommended length of 80 characters.
+                        if (sample_cnt == 4'd6 || sample_cnt == 4'd7 || sample_cnt == 4'd8)
+|
+halcheck: *W,MAXLEN (./uart_rx_engine.v,128|0): The HDL source line is 91 characters, which exceeds the recommended length of 80 characters.
+                        if (sample_cnt == 4'd6 || sample_cnt == 4'd7 || sample_cnt == 4'd8)
+|
+halcheck: *W,MAXLEN (./uart_rx_engine.v,149|0): The HDL source line is 91 characters, which exceeds the recommended length of 80 characters.
+module uart_rx_engine (
+|
+halcheck: *N,PRTCNT (./uart_rx_engine.v,11|0): Module/Entity 'uart_rx_engine' contains '14' ports.
+halcheck: (./uart_rx_engine.v,11): Number of Input ports: 9.
+halcheck: (./uart_rx_engine.v,11): Number of Output ports: 5.
+    input  wire [1:0] word_len,
+|
+halcheck: *W,STYVAL (./uart_rx_engine.v,19|0): Numeric value '1' used for identifier 'word_len'. Use constants to avoid portability issues.
+    output reg  [7:0] fifo_wr_data,
+|
+halcheck: *W,STYVAL (./uart_rx_engine.v,26|0): Numeric value '7' used for identifier 'fifo_wr_data'. Use constants to avoid portability issues.
+    wire [7:0] mask        = (8'hFF >> (4'd7 - nbits_m1));
+|
+halcheck: *W,STYVAL (./uart_rx_engine.v,72|0): Numeric value '7' used for identifier 'mask'. Use constants to avoid portability issues.
+    reg [2:0] state;
+|
+halcheck: *W,STYVAL (./uart_rx_engine.v,55|0): Numeric value '2' used for identifier 'state'. Use constants to avoid portability issues.
+    reg [3:0] sample_cnt;
+|
+halcheck: *W,STYVAL (./uart_rx_engine.v,56|0): Numeric value '3' used for identifier 'sample_cnt'. Use constants to avoid portability issues.
+    reg [3:0] bit_idx;
+|
+halcheck: *W,STYVAL (./uart_rx_engine.v,57|0): Numeric value '3' used for identifier 'bit_idx'. Use constants to avoid portability issues.
+    reg [7:0] shift_reg;
+|
+halcheck: *W,STYVAL (./uart_rx_engine.v,58|0): Numeric value '7' used for identifier 'shift_reg'. Use constants to avoid portability issues.
+    reg [1:0] vote_sum;
+|
+halcheck: *W,STYVAL (./uart_rx_engine.v,59|0): Numeric value '1' used for identifier 'vote_sum'. Use constants to avoid portability issues.
+    reg [3:0] nbits_m1;
+|
+halcheck: *W,NUMSUF (./uart_rx_engine.v,60|0): Identifier 'nbits_m1' has a numeric value suffix.
+    reg [3:0] nbits_m1;
+|
+halcheck: *W,STYVAL (./uart_rx_engine.v,60|0): Numeric value '3' used for identifier 'nbits_m1'. Use constants to avoid portability issues.
+    always @(posedge clk or negedge rst_n) begin
+|
+halcheck: *W,NOBLKN (./uart_rx_engine.v,38|0): Each block should be labeled with a meaningful name.
+    always @(*) begin
+|
+halcheck: *W,NOBLKN (./uart_rx_engine.v,63|0): Each block should be labeled with a meaningful name.
+    always @(posedge clk or negedge rst_n) begin
+|
+halcheck: *W,NOBLKN (./uart_rx_engine.v,77|0): Each block should be labeled with a meaningful name.
+                            sample_cnt <= sample_cnt + 1'b1;
+|
+halcheck: *W,POIASG (./uart_rx_engine.v,120|0): The result of addition operation may lead to a potential overflow in module/design-unit u_rx_engine.
+halcheck: (./uart_rx_engine.v,120): LHS operand 'sample_cnt' is 4 bit(s), RHS operand 'sample_cnt + 1'b1' is 5 bit(s).
+halcheck: (./uart_rx_engine.v,120): Increase the size of LHS by 1 bit(s).
+                            sample_cnt <= sample_cnt + 1'b1;
+|
+halcheck: *W,PADMSB (./uart_rx_engine.v,120|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                            sample_cnt <= sample_cnt + 1'b1;
+|
+halcheck: *W,UELOPR (./uart_rx_engine.v,120|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit u_rx_engine.
+halcheck: (./uart_rx_engine.v,120): LHS operand 'sample_cnt' is 4 bits, RHS operand '1'b1' is 1 bits.
+                        if (sample_cnt == 4'd6 || sample_cnt == 4'd7 || sample_cnt == 4'd8)
+|
+halcheck: *W,NBGEND (./uart_rx_engine.v,128|0): Missing begin/end statement in the 'if' block.
+                            vote_sum <= vote_sum + rx_sync1;
+|
+halcheck: *W,POIASG (./uart_rx_engine.v,129|0): The result of addition operation may lead to a potential overflow in module/design-unit u_rx_engine.
+halcheck: (./uart_rx_engine.v,129): LHS operand 'vote_sum' is 2 bit(s), RHS operand 'vote_sum + rx_sync1' is 3 bit(s).
+halcheck: (./uart_rx_engine.v,129): Increase the size of LHS by 1 bit(s).
+                            vote_sum <= vote_sum + rx_sync1;
+|
+halcheck: *W,UELOPR (./uart_rx_engine.v,129|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit u_rx_engine.
+halcheck: (./uart_rx_engine.v,129): LHS operand 'vote_sum' is 2 bits, RHS operand 'rx_sync1' is 1 bits.
+                            if (bit_idx == nbits_m1) begin
+|
+halcheck: *W,REVROP (./uart_rx_engine.v,135|0): Register 'nbits_m1' is being read/assigned outside the process in which it was assigned using a blocking assignment.
+halcheck: (./uart_rx_engine.v,63): Assigned using blocking assignment in this process.
+                                bit_idx <= bit_idx + 1'b1;
+|
+halcheck: *W,POIASG (./uart_rx_engine.v,138|0): The result of addition operation may lead to a potential overflow in module/design-unit u_rx_engine.
+halcheck: (./uart_rx_engine.v,138): LHS operand 'bit_idx' is 4 bit(s), RHS operand 'bit_idx + 1'b1' is 5 bit(s).
+halcheck: (./uart_rx_engine.v,138): Increase the size of LHS by 1 bit(s).
+                                bit_idx <= bit_idx + 1'b1;
+|
+halcheck: *W,PADMSB (./uart_rx_engine.v,138|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                                bit_idx <= bit_idx + 1'b1;
+|
+halcheck: *W,UELOPR (./uart_rx_engine.v,138|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit u_rx_engine.
+halcheck: (./uart_rx_engine.v,138): LHS operand 'bit_idx' is 4 bits, RHS operand '1'b1' is 1 bits.
+                            sample_cnt <= sample_cnt + 1'b1;
+|
+halcheck: *W,POIASG (./uart_rx_engine.v,141|0): The result of addition operation may lead to a potential overflow in module/design-unit u_rx_engine.
+halcheck: (./uart_rx_engine.v,141): LHS operand 'sample_cnt' is 4 bit(s), RHS operand 'sample_cnt + 1'b1' is 5 bit(s).
+halcheck: (./uart_rx_engine.v,141): Increase the size of LHS by 1 bit(s).
+                            sample_cnt <= sample_cnt + 1'b1;
+|
+halcheck: *W,PADMSB (./uart_rx_engine.v,141|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                            sample_cnt <= sample_cnt + 1'b1;
+|
+halcheck: *W,UELOPR (./uart_rx_engine.v,141|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit u_rx_engine.
+halcheck: (./uart_rx_engine.v,141): LHS operand 'sample_cnt' is 4 bits, RHS operand '1'b1' is 1 bits.
+                        if (sample_cnt == 4'd6 || sample_cnt == 4'd7 || sample_cnt == 4'd8)
+|
+halcheck: *W,NBGEND (./uart_rx_engine.v,149|0): Missing begin/end statement in the 'if' block.
+                            vote_sum <= vote_sum + rx_sync1;
+|
+halcheck: *W,POIASG (./uart_rx_engine.v,150|0): The result of addition operation may lead to a potential overflow in module/design-unit u_rx_engine.
+halcheck: (./uart_rx_engine.v,150): LHS operand 'vote_sum' is 2 bit(s), RHS operand 'vote_sum + rx_sync1' is 3 bit(s).
+halcheck: (./uart_rx_engine.v,150): Increase the size of LHS by 1 bit(s).
+                            vote_sum <= vote_sum + rx_sync1;
+|
+halcheck: *W,UELOPR (./uart_rx_engine.v,150|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit u_rx_engine.
+halcheck: (./uart_rx_engine.v,150): LHS operand 'vote_sum' is 2 bits, RHS operand 'rx_sync1' is 1 bits.
+                            sample_cnt <= sample_cnt + 1'b1;
+|
+halcheck: *W,POIASG (./uart_rx_engine.v,158|0): The result of addition operation may lead to a potential overflow in module/design-unit u_rx_engine.
+halcheck: (./uart_rx_engine.v,158): LHS operand 'sample_cnt' is 4 bit(s), RHS operand 'sample_cnt + 1'b1' is 5 bit(s).
+halcheck: (./uart_rx_engine.v,158): Increase the size of LHS by 1 bit(s).
+                            sample_cnt <= sample_cnt + 1'b1;
+|
+halcheck: *W,PADMSB (./uart_rx_engine.v,158|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                            sample_cnt <= sample_cnt + 1'b1;
+|
+halcheck: *W,UELOPR (./uart_rx_engine.v,158|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit u_rx_engine.
+halcheck: (./uart_rx_engine.v,158): LHS operand 'sample_cnt' is 4 bits, RHS operand '1'b1' is 1 bits.
+            if (parity_en && (sampled_parity_bit != exp_parity))
+|
+halcheck: *W,NBGEND (./uart_rx_engine.v,171|0): Missing begin/end statement in the 'if' block.
+                if ((shift_reg & mask) == 8'h00 &&
+|
+halcheck: *W,NBGEND (./uart_rx_engine.v,175|0): Missing begin/end statement in the 'if' block.
+            sample_cnt <= sample_cnt + 1'b1;
+|
+halcheck: *W,POIASG (./uart_rx_engine.v,184|0): The result of addition operation may lead to a potential overflow in module/design-unit u_rx_engine.
+halcheck: (./uart_rx_engine.v,184): LHS operand 'sample_cnt' is 4 bit(s), RHS operand 'sample_cnt + 1'b1' is 5 bit(s).
+halcheck: (./uart_rx_engine.v,184): Increase the size of LHS by 1 bit(s).
+            sample_cnt <= sample_cnt + 1'b1;
+|
+halcheck: *W,PADMSB (./uart_rx_engine.v,184|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+            sample_cnt <= sample_cnt + 1'b1;
+|
+halcheck: *W,UELOPR (./uart_rx_engine.v,184|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit u_rx_engine.
+halcheck: (./uart_rx_engine.v,184): LHS operand 'sample_cnt' is 4 bits, RHS operand '1'b1' is 1 bits.
+                            sample_cnt <= sample_cnt + 1'b1;
+|
+halcheck: *W,POIASG (./uart_rx_engine.v,198|0): The result of addition operation may lead to a potential overflow in module/design-unit u_rx_engine.
+halcheck: (./uart_rx_engine.v,198): LHS operand 'sample_cnt' is 4 bit(s), RHS operand 'sample_cnt + 1'b1' is 5 bit(s).
+halcheck: (./uart_rx_engine.v,198): Increase the size of LHS by 1 bit(s).
+                            sample_cnt <= sample_cnt + 1'b1;
+|
+halcheck: *W,PADMSB (./uart_rx_engine.v,198|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                            sample_cnt <= sample_cnt + 1'b1;
+|
+halcheck: *W,UELOPR (./uart_rx_engine.v,198|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit u_rx_engine.
+halcheck: (./uart_rx_engine.v,198): LHS operand 'sample_cnt' is 4 bits, RHS operand '1'b1' is 1 bits.
+    wire [7:0] mask        = (8'hFF >> (4'd7 - nbits_m1));
+|
+halcheck: *W,REVROP (./uart_rx_engine.v,72|0): Register 'nbits_m1' is being read/assigned outside the process in which it was assigned using a blocking assignment.
+halcheck: (./uart_rx_engine.v,63): Assigned using blocking assignment in this process.
+    wire baud_tick_x16, baud_tick_x1;
+|
+halcheck: *W,URDWIR (./uart16550_core.v,62|0): Wire 'baud_tick_x1' defined in module 'uart16550_core' does not drive any object, but is assigned at least once.
+    integer i;
+|
+halcheck: *W,URAINT (./tb_uart16550_core.v,146|0): Integer variable 'i' defined in module 'tb_uart16550_core' is unused (neither read nor assigned).
+    integer timeout_count;
+|
+halcheck: *W,URAINT (./tb_uart16550_core.v,147|0): Integer variable 'timeout_count' defined in module 'tb_uart16550_core' is unused (neither read nor assigned).
+halcheck: Total errors   = 17.
+halcheck: Total warnings = 329.
+
+  ==========================================================================
+Performing synthesizability checks 
+
+cfe64: 15.20.s086..-(): (c) Copyright 1995 - 2020 Cadence Design Systems, Inc.
+cfe64 Build : Mon Dec  7 22:53:08 IST 2020 ldvopt223
+halsynth: Loading design snapshot....
+halsynth: Traversing design hierarchy....
+            baud_tick_x1 <= 1'b0;
+|
+halsynth: *W,MULNBA (./uart_baud_gen_dyn.v,44|0): In module 'uart_baud_gen_dyn', register 'baud_tick_x1' has multiple non-blocking assignments.
+                    baud_tick_x1 <= 1'b1;
+|
+halsynth: (./uart_baud_gen_dyn.v,48|0): Source HDL information for the error/warning mentioned above.
+    reg [WIDTH-1:0] mem [0:DEPTH-1];
+|
+halsynth: *W,VLGMEM (./sync_fifo.v,27|0): Module sync_fifo has Verilog memories. For large memories, processing may take some time.
+    always @(posedge clk or negedge rst_n) begin
+|
+halsynth: *W,FFASMX (./sync_fifo.v,35|0): In the specified always/process block, descriptions of flip-flops with and without asynchronous set/reset are mixed. Flip-flops without asynchronous set/reset are: mem[15][7:0], mem[14][7:0], mem[13][7:0], mem[12][7:0], mem[11][7:0], mem[10][7:0], mem[9][7:0], mem[8][7:0], mem[7][7:0], mem[6][7:0], mem[5][7:0], mem[4][7:0], mem[3][7:0], mem[2][7:0], mem[1][7:0], mem[0][7:0].
+                    tx_busy  <= 1'b0;
+|
+halsynth: *W,MULNBA (./uart_tx_engine.v,83|0): In module 'uart_tx_engine', register 'tx_busy' has multiple non-blocking assignments.
+                        tx_busy    <= 1'b1;
+|
+halsynth: (./uart_tx_engine.v,87|0): Source HDL information for the error/warning mentioned above.
+            fifo_rd_en <= 1'b0;
+|
+halsynth: *W,MULNBA (./uart_tx_engine.v,77|0): In module 'uart_tx_engine', register 'fifo_rd_en' has multiple non-blocking assignments.
+                        fifo_rd_en <= 1'b1;
+|
+halsynth: (./uart_tx_engine.v,85|0): Source HDL information for the error/warning mentioned above.
+            case (state)
+|
+halsynth: *N,FSMIDN (./uart_tx_engine.v,79|0): In module/design-unit 'uart_tx_engine', FSM for state register 'state' has been recognized.
+    always @(posedge clk or negedge rst_n) begin
+|
+halsynth: *W,BADFSM (./uart_tx_engine.v,67|0): In module/design-unit 'uart_tx_engine', FSM for state register 'state' does not adhere to modeling style guidelines.
+                ST_START: begin
+|
+halsynth: *W,TRNMBT (./uart_tx_engine.v,99|0): For the specified state '1', the state value changes by more than one bits on transition to state(s): 2.
+                            state      <= ST_DATA;
+|
+halsynth: (./uart_tx_engine.v,105|0): Source HDL information for the error/warning mentioned above.
+                ST_DATA: begin
+|
+halsynth: *W,TRNMBT (./uart_tx_engine.v,113|0): For the specified state '2', the state value changes by more than one bits on transition to state(s): 4.
+                                state <= parity_en ? ST_PARITY : ST_STOP1;
+|
+halsynth: (./uart_tx_engine.v,119|0): Source HDL information for the error/warning mentioned above.
+                ST_PARITY: begin
+|
+halsynth: *W,TRNMBT (./uart_tx_engine.v,130|0): For the specified state '3', the state value changes by more than one bits on transition to state(s): 4.
+                            state      <= ST_STOP1;
+|
+halsynth: (./uart_tx_engine.v,135|0): Source HDL information for the error/warning mentioned above.
+                ST_STOP2: begin
+|
+halsynth: *W,TRNMBT (./uart_tx_engine.v,156|0): For the specified state '5', the state value changes by more than one bits on transition to state(s): 0.
+                            state      <= ST_IDLE;
+|
+halsynth: (./uart_tx_engine.v,161|0): Source HDL information for the error/warning mentioned above.
+module uart_tx_engine (
+|
+halsynth: *W,EXTFSM (./uart_tx_engine.v,8|0): Extraneous logic present in module/design-unit 'uart_tx_engine' that encodes an FSM.
+                            vote_sum <= vote_sum + rx_sync1;
+|
+halsynth: *W,MULNBA (./uart_rx_engine.v,129|0): In module 'uart_rx_engine', register 'vote_sum' has multiple non-blocking assignments to same parts.
+                            vote_sum   <= 2'd0;
+|
+halsynth: (./uart_rx_engine.v,133|0): Source HDL information for the error/warning mentioned above.
+                            vote_sum <= vote_sum + rx_sync1;
+|
+halsynth: *W,MULNBA (./uart_rx_engine.v,150|0): In module 'uart_rx_engine', register 'vote_sum' has multiple non-blocking assignments to same parts.
+                            vote_sum   <= 2'd0;
+|
+halsynth: (./uart_rx_engine.v,154|0): Source HDL information for the error/warning mentioned above.
+            fifo_wr_en    <= 1'b0;
+|
+halsynth: *W,MULNBA (./uart_rx_engine.v,91|0): In module 'uart_rx_engine', register 'fifo_wr_en' has multiple non-blocking assignments.
+            fifo_wr_en   <= 1'b1;
+|
+halsynth: (./uart_rx_engine.v,170|0): Source HDL information for the error/warning mentioned above.
+            parity_error  <= 1'b0;
+|
+halsynth: *W,MULNBA (./uart_rx_engine.v,92|0): In module 'uart_rx_engine', register 'parity_error' has multiple non-blocking assignments.
+                parity_error <= 1'b1;
+|
+halsynth: (./uart_rx_engine.v,172|0): Source HDL information for the error/warning mentioned above.
+            framing_error <= 1'b0;
+|
+halsynth: *W,MULNBA (./uart_rx_engine.v,93|0): In module 'uart_rx_engine', register 'framing_error' has multiple non-blocking assignments.
+                framing_error <= 1'b1;
+|
+halsynth: (./uart_rx_engine.v,174|0): Source HDL information for the error/warning mentioned above.
+            break_detect  <= 1'b0;
+|
+halsynth: *W,MULNBA (./uart_rx_engine.v,94|0): In module 'uart_rx_engine', register 'break_detect' has multiple non-blocking assignments.
+                    break_detect <= 1'b1;
+|
+halsynth: (./uart_rx_engine.v,177|0): Source HDL information for the error/warning mentioned above.
+            case (state)
+|
+halsynth: *N,FSMIDN (./uart_rx_engine.v,96|0): In module/design-unit 'uart_rx_engine', FSM for state register 'state' has been recognized.
+    always @(posedge clk or negedge rst_n) begin
+|
+halsynth: *W,BADFSM (./uart_rx_engine.v,77|0): In module/design-unit 'uart_rx_engine', FSM for state register 'state' does not adhere to modeling style guidelines.
+                ST_START: begin
+|
+halsynth: *W,TRNMBT (./uart_rx_engine.v,109|0): For the specified state '1', the state value changes by more than one bits on transition to state(s): 2.
+                            state      <= ST_DATA;
+|
+halsynth: (./uart_rx_engine.v,118|0): Source HDL information for the error/warning mentioned above.
+                ST_DATA: begin
+|
+halsynth: *W,TRNMBT (./uart_rx_engine.v,126|0): For the specified state '2', the state value changes by more than one bits on transition to state(s): 4.
+                                state <= parity_en ? ST_PARITY : ST_STOP1;
+|
+halsynth: (./uart_rx_engine.v,136|0): Source HDL information for the error/warning mentioned above.
+                ST_PARITY: begin
+|
+halsynth: *W,TRNMBT (./uart_rx_engine.v,147|0): For the specified state '3', the state value changes by more than one bits on transition to state(s): 4.
+                            state      <= ST_STOP1;
+|
+halsynth: (./uart_rx_engine.v,156|0): Source HDL information for the error/warning mentioned above.
+                ST_STOP2: begin
+|
+halsynth: *W,TRNMBT (./uart_rx_engine.v,192|0): For the specified state '5', the state value changes by more than one bits on transition to state(s): 0.
+                            state      <= ST_IDLE;
+|
+halsynth: (./uart_rx_engine.v,196|0): Source HDL information for the error/warning mentioned above.
+module uart_rx_engine (
+|
+halsynth: *W,EXTFSM (./uart_rx_engine.v,11|0): Extraneous logic present in module/design-unit 'uart_rx_engine' that encodes an FSM.
+    initial begin
+|
+halsynth: *W,INIUSP (./tb_uart16550_core.v,41|0): Module tb_uart16550_core has an initial block or a variable declaration assignment, which is ignored by synthesis tools.
+    initial begin
+|
+halsynth: *W,INIUSP (./tb_uart16550_core.v,428|0): Module tb_uart16550_core has an initial block or a variable declaration assignment, which is ignored by synthesis tools.
+    initial begin
+|
+halsynth: *W,INIUSP (./tb_uart16550_core.v,762|0): Module tb_uart16550_core has an initial block or a variable declaration assignment, which is ignored by synthesis tools.
+halsynth: Total errors   = 0.
+halsynth: Total warnings = 26.
+
+  ==========================================================================
+Performing structural checks 
+
+halstruct(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+visadev(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+    wire [7:0] mask = (8'hFF >> (4'd7 - nbits_m1));
+|
+halstruct: *W,SHFTNC (./uart_tx_engine.v,57|0): Shift by non-constant.
+    wire [7:0] mask        = (8'hFF >> (4'd7 - nbits_m1));
+|
+halstruct: *W,SHFTNC (./uart_rx_engine.v,72|0): Shift by non-constant.
+    ) DUT (
+|
+halstruct: *E,UNCONI (./tb_uart16550_core.v,97|0): Input port 'clk' of entity/module 'uart16550_core' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_uart16550_core.DUT'.
+halstruct: (./tb_uart16550_core.v,97): 'clk' mapped to actual expression 'clk' which is undriven.
+    ) DUT (
+|
+halstruct: *E,UNCONI (./tb_uart16550_core.v,97|0): Input port 'rst_n' of entity/module 'uart16550_core' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_uart16550_core.DUT'.
+halstruct: (./tb_uart16550_core.v,97): 'rst_n' mapped to actual expression 'rst_n' which is undriven.
+    ) DUT (
+|
+halstruct: *E,UNCONI (./tb_uart16550_core.v,97|0): Input port 'divisor' of entity/module 'uart16550_core' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_uart16550_core.DUT'.
+halstruct: (./tb_uart16550_core.v,97): 'divisor[15:0]' mapped to actual expression 'divisor' which is undriven.
+    ) DUT (
+|
+halstruct: *E,UNCONI (./tb_uart16550_core.v,97|0): Input port 'word_len' of entity/module 'uart16550_core' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_uart16550_core.DUT'.
+halstruct: (./tb_uart16550_core.v,97): 'word_len[1:0]' mapped to actual expression 'word_len' which is undriven.
+    ) DUT (
+|
+halstruct: *E,UNCONI (./tb_uart16550_core.v,97|0): Input port 'stop_bits2' of entity/module 'uart16550_core' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_uart16550_core.DUT'.
+halstruct: (./tb_uart16550_core.v,97): 'stop_bits2' mapped to actual expression 'stop_bits2' which is undriven.
+    ) DUT (
+|
+halstruct: *E,UNCONI (./tb_uart16550_core.v,97|0): Input port 'parity_en' of entity/module 'uart16550_core' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_uart16550_core.DUT'.
+halstruct: (./tb_uart16550_core.v,97): 'parity_en' mapped to actual expression 'parity_en' which is undriven.
+    ) DUT (
+|
+halstruct: *E,UNCONI (./tb_uart16550_core.v,97|0): Input port 'parity_even' of entity/module 'uart16550_core' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_uart16550_core.DUT'.
+halstruct: (./tb_uart16550_core.v,97): 'parity_even' mapped to actual expression 'parity_even' which is undriven.
+    ) DUT (
+|
+halstruct: *E,UNCONI (./tb_uart16550_core.v,97|0): Input port 'parity_stick' of entity/module 'uart16550_core' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_uart16550_core.DUT'.
+halstruct: (./tb_uart16550_core.v,97): 'parity_stick' mapped to actual expression 'parity_stick' which is undriven.
+    ) DUT (
+|
+halstruct: *E,UNCONI (./tb_uart16550_core.v,97|0): Input port 'break_ctrl' of entity/module 'uart16550_core' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_uart16550_core.DUT'.
+halstruct: (./tb_uart16550_core.v,97): 'break_ctrl' mapped to actual expression 'break_ctrl' which is undriven.
+    ) DUT (
+|
+halstruct: *E,UNCONI (./tb_uart16550_core.v,97|0): Input port 'loopback_en' of entity/module 'uart16550_core' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_uart16550_core.DUT'.
+halstruct: (./tb_uart16550_core.v,97): 'loopback_en' mapped to actual expression 'loopback_en' which is undriven.
+    ) DUT (
+|
+halstruct: *E,UNCONI (./tb_uart16550_core.v,97|0): Input port 'tx_fifo_reset' of entity/module 'uart16550_core' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_uart16550_core.DUT'.
+halstruct: (./tb_uart16550_core.v,97): 'tx_fifo_reset' mapped to actual expression 'tx_fifo_reset' which is undriven.
+    ) DUT (
+|
+halstruct: *E,UNCONI (./tb_uart16550_core.v,97|0): Input port 'rx_fifo_reset' of entity/module 'uart16550_core' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_uart16550_core.DUT'.
+halstruct: (./tb_uart16550_core.v,97): 'rx_fifo_reset' mapped to actual expression 'rx_fifo_reset' which is undriven.
+    ) DUT (
+|
+halstruct: *E,UNCONI (./tb_uart16550_core.v,97|0): Input port 'rx_trigger_level' of entity/module 'uart16550_core' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_uart16550_core.DUT'.
+halstruct: (./tb_uart16550_core.v,97): 'rx_trigger_level[0]' mapped to actual expression 'rx_trigger_level' which is undriven.
+    ) DUT (
+|
+halstruct: *E,UNCONI (./tb_uart16550_core.v,97|0): Input port 'tx_wr_data' of entity/module 'uart16550_core' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_uart16550_core.DUT'.
+halstruct: (./tb_uart16550_core.v,97): 'tx_wr_data[7:0]' mapped to actual expression 'tx_wr_data' which is undriven.
+    ) DUT (
+|
+halstruct: *E,UNCONI (./tb_uart16550_core.v,97|0): Input port 'tx_wr_en' of entity/module 'uart16550_core' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_uart16550_core.DUT'.
+halstruct: (./tb_uart16550_core.v,97): 'tx_wr_en' mapped to actual expression 'tx_wr_en' which is undriven.
+    ) DUT (
+|
+halstruct: *W,UNCONO (./tb_uart16550_core.v,97|0): Port 'tx_fifo_full' (which is being used as an output) of entity/module 'uart16550_core' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_uart16550_core.DUT'.
+    ) DUT (
+|
+halstruct: *W,UNCONO (./tb_uart16550_core.v,97|0): Port 'tx_fifo_empty' (which is being used as an output) of entity/module 'uart16550_core' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_uart16550_core.DUT'.
+    ) DUT (
+|
+halstruct: *W,UNCONO (./tb_uart16550_core.v,97|0): Port 'tx_fifo_count' (which is being used as an output) of entity/module 'uart16550_core' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_uart16550_core.DUT'.
+    ) DUT (
+|
+halstruct: *W,UNCONO (./tb_uart16550_core.v,97|0): Port 'tx_idle_line' (which is being used as an output) of entity/module 'uart16550_core' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_uart16550_core.DUT'.
+    ) DUT (
+|
+halstruct: *W,UNCONO (./tb_uart16550_core.v,97|0): Port 'rx_rd_data' (which is being used as an output) of entity/module 'uart16550_core' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_uart16550_core.DUT'.
+    ) DUT (
+|
+halstruct: *E,UNCONI (./tb_uart16550_core.v,97|0): Input port 'rx_rd_en' of entity/module 'uart16550_core' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_uart16550_core.DUT'.
+halstruct: (./tb_uart16550_core.v,97): 'rx_rd_en' mapped to actual expression 'rx_rd_en' which is undriven.
+    ) DUT (
+|
+halstruct: *W,UNCONO (./tb_uart16550_core.v,97|0): Port 'rx_fifo_full' (which is being used as an output) of entity/module 'uart16550_core' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_uart16550_core.DUT'.
+    ) DUT (
+|
+halstruct: *W,UNCONO (./tb_uart16550_core.v,97|0): Port 'rx_fifo_empty' (which is being used as an output) of entity/module 'uart16550_core' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_uart16550_core.DUT'.
+    ) DUT (
+|
+halstruct: *W,UNCONO (./tb_uart16550_core.v,97|0): Port 'rx_fifo_count' (which is being used as an output) of entity/module 'uart16550_core' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_uart16550_core.DUT'.
+    ) DUT (
+|
+halstruct: *W,UNCONO (./tb_uart16550_core.v,97|0): Port 'rx_at_trigger' (which is being used as an output) of entity/module 'uart16550_core' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_uart16550_core.DUT'.
+    ) DUT (
+|
+halstruct: *W,UNCONO (./tb_uart16550_core.v,97|0): Port 'rx_parity_error' (which is being used as an output) of entity/module 'uart16550_core' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_uart16550_core.DUT'.
+    ) DUT (
+|
+halstruct: *W,UNCONO (./tb_uart16550_core.v,97|0): Port 'rx_framing_error' (which is being used as an output) of entity/module 'uart16550_core' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_uart16550_core.DUT'.
+    ) DUT (
+|
+halstruct: *W,UNCONO (./tb_uart16550_core.v,97|0): Port 'rx_break_detect' (which is being used as an output) of entity/module 'uart16550_core' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_uart16550_core.DUT'.
+    ) DUT (
+|
+halstruct: *W,UNCONO (./tb_uart16550_core.v,97|0): Port 'rx_overrun_error' (which is being used as an output) of entity/module 'uart16550_core' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_uart16550_core.DUT'.
+    ) DUT (
+|
+halstruct: *W,UNCONO (./tb_uart16550_core.v,97|0): Port 'uart_txd' (which is being used as an output) of entity/module 'uart16550_core' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_uart16550_core.DUT'.
+    ) DUT (
+|
+halstruct: *E,UNCONI (./tb_uart16550_core.v,97|0): Input port 'uart_rxd' of entity/module 'uart16550_core' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_uart16550_core.DUT'.
+halstruct: (./tb_uart16550_core.v,97): 'uart_rxd' mapped to actual expression 'uart_rxd' which is undriven.
+    sync_fifo #(.WIDTH(8), .DEPTH(FIFO_DEPTH)) u_tx_fifo (
+|
+halstruct: *W,SYNPRT (./uart16550_core.v,79|0): Output port 'tx_fifo_full' is assigned asynchronously.
+    sync_fifo #(.WIDTH(8), .DEPTH(FIFO_DEPTH)) u_tx_fifo (
+|
+halstruct: *W,SYNPRT (./uart16550_core.v,79|0): Output port 'tx_fifo_empty' is assigned asynchronously.
+    sync_fifo #(.WIDTH(8), .DEPTH(FIFO_DEPTH)) u_tx_fifo (
+|
+halstruct: *W,TIELOG (./uart16550_core.v,79|0): The output/inout 'tx_fifo_count[4:1]' is assigned a constant logic value.
+    uart_tx_engine u_tx_engine (
+|
+halstruct: *W,SYNPRT (./uart16550_core.v,94|0): Output port 'tx_idle_line' is assigned asynchronously.
+    sync_fifo #(.WIDTH(8), .DEPTH(FIFO_DEPTH)) u_rx_fifo (
+|
+halstruct: *W,SYNPRT (./uart16550_core.v,143|0): Output port 'rx_fifo_full' is assigned asynchronously.
+    sync_fifo #(.WIDTH(8), .DEPTH(FIFO_DEPTH)) u_rx_fifo (
+|
+halstruct: *W,SYNPRT (./uart16550_core.v,143|0): Output port 'rx_fifo_empty' is assigned asynchronously.
+    sync_fifo #(.WIDTH(8), .DEPTH(FIFO_DEPTH)) u_rx_fifo (
+|
+halstruct: *W,TIELOG (./uart16550_core.v,143|0): The output/inout 'rx_fifo_count[4:1]' is assigned a constant logic value.
+    sync_fifo #(.WIDTH(8), .DEPTH(FIFO_DEPTH)) u_rx_fifo (
+|
+halstruct: *W,SYNPRT (./uart16550_core.v,143|0): Output port 'rx_at_trigger' is assigned asynchronously.
+    assign rx_overrun_error = rx_fifo_wr_en & rx_fifo_full;
+|
+halstruct: *W,SYNPRT (./uart16550_core.v,141|0): Output port 'rx_overrun_error' is assigned asynchronously.
+    assign uart_txd = loopback_en ? 1'b1 : tx_serial_internal;
+|
+halstruct: *W,SYNPRT (./uart16550_core.v,114|0): Output port 'uart_txd' is assigned asynchronously.
+    output wire [4:0]   tx_fifo_count,
+|
+halstruct: *W,DFDRVS (./uart16550_core.v,40|0): Drivers of sub-parts of vector 'tx_fifo_count' are not of same type.
+halstruct: (./uart16550_core.v,79): Instance output.
+halstruct: (./uart16550_core.v,79): tx_fifo_count[4:1] : Wire.
+    output wire [4:0]   rx_fifo_count,
+|
+halstruct: *W,DFDRVS (./uart16550_core.v,48|0): Drivers of sub-parts of vector 'rx_fifo_count' are not of same type.
+halstruct: (./uart16550_core.v,143): Instance output.
+halstruct: (./uart16550_core.v,143): rx_fifo_count[4:1] : Wire.
+module uart_baud_gen_dyn (
+|
+halstruct: *W,SYNASN (./uart_baud_gen_dyn.v,9|0): The module/design-unit 'uart_baud_gen_dyn' contains synchronous as well as asynchronous logic.
+halstruct: (./uart_baud_gen_dyn.v,19): One instance/occurence of asynchronous logic at 'tb_uart16550_core.DUT.u_baud.eff_divisor'.
+halstruct: (./uart_baud_gen_dyn.v,33): One instance/occurence of synchronous logic at 'tb_uart16550_core.DUT.u_baud.div_cnt'.
+    uart_baud_gen_dyn u_baud (
+|
+halstruct: *W,UNCONO (./uart16550_core.v,64|0): Port 'baud_tick_x1' (which is being used as an output) of entity/module 'uart_baud_gen_dyn' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_uart16550_core.DUT.u_baud'.
+module sync_fifo #(
+|
+halstruct: *W,SYNASN (./sync_fifo.v,8|0): The module/design-unit 'sync_fifo' contains synchronous as well as asynchronous logic.
+halstruct: (./sync_fifo.v,64): One instance/occurence of asynchronous logic at 'tb_uart16550_core.DUT.u_tx_fifo.at_or_above_trigger'.
+halstruct: (./sync_fifo.v,47): One instance/occurence of synchronous logic at 'tb_uart16550_core.DUT.u_tx_fifo.wr_ptr'.
+    sync_fifo #(.WIDTH(8), .DEPTH(FIFO_DEPTH)) u_tx_fifo (
+|
+halstruct: *W,UNCONO (./uart16550_core.v,79|0): Port 'at_or_above_trigger' (which is being used as an output) of entity/module 'sync_fifo' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_uart16550_core.DUT.u_tx_fifo'.
+module uart_tx_engine (
+|
+halstruct: *W,SYNASN (./uart_tx_engine.v,8|0): The module/design-unit 'uart_tx_engine' contains synchronous as well as asynchronous logic.
+halstruct: (./uart_tx_engine.v,178): One instance/occurence of asynchronous logic at 'tb_uart16550_core.DUT.u_tx_engine.tx_idle_line'.
+halstruct: (./uart_tx_engine.v,168): One instance/occurence of synchronous logic at 'tb_uart16550_core.DUT.u_tx_engine.state'.
+    uart_tx_engine u_tx_engine (
+|
+halstruct: *W,UNCONO (./uart16550_core.v,94|0): Port 'tx_busy' (which is being used as an output) of entity/module 'uart_tx_engine' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_uart16550_core.DUT.u_tx_engine'.
+module uart_rx_engine (
+|
+halstruct: *W,SYNASN (./uart_rx_engine.v,11|0): The module/design-unit 'uart_rx_engine' contains synchronous as well as asynchronous logic.
+halstruct: (./uart_rx_engine.v,73): One instance/occurence of asynchronous logic at 'tb_uart16550_core.DUT.u_rx_engine.xor_parity'.
+halstruct: (./uart_rx_engine.v,43): One instance/occurence of synchronous logic at 'tb_uart16550_core.DUT.u_rx_engine.rx_sync0'.
+                div_cnt       <= div_cnt + 1'b1;
+|
+halstruct: *N,FFASRT (./uart_baud_gen_dyn.v,33|0): Flip-flop 'div_cnt' has an asynchronous reset 'rst_n'.
+    input  wire        clk,
+|
+halstruct: *N,CLKINF (./uart16550_core.v,13|0): Signal 'tb_uart16550_core.DUT.clk' was inferred as clock.
+halstruct: (./uart16550_core.v,13): Clock source is signal 'tb_uart16550_core.DUT.clk'.
+halstruct: (./uart_baud_gen_dyn.v,33): Drives the flip-flop 'tb_uart16550_core.DUT.u_baud.div_cnt'.
+                div_cnt       <= div_cnt + 1'b1;
+|
+halstruct: *W,ACNCPI (./uart_baud_gen_dyn.v,33|0): Asynchronous reset 'rst_n' of latch/flip-flop 'tb_uart16550_core.DUT.u_baud.div_cnt' is not controllable from primary inputs.
+                div_cnt       <= div_cnt + 1'b1;
+|
+halstruct: *W,CLKNPI (./uart_baud_gen_dyn.v,33|0): Flip-flop 'tb_uart16550_core.DUT.u_baud.div_cnt' has clock 'clk' which is not derived from primary input.
+halstruct: (./tb_uart16550_core.v,38): Derived from local variable 'clk'.
+                baud_tick_x16 <= 1'b0;
+|
+halstruct: *N,FFASRT (./uart_baud_gen_dyn.v,34|0): Flip-flop 'baud_tick_x16' has an asynchronous reset 'rst_n'.
+                    x16_cnt <= x16_cnt + 1'b1;
+|
+halstruct: *N,FFASRT (./uart_baud_gen_dyn.v,50|0): Flip-flop 'x16_cnt' has an asynchronous reset 'rst_n'.
+            baud_tick_x1 <= 1'b0;
+|
+halstruct: *N,FFASRT (./uart_baud_gen_dyn.v,44|0): Flip-flop 'baud_tick_x1' has an asynchronous reset 'rst_n'.
+    assign full                = (fill_count == DEPTH);
+|
+halstruct: *W,SYNPRT (./sync_fifo.v,61|0): Output port 'full' is assigned asynchronously.
+    assign empty               = (fill_count == 0);
+|
+halstruct: *W,SYNPRT (./sync_fifo.v,62|0): Output port 'empty' is assigned asynchronously.
+    assign at_or_above_trigger = (fill_count >= trigger_level);
+|
+halstruct: *W,SYNPRT (./sync_fifo.v,64|0): Output port 'at_or_above_trigger' is assigned asynchronously.
+                wr_ptr      <= wr_ptr + 1'b1;
+|
+halstruct: *N,FFASRT (./sync_fifo.v,47|0): Flip-flop 'wr_ptr' has an asynchronous reset 'rst_n'.
+                wr_ptr      <= wr_ptr + 1'b1;
+|
+halstruct: *W,ACNCPI (./sync_fifo.v,47|0): Asynchronous reset 'rst_n' of latch/flip-flop 'tb_uart16550_core.DUT.u_tx_fifo.wr_ptr' is not controllable from primary inputs.
+                rd_ptr <= rd_ptr + 1'b1;
+|
+halstruct: *N,FFASRT (./sync_fifo.v,50|0): Flip-flop 'rd_ptr' has an asynchronous reset 'rst_n'.
+                2'b01: fill_count <= fill_count - 1'b1;
+|
+halstruct: *N,FFASRT (./sync_fifo.v,54|0): Flip-flop 'fill_count' has an asynchronous reset 'rst_n'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,FFWNSR (./sync_fifo.v,46|0): Flip-flop 'mem[15][7:0]' does not have any set or reset.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_uart16550_core.DUT.u_tx_fifo.rst_n' drives the data pin of flip-flop 'tb_uart16550_core.DUT.u_tx_fifo.mem[15][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,FFWNSR (./sync_fifo.v,46|0): Flip-flop 'mem[14][7:0]' does not have any set or reset.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_uart16550_core.DUT.u_tx_fifo.rst_n' drives the data pin of flip-flop 'tb_uart16550_core.DUT.u_tx_fifo.mem[14][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,FFWNSR (./sync_fifo.v,46|0): Flip-flop 'mem[13][7:0]' does not have any set or reset.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_uart16550_core.DUT.u_tx_fifo.rst_n' drives the data pin of flip-flop 'tb_uart16550_core.DUT.u_tx_fifo.mem[13][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,FFWNSR (./sync_fifo.v,46|0): Flip-flop 'mem[12][7:0]' does not have any set or reset.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_uart16550_core.DUT.u_tx_fifo.rst_n' drives the data pin of flip-flop 'tb_uart16550_core.DUT.u_tx_fifo.mem[12][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,FFWNSR (./sync_fifo.v,46|0): Flip-flop 'mem[11][7:0]' does not have any set or reset.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_uart16550_core.DUT.u_tx_fifo.rst_n' drives the data pin of flip-flop 'tb_uart16550_core.DUT.u_tx_fifo.mem[11][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,FFWNSR (./sync_fifo.v,46|0): Flip-flop 'mem[10][7:0]' does not have any set or reset.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_uart16550_core.DUT.u_tx_fifo.rst_n' drives the data pin of flip-flop 'tb_uart16550_core.DUT.u_tx_fifo.mem[10][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,FFWNSR (./sync_fifo.v,46|0): Flip-flop 'mem[9][7:0]' does not have any set or reset.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_uart16550_core.DUT.u_tx_fifo.rst_n' drives the data pin of flip-flop 'tb_uart16550_core.DUT.u_tx_fifo.mem[9][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,FFWNSR (./sync_fifo.v,46|0): Flip-flop 'mem[8][7:0]' does not have any set or reset.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_uart16550_core.DUT.u_tx_fifo.rst_n' drives the data pin of flip-flop 'tb_uart16550_core.DUT.u_tx_fifo.mem[8][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,FFWNSR (./sync_fifo.v,46|0): Flip-flop 'mem[7][7:0]' does not have any set or reset.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_uart16550_core.DUT.u_tx_fifo.rst_n' drives the data pin of flip-flop 'tb_uart16550_core.DUT.u_tx_fifo.mem[7][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,FFWNSR (./sync_fifo.v,46|0): Flip-flop 'mem[6][7:0]' does not have any set or reset.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_uart16550_core.DUT.u_tx_fifo.rst_n' drives the data pin of flip-flop 'tb_uart16550_core.DUT.u_tx_fifo.mem[6][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,FFWNSR (./sync_fifo.v,46|0): Flip-flop 'mem[5][7:0]' does not have any set or reset.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_uart16550_core.DUT.u_tx_fifo.rst_n' drives the data pin of flip-flop 'tb_uart16550_core.DUT.u_tx_fifo.mem[5][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,FFWNSR (./sync_fifo.v,46|0): Flip-flop 'mem[4][7:0]' does not have any set or reset.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_uart16550_core.DUT.u_tx_fifo.rst_n' drives the data pin of flip-flop 'tb_uart16550_core.DUT.u_tx_fifo.mem[4][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,FFWNSR (./sync_fifo.v,46|0): Flip-flop 'mem[3][7:0]' does not have any set or reset.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_uart16550_core.DUT.u_tx_fifo.rst_n' drives the data pin of flip-flop 'tb_uart16550_core.DUT.u_tx_fifo.mem[3][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,FFWNSR (./sync_fifo.v,46|0): Flip-flop 'mem[2][7:0]' does not have any set or reset.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_uart16550_core.DUT.u_tx_fifo.rst_n' drives the data pin of flip-flop 'tb_uart16550_core.DUT.u_tx_fifo.mem[2][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,FFWNSR (./sync_fifo.v,46|0): Flip-flop 'mem[1][7:0]' does not have any set or reset.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_uart16550_core.DUT.u_tx_fifo.rst_n' drives the data pin of flip-flop 'tb_uart16550_core.DUT.u_tx_fifo.mem[1][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,FFWNSR (./sync_fifo.v,46|0): Flip-flop 'mem[0][7:0]' does not have any set or reset.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_uart16550_core.DUT.u_tx_fifo.rst_n' drives the data pin of flip-flop 'tb_uart16550_core.DUT.u_tx_fifo.mem[0][7:0]'.
+        tx_serial = break_ctrl ? 1'b0 : line_out;
+|
+halstruct: *W,SYNPRT (./uart_tx_engine.v,175|0): Output port 'tx_serial' is assigned asynchronously.
+    assign tx_idle_line = (state == ST_IDLE) && fifo_empty && !break_ctrl;
+|
+halstruct: *W,SYNPRT (./uart_tx_engine.v,178|0): Output port 'tx_idle_line' is assigned asynchronously.
+                default: state <= ST_IDLE;
+|
+halstruct: *N,FFASRT (./uart_tx_engine.v,168|0): Flip-flop 'state' has an asynchronous reset 'rst_n'.
+                default: state <= ST_IDLE;
+|
+halstruct: *W,ACNCPI (./uart_tx_engine.v,168|0): Asynchronous reset 'rst_n' of latch/flip-flop 'tb_uart16550_core.DUT.u_tx_engine.state' is not controllable from primary inputs.
+                default: state <= ST_IDLE;
+|
+halstruct: *E,CBPAHI (./uart_tx_engine.v,168|0): Combinatorial path crossing multiple units drives 'tb_uart16550_core.DUT.u_tx_engine.state'.
+halstruct: (./uart_tx_engine.v,168): in instance 'tb_uart16550_core.DUT.u_tx_engine', combinatorial function of input 'fifo_empty' drives 'state'.
+halstruct: (./uart16550_core.v,94): in instance 'tb_uart16550_core.DUT', 'tx_fifo_empty' drives input 'fifo_empty' of instance 'u_tx_engine'.
+halstruct: (./uart16550_core.v,79): in instance 'tb_uart16550_core.DUT', output 'empty' of instance 'u_tx_fifo' drives 'tx_fifo_empty'.
+halstruct: (./sync_fifo.v,62): in instance 'tb_uart16550_core.DUT.u_tx_fifo', combinatorial function drives 'empty'.
+                                bit_idx <= bit_idx + 1'b1;
+|
+halstruct: *N,FFASRT (./uart_tx_engine.v,121|0): Flip-flop 'bit_idx' has an asynchronous reset 'rst_n'.
+                        shift_reg  <= fifo_rd_data;
+|
+halstruct: *N,FFASRT (./uart_tx_engine.v,86|0): Flip-flop 'shift_reg' has an asynchronous reset 'rst_n'.
+                        shift_reg  <= fifo_rd_data;
+|
+halstruct: *E,CBPAHI (./uart_tx_engine.v,86|0): Combinatorial path crossing multiple units drives 'tb_uart16550_core.DUT.u_tx_engine.shift_reg'.
+halstruct: (./uart_tx_engine.v,86): in instance 'tb_uart16550_core.DUT.u_tx_engine', combinatorial function of input 'fifo_empty' drives 'shift_reg'.
+halstruct: (./uart16550_core.v,94): in instance 'tb_uart16550_core.DUT', 'tx_fifo_empty' drives input 'fifo_empty' of instance 'u_tx_engine'.
+halstruct: (./uart16550_core.v,79): in instance 'tb_uart16550_core.DUT', output 'empty' of instance 'u_tx_fifo' drives 'tx_fifo_empty'.
+halstruct: (./sync_fifo.v,62): in instance 'tb_uart16550_core.DUT.u_tx_fifo', combinatorial function drives 'empty'.
+                    line_out <= 1'b1;
+|
+halstruct: *N,FFASRT (./uart_tx_engine.v,157|0): Flip-flop 'line_out' has an asynchronous set 'rst_n'.
+                    tx_busy  <= 1'b0;
+|
+halstruct: *N,FFASRT (./uart_tx_engine.v,83|0): Flip-flop 'tx_busy' has an asynchronous reset 'rst_n'.
+                    tx_busy  <= 1'b0;
+|
+halstruct: *E,CBPAHI (./uart_tx_engine.v,83|0): Combinatorial path crossing multiple units drives 'tb_uart16550_core.DUT.u_tx_engine.tx_busy'.
+halstruct: (./uart_tx_engine.v,83): in instance 'tb_uart16550_core.DUT.u_tx_engine', combinatorial function of input 'fifo_empty' drives 'tx_busy'.
+halstruct: (./uart16550_core.v,94): in instance 'tb_uart16550_core.DUT', 'tx_fifo_empty' drives input 'fifo_empty' of instance 'u_tx_engine'.
+halstruct: (./uart16550_core.v,79): in instance 'tb_uart16550_core.DUT', output 'empty' of instance 'u_tx_fifo' drives 'tx_fifo_empty'.
+halstruct: (./sync_fifo.v,62): in instance 'tb_uart16550_core.DUT.u_tx_fifo', combinatorial function drives 'empty'.
+            fifo_rd_en <= 1'b0;
+|
+halstruct: *N,FFASRT (./uart_tx_engine.v,77|0): Flip-flop 'fifo_rd_en' has an asynchronous reset 'rst_n'.
+            fifo_rd_en <= 1'b0;
+|
+halstruct: *E,CBPAHI (./uart_tx_engine.v,77|0): Combinatorial path crossing multiple units drives 'tb_uart16550_core.DUT.u_tx_engine.fifo_rd_en'.
+halstruct: (./uart_tx_engine.v,77): in instance 'tb_uart16550_core.DUT.u_tx_engine', combinatorial function of input 'fifo_empty' drives 'fifo_rd_en'.
+halstruct: (./uart16550_core.v,94): in instance 'tb_uart16550_core.DUT', 'tx_fifo_empty' drives input 'fifo_empty' of instance 'u_tx_engine'.
+halstruct: (./uart16550_core.v,79): in instance 'tb_uart16550_core.DUT', output 'empty' of instance 'u_tx_fifo' drives 'tx_fifo_empty'.
+halstruct: (./sync_fifo.v,62): in instance 'tb_uart16550_core.DUT.u_tx_fifo', combinatorial function drives 'empty'.
+                            period_cnt <= period_cnt + 1'b1;
+|
+halstruct: *N,FFASRT (./uart_tx_engine.v,163|0): Flip-flop 'period_cnt' has an asynchronous reset 'rst_n'.
+                            period_cnt <= period_cnt + 1'b1;
+|
+halstruct: *E,CBPAHI (./uart_tx_engine.v,163|0): Combinatorial path crossing multiple units drives 'tb_uart16550_core.DUT.u_tx_engine.period_cnt'.
+halstruct: (./uart_tx_engine.v,163): in instance 'tb_uart16550_core.DUT.u_tx_engine', combinatorial function of input 'fifo_empty' drives 'period_cnt'.
+halstruct: (./uart16550_core.v,94): in instance 'tb_uart16550_core.DUT', 'tx_fifo_empty' drives input 'fifo_empty' of instance 'u_tx_engine'.
+halstruct: (./uart16550_core.v,79): in instance 'tb_uart16550_core.DUT', output 'empty' of instance 'u_tx_fifo' drives 'tx_fifo_empty'.
+halstruct: (./sync_fifo.v,62): in instance 'tb_uart16550_core.DUT.u_tx_fifo', combinatorial function drives 'empty'.
+            rx_sync0 <= rx_serial;
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,43|0): Flip-flop 'rx_sync0' has an asynchronous set 'rst_n'.
+            rx_sync0 <= rx_serial;
+|
+halstruct: *W,ACNCPI (./uart_rx_engine.v,43|0): Asynchronous set 'rst_n' of latch/flip-flop 'tb_uart16550_core.DUT.u_rx_engine.rx_sync0' is not controllable from primary inputs.
+            rx_sync0 <= rx_serial;
+|
+halstruct: *E,CBPAHI (./uart_rx_engine.v,43|0): Combinatorial path crossing multiple units drives 'tb_uart16550_core.DUT.u_rx_engine.rx_sync0'.
+halstruct: (./uart_rx_engine.v,43): in instance 'tb_uart16550_core.DUT.u_rx_engine', input 'rx_serial' drives 'rx_sync0'.
+halstruct: (./uart16550_core.v,124): in instance 'tb_uart16550_core.DUT', 'rx_serial_mux' drives input 'rx_serial' of instance 'u_rx_engine'.
+halstruct: (./uart16550_core.v,116): in instance 'tb_uart16550_core.DUT', combinatorial function of 'tx_serial_internal' drives 'rx_serial_mux'.
+halstruct: (./uart16550_core.v,94): in instance 'tb_uart16550_core.DUT', output 'tx_serial' of instance 'u_tx_engine' drives 'tx_serial_internal'.
+halstruct: (./uart_tx_engine.v,175): in instance 'tb_uart16550_core.DUT.u_tx_engine', combinatorial function drives 'tx_serial'.
+            rx_sync1 <= rx_sync0;
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,44|0): Flip-flop 'rx_sync1' has an asynchronous set 'rst_n'.
+                default: state <= ST_IDLE;
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,203|0): Flip-flop 'state' has an asynchronous reset 'rst_n'.
+                            sample_cnt <= sample_cnt + 1'b1;
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,198|0): Flip-flop 'sample_cnt' has an asynchronous reset 'rst_n'.
+                                bit_idx <= bit_idx + 1'b1;
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,138|0): Flip-flop 'bit_idx' has an asynchronous reset 'rst_n'.
+                            shift_reg[bit_idx[2:0]] <= (vote_sum >= 2'd2);
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,132|0): Flip-flop 'shift_reg[0]' has an asynchronous reset 'rst_n'.
+                            shift_reg[bit_idx[2:0]] <= (vote_sum >= 2'd2);
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,132|0): Flip-flop 'shift_reg[1]' has an asynchronous reset 'rst_n'.
+                            shift_reg[bit_idx[2:0]] <= (vote_sum >= 2'd2);
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,132|0): Flip-flop 'shift_reg[2]' has an asynchronous reset 'rst_n'.
+                            shift_reg[bit_idx[2:0]] <= (vote_sum >= 2'd2);
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,132|0): Flip-flop 'shift_reg[3]' has an asynchronous reset 'rst_n'.
+                            shift_reg[bit_idx[2:0]] <= (vote_sum >= 2'd2);
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,132|0): Flip-flop 'shift_reg[4]' has an asynchronous reset 'rst_n'.
+                            shift_reg[bit_idx[2:0]] <= (vote_sum >= 2'd2);
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,132|0): Flip-flop 'shift_reg[5]' has an asynchronous reset 'rst_n'.
+                            shift_reg[bit_idx[2:0]] <= (vote_sum >= 2'd2);
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,132|0): Flip-flop 'shift_reg[6]' has an asynchronous reset 'rst_n'.
+                            shift_reg[bit_idx[2:0]] <= (vote_sum >= 2'd2);
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,132|0): Flip-flop 'shift_reg[7]' has an asynchronous reset 'rst_n'.
+                            vote_sum <= vote_sum + rx_sync1;
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,150|0): Flip-flop 'vote_sum' has an asynchronous reset 'rst_n'.
+                            sampled_parity_bit <= (vote_sum >= 2'd2);
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,153|0): Flip-flop 'sampled_parity_bit' has an asynchronous reset 'rst_n'.
+            fifo_wr_data <= shift_reg & mask;
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,169|0): Flip-flop 'fifo_wr_data' has an asynchronous reset 'rst_n'.
+            fifo_wr_en    <= 1'b0;
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,91|0): Flip-flop 'fifo_wr_en' has an asynchronous reset 'rst_n'.
+            parity_error  <= 1'b0;
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,92|0): Flip-flop 'parity_error' has an asynchronous reset 'rst_n'.
+            framing_error <= 1'b0;
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,93|0): Flip-flop 'framing_error' has an asynchronous reset 'rst_n'.
+            break_detect  <= 1'b0;
+|
+halstruct: *N,FFASRT (./uart_rx_engine.v,94|0): Flip-flop 'break_detect' has an asynchronous reset 'rst_n'.
+                wr_ptr      <= wr_ptr + 1'b1;
+|
+halstruct: *W,ACNCPI (./sync_fifo.v,47|0): Asynchronous reset 'rst_n' of latch/flip-flop 'tb_uart16550_core.DUT.u_rx_fifo.wr_ptr' is not controllable from primary inputs.
+                wr_ptr      <= wr_ptr + 1'b1;
+|
+halstruct: *E,CBPAHI (./sync_fifo.v,47|0): Combinatorial path crossing multiple units drives 'tb_uart16550_core.DUT.u_rx_fifo.wr_ptr'.
+halstruct: (./sync_fifo.v,47): in instance 'tb_uart16550_core.DUT.u_rx_fifo', combinatorial function of 'do_write' drives 'wr_ptr'.
+halstruct: (./sync_fifo.v,32): in instance 'tb_uart16550_core.DUT.u_rx_fifo', combinatorial function of input 'wr_en' drives 'do_write'.
+halstruct: (./uart16550_core.v,143): in instance 'tb_uart16550_core.DUT', drives input 'wr_en' of instance 'u_rx_fifo'.
+                2'b01: fill_count <= fill_count - 1'b1;
+|
+halstruct: *E,CBPAHI (./sync_fifo.v,54|0): Combinatorial path crossing multiple units drives 'tb_uart16550_core.DUT.u_rx_fifo.fill_count'.
+halstruct: (./sync_fifo.v,54): in instance 'tb_uart16550_core.DUT.u_rx_fifo', combinatorial function of 'do_write' drives 'fill_count'.
+halstruct: (./sync_fifo.v,32): in instance 'tb_uart16550_core.DUT.u_rx_fifo', combinatorial function of input 'wr_en' drives 'do_write'.
+halstruct: (./uart16550_core.v,143): in instance 'tb_uart16550_core.DUT', drives input 'wr_en' of instance 'u_rx_fifo'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *E,CBPAHI (./sync_fifo.v,46|0): Combinatorial path crossing multiple units drives 'tb_uart16550_core.DUT.u_rx_fifo.mem[15][7:0]'.
+halstruct: (./sync_fifo.v,46): in instance 'tb_uart16550_core.DUT.u_rx_fifo', combinatorial function of 'do_write' drives 'mem[15][7:0]'.
+halstruct: (./sync_fifo.v,32): in instance 'tb_uart16550_core.DUT.u_rx_fifo', combinatorial function of input 'wr_en' drives 'do_write'.
+halstruct: (./uart16550_core.v,143): in instance 'tb_uart16550_core.DUT', drives input 'wr_en' of instance 'u_rx_fifo'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_uart16550_core.DUT.u_rx_fifo.rst_n' drives the data pin of flip-flop 'tb_uart16550_core.DUT.u_rx_fifo.mem[15][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *E,CBPAHI (./sync_fifo.v,46|0): Combinatorial path crossing multiple units drives 'tb_uart16550_core.DUT.u_rx_fifo.mem[14][7:0]'.
+halstruct: (./sync_fifo.v,46): in instance 'tb_uart16550_core.DUT.u_rx_fifo', combinatorial function of 'do_write' drives 'mem[14][7:0]'.
+halstruct: (./sync_fifo.v,32): in instance 'tb_uart16550_core.DUT.u_rx_fifo', combinatorial function of input 'wr_en' drives 'do_write'.
+halstruct: (./uart16550_core.v,143): in instance 'tb_uart16550_core.DUT', drives input 'wr_en' of instance 'u_rx_fifo'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_uart16550_core.DUT.u_rx_fifo.rst_n' drives the data pin of flip-flop 'tb_uart16550_core.DUT.u_rx_fifo.mem[14][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *E,CBPAHI (./sync_fifo.v,46|0): Combinatorial path crossing multiple units drives 'tb_uart16550_core.DUT.u_rx_fifo.mem[13][7:0]'.
+halstruct: (./sync_fifo.v,46): in instance 'tb_uart16550_core.DUT.u_rx_fifo', combinatorial function of 'do_write' drives 'mem[13][7:0]'.
+halstruct: (./sync_fifo.v,32): in instance 'tb_uart16550_core.DUT.u_rx_fifo', combinatorial function of input 'wr_en' drives 'do_write'.
+halstruct: (./uart16550_core.v,143): in instance 'tb_uart16550_core.DUT', drives input 'wr_en' of instance 'u_rx_fifo'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_uart16550_core.DUT.u_rx_fifo.rst_n' drives the data pin of flip-flop 'tb_uart16550_core.DUT.u_rx_fifo.mem[13][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *E,CBPAHI (./sync_fifo.v,46|0): Combinatorial path crossing multiple units drives 'tb_uart16550_core.DUT.u_rx_fifo.mem[12][7:0]'.
+halstruct: (./sync_fifo.v,46): in instance 'tb_uart16550_core.DUT.u_rx_fifo', combinatorial function of 'do_write' drives 'mem[12][7:0]'.
+halstruct: (./sync_fifo.v,32): in instance 'tb_uart16550_core.DUT.u_rx_fifo', combinatorial function of input 'wr_en' drives 'do_write'.
+halstruct: (./uart16550_core.v,143): in instance 'tb_uart16550_core.DUT', drives input 'wr_en' of instance 'u_rx_fifo'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_uart16550_core.DUT.u_rx_fifo.rst_n' drives the data pin of flip-flop 'tb_uart16550_core.DUT.u_rx_fifo.mem[12][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *E,CBPAHI (./sync_fifo.v,46|0): Combinatorial path crossing multiple units drives 'tb_uart16550_core.DUT.u_rx_fifo.mem[11][7:0]'.
+halstruct: (./sync_fifo.v,46): in instance 'tb_uart16550_core.DUT.u_rx_fifo', combinatorial function of 'do_write' drives 'mem[11][7:0]'.
+halstruct: (./sync_fifo.v,32): in instance 'tb_uart16550_core.DUT.u_rx_fifo', combinatorial function of input 'wr_en' drives 'do_write'.
+halstruct: (./uart16550_core.v,143): in instance 'tb_uart16550_core.DUT', drives input 'wr_en' of instance 'u_rx_fifo'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_uart16550_core.DUT.u_rx_fifo.rst_n' drives the data pin of flip-flop 'tb_uart16550_core.DUT.u_rx_fifo.mem[11][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *E,CBPAHI (./sync_fifo.v,46|0): Combinatorial path crossing multiple units drives 'tb_uart16550_core.DUT.u_rx_fifo.mem[10][7:0]'.
+halstruct: (./sync_fifo.v,46): in instance 'tb_uart16550_core.DUT.u_rx_fifo', combinatorial function of 'do_write' drives 'mem[10][7:0]'.
+halstruct: (./sync_fifo.v,32): in instance 'tb_uart16550_core.DUT.u_rx_fifo', combinatorial function of input 'wr_en' drives 'do_write'.
+halstruct: (./uart16550_core.v,143): in instance 'tb_uart16550_core.DUT', drives input 'wr_en' of instance 'u_rx_fifo'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_uart16550_core.DUT.u_rx_fifo.rst_n' drives the data pin of flip-flop 'tb_uart16550_core.DUT.u_rx_fifo.mem[10][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *E,CBPAHI (./sync_fifo.v,46|0): Combinatorial path crossing multiple units drives 'tb_uart16550_core.DUT.u_rx_fifo.mem[9][7:0]'.
+halstruct: (./sync_fifo.v,46): in instance 'tb_uart16550_core.DUT.u_rx_fifo', combinatorial function of 'do_write' drives 'mem[9][7:0]'.
+halstruct: (./sync_fifo.v,32): in instance 'tb_uart16550_core.DUT.u_rx_fifo', combinatorial function of input 'wr_en' drives 'do_write'.
+halstruct: (./uart16550_core.v,143): in instance 'tb_uart16550_core.DUT', drives input 'wr_en' of instance 'u_rx_fifo'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_uart16550_core.DUT.u_rx_fifo.rst_n' drives the data pin of flip-flop 'tb_uart16550_core.DUT.u_rx_fifo.mem[9][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *E,CBPAHI (./sync_fifo.v,46|0): Combinatorial path crossing multiple units drives 'tb_uart16550_core.DUT.u_rx_fifo.mem[8][7:0]'.
+halstruct: (./sync_fifo.v,46): in instance 'tb_uart16550_core.DUT.u_rx_fifo', combinatorial function of 'do_write' drives 'mem[8][7:0]'.
+halstruct: (./sync_fifo.v,32): in instance 'tb_uart16550_core.DUT.u_rx_fifo', combinatorial function of input 'wr_en' drives 'do_write'.
+halstruct: (./uart16550_core.v,143): in instance 'tb_uart16550_core.DUT', drives input 'wr_en' of instance 'u_rx_fifo'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_uart16550_core.DUT.u_rx_fifo.rst_n' drives the data pin of flip-flop 'tb_uart16550_core.DUT.u_rx_fifo.mem[8][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *E,CBPAHI (./sync_fifo.v,46|0): Combinatorial path crossing multiple units drives 'tb_uart16550_core.DUT.u_rx_fifo.mem[7][7:0]'.
+halstruct: (./sync_fifo.v,46): in instance 'tb_uart16550_core.DUT.u_rx_fifo', combinatorial function of 'do_write' drives 'mem[7][7:0]'.
+halstruct: (./sync_fifo.v,32): in instance 'tb_uart16550_core.DUT.u_rx_fifo', combinatorial function of input 'wr_en' drives 'do_write'.
+halstruct: (./uart16550_core.v,143): in instance 'tb_uart16550_core.DUT', drives input 'wr_en' of instance 'u_rx_fifo'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_uart16550_core.DUT.u_rx_fifo.rst_n' drives the data pin of flip-flop 'tb_uart16550_core.DUT.u_rx_fifo.mem[7][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *E,CBPAHI (./sync_fifo.v,46|0): Combinatorial path crossing multiple units drives 'tb_uart16550_core.DUT.u_rx_fifo.mem[6][7:0]'.
+halstruct: (./sync_fifo.v,46): in instance 'tb_uart16550_core.DUT.u_rx_fifo', combinatorial function of 'do_write' drives 'mem[6][7:0]'.
+halstruct: (./sync_fifo.v,32): in instance 'tb_uart16550_core.DUT.u_rx_fifo', combinatorial function of input 'wr_en' drives 'do_write'.
+halstruct: (./uart16550_core.v,143): in instance 'tb_uart16550_core.DUT', drives input 'wr_en' of instance 'u_rx_fifo'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_uart16550_core.DUT.u_rx_fifo.rst_n' drives the data pin of flip-flop 'tb_uart16550_core.DUT.u_rx_fifo.mem[6][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *E,CBPAHI (./sync_fifo.v,46|0): Combinatorial path crossing multiple units drives 'tb_uart16550_core.DUT.u_rx_fifo.mem[5][7:0]'.
+halstruct: (./sync_fifo.v,46): in instance 'tb_uart16550_core.DUT.u_rx_fifo', combinatorial function of 'do_write' drives 'mem[5][7:0]'.
+halstruct: (./sync_fifo.v,32): in instance 'tb_uart16550_core.DUT.u_rx_fifo', combinatorial function of input 'wr_en' drives 'do_write'.
+halstruct: (./uart16550_core.v,143): in instance 'tb_uart16550_core.DUT', drives input 'wr_en' of instance 'u_rx_fifo'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_uart16550_core.DUT.u_rx_fifo.rst_n' drives the data pin of flip-flop 'tb_uart16550_core.DUT.u_rx_fifo.mem[5][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *E,CBPAHI (./sync_fifo.v,46|0): Combinatorial path crossing multiple units drives 'tb_uart16550_core.DUT.u_rx_fifo.mem[4][7:0]'.
+halstruct: (./sync_fifo.v,46): in instance 'tb_uart16550_core.DUT.u_rx_fifo', combinatorial function of 'do_write' drives 'mem[4][7:0]'.
+halstruct: (./sync_fifo.v,32): in instance 'tb_uart16550_core.DUT.u_rx_fifo', combinatorial function of input 'wr_en' drives 'do_write'.
+halstruct: (./uart16550_core.v,143): in instance 'tb_uart16550_core.DUT', drives input 'wr_en' of instance 'u_rx_fifo'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_uart16550_core.DUT.u_rx_fifo.rst_n' drives the data pin of flip-flop 'tb_uart16550_core.DUT.u_rx_fifo.mem[4][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *E,CBPAHI (./sync_fifo.v,46|0): Combinatorial path crossing multiple units drives 'tb_uart16550_core.DUT.u_rx_fifo.mem[3][7:0]'.
+halstruct: (./sync_fifo.v,46): in instance 'tb_uart16550_core.DUT.u_rx_fifo', combinatorial function of 'do_write' drives 'mem[3][7:0]'.
+halstruct: (./sync_fifo.v,32): in instance 'tb_uart16550_core.DUT.u_rx_fifo', combinatorial function of input 'wr_en' drives 'do_write'.
+halstruct: (./uart16550_core.v,143): in instance 'tb_uart16550_core.DUT', drives input 'wr_en' of instance 'u_rx_fifo'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_uart16550_core.DUT.u_rx_fifo.rst_n' drives the data pin of flip-flop 'tb_uart16550_core.DUT.u_rx_fifo.mem[3][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *E,CBPAHI (./sync_fifo.v,46|0): Combinatorial path crossing multiple units drives 'tb_uart16550_core.DUT.u_rx_fifo.mem[2][7:0]'.
+halstruct: (./sync_fifo.v,46): in instance 'tb_uart16550_core.DUT.u_rx_fifo', combinatorial function of 'do_write' drives 'mem[2][7:0]'.
+halstruct: (./sync_fifo.v,32): in instance 'tb_uart16550_core.DUT.u_rx_fifo', combinatorial function of input 'wr_en' drives 'do_write'.
+halstruct: (./uart16550_core.v,143): in instance 'tb_uart16550_core.DUT', drives input 'wr_en' of instance 'u_rx_fifo'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_uart16550_core.DUT.u_rx_fifo.rst_n' drives the data pin of flip-flop 'tb_uart16550_core.DUT.u_rx_fifo.mem[2][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *E,CBPAHI (./sync_fifo.v,46|0): Combinatorial path crossing multiple units drives 'tb_uart16550_core.DUT.u_rx_fifo.mem[1][7:0]'.
+halstruct: (./sync_fifo.v,46): in instance 'tb_uart16550_core.DUT.u_rx_fifo', combinatorial function of 'do_write' drives 'mem[1][7:0]'.
+halstruct: (./sync_fifo.v,32): in instance 'tb_uart16550_core.DUT.u_rx_fifo', combinatorial function of input 'wr_en' drives 'do_write'.
+halstruct: (./uart16550_core.v,143): in instance 'tb_uart16550_core.DUT', drives input 'wr_en' of instance 'u_rx_fifo'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_uart16550_core.DUT.u_rx_fifo.rst_n' drives the data pin of flip-flop 'tb_uart16550_core.DUT.u_rx_fifo.mem[1][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *E,CBPAHI (./sync_fifo.v,46|0): Combinatorial path crossing multiple units drives 'tb_uart16550_core.DUT.u_rx_fifo.mem[0][7:0]'.
+halstruct: (./sync_fifo.v,46): in instance 'tb_uart16550_core.DUT.u_rx_fifo', combinatorial function of 'do_write' drives 'mem[0][7:0]'.
+halstruct: (./sync_fifo.v,32): in instance 'tb_uart16550_core.DUT.u_rx_fifo', combinatorial function of input 'wr_en' drives 'do_write'.
+halstruct: (./uart16550_core.v,143): in instance 'tb_uart16550_core.DUT', drives input 'wr_en' of instance 'u_rx_fifo'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_uart16550_core.DUT.u_rx_fifo.rst_n' drives the data pin of flip-flop 'tb_uart16550_core.DUT.u_rx_fifo.mem[0][7:0]'.
+module tb_uart16550_core;
+|
+halstruct: *N,NUMDFF (./tb_uart16550_core.v,31|0): Number of single-bit D flip-flops present in the hierarchy is 362.
+halstruct: Design facts generated in 'hal.design_facts'.
+halstruct: Total errors   = 41.
+halstruct: Total warnings = 94.
+
+  ==========================================================================
+
+Analysis summary :
+
+ Errors   : (58)
+  CBPAHI (24)     METAEQ (5)      TCLKED (12)     UNCONI (17)    
+
+ Warnings : (449)
+  ACNCPI (5)      BADFSM (2)      BADSYS (45)     BITUNS (10)    
+  CLKNPI (1)      DFDRVS (2)      EMPSTM (1)      EXPIPC (1)     
+  EXTFSM (2)      FFASMX (1)      FFWNSR (16)     INIUSP (3)     
+  IPRTEX (1)      LCVARN (1)      LRGOPR (4)      MAXLEN (6)     
+  MULNBA (9)      MXUANS (2)      NBGEND (7)      NEEDIO (1)     
+  NEQPRM (34)     NOBLKN (13)     NUMSUF (2)      PADMSB (19)    
+  POIASG (19)     PRMBSE (3)      PRMVAL (1)      REVROP (4)     
+  RSTDAT (32)     SEPLIN (7)      SHFTNC (2)      STYVAL (50)    
+  SYNASN (4)      SYNPRT (13)     TIELOG (2)      TRNMBT (8)     
+  TSETGV (39)     TUSEGV (31)     UELOPR (21)     ULCMPE (2)     
+  UNCONN (2)      UNCONO (17)     URAINT (2)      URDWIR (1)     
+  VLGMEM (1)     
+
+ Notes    : (53)
+  ALOWID (1)      CDNOTE (6)      CLKINF (1)      FFASRT (34)    
+  FSMIDN (2)      IDLENG (3)      NUMDFF (1)      PRTCNT (5)     
+
+Analysis complete.
+
+ ==========================================================================
+
+To analyze results, run following command :
+    ncbrowse -64bit -cdslib /home/ragesh/Documents/vlsid/sim/uart16550_core/cds.lib -sortby severity -sortby category -sortby tag hal.log
+
