@@ -1,0 +1,7 @@
+         Six instruction formats tests=6 failed=0
+     Boundaries and walking bits tests=66 failed=0
+ All opcode/funct3/funct7 tuples tests=131072 failed=0
+           All rs1/rs2/rd tuples tests=32768 failed=0
+        Random instruction words tests=10000 failed=0
+TOTAL=173912 PASSED=173912 FAILED=0
+FINAL RESULT : PASS

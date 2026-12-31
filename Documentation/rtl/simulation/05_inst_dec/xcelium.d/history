@@ -1,0 +1,5 @@
+//
+// File created by:  xrun
+// Do not modify this file
+
+s1::(31Dec2026:12:53:39):( xrun -64bit inst_dec.v tb_inst_dec.v -top tb_inst_dec -access +rwc -input inst_dec_20261231_125339_24379_probe.tcl -coverage all -covtest inst_dec_20261231_125339_24379 -l /home/pranav_j/Pranav_Task/05_inst_dec/inst_dec_20261231_125339_24379.log )

@@ -1,0 +1,79 @@
+xrun(64): 22.09-s003: (c) Copyright 1995-2022 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	22.09-s003: Started on Dec 31, 2026 at 12:53:39 IST
+xrun
+	-64bit
+	inst_dec.v
+	tb_inst_dec.v
+	-top tb_inst_dec
+	-access +rwc
+	-input inst_dec_20261231_125339_24379_probe.tcl
+	-coverage all
+	-covtest inst_dec_20261231_125339_24379
+	-l /home/pranav_j/Pranav_Task/05_inst_dec/inst_dec_20261231_125339_24379.log
+file: inst_dec.v
+	module worklib.inst_dec:v
+		errors: 0, warnings: 0
+file: tb_inst_dec.v
+	module worklib.tb_inst_dec:v
+		errors: 0, warnings: 0
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+	Top level design units:
+		tb_inst_dec
+
+	Extracting FSMs for coverage:
+		worklib.inst_dec
+		worklib.tb_inst_dec
+	Total FSMs extracted = 0
+	Building instance overlay tables: .................... Done
+	Enabling instrumentation for coverage types: block expression FSM toggle functional
+xmelab: *W,COVDCL: By default expression coverage is scored only for Verilog logical operators (|| and &&) and VHDL logical operators (OR, AND, NOR, and NAND), and is scored only in condition expressions. To score coverage for other operators and for expressions in other statements, use the "set_expr_coverable_operators" and "set_expr_coverable_statements" coverage configuration file commands with suitable options at elaboration.
+	Generating native compiled code:
+		worklib.inst_dec:v <0x09c76295>
+			streams:   1, words:   612
+		worklib.tb_inst_dec:v <0x754d3399>
+			streams:   7, words: 24980
+    integer i, j, k, seed, fd, total, errors, prev_total, prev_errors;
+            |
+xmelab: *W,COVUTA (./tb_inst_dec.v,13|12): Toggle coverage is not supported for SystemVerilog integer, real, string, dynamic array, sparse memory and reference ports. It is also not supported for VHDL multi-dimensional array and array of record. There may also be other such objects in the design.
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 2       2
+		Registers:              25      25
+		Scalar wires:            1       -
+		Vectored wires:          8       -
+		Initial blocks:          1       1
+		Cont. assignments:       3       8
+		Pseudo assignments:      1       1
+		Simulation timescale:  1fs
+	Writing initial simulation snapshot: worklib.tb_inst_dec:v
+Loading snapshot worklib.tb_inst_dec:v .................... Done
+xcelium> source /home/install/XCELIUM2209/tools/xcelium/files/xmsimrc
+xcelium> database -open waves -shm -into /home/pranav_j/Pranav_Task/05_inst_dec/inst_dec_20261231_125339_24379.shm -default
+Created default SHM database waves
+xcelium> probe -create -database waves tb_inst_dec -all -depth all
+Created probe 1
+xcelium> run
+         Six instruction formats tests=6 failed=0
+     Boundaries and walking bits tests=66 failed=0
+ All opcode/funct3/funct7 tuples tests=131072 failed=0
+           All rs1/rs2/rd tuples tests=32768 failed=0
+        Random instruction words tests=10000 failed=0
+TOTAL=173912 PASSED=173912 FAILED=0
+FINAL RESULT : PASS
+Simulation complete via $finish(1) at time 1739120 NS + 0
+./tb_inst_dec.v:113         $finish;
+xcelium> exit
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  tb_inst_dec(tb_inst_dec)
+  scope    :  scope
+  testname :  inst_dec_20261231_125339_24379
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_4ccd2060_00000000.ucm
+  data               :  ./cov_work/scope/inst_dec_20261231_125339_24379/icc_4ccd2060_00000000.ucd
+TOOL:	xrun(64)	22.09-s003: Exiting on Dec 31, 2026 at 12:53:49 IST  (total: 00:00:10)

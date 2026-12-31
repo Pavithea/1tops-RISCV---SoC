@@ -1,0 +1,25 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-INPUT
+inst_dec_20261231_125339_24379_probe.tcl
+-COVTEST
+inst_dec_20261231_125339_24379
+-MESSAGES
++EMGRLOG
+/home/pranav_j/Pranav_Task/05_inst_dec/inst_dec_20261231_125339_24379.log
+-XLSTIME
+1798701819
+-XLKEEP
+-XLMODE
+./xcelium.d/run.lnx8664.22.09.d
+-RUNMODE
+-CDSLIB
+./xcelium.d/run.lnx8664.22.09.d/cds.lib
+-HDLVAR
+./xcelium.d/run.lnx8664.22.09.d/hdl.var
+-XLNAME
+xrun
+-XLVERSION
+"TOOL:	xrun(64)	22.09-s003"
