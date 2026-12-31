@@ -1,0 +1,97 @@
+xrun(64): 22.09-s003: (c) Copyright 1995-2022 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	22.09-s003: Started on Dec 31, 2026 at 12:01:35 IST
+xrun
+	-64bit
+	-clean
+	-sv
+	-access +rwc
+	-timescale 1ns/1fs
+	SPRAM_1024x36.v
+	tb_SPRAM_1024x36_foundry.v
+	-top tb_SPRAM_1024x36_foundry
+	-l tb_SPRAM_1024x36_foundry.log
+	-gui
+xrun: *N,CLEAN: Removing existing directory ./xcelium.d.
+file: SPRAM_1024x36.v
+	module worklib.SPRAM_1024x36:v
+		errors: 0, warnings: 0
+	module worklib.SPRAM_1024x36_behave:v
+		errors: 0, warnings: 0
+file: tb_SPRAM_1024x36_foundry.v
+	module worklib.tb_SPRAM_1024x36_foundry:v
+		errors: 0, warnings: 0
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+	Top level design units:
+		tb_SPRAM_1024x36_foundry
+xmelab: *W,DSEMEL: This SystemVerilog design will be simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.SPRAM_1024x36_behave:v <0x4752c8c2>
+			streams:  13, words: 15080
+		worklib.SPRAM_1024x36:v <0x479ff6ea>
+			streams:  18, words: 13901
+		worklib.tb_SPRAM_1024x36_foundry:v <0x112781ec>
+			streams:  11, words: 21495
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 3       3
+		Primitives:             86       2
+		Timing outputs:         36       1
+		Registers:              33      33
+		Scalar wires:           56       -
+		Expanded wires:         82       3
+		Named events:            1       1
+		Always blocks:          19      19
+		Initial blocks:          5       5
+		Cont. assignments:       1      14
+		Pseudo assignments:      6       6
+		Timing checks:         195      52
+		Simulation timescale:  1fs
+	Writing initial simulation snapshot: worklib.tb_SPRAM_1024x36_foundry:v
+xmsim: *W,NOMTDGUI: Multi-Threaded Dumping is disabled for interactive debug mode.
+xmsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+
+-------------------------------------
+Relinquished control to SimVision...
+xcelium> 
+xcelium> source /home/install/XCELIUM2209/tools/xcelium/files/xmsimrc
+xcelium> database -open waves -into waves.shm -default
+Created default SHM database waves
+xcelium> probe -create -shm tb_SPRAM_1024x36_foundry.A tb_SPRAM_1024x36_foundry.CE tb_SPRAM_1024x36_foundry.CSB tb_SPRAM_1024x36_foundry.I tb_SPRAM_1024x36_foundry.O tb_SPRAM_1024x36_foundry.OEB tb_SPRAM_1024x36_foundry.WEB tb_SPRAM_1024x36_foundry.fail_cnt tb_SPRAM_1024x36_foundry.pass_cnt
+Created probe 1
+xcelium> run
+        SYNCHRONOUS RAM VERILOG BEHAVIOURAL MODEL	 		
+									
+                  Synopsys, Inc.                                    
+                  46871 Bayside Parkway				
+                  Fremont CA 94538					
+							 		
+                  Rev 4.0 Sep. 2006       		 		
+							 		
+ Polaris INFO : Reccommending to use with +ieee +defparam +pulse_x/0
+                +pulse_r/0 +pathpulse +define+verbose_<X> options   
+									
+ Error filtering options description : 			 	
+ +define+verbose_0 : X transitions filtered; no messages printed    
+ +define+verbose_1 : X transitions filtered; error messages printed	
+ +define+verbose_2 : no X transtions filtering; no messages printed	
+ +define+verbose_3 : default : no X filtering; err messages printed 
+									
+ Add +define+nobanner in order not to display these header messages 
+								 	
+============================================================
+ TB: SPRAM_1024x36 (Foundry Timing Model)
+============================================================
+[PASS] FOUNDRY_ADDR_0 | addr=0x000 data=0x3a5a55a5a
+[PASS] FOUNDRY_ADDR_255 | addr=0x0ff data=0xc11223344
+[PASS] FOUNDRY_ADDR_1023 | addr=0x3ff data=0x7feedface
+[PASS] FOUNDRY_OEB_TRISTATE | O=36'bz when OEB=1
+------------------------------------------------------------
+SUMMARY tb_SPRAM_1024x36_foundry: PASS=4 FAIL=0
+------------------------------------------------------------
+Simulation complete via $finish(1) at time 282 NS + 0
+./tb_SPRAM_1024x36_foundry.v:113         $finish;
+xcelium> TOOL:	xrun(64)	22.09-s003: Exiting on Dec 31, 2026 at 12:35:06 IST  (total: 00:33:31)

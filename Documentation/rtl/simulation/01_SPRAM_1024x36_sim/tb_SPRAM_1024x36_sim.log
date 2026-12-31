@@ -1,0 +1,103 @@
+xrun(64): 22.09-s003: (c) Copyright 1995-2022 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	22.09-s003: Started on Dec 31, 2026 at 10:59:40 IST
+xrun
+	-64bit
+	-clean
+	-sv
+	-access +rwc
+	-timescale 1ns/1fs
+	SPRAM_1024x36_sim.v
+	tb_SPRAM_1024x36_sim.v
+	-top tb_SPRAM_1024x36_sim
+	-l tb_SPRAM_1024x36_sim.log
+	-gui
+xrun: *N,CLEAN: Removing existing directory ./xcelium.d.
+file: SPRAM_1024x36_sim.v
+	module worklib.SPRAM_1024x36:v
+		errors: 0, warnings: 0
+file: tb_SPRAM_1024x36_sim.v
+	module worklib.tb_SPRAM_1024x36_sim:v
+		errors: 0, warnings: 0
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+	Top level design units:
+		tb_SPRAM_1024x36_sim
+xmelab: *W,DSEMEL: This SystemVerilog design will be simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.SPRAM_1024x36:v <0x2a4d6649>
+			streams:   4, words:  2324
+		worklib.tb_SPRAM_1024x36_sim:v <0x2ee887aa>
+			streams:  11, words: 27854
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 2       2
+		Registers:              17      17
+		Scalar wires:            4       -
+		Vectored wires:          3       -
+		Always blocks:           2       2
+		Initial blocks:          3       3
+		Pseudo assignments:      6       6
+		Simulation timescale:  1fs
+	Writing initial simulation snapshot: worklib.tb_SPRAM_1024x36_sim:v
+xmsim: *W,NOMTDGUI: Multi-Threaded Dumping is disabled for interactive debug mode.
+xmsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+
+-------------------------------------
+Relinquished control to SimVision...
+xcelium> 
+xcelium> source /home/install/XCELIUM2209/tools/xcelium/files/xmsimrc
+xcelium> database -open waves -into waves.shm -default
+Created default SHM database waves
+xcelium> probe -create -shm tb_SPRAM_1024x36_sim.dut.A tb_SPRAM_1024x36_sim.dut.CE tb_SPRAM_1024x36_sim.dut.CSB tb_SPRAM_1024x36_sim.dut.I tb_SPRAM_1024x36_sim.dut.O tb_SPRAM_1024x36_sim.dut.OEB tb_SPRAM_1024x36_sim.dut.WEB tb_SPRAM_1024x36_sim.dut.i tb_SPRAM_1024x36_sim.dut.mem
+Created probe 1
+xcelium> run
+============================================================
+ TB: SPRAM_1024x36_sim (Behavioral 1024x36 SRAM Model)
+============================================================
+[PASS] ADDR_0 | addr=0x000 data=0xa12345678
+[PASS] ADDR_1 | addr=0x001 data=0x5deadbeef
+[PASS] ADDR_512 | addr=0x200 data=0xf55aaaa55
+[PASS] ADDR_1023 | addr=0x3ff data=0x9cafebabe
+[PASS] CSB_INHIBIT | addr=0x000 data=0xa12345678
+[PASS] OEB_HOLD | O held previous value 0xa12345678
+[PASS] WALK_PATTERN | addr=0x000 data=0x011110000
+[PASS] WALK_PATTERN | addr=0x001 data=0x111110001
+[PASS] WALK_PATTERN | addr=0x002 data=0x211110002
+[PASS] WALK_PATTERN | addr=0x003 data=0x311110003
+[PASS] WALK_PATTERN | addr=0x004 data=0x411110004
+[PASS] WALK_PATTERN | addr=0x005 data=0x511110005
+[PASS] WALK_PATTERN | addr=0x006 data=0x611110006
+[PASS] WALK_PATTERN | addr=0x007 data=0x711110007
+[PASS] WALK_PATTERN | addr=0x008 data=0x811110008
+[PASS] WALK_PATTERN | addr=0x009 data=0x911110009
+[PASS] WALK_PATTERN | addr=0x00a data=0xa1111000a
+[PASS] WALK_PATTERN | addr=0x00b data=0xb1111000b
+[PASS] WALK_PATTERN | addr=0x00c data=0xc1111000c
+[PASS] WALK_PATTERN | addr=0x00d data=0xd1111000d
+[PASS] WALK_PATTERN | addr=0x00e data=0xe1111000e
+[PASS] WALK_PATTERN | addr=0x00f data=0xf1111000f
+[PASS] WALK_PATTERN | addr=0x010 data=0x011110010
+[PASS] WALK_PATTERN | addr=0x011 data=0x111110011
+[PASS] WALK_PATTERN | addr=0x012 data=0x211110012
+[PASS] WALK_PATTERN | addr=0x013 data=0x311110013
+[PASS] WALK_PATTERN | addr=0x014 data=0x411110014
+[PASS] WALK_PATTERN | addr=0x015 data=0x511110015
+[PASS] WALK_PATTERN | addr=0x016 data=0x611110016
+[PASS] WALK_PATTERN | addr=0x017 data=0x711110017
+[PASS] WALK_PATTERN | addr=0x018 data=0x811110018
+[PASS] WALK_PATTERN | addr=0x019 data=0x911110019
+[PASS] WALK_PATTERN | addr=0x01a data=0xa1111001a
+[PASS] WALK_PATTERN | addr=0x01b data=0xb1111001b
+[PASS] WALK_PATTERN | addr=0x01c data=0xc1111001c
+[PASS] WALK_PATTERN | addr=0x01d data=0xd1111001d
+[PASS] WALK_PATTERN | addr=0x01e data=0xe1111001e
+[PASS] WALK_PATTERN | addr=0x01f data=0xf1111001f
+------------------------------------------------------------
+SUMMARY tb_SPRAM_1024x36_sim: PASS=38 FAIL=0
+------------------------------------------------------------
+Simulation complete via $finish(1) at time 3 US + 0
+./tb_SPRAM_1024x36_sim.v:138         $finish;
+xcelium> TOOL:	xrun(64)	22.09-s003: Exiting on Dec 31, 2026 at 11:41:48 IST  (total: 00:42:08)
