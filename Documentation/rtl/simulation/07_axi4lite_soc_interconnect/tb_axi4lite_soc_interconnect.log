@@ -1,0 +1,94 @@
+xrun(64): 22.09-s003: (c) Copyright 1995-2022 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	22.09-s003: Started on Dec 31, 2026 at 14:45:43 IST
+xrun
+	-64bit
+	-clean
+	-sv
+	-access +rwc
+	-timescale 1ns/1fs
+	axi4lite_soc_interconnect.v
+	tb_axi4lite_soc_interconnect.v
+	-top tb_axi4lite_soc_interconnect
+	-l tb_axi4lite_soc_interconnect.log
+	-gui
+xrun: *N,CLEAN: Removing existing directory ./xcelium.d.
+file: axi4lite_soc_interconnect.v
+	module worklib.axi4lite_soc_interconnect:v
+		errors: 0, warnings: 0
+file: tb_axi4lite_soc_interconnect.v
+	module worklib.mock_axi_slave:v
+		errors: 0, warnings: 0
+	module worklib.tb_axi4lite_soc_interconnect:v
+		errors: 0, warnings: 0
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+	Top level design units:
+		tb_axi4lite_soc_interconnect
+xmelab: *W,DSEMEL: This SystemVerilog design will be simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.mock_axi_slave:v <0x286fb51d>
+			streams:  11, words:  5653
+		worklib.mock_axi_slave:v <0x346a7526>
+			streams:  11, words:  5653
+		worklib.mock_axi_slave:v <0x5510f210>
+			streams:  11, words:  5647
+		worklib.mock_axi_slave:v <0x4915322b>
+			streams:  11, words:  5647
+		worklib.axi4lite_soc_interconnect:v <0x2d0be7db>
+			streams:  23, words: 29770
+		worklib.tb_axi4lite_soc_interconnect:v <0x540b8b89>
+			streams:  16, words: 36618
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 6       3
+		Registers:             128      92
+		Scalar wires:           66       -
+		Vectored wires:         35       -
+		Always blocks:           8       5
+		Initial blocks:          2       2
+		Cont. assignments:       6       9
+		Pseudo assignments:     11      11
+		Simulation timescale:  1fs
+	Writing initial simulation snapshot: worklib.tb_axi4lite_soc_interconnect:v
+xmsim: *W,NOMTDGUI: Multi-Threaded Dumping is disabled for interactive debug mode.
+xmsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+
+-------------------------------------
+Relinquished control to SimVision...
+xcelium> 
+xcelium> source /home/install/XCELIUM2209/tools/xcelium/files/xmsimrc
+xcelium> database -open waves -into waves.shm -default
+Created default SHM database waves
+xcelium> probe -create -shm tb_axi4lite_soc_interconnect.M_ARADDR tb_axi4lite_soc_interconnect.M_ARREADY tb_axi4lite_soc_interconnect.M_ARVALID tb_axi4lite_soc_interconnect.M_AWADDR tb_axi4lite_soc_interconnect.M_AWREADY tb_axi4lite_soc_interconnect.M_AWVALID tb_axi4lite_soc_interconnect.M_BREADY tb_axi4lite_soc_interconnect.M_BRESP tb_axi4lite_soc_interconnect.M_BVALID tb_axi4lite_soc_interconnect.M_RDATA tb_axi4lite_soc_interconnect.M_RREADY tb_axi4lite_soc_interconnect.M_RRESP tb_axi4lite_soc_interconnect.M_RVALID tb_axi4lite_soc_interconnect.M_WDATA tb_axi4lite_soc_interconnect.M_WREADY tb_axi4lite_soc_interconnect.M_WSTRB tb_axi4lite_soc_interconnect.M_WVALID tb_axi4lite_soc_interconnect.S0_ARADDR tb_axi4lite_soc_interconnect.S0_ARREADY tb_axi4lite_soc_interconnect.S0_ARVALID tb_axi4lite_soc_interconnect.S0_AWADDR tb_axi4lite_soc_interconnect.S0_AWREADY tb_axi4lite_soc_interconnect.S0_AWVALID tb_axi4lite_soc_interconnect.S0_BREADY tb_axi4lite_soc_interconnect.S0_BRESP tb_axi4lite_soc_interconnect.S0_BVALID tb_axi4lite_soc_interconnect.S0_RDATA tb_axi4lite_soc_interconnect.S0_RREADY tb_axi4lite_soc_interconnect.S0_RRESP tb_axi4lite_soc_interconnect.S0_RVALID tb_axi4lite_soc_interconnect.S0_WDATA tb_axi4lite_soc_interconnect.S0_WREADY tb_axi4lite_soc_interconnect.S0_WSTRB tb_axi4lite_soc_interconnect.S0_WVALID tb_axi4lite_soc_interconnect.S1_ARADDR tb_axi4lite_soc_interconnect.S1_ARREADY tb_axi4lite_soc_interconnect.S1_ARVALID tb_axi4lite_soc_interconnect.S1_AWADDR tb_axi4lite_soc_interconnect.S1_AWREADY tb_axi4lite_soc_interconnect.S1_AWVALID tb_axi4lite_soc_interconnect.S1_BREADY tb_axi4lite_soc_interconnect.S1_BRESP tb_axi4lite_soc_interconnect.S1_BVALID tb_axi4lite_soc_interconnect.S1_RDATA tb_axi4lite_soc_interconnect.S1_RREADY tb_axi4lite_soc_interconnect.S1_RRESP tb_axi4lite_soc_interconnect.S1_RVALID tb_axi4lite_soc_interconnect.S1_WDATA tb_axi4lite_soc_interconnect.S1_WREADY tb_axi4lite_soc_interconnect.S1_WSTRB tb_axi4lite_soc_interconnect.S1_WVALID tb_axi4lite_soc_interconnect.S2_ARADDR tb_axi4lite_soc_interconnect.S2_ARREADY tb_axi4lite_soc_interconnect.S2_ARVALID tb_axi4lite_soc_interconnect.S2_AWADDR tb_axi4lite_soc_interconnect.S2_AWREADY tb_axi4lite_soc_interconnect.S2_AWVALID tb_axi4lite_soc_interconnect.S2_BREADY tb_axi4lite_soc_interconnect.S2_BRESP tb_axi4lite_soc_interconnect.S2_BVALID tb_axi4lite_soc_interconnect.S2_RDATA tb_axi4lite_soc_interconnect.S2_RREADY tb_axi4lite_soc_interconnect.S2_RRESP tb_axi4lite_soc_interconnect.S2_RVALID tb_axi4lite_soc_interconnect.S2_WDATA tb_axi4lite_soc_interconnect.S2_WREADY tb_axi4lite_soc_interconnect.S2_WSTRB tb_axi4lite_soc_interconnect.S2_WVALID tb_axi4lite_soc_interconnect.S3_ARADDR tb_axi4lite_soc_interconnect.S3_ARREADY tb_axi4lite_soc_interconnect.S3_ARVALID tb_axi4lite_soc_interconnect.S3_AWADDR tb_axi4lite_soc_interconnect.S3_AWREADY tb_axi4lite_soc_interconnect.S3_AWVALID tb_axi4lite_soc_interconnect.S3_BREADY tb_axi4lite_soc_interconnect.S3_BRESP tb_axi4lite_soc_interconnect.S3_BVALID tb_axi4lite_soc_interconnect.S3_RDATA tb_axi4lite_soc_interconnect.S3_RREADY tb_axi4lite_soc_interconnect.S3_RRESP tb_axi4lite_soc_interconnect.S3_RVALID tb_axi4lite_soc_interconnect.S3_WDATA tb_axi4lite_soc_interconnect.S3_WREADY tb_axi4lite_soc_interconnect.S3_WSTRB tb_axi4lite_soc_interconnect.S3_WVALID tb_axi4lite_soc_interconnect.clk tb_axi4lite_soc_interconnect.fail_cnt tb_axi4lite_soc_interconnect.pass_cnt tb_axi4lite_soc_interconnect.rst
+Created probe 1
+xcelium> run
+============================================================
+ TB: axi4lite_soc_interconnect (1M x 4S Address Decode)
+============================================================
+[PASS] S0_BASE | addr=0x00000000 rdata=0xa0000000 rresp=00
+[PASS] S0_TOP | addr=0x00000ffc rdata=0xa0000ffc rresp=00
+[PASS] S0_OOB_ERR | addr=0x00001000 rdata=0x00000000 rresp=10
+[PASS] S1_BASE | addr=0x00010000 rdata=0xb1000000 rresp=00
+[PASS] S1_TOP | addr=0x00013ffc rdata=0xb1003ffc rresp=00
+[PASS] S1_WR_OK | addr=0x00011234 bresp=00
+[PASS] S1_OOB_WR_ERR | addr=0x00014000 bresp=10
+[PASS] S2_BASE | addr=0x00020000 rdata=0xc2000000 rresp=00
+[PASS] S2_TOP | addr=0x00023ffc rdata=0xc2003ffc rresp=00
+[PASS] S2_WR_OK | addr=0x00022000 bresp=00
+[PASS] S2_OOB_ERR | addr=0x00024000 rdata=0x00000000 rresp=10
+[PASS] S3_LOW_BASE | addr=0x10000000 rdata=0xd3000000 rresp=00
+[PASS] S3_LOW_TOP | addr=0x1000affc rdata=0xd300affc rresp=00
+[PASS] S3_GAP_ERR | addr=0x1000b000 rdata=0x00000000 rresp=10
+[PASS] S3_PLIC_THRESH | addr=0x10206000 rdata=0xd3006000 rresp=00
+[PASS] S3_PLIC_CLAIM | addr=0x10206004 rdata=0xd3006004 rresp=00
+[PASS] S3_PLIC_COMPLETE | addr=0x10206004 bresp=00
+[PASS] S3_PLIC_OOB_ERR | addr=0x10206008 rdata=0x00000000 rresp=10
+------------------------------------------------------------
+SUMMARY tb_axi4lite_soc_interconnect: PASS=18 FAIL=0
+------------------------------------------------------------
+Simulation complete via $finish(1) at time 1400 NS + 0
+./tb_axi4lite_soc_interconnect.v:261         $finish;
+xcelium> TOOL:	xrun(64)	22.09-s003: Exiting on Dec 31, 2026 at 15:02:02 IST  (total: 00:16:19)

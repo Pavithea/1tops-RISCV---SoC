@@ -1,0 +1,88 @@
+xrun(64): 22.09-s003: (c) Copyright 1995-2022 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	22.09-s003: Started on Dec 31, 2026 at 13:04:26 IST
+xrun
+	-64bit
+	-clean
+	-sv
+	-access +rwc
+	-timescale 1ns/1fs
+	SPRAM_1024x36_sim.v
+	sram_16kb_collar.v
+	axi4lite_sram_slave.v
+	tb_axi4lite_sram_slave.v
+	-top tb_axi4lite_sram_slave
+	-l tb_axi4lite_sram_slave.log
+	-gui
+xrun: *N,CLEAN: Removing existing directory ./xcelium.d.
+file: SPRAM_1024x36_sim.v
+	module worklib.SPRAM_1024x36:v
+		errors: 0, warnings: 0
+file: sram_16kb_collar.v
+	module worklib.sram_16kb_collar:v
+		errors: 0, warnings: 0
+file: axi4lite_sram_slave.v
+	module worklib.axi4lite_sram_slave:v
+		errors: 0, warnings: 0
+file: tb_axi4lite_sram_slave.v
+	module worklib.tb_axi4lite_sram_slave:v
+		errors: 0, warnings: 0
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+	Top level design units:
+		tb_axi4lite_sram_slave
+xmelab: *W,DSEMEL: This SystemVerilog design will be simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.SPRAM_1024x36:v <0x4b3ed35e>
+			streams:   4, words:  2324
+		worklib.sram_16kb_collar:v <0x56cd28c3>
+			streams:   3, words:  1783
+		worklib.axi4lite_sram_slave:v <0x111d3a26>
+			streams:  27, words: 20260
+		worklib.tb_axi4lite_sram_slave:v <0x2328d7d6>
+			streams:  16, words: 50554
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 7       4
+		Registers:              67      58
+		Scalar wires:           28       -
+		Vectored wires:         15       -
+		Always blocks:           7       4
+		Initial blocks:          6       3
+		Cont. assignments:       8      14
+		Pseudo assignments:     17      17
+		Simulation timescale:  1fs
+	Writing initial simulation snapshot: worklib.tb_axi4lite_sram_slave:v
+xmsim: *W,NOMTDGUI: Multi-Threaded Dumping is disabled for interactive debug mode.
+xmsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+
+-------------------------------------
+Relinquished control to SimVision...
+xcelium> 
+xcelium> source /home/install/XCELIUM2209/tools/xcelium/files/xmsimrc
+xcelium> database -open waves -into waves.shm -default
+Created default SHM database waves
+xcelium> probe -create -shm tb_axi4lite_sram_slave.S_AXI_ARADDR tb_axi4lite_sram_slave.S_AXI_ARREADY tb_axi4lite_sram_slave.S_AXI_ARVALID tb_axi4lite_sram_slave.S_AXI_AWADDR tb_axi4lite_sram_slave.S_AXI_AWREADY tb_axi4lite_sram_slave.S_AXI_AWVALID tb_axi4lite_sram_slave.S_AXI_BREADY tb_axi4lite_sram_slave.S_AXI_BRESP tb_axi4lite_sram_slave.S_AXI_BVALID tb_axi4lite_sram_slave.S_AXI_RDATA tb_axi4lite_sram_slave.S_AXI_RREADY tb_axi4lite_sram_slave.S_AXI_RRESP tb_axi4lite_sram_slave.S_AXI_RVALID tb_axi4lite_sram_slave.S_AXI_WDATA tb_axi4lite_sram_slave.S_AXI_WREADY tb_axi4lite_sram_slave.S_AXI_WSTRB tb_axi4lite_sram_slave.S_AXI_WVALID tb_axi4lite_sram_slave.clk tb_axi4lite_sram_slave.fail_cnt tb_axi4lite_sram_slave.pass_cnt tb_axi4lite_sram_slave.rst tb_axi4lite_sram_slave.warn_cnt
+Created probe 1
+xcelium> run
+============================================================
+ TB: axi4lite_sram_slave (16 KiB AXI4-Lite SRAM + Collar)
+============================================================
+[WARN] RESET_READY_HIGH | AW=1 W=1 AR=1 during rst=1 (gate READY with !rst in axi4lite_sram_slave.v)
+[PASS] RD_BANK0_BASE | addr=0x00010000 data=0x11223344
+[PASS] RD_BANK1_BASE | addr=0x00011000 data=0x55667788
+[PASS] RD_BANK2_BASE | addr=0x00012000 data=0x99aabbcc
+[PASS] RD_BANK3_TOP | addr=0x00013ffc data=0xdeadbeef
+[PASS] CHK_RMW_BYTE0 | addr=0x00010000 data=0x112233aa
+[PASS] CHK_RMW_BYTE1 | addr=0x00010000 data=0x1122bbaa
+[PASS] CHK_RMW_UPPER_HALF | addr=0x00010000 data=0xccddbbaa
+[PASS] CHK_RMW_LOWER_HALF | addr=0x00010000 data=0xccdd1234
+[PASS] CHK_RMW_ZERO_STRB | addr=0x00010000 data=0xccdd1234
+------------------------------------------------------------
+SUMMARY tb_axi4lite_sram_slave: PASS=18 FAIL=0 WARN=1
+------------------------------------------------------------
+Simulation complete via $finish(1) at time 2400 NS + 0
+./tb_axi4lite_sram_slave.v:232         $finish;
+xcelium> TOOL:	xrun(64)	22.09-s003: Exiting on Dec 31, 2026 at 14:44:24 IST  (total: 01:39:58)

@@ -1,0 +1,184 @@
+xrun(64): 22.09-s003: (c) Copyright 1995-2022 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	22.09-s003: Started on Dec 31, 2026 at 16:45:06 IST
+xrun
+	-64bit
+	-clean
+	-sv
+	-access +rwc
+	-timescale 1ns/1fs
+	apb_clint.v
+	apb_gpio.v
+	apb_peripheral_decoder.v
+	apb_plic.v
+	apb_spi_slave.v
+	apb_timer.v
+	apb_uart_soc_wrapper.v
+	axi4lite_to_apb_bridge.v
+	axi_apb_peripheral_subsystem.v
+	spi_master.v
+	sync_fifo.v
+	tb_axi_apb_peripheral_subsystem.v
+	uart16550_apb.v
+	uart16550_core.v
+	uart_baud_gen_dyn.v
+	uart_rx_engine.v
+	uart_tx_engine.v
+	-top tb_axi_apb_peripheral_subsystem
+	-l tb_axi_apb_peripheral_subsystem.log
+	-gui
+xrun: *N,CLEAN: Removing existing directory ./xcelium.d.
+file: apb_clint.v
+	module worklib.apb_clint:v
+		errors: 0, warnings: 0
+file: apb_gpio.v
+	module worklib.apb_gpio:v
+		errors: 0, warnings: 0
+file: apb_peripheral_decoder.v
+	module worklib.apb_peripheral_decoder:v
+		errors: 0, warnings: 0
+file: apb_plic.v
+	module worklib.apb_plic:v
+		errors: 0, warnings: 0
+file: apb_spi_slave.v
+	module worklib.apb_spi_slave:v
+		errors: 0, warnings: 0
+file: apb_timer.v
+	module worklib.apb_timer:v
+		errors: 0, warnings: 0
+file: apb_uart_soc_wrapper.v
+	module worklib.apb_uart_soc_wrapper:v
+		errors: 0, warnings: 0
+file: axi4lite_to_apb_bridge.v
+	module worklib.axi4lite_to_apb_bridge:v
+		errors: 0, warnings: 0
+file: axi_apb_peripheral_subsystem.v
+	module worklib.axi_apb_peripheral_subsystem:v
+		errors: 0, warnings: 0
+file: spi_master.v
+	module worklib.spi_master:v
+		errors: 0, warnings: 0
+file: sync_fifo.v
+	module worklib.sync_fifo:v
+		errors: 0, warnings: 0
+file: tb_axi_apb_peripheral_subsystem.v
+	module worklib.tb_axi_apb_peripheral_subsystem:v
+		errors: 0, warnings: 0
+file: uart16550_apb.v
+	module worklib.uart16550_apb:v
+		errors: 0, warnings: 0
+file: uart16550_core.v
+	module worklib.uart16550_core:v
+		errors: 0, warnings: 0
+file: uart_baud_gen_dyn.v
+	module worklib.uart_baud_gen_dyn:v
+		errors: 0, warnings: 0
+file: uart_rx_engine.v
+	module worklib.uart_rx_engine:v
+		errors: 0, warnings: 0
+file: uart_tx_engine.v
+	module worklib.uart_tx_engine:v
+		errors: 0, warnings: 0
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+	Top level design units:
+		tb_axi_apb_peripheral_subsystem
+xmelab: *W,DSEMEL: This SystemVerilog design will be simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.apb_plic:v <0x26e7d24d>
+			streams:  31, words: 17238
+		worklib.apb_clint:v <0x7c48750f>
+			streams:  17, words: 13161
+		worklib.apb_uart_soc_wrapper:v <0x1b70c863>
+			streams:   7, words:  2090
+		worklib.sync_fifo:v <0x3b4593f2>
+			streams:   8, words:  3481
+		worklib.uart_rx_engine:v <0x22e0d66a>
+			streams:  21, words: 10739
+		worklib.uart_tx_engine:v <0x23d20540>
+			streams:  15, words:  7548
+		worklib.sync_fifo:v <0x71d7e3e4>
+			streams:   8, words:  3539
+		worklib.uart_baud_gen_dyn:v <0x3d852486>
+			streams:   7, words:  2326
+		worklib.uart16550_core:v <0x62640e2c>
+			streams:   2, words:   318
+		worklib.uart16550_apb:v <0x2b214006>
+			streams:  51, words: 21653
+		worklib.apb_uart_soc_wrapper:v <0x3788aaf9>
+			streams:   7, words:  2090
+		worklib.spi_master:v <0x5ab95cdf>
+			streams:  17, words:  7896
+		worklib.apb_spi_slave:v <0x2b93707d>
+			streams:  23, words: 10248
+		worklib.apb_gpio:v <0x046bb354>
+			streams:  27, words: 20087
+		worklib.apb_timer:v <0x72c9f271>
+			streams:  18, words: 10907
+		worklib.apb_peripheral_decoder:v <0x156867fe>
+			streams:   5, words:  8302
+		worklib.axi4lite_to_apb_bridge:v <0x3dca9237>
+			streams:  22, words: 14217
+		worklib.axi_apb_peripheral_subsystem:v <0x27bab797>
+			streams:   1, words:   123
+		worklib.tb_axi_apb_peripheral_subsystem:v <0x0167e542>
+			streams:  18, words: 50118
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                26      17
+		Registers:             258     194
+		Scalar wires:          237       -
+		Expanded wires:         32       1
+		Vectored wires:         77       -
+		Always blocks:          52      34
+		Initial blocks:          2       2
+		Cont. assignments:     115     148
+		Pseudo assignments:     34      28
+		Simulation timescale:  1fs
+	Writing initial simulation snapshot: worklib.tb_axi_apb_peripheral_subsystem:v
+xmsim: *W,NOMTDGUI: Multi-Threaded Dumping is disabled for interactive debug mode.
+xmsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+
+-------------------------------------
+Relinquished control to SimVision...
+xcelium> 
+xcelium> source /home/install/XCELIUM2209/tools/xcelium/files/xmsimrc
+xcelium> database -open waves -into waves.shm -default
+Created default SHM database waves
+xcelium> probe -create -shm tb_axi_apb_peripheral_subsystem.S_AXI_ARADDR tb_axi_apb_peripheral_subsystem.S_AXI_ARREADY tb_axi_apb_peripheral_subsystem.S_AXI_ARVALID tb_axi_apb_peripheral_subsystem.S_AXI_AWADDR tb_axi_apb_peripheral_subsystem.S_AXI_AWREADY tb_axi_apb_peripheral_subsystem.S_AXI_AWVALID tb_axi_apb_peripheral_subsystem.S_AXI_BREADY tb_axi_apb_peripheral_subsystem.S_AXI_BRESP tb_axi_apb_peripheral_subsystem.S_AXI_BVALID tb_axi_apb_peripheral_subsystem.S_AXI_RDATA tb_axi_apb_peripheral_subsystem.S_AXI_RREADY tb_axi_apb_peripheral_subsystem.S_AXI_RRESP tb_axi_apb_peripheral_subsystem.S_AXI_RVALID tb_axi_apb_peripheral_subsystem.S_AXI_WDATA tb_axi_apb_peripheral_subsystem.S_AXI_WREADY tb_axi_apb_peripheral_subsystem.S_AXI_WSTRB tb_axi_apb_peripheral_subsystem.S_AXI_WVALID tb_axi_apb_peripheral_subsystem.clint_timer_irq tb_axi_apb_peripheral_subsystem.clk tb_axi_apb_peripheral_subsystem.debug_out tb_axi_apb_peripheral_subsystem.fail_cnt tb_axi_apb_peripheral_subsystem.gpio_in tb_axi_apb_peripheral_subsystem.gpio_oe tb_axi_apb_peripheral_subsystem.gpio_out tb_axi_apb_peripheral_subsystem.machine_external_irq tb_axi_apb_peripheral_subsystem.pass_cnt tb_axi_apb_peripheral_subsystem.poll_i tb_axi_apb_peripheral_subsystem.rd_resp tb_axi_apb_peripheral_subsystem.rd_val tb_axi_apb_peripheral_subsystem.rst tb_axi_apb_peripheral_subsystem.software_irq tb_axi_apb_peripheral_subsystem.spi_cs_n tb_axi_apb_peripheral_subsystem.spi_mosi tb_axi_apb_peripheral_subsystem.spi_sclk tb_axi_apb_peripheral_subsystem.uart0_tx tb_axi_apb_peripheral_subsystem.uart1_tx tb_axi_apb_peripheral_subsystem.wr_resp
+Created probe 1
+xcelium> reset
+xmsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+Loaded snapshot worklib.tb_axi_apb_peripheral_subsystem:v
+xcelium> run
+============================================================
+ TB: axi_apb_peripheral_subsystem (All APB Peripherals)
+============================================================
+[PASS] GPIO_OUT | val=0xa5a51234
+[PASS] GPIO_OE | val=0xffff000f
+[PASS] GPIO_DEBUG_OUT | val=0xcafe0001
+[PASS] GPIO_IN_SYNC | val=0x00000001
+[PASS] TIMER_EXPIRE_STATUS | val=0x00000001
+[PASS] PLIC_MEIP_ASSERT | val=0x00000001
+[PASS] PLIC_CLAIM_TIMER_ID2 | val=0x00000002
+[PASS] PLIC_CLAIM_GPIO_ID1 | val=0x00000001
+[PASS] PLIC_MEIP_CLEAR | val=0x00000000
+[PASS] SPI_DONE | val=0x00000001
+[PASS] SPI_LOOPBACK_RX | val=0x000000a5
+[PASS] UART0_SCR | val=0x0000005a
+[PASS] UART1_SCR | val=0x000000c3
+[PASS] UART0_NO_LANE0_SLVERR | val=0x00000002
+[PASS] CLINT_FREQ_HZ | val=0x017d7840
+[PASS] CLINT_MSIP_SET | val=0x00000001
+[PASS] CLINT_MSIP_CLR | val=0x00000000
+[PASS] CLINT_MTIP_SET | val=0x00000001
+[PASS] CLINT_MTIP_CLR | val=0x00000000
+[PASS] APB_UNMAPPED_SLVERR | val=0x00000002
+------------------------------------------------------------
+SUMMARY tb_axi_apb_peripheral_subsystem: PASS=20 FAIL=0
+------------------------------------------------------------
+Simulation complete via $finish(1) at time 9480 NS + 0
+./tb_axi_apb_peripheral_subsystem.v:280         $finish;
+xcelium> 

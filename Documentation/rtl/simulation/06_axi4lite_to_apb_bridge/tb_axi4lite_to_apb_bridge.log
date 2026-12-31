@@ -1,0 +1,74 @@
+xrun(64): 22.09-s003: (c) Copyright 1995-2022 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	22.09-s003: Started on Dec 31, 2026 at 13:19:42 IST
+xrun
+	-64bit
+	-clean
+	-sv
+	-access +rwc
+	-timescale 1ns/1fs
+	axi4lite_to_apb_bridge.v
+	tb_axi4lite_to_apb_bridge.v
+	-top tb_axi4lite_to_apb_bridge
+	-l tb_axi4lite_to_apb_bridge.log
+	-gui
+xrun: *N,CLEAN: Removing existing directory ./xcelium.d.
+file: axi4lite_to_apb_bridge.v
+	module worklib.axi4lite_to_apb_bridge:v
+		errors: 0, warnings: 0
+file: tb_axi4lite_to_apb_bridge.v
+	module worklib.tb_axi4lite_to_apb_bridge:v
+		errors: 0, warnings: 0
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+	Top level design units:
+		tb_axi4lite_to_apb_bridge
+xmelab: *W,DSEMEL: This SystemVerilog design will be simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.axi4lite_to_apb_bridge:v <0x5f932895>
+			streams:  22, words: 13944
+		worklib.tb_axi4lite_to_apb_bridge:v <0x3b75dbab>
+			streams:  38, words: 56263
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 2       2
+		Registers:              59      59
+		Scalar wires:           23       -
+		Vectored wires:         11       -
+		Always blocks:           5       5
+		Initial blocks:          2       2
+		Cont. assignments:       6       9
+		Pseudo assignments:     14      14
+		Simulation timescale:  1fs
+	Writing initial simulation snapshot: worklib.tb_axi4lite_to_apb_bridge:v
+xmsim: *W,NOMTDGUI: Multi-Threaded Dumping is disabled for interactive debug mode.
+xmsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+
+-------------------------------------
+Relinquished control to SimVision...
+xcelium> 
+xcelium> source /home/install/XCELIUM2209/tools/xcelium/files/xmsimrc
+xcelium> database -open waves -into waves.shm -default
+Created default SHM database waves
+xcelium> probe -create -shm tb_axi4lite_to_apb_bridge.PADDR tb_axi4lite_to_apb_bridge.PENABLE tb_axi4lite_to_apb_bridge.PRDATA tb_axi4lite_to_apb_bridge.PREADY tb_axi4lite_to_apb_bridge.PSEL tb_axi4lite_to_apb_bridge.PSLVERR tb_axi4lite_to_apb_bridge.PSTRB tb_axi4lite_to_apb_bridge.PWDATA tb_axi4lite_to_apb_bridge.PWRITE tb_axi4lite_to_apb_bridge.S_AXI_ARADDR tb_axi4lite_to_apb_bridge.S_AXI_ARREADY tb_axi4lite_to_apb_bridge.S_AXI_ARVALID tb_axi4lite_to_apb_bridge.S_AXI_AWADDR tb_axi4lite_to_apb_bridge.S_AXI_AWREADY tb_axi4lite_to_apb_bridge.S_AXI_AWVALID tb_axi4lite_to_apb_bridge.S_AXI_BREADY tb_axi4lite_to_apb_bridge.S_AXI_BRESP tb_axi4lite_to_apb_bridge.S_AXI_BVALID tb_axi4lite_to_apb_bridge.S_AXI_RDATA tb_axi4lite_to_apb_bridge.S_AXI_RREADY tb_axi4lite_to_apb_bridge.S_AXI_RRESP tb_axi4lite_to_apb_bridge.S_AXI_RVALID tb_axi4lite_to_apb_bridge.S_AXI_WDATA tb_axi4lite_to_apb_bridge.S_AXI_WREADY tb_axi4lite_to_apb_bridge.S_AXI_WSTRB tb_axi4lite_to_apb_bridge.S_AXI_WVALID tb_axi4lite_to_apb_bridge.apb_regs tb_axi4lite_to_apb_bridge.clk tb_axi4lite_to_apb_bridge.fail_cnt tb_axi4lite_to_apb_bridge.pass_cnt tb_axi4lite_to_apb_bridge.prev_paddr tb_axi4lite_to_apb_bridge.prev_penable tb_axi4lite_to_apb_bridge.prev_pready tb_axi4lite_to_apb_bridge.prev_psel tb_axi4lite_to_apb_bridge.prev_pstrb tb_axi4lite_to_apb_bridge.prev_pwdata tb_axi4lite_to_apb_bridge.prev_pwrite tb_axi4lite_to_apb_bridge.rst tb_axi4lite_to_apb_bridge.wait_cnt tb_axi4lite_to_apb_bridge.wait_states_cfg
+Created probe 1
+xcelium> run
+============================================================
+ TB: axi4lite_to_apb_bridge (AXI4-Lite -> APB4 Bridge)
+============================================================
+[PASS] WR_0WS_SIMUL | addr=0x10000000 bresp=00
+[PASS] RD_0WS | addr=0x10000000 rdata=0xcafebabe rresp=00
+[PASS] WR_0WS_PSTRB_AW1ST | addr=0x10000000 bresp=00
+[PASS] RD_0WS_AFTER_PSTRB | addr=0x10000000 rdata=0xcafe1234 rresp=00
+[PASS] WR_3WS_W1ST | addr=0x10000004 bresp=00
+[PASS] RD_3WS | addr=0x10000004 rdata=0x13572468 rresp=00
+[PASS] WR_PSLVERR | addr=0x100000f0 bresp=10
+[PASS] RD_PSLVERR | addr=0x100000f0 rdata=0x00000000 rresp=10
+------------------------------------------------------------
+SUMMARY tb_axi4lite_to_apb_bridge: PASS=8 FAIL=0
+------------------------------------------------------------
+Simulation complete via $finish(1) at time 1100 NS + 0
+./tb_axi4lite_to_apb_bridge.v:304         $finish;
+xcelium> TOOL:	xrun(64)	22.09-s003: Exiting on Dec 31, 2026 at 14:44:39 IST  (total: 01:24:57)

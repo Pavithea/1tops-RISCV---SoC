@@ -1,0 +1,78 @@
+xrun(64): 22.09-s003: (c) Copyright 1995-2022 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	22.09-s003: Started on Dec 31, 2026 at 12:36:16 IST
+xrun
+	-64bit
+	-clean
+	-sv
+	-access +rwc
+	-timescale 1ns/1fs
+	axi4lite_boot_rom.v
+	tb_axi4lite_boot_rom.v
+	-top tb_axi4lite_boot_rom
+	-l tb_axi4lite_boot_rom.log
+	-gui
+xrun: *N,CLEAN: Removing existing directory ./xcelium.d.
+file: axi4lite_boot_rom.v
+	module worklib.axi4lite_boot_rom:v
+		errors: 0, warnings: 0
+file: tb_axi4lite_boot_rom.v
+	module worklib.tb_axi4lite_boot_rom:v
+		errors: 0, warnings: 0
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+	Top level design units:
+		tb_axi4lite_boot_rom
+xmelab: *W,DSEMEL: This SystemVerilog design will be simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.axi4lite_boot_rom:v <0x55c60e19>
+			streams:  17, words:  7887
+		worklib.tb_axi4lite_boot_rom:v <0x081feeac>
+			streams:  16, words: 58715
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 2       2
+		Registers:              40      40
+		Scalar wires:           17       -
+		Vectored wires:          7       -
+		Always blocks:           2       2
+		Initial blocks:          2       2
+		Cont. assignments:       5       8
+		Pseudo assignments:     11      11
+		Simulation timescale:  1fs
+	Writing initial simulation snapshot: worklib.tb_axi4lite_boot_rom:v
+xmsim: *W,NOMTDGUI: Multi-Threaded Dumping is disabled for interactive debug mode.
+xmsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+
+-------------------------------------
+Relinquished control to SimVision...
+xcelium> 
+xcelium> source /home/install/XCELIUM2209/tools/xcelium/files/xmsimrc
+xcelium> database -open waves -into waves.shm -default
+Created default SHM database waves
+xcelium> probe -create -shm tb_axi4lite_boot_rom.S_AXI_ARADDR tb_axi4lite_boot_rom.S_AXI_ARREADY tb_axi4lite_boot_rom.S_AXI_ARVALID tb_axi4lite_boot_rom.S_AXI_AWADDR tb_axi4lite_boot_rom.S_AXI_AWREADY tb_axi4lite_boot_rom.S_AXI_AWVALID tb_axi4lite_boot_rom.S_AXI_BREADY tb_axi4lite_boot_rom.S_AXI_BRESP tb_axi4lite_boot_rom.S_AXI_BVALID tb_axi4lite_boot_rom.S_AXI_RDATA tb_axi4lite_boot_rom.S_AXI_RREADY tb_axi4lite_boot_rom.S_AXI_RRESP tb_axi4lite_boot_rom.S_AXI_RVALID tb_axi4lite_boot_rom.S_AXI_WDATA tb_axi4lite_boot_rom.S_AXI_WREADY tb_axi4lite_boot_rom.S_AXI_WSTRB tb_axi4lite_boot_rom.S_AXI_WVALID tb_axi4lite_boot_rom.clk tb_axi4lite_boot_rom.fail_cnt tb_axi4lite_boot_rom.pass_cnt tb_axi4lite_boot_rom.rst
+Created probe 1
+xcelium> run
+============================================================
+ TB: axi4lite_boot_rom (4 KiB Read-Only AXI4-Lite Boot ROM)
+============================================================
+[PASS] RESET_READY_LOW
+[PASS] ROM_WORD_0_LUI_SP | addr=0x00000000 rdata=0x00024137 rresp=00
+[PASS] ROM_WORD_1_LUI_T0 | addr=0x00000004 rdata=0x000102b7 rresp=00
+[PASS] ROM_WORD_2_JALR_STALL | addr=0x00000008 rdata=0x00028067 rresp=00
+[PASS] ROM_WORD_3_NOP | addr=0x0000000c rdata=0x00000013 rresp=00
+[PASS] ROM_WORD_TOP_NOP | addr=0x00000ffc rdata=0x00000013 rresp=00
+[PASS] WR_SIMUL_SLVERR | write rejected with SLVERR (bresp=10)
+[PASS] WR_AW_FIRST_SLVERR | write rejected with SLVERR (bresp=10)
+[PASS] WR_W_FIRST_SLVERR | write rejected with SLVERR (bresp=10)
+[PASS] ROM_UNCHANGED_0 | addr=0x00000000 rdata=0x00024137 rresp=00
+[PASS] SIMUL_WR_PRIO | ARREADY blocked while AW/W valid
+[PASS] SIMUL_AR_AFTER_WR | rdata=0x000102b7
+------------------------------------------------------------
+SUMMARY tb_axi4lite_boot_rom: PASS=12 FAIL=0
+------------------------------------------------------------
+Simulation complete via $finish(1) at time 920 NS + 0
+./tb_axi4lite_boot_rom.v:269         $finish;
+xcelium> TOOL:	xrun(64)	22.09-s003: Exiting on Dec 31, 2026 at 13:03:30 IST  (total: 00:27:14)

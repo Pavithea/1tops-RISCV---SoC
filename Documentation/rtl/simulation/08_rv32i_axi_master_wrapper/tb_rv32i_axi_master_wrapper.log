@@ -1,0 +1,221 @@
+xrun(64): 22.09-s003: (c) Copyright 1995-2022 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	22.09-s003: Started on Dec 31, 2026 at 15:03:09 IST
+xrun
+	-64bit
+	-clean
+	-sv
+	-access +rwc
+	-timescale 1ns/1fs
+	rv32i_axi_master_wrapper.v
+	tb_rv32i_axi_master_wrapper.v
+	-top tb_rv32i_axi_master_wrapper
+	-l tb_rv32i_axi_master_wrapper.log
+	-gui
+xrun: *N,CLEAN: Removing existing directory ./xcelium.d.
+file: rv32i_axi_master_wrapper.v
+	module worklib.rv32i_axi_master_wrapper:v
+		errors: 0, warnings: 0
+file: tb_rv32i_axi_master_wrapper.v
+	module worklib.tb_rv32i_axi_master_wrapper:v
+		errors: 0, warnings: 0
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+	Top level design units:
+		tb_rv32i_axi_master_wrapper
+xmelab: *W,DSEMEL: This SystemVerilog design will be simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.rv32i_axi_master_wrapper:v <0x4a5fb085>
+			streams:  28, words: 22075
+		worklib.tb_rv32i_axi_master_wrapper:v <0x0342b8c1>
+			streams:  37, words: 47972
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 2       2
+		Registers:              79      79
+		Scalar wires:           19       -
+		Vectored wires:         14       -
+		Always blocks:           3       3
+		Initial blocks:          2       2
+		Pseudo assignments:     17      17
+		Simulation timescale:  1fs
+	Writing initial simulation snapshot: worklib.tb_rv32i_axi_master_wrapper:v
+xmsim: *W,NOMTDGUI: Multi-Threaded Dumping is disabled for interactive debug mode.
+xmsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+
+-------------------------------------
+Relinquished control to SimVision...
+xcelium> 
+xcelium> source /home/install/XCELIUM2209/tools/xcelium/files/xmsimrc
+xcelium> database -open waves -into waves.shm -default
+Created default SHM database waves
+xcelium> probe -create -shm tb_rv32i_axi_master_wrapper.M_AXI_ARADDR tb_rv32i_axi_master_wrapper.M_AXI_ARREADY tb_rv32i_axi_master_wrapper.M_AXI_ARVALID tb_rv32i_axi_master_wrapper.M_AXI_AWADDR tb_rv32i_axi_master_wrapper.M_AXI_AWREADY tb_rv32i_axi_master_wrapper.M_AXI_AWVALID tb_rv32i_axi_master_wrapper.M_AXI_BREADY tb_rv32i_axi_master_wrapper.M_AXI_BRESP tb_rv32i_axi_master_wrapper.M_AXI_BVALID tb_rv32i_axi_master_wrapper.M_AXI_RDATA tb_rv32i_axi_master_wrapper.M_AXI_RREADY tb_rv32i_axi_master_wrapper.M_AXI_RRESP tb_rv32i_axi_master_wrapper.M_AXI_RVALID tb_rv32i_axi_master_wrapper.M_AXI_WDATA tb_rv32i_axi_master_wrapper.M_AXI_WREADY tb_rv32i_axi_master_wrapper.M_AXI_WSTRB tb_rv32i_axi_master_wrapper.M_AXI_WVALID tb_rv32i_axi_master_wrapper.aw_got tb_rv32i_axi_master_wrapper.cap_awaddr tb_rv32i_axi_master_wrapper.cap_wdata tb_rv32i_axi_master_wrapper.cap_wstrb tb_rv32i_axi_master_wrapper.clk tb_rv32i_axi_master_wrapper.dmem_acc_mode tb_rv32i_axi_master_wrapper.dmem_addr tb_rv32i_axi_master_wrapper.dmem_error tb_rv32i_axi_master_wrapper.dmem_rdata tb_rv32i_axi_master_wrapper.dmem_ready tb_rv32i_axi_master_wrapper.dmem_req tb_rv32i_axi_master_wrapper.dmem_wdata tb_rv32i_axi_master_wrapper.dmem_wr tb_rv32i_axi_master_wrapper.fail_cnt tb_rv32i_axi_master_wrapper.imem_addr tb_rv32i_axi_master_wrapper.imem_error tb_rv32i_axi_master_wrapper.imem_rdata tb_rv32i_axi_master_wrapper.imem_ready tb_rv32i_axi_master_wrapper.imem_req tb_rv32i_axi_master_wrapper.imem_resp_addr tb_rv32i_axi_master_wrapper.inject_err tb_rv32i_axi_master_wrapper.mock_read_word tb_rv32i_axi_master_wrapper.pass_cnt tb_rv32i_axi_master_wrapper.rst tb_rv32i_axi_master_wrapper.split_w_later tb_rv32i_axi_master_wrapper.w_delay_cnt tb_rv32i_axi_master_wrapper.w_got
+Created probe 1
+xcelium> run
+============================================================
+ TB: rv32i_axi_master_wrapper (Core -> AXI4-Lite Master)
+============================================================
+[PASS] IMEM_FETCH | rdata=0x00024137 resp_addr=0x00000000
+[PASS] SW | wdata=0x12345678 wstrb=1111 err=0
+[PASS] SH_LO | wdata=0x0000abcd wstrb=0011 err=0
+[PASS] SH_HI | wdata=0xabcd0000 wstrb=1100 err=0
+[PASS] SB_LANE0_SPLIT | wdata=0x0000005a wstrb=0001 err=0
+[PASS] SB_LANE1_SPLIT | wdata=0x00005a00 wstrb=0010 err=0
+[PASS] SB_LANE2_SPLIT | wdata=0x005a0000 wstrb=0100 err=0
+[PASS] SB_LANE3_SPLIT | wdata=0x5a000000 wstrb=1000 err=0
+[PASS] LW | rdata=0x80f17e92 err=0
+[PASS] LH_POS | rdata=0x00007e92 err=0
+[PASS] LH_NEG | rdata=0xffff80f1 err=0
+[PASS] LHU | rdata=0x000080f1 err=0
+[PASS] LB_LANE0_NEG | rdata=0xffffff92 err=0
+[PASS] LB_LANE1_POS | rdata=0x0000007e err=0
+[PASS] LBU_LANE3 | rdata=0x00000080 err=0
+[PASS] STORE_SLVERR | wdata=0x11112222 wstrb=1111 err=1
+[PASS] LOAD_SLVERR | rdata=0x00000000 err=1
+------------------------------------------------------------
+SUMMARY tb_rv32i_axi_master_wrapper: PASS=17 FAIL=0
+------------------------------------------------------------
+Simulation complete via $finish(1) at time 1740 NS + 0
+./tb_rv32i_axi_master_wrapper.v:256         $finish;
+xcelium>  window new WaveWindow -name "Master_Clean"
+xmsim: *E,TCLERR: invalid command name "window".
+xcelium> waveform using "Master_Clean"
+xmsim: *E,TCLERR: invalid command name "waveform".
+xcelium> 
+xcelium> waveform add -signals {
+>     simulator::tb_rv32i_axi_master_wrapper.dut.clk
+>     simulator::tb_rv32i_axi_master_wrapper.dut.rst
+>     simulator::tb_rv32i_axi_master_wrapper.dut.state
+> }
+xmsim: *E,TCLERR: invalid command name "waveform".
+    while executing
+"waveform add -signals {
+    simulator::tb_rv32i_axi_master_wrapper.dut.clk
+    simulator::tb_rv32i_axi_master_wrapper.dut.rst
+    simulator::tb_rv3..."
+xcelium> waveform add -cdivider divider
+xmsim: *E,TCLERR: invalid command name "waveform".
+xcelium> waveform add -signals {
+>     simulator::tb_rv32i_axi_master_wrapper.dut.imem_req
+>     simulator::tb_rv32i_axi_master_wrapper.dut.imem_addr
+>     simulator::tb_rv32i_axi_master_wrapper.dut.imem_ready
+>     simulator::tb_rv32i_axi_master_wrapper.dut.imem_rdata
+>     simulator::tb_rv32i_axi_master_wrapper.dut.imem_error
+> }
+xmsim: *E,TCLERR: invalid command name "waveform".
+    while executing
+"waveform add -signals {
+    simulator::tb_rv32i_axi_master_wrapper.dut.imem_req
+    simulator::tb_rv32i_axi_master_wrapper.dut.imem_addr
+    simula..."
+xcelium> waveform add -cdivider divider
+xmsim: *E,TCLERR: invalid command name "waveform".
+xcelium> waveform add -signals {
+>     simulator::tb_rv32i_axi_master_wrapper.dut.dmem_req
+>     simulator::tb_rv32i_axi_master_wrapper.dut.dmem_wr
+>     simulator::tb_rv32i_axi_master_wrapper.dut.dmem_addr
+>     simulator::tb_rv32i_axi_master_wrapper.dut.dmem_acc_mode
+>     simulator::tb_rv32i_axi_master_wrapper.dut.dmem_wdata
+>     simulator::tb_rv32i_axi_master_wrapper.dut.dmem_ready
+>     simulator::tb_rv32i_axi_master_wrapper.dut.dmem_rdata
+>     simulator::tb_rv32i_axi_master_wrapper.dut.dmem_error
+> }
+xmsim: *E,TCLERR: invalid command name "waveform".
+    while executing
+"waveform add -signals {
+    simulator::tb_rv32i_axi_master_wrapper.dut.dmem_req
+    simulator::tb_rv32i_axi_master_wrapper.dut.dmem_wr
+    simulato..."
+xcelium> waveform add -cdivider divider
+xmsim: *E,TCLERR: invalid command name "waveform".
+xcelium> waveform add -signals {
+>     simulator::tb_rv32i_axi_master_wrapper.dut.M_AXI_ARADDR
+>     simulator::tb_rv32i_axi_master_wrapper.dut.M_AXI_RDATA
+>     simulator::tb_rv32i_axi_master_wrapper.dut.M_AXI_AWADDR
+>     simulator::tb_rv32i_axi_master_wrapper.dut.M_AXI_WDATA
+>     simulator::tb_rv32i_axi_master_wrapper.dut.M_AXI_WSTRB
+> }
+xmsim: *E,TCLERR: invalid command name "waveform".
+    while executing
+"waveform add -signals {
+    simulator::tb_rv32i_axi_master_wrapper.dut.M_AXI_ARADDR
+    simulator::tb_rv32i_axi_master_wrapper.dut.M_AXI_RDATA
+    ..."
+xcelium> waveform add -cdivider divider
+xmsim: *E,TCLERR: invalid command name "waveform".
+xcelium> waveform add -signals {
+>     simulator::tb_rv32i_axi_master_wrapper.pass_cnt
+>     simulator::tb_rv32i_axi_master_wrapper.fail_cnt
+> }
+xmsim: *E,TCLERR: invalid command name "waveform".
+    while executing
+"waveform add -signals {
+    simulator::tb_rv32i_axi_master_wrapper.pass_cnt
+    simulator::tb_rv32i_axi_master_wrapper.fail_cnt
+}"
+xcelium> 
+xcelium> reset
+xmsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+Loaded snapshot worklib.tb_rv32i_axi_master_wrapper:v
+xcelium> run
+============================================================
+ TB: rv32i_axi_master_wrapper (Core -> AXI4-Lite Master)
+============================================================
+[PASS] IMEM_FETCH | rdata=0x00024137 resp_addr=0x00000000
+[PASS] SW | wdata=0x12345678 wstrb=1111 err=0
+[PASS] SH_LO | wdata=0x0000abcd wstrb=0011 err=0
+[PASS] SH_HI | wdata=0xabcd0000 wstrb=1100 err=0
+[PASS] SB_LANE0_SPLIT | wdata=0x0000005a wstrb=0001 err=0
+[PASS] SB_LANE1_SPLIT | wdata=0x00005a00 wstrb=0010 err=0
+[PASS] SB_LANE2_SPLIT | wdata=0x005a0000 wstrb=0100 err=0
+[PASS] SB_LANE3_SPLIT | wdata=0x5a000000 wstrb=1000 err=0
+[PASS] LW | rdata=0x80f17e92 err=0
+[PASS] LH_POS | rdata=0x00007e92 err=0
+[PASS] LH_NEG | rdata=0xffff80f1 err=0
+[PASS] LHU | rdata=0x000080f1 err=0
+[PASS] LB_LANE0_NEG | rdata=0xffffff92 err=0
+[PASS] LB_LANE1_POS | rdata=0x0000007e err=0
+[PASS] LBU_LANE3 | rdata=0x00000080 err=0
+[PASS] STORE_SLVERR | wdata=0x11112222 wstrb=1111 err=1
+[PASS] LOAD_SLVERR | rdata=0x00000000 err=1
+------------------------------------------------------------
+SUMMARY tb_rv32i_axi_master_wrapper: PASS=17 FAIL=0
+------------------------------------------------------------
+Simulation complete via $finish(1) at time 1740 NS + 0
+./tb_rv32i_axi_master_wrapper.v:256         $finish;
+xcelium> probe -create -shm tb_rv32i_axi_master_wrapper.dut.clk tb_rv32i_axi_master_wrapper.dut.rst tb_rv32i_axi_master_wrapper.dut.state tb_rv32i_axi_master_wrapper.dut.imem_req tb_rv32i_axi_master_wrapper.dut.imem_addr tb_rv32i_axi_master_wrapper.dut.imem_ready tb_rv32i_axi_master_wrapper.dut.imem_rdata tb_rv32i_axi_master_wrapper.dut.imem_error tb_rv32i_axi_master_wrapper.dut.dmem_req tb_rv32i_axi_master_wrapper.dut.dmem_wr tb_rv32i_axi_master_wrapper.dut.dmem_addr tb_rv32i_axi_master_wrapper.dut.dmem_acc_mode tb_rv32i_axi_master_wrapper.dut.dmem_wdata tb_rv32i_axi_master_wrapper.dut.dmem_ready tb_rv32i_axi_master_wrapper.dut.dmem_rdata tb_rv32i_axi_master_wrapper.dut.dmem_error tb_rv32i_axi_master_wrapper.dut.M_AXI_ARADDR tb_rv32i_axi_master_wrapper.dut.M_AXI_RDATA tb_rv32i_axi_master_wrapper.dut.M_AXI_AWADDR tb_rv32i_axi_master_wrapper.dut.M_AXI_WDATA tb_rv32i_axi_master_wrapper.dut.M_AXI_WSTRB
+Created probe 2
+xcelium> run
+xmsim: *E,RNFNSH: Cannot continue simulation due to a previous $finish.
+xcelium> reset
+xmsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+Loaded snapshot worklib.tb_rv32i_axi_master_wrapper:v
+xcelium> run
+============================================================
+ TB: rv32i_axi_master_wrapper (Core -> AXI4-Lite Master)
+============================================================
+[PASS] IMEM_FETCH | rdata=0x00024137 resp_addr=0x00000000
+[PASS] SW | wdata=0x12345678 wstrb=1111 err=0
+[PASS] SH_LO | wdata=0x0000abcd wstrb=0011 err=0
+[PASS] SH_HI | wdata=0xabcd0000 wstrb=1100 err=0
+[PASS] SB_LANE0_SPLIT | wdata=0x0000005a wstrb=0001 err=0
+[PASS] SB_LANE1_SPLIT | wdata=0x00005a00 wstrb=0010 err=0
+[PASS] SB_LANE2_SPLIT | wdata=0x005a0000 wstrb=0100 err=0
+[PASS] SB_LANE3_SPLIT | wdata=0x5a000000 wstrb=1000 err=0
+[PASS] LW | rdata=0x80f17e92 err=0
+[PASS] LH_POS | rdata=0x00007e92 err=0
+[PASS] LH_NEG | rdata=0xffff80f1 err=0
+[PASS] LHU | rdata=0x000080f1 err=0
+[PASS] LB_LANE0_NEG | rdata=0xffffff92 err=0
+[PASS] LB_LANE1_POS | rdata=0x0000007e err=0
+[PASS] LBU_LANE3 | rdata=0x00000080 err=0
+[PASS] STORE_SLVERR | wdata=0x11112222 wstrb=1111 err=1
+[PASS] LOAD_SLVERR | rdata=0x00000000 err=1
+------------------------------------------------------------
+SUMMARY tb_rv32i_axi_master_wrapper: PASS=17 FAIL=0
+------------------------------------------------------------
+Simulation complete via $finish(1) at time 1740 NS + 0
+./tb_rv32i_axi_master_wrapper.v:256         $finish;
+xcelium> TOOL:	xrun(64)	22.09-s003: Exiting on Dec 31, 2026 at 16:15:07 IST  (total: 01:11:58)
