@@ -1,0 +1,84 @@
+xrun(64): 22.09-s003: (c) Copyright 1995-2022 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	22.09-s003: Started on Dec 31, 2026 at 11:21:25 IST
+xrun
+	-64bit
+	imm_gen.v
+	tb_imm_gen.v
+	-top tb_imm_gen
+	-access +rwc
+	-coverage all
+	-covtest imm_gen_20261231_112125_13992
+	-l imm_gen_20261231_112125_13992.log
+file: imm_gen.v
+	module worklib.imm_gen:v
+		errors: 0, warnings: 0
+file: tb_imm_gen.v
+	module worklib.tb_imm_gen:v
+		errors: 0, warnings: 0
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+	Top level design units:
+		tb_imm_gen
+
+	Extracting FSMs for coverage:
+		worklib.imm_gen
+		worklib.tb_imm_gen
+	Total FSMs extracted = 0
+	Building instance overlay tables: .................... Done
+	Enabling instrumentation for coverage types: block expression FSM toggle functional
+xmelab: *W,COVDCL: By default expression coverage is scored only for Verilog logical operators (|| and &&) and VHDL logical operators (OR, AND, NOR, and NAND), and is scored only in condition expressions. To score coverage for other operators and for expressions in other statements, use the "set_expr_coverable_operators" and "set_expr_coverable_statements" coverage configuration file commands with suitable options at elaboration.
+	Generating native compiled code:
+		worklib.imm_gen:v <0x52e8ace0>
+			streams:   1, words:  5785
+		worklib.tb_imm_gen:v <0x521b474a>
+			streams:   4, words: 27694
+    integer n, f, op, k, seed, fd;
+            |
+xmelab: *W,COVUTA (./tb_imm_gen.v,8|12): Toggle coverage is not supported for SystemVerilog integer, real, string, dynamic array, sparse memory and reference ports. It is also not supported for VHDL multi-dimensional array and array of record. There may also be other such objects in the design.
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 2       2
+		Registers:              17      17
+		Vectored wires:          2       -
+		Always blocks:           1       1
+		Initial blocks:          1       1
+		Pseudo assignments:      1       1
+		Simulation timescale:  1fs
+	Writing initial simulation snapshot: worklib.tb_imm_gen:v
+Loading snapshot worklib.tb_imm_gen:v .................... Done
+xcelium> source /home/install/XCELIUM2209/tools/xcelium/files/xmsimrc
+xcelium> run
+                    ADDI | tests=4096 failed=0
+              SLLI field | tests=4096 failed=0
+                    SLTI | tests=4096 failed=0
+                   SLTIU | tests=4096 failed=0
+                    XORI | tests=4096 failed=0
+         SRLI/SRAI field | tests=4096 failed=0
+                     ORI | tests=4096 failed=0
+                    ANDI | tests=4096 failed=0
+                    Load | tests=4096 failed=0
+                    JALR | tests=4096 failed=0
+                   Store | tests=4096 failed=0
+                  Branch | tests=4096 failed=0
+                     JAL | tests=1048576 failed=0
+                     LUI | tests=1048576 failed=0
+                   AUIPC | tests=1048576 failed=0
+          Default opcode | tests=3840 failed=0
+TOTAL=3198720 PASSED=3198720 FAILED=0
+FINAL RESULT : PASS
+Simulation complete via $finish(1) at time 31987200 NS + 0
+./tb_imm_gen.v:130         $finish;
+xcelium> exit
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  tb_imm_gen(tb_imm_gen)
+  scope    :  scope
+  testname :  imm_gen_20261231_112125_13992
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_6bd34307_00000000.ucm
+  data               :  ./cov_work/scope/imm_gen_20261231_112125_13992/icc_6bd34307_00000000.ucd
+TOOL:	xrun(64)	22.09-s003: Exiting on Dec 31, 2026 at 11:21:33 IST  (total: 00:00:08)

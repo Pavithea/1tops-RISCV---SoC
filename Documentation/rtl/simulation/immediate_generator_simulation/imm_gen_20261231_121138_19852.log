@@ -1,0 +1,55 @@
+xrun(64): 22.09-s003: (c) Copyright 1995-2022 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	22.09-s003: Started on Dec 31, 2026 at 12:11:38 IST
+xrun
+	-64bit
+	imm_gen.v
+	tb_imm_gen.v
+	-top tb_imm_gen
+	-access +rwc
+	-input imm_gen_20261231_121138_19852_probe.tcl
+	-coverage all
+	-covtest imm_gen_20261231_121138_19852
+	-l /home/pranav_j/Pranav_Task/02_imm_gen/imm_gen_20261231_121138_19852.log
+Loading snapshot worklib.tb_imm_gen:v .................... Done
+xcelium> source /home/install/XCELIUM2209/tools/xcelium/files/xmsimrc
+xcelium> database -open waves -shm -into /home/pranav_j/Pranav_Task/02_imm_gen/imm_gen_20261231_121138_19852.shm -default
+Created default SHM database waves
+xcelium> probe -create -database waves tb_imm_gen.inst
+Created probe 1
+xcelium> probe -create -database waves tb_imm_gen.expected
+Created probe 2
+xcelium> probe -create -database waves tb_imm_gen.imm_val
+Created probe 3
+xcelium> run
+                    ADDI | tests=4096 failed=0
+              SLLI field | tests=4096 failed=0
+                    SLTI | tests=4096 failed=0
+                   SLTIU | tests=4096 failed=0
+                    XORI | tests=4096 failed=0
+         SRLI/SRAI field | tests=4096 failed=0
+                     ORI | tests=4096 failed=0
+                    ANDI | tests=4096 failed=0
+                    Load | tests=4096 failed=0
+                    JALR | tests=4096 failed=0
+                   Store | tests=4096 failed=0
+                  Branch | tests=4096 failed=0
+                     JAL | tests=1048576 failed=0
+                     LUI | tests=1048576 failed=0
+                   AUIPC | tests=1048576 failed=0
+          Default opcode | tests=3840 failed=0
+TOTAL=3198720 PASSED=3198720 FAILED=0
+FINAL RESULT : PASS
+Simulation complete via $finish(1) at time 31987200 NS + 0
+./tb_imm_gen.v:130         $finish;
+xcelium> exit
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  tb_imm_gen(tb_imm_gen)
+  scope    :  scope
+  testname :  imm_gen_20261231_121138_19852
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_6bd34307_00000000.ucm (reused)
+  data               :  ./cov_work/scope/imm_gen_20261231_121138_19852/icc_6bd34307_00000000.ucd
+TOOL:	xrun(64)	22.09-s003: Exiting on Dec 31, 2026 at 12:11:48 IST  (total: 00:00:10)

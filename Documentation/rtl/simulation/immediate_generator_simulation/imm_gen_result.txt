@@ -1,0 +1,18 @@
+                    ADDI | tests=4096 failed=0
+              SLLI field | tests=4096 failed=0
+                    SLTI | tests=4096 failed=0
+                   SLTIU | tests=4096 failed=0
+                    XORI | tests=4096 failed=0
+         SRLI/SRAI field | tests=4096 failed=0
+                     ORI | tests=4096 failed=0
+                    ANDI | tests=4096 failed=0
+                    Load | tests=4096 failed=0
+                    JALR | tests=4096 failed=0
+                   Store | tests=4096 failed=0
+                  Branch | tests=4096 failed=0
+                     JAL | tests=1048576 failed=0
+                     LUI | tests=1048576 failed=0
+                   AUIPC | tests=1048576 failed=0
+          Default opcode | tests=3840 failed=0
+TOTAL=3198720 PASSED=3198720 FAILED=0
+FINAL RESULT : PASS
