@@ -1,0 +1,65 @@
+ncsim(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+
+-------------------------------------
+Relinquished control to SimVision...
+ncsim> 
+ncsim> database -open waves -into waves.shm -default
+Created default SHM database waves
+ncsim> probe -create -shm tb_mux_4x1.directed_count tb_mux_4x1.expected_out tb_mux_4x1.fail_count tb_mux_4x1.i tb_mux_4x1.in_0 tb_mux_4x1.in_1 tb_mux_4x1.in_2 tb_mux_4x1.in_3 tb_mux_4x1.initial_seed tb_mux_4x1.out tb_mux_4x1.pass_count tb_mux_4x1.random_count tb_mux_4x1.random_in_0 tb_mux_4x1.random_in_1 tb_mux_4x1.random_in_2 tb_mux_4x1.random_in_3 tb_mux_4x1.random_select tb_mux_4x1.seed tb_mux_4x1.select_line tb_mux_4x1.test_count
+Created probe 1
+ncsim> run
+Using default seed: 1
+============================================================
+ RV32I 4-TO-1 MULTIPLEXER UNIT VERIFICATION
+============================================================
+[PASS]                              SELECT_IN_0 sel=00 expected=11111111 actual=11111111
+[PASS]                              SELECT_IN_1 sel=01 expected=22222222 actual=22222222
+[PASS]                              SELECT_IN_2 sel=10 expected=33333333 actual=33333333
+[PASS]                              SELECT_IN_3 sel=11 expected=44444444 actual=44444444
+[PASS]                           ZERO_FROM_IN_0 sel=00 expected=00000000 actual=00000000
+[PASS]                           ONES_FROM_IN_1 sel=01 expected=ffffffff actual=ffffffff
+[PASS]                          ALT_A_FROM_IN_2 sel=10 expected=aaaaaaaa actual=aaaaaaaa
+[PASS]                          ALT_5_FROM_IN_3 sel=11 expected=55555555 actual=55555555
+[PASS]                           ONES_FROM_IN_0 sel=00 expected=ffffffff actual=ffffffff
+[PASS]                           ZERO_FROM_IN_1 sel=01 expected=00000000 actual=00000000
+[PASS]                           ZERO_FROM_IN_2 sel=10 expected=00000000 actual=00000000
+[PASS]                           ONES_FROM_IN_3 sel=11 expected=ffffffff actual=ffffffff
+[PASS]                        EQUAL_INPUT_SEL_0 sel=00 expected=12345678 actual=12345678
+[PASS]                        EQUAL_INPUT_SEL_1 sel=01 expected=12345678 actual=12345678
+[PASS]                        EQUAL_INPUT_SEL_2 sel=10 expected=12345678 actual=12345678
+[PASS]                        EQUAL_INPUT_SEL_3 sel=11 expected=12345678 actual=12345678
+[PASS]                            LSB_FROM_IN_0 sel=00 expected=00000001 actual=00000001
+[PASS]                           BIT1_FROM_IN_1 sel=01 expected=00000002 actual=00000002
+[PASS]                          BIT30_FROM_IN_2 sel=10 expected=40000000 actual=40000000
+[PASS]                            MSB_FROM_IN_3 sel=11 expected=80000000 actual=80000000
+[PASS]                        MAX_POS_FROM_IN_0 sel=00 expected=7fffffff actual=7fffffff
+[PASS]                        MIN_NEG_FROM_IN_1 sel=01 expected=80000000 actual=80000000
+[PASS]                      MINUS_ONE_FROM_IN_2 sel=10 expected=ffffffff actual=ffffffff
+[PASS]                           ZERO_FROM_IN_3 sel=11 expected=00000000 actual=00000000
+[PASS]                        SELECT_X0_DEFAULT sel=x0 expected=cafe1234 actual=cafe1234
+[PASS]                        SELECT_0X_DEFAULT sel=0x expected=cafe5678 actual=cafe5678
+[PASS]                        SELECT_ZZ_DEFAULT sel=zz expected=cafe9abc actual=cafe9abc
+[PASS]                        SELECT_XZ_DEFAULT sel=xz expected=cafedef0 actual=cafedef0
+------------------------------------------------------------
+Starting 10000 random mux_4x1 tests
+------------------------------------------------------------
+============================================================
+ MUX_4X1 UNIT TEST SUMMARY
+============================================================
+Directed tests : 28
+Random tests   : 10000
+Total tests    : 10028
+Pass count     : 10028
+Fail count     : 0
+Initial seed   : 1
+============================================================
+[PASS] MUX_4X1 UNIT SIGNOFF
+* TEST PASS *
+Simulation complete via $finish(1) at time 10028 NS + 0
+./tb_mux_4x1.v:517             $finish;
+ncsim> ^C
+ncsim> exit
+...Regained control from SimVision
+-------------------------------------
+ncsim: Memory Usage - 38.6M program + 293.0M data = 331.7M total (335.2M Peak)
+ncsim: CPU Usage - 2.7s system + 1.5s user = 4.2s total (513.4s, 0.8% cpu)

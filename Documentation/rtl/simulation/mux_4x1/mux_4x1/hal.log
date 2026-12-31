@@ -1,0 +1,748 @@
+hal(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+hal: Options:   -cdslib /home/ragesh/Documents/vlsid/simulation/mux_4x1/cds.lib -logfile hal.log worklib.tb_mux_4x1:module.
+hal: Snapshot:  worklib.tb_mux_4x1:module.
+hal: Workspace: /home/ragesh/Documents/vlsid/simulation/mux_4x1.
+hal: Date: Thu Dec 31 12:57:27 IST 2026.
+
+hal: Running on elaborated SNAPSHOT.....
+
+  ==========================================================================
+Performing lint checks 
+
+halcheck(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+visadev(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+`timescale 1ns/1fs
+|
+halcheck: *N,CDNOTE (./tb_mux_4x1.v,1|0): The compiler directive '`timescale' is used in the RTL.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_mux_4x1.v,196|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_mux_4x1.v,198|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("------------------------------------------------------------");
+|
+halcheck: *W,MAXLEN (./tb_mux_4x1.v,476|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("------------------------------------------------------------");
+|
+halcheck: *W,MAXLEN (./tb_mux_4x1.v,478|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_mux_4x1.v,500|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_mux_4x1.v,502|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_mux_4x1.v,509|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+module tb_mux_4x1;
+|
+halcheck: *W,NEEDIO (./tb_mux_4x1.v,3|0): Top-level module 'tb_mux_4x1' has no inputs/outputs/inouts.
+    wire [31:0] out;
+|
+halcheck: *W,STYVAL (./tb_mux_4x1.v,11|0): Numeric value '31' used for identifier 'out'. Use constants to avoid portability issues.
+    wire [31:0] out;
+|
+halcheck: *W,KEYWOD (./tb_mux_4x1.v,11|0): VHDL reserved word 'out' used as an identifier or label.
+    reg  [31:0] in_0;
+|
+halcheck: *W,NUMSUF (./tb_mux_4x1.v,5|0): Identifier 'in_0' has a numeric value suffix.
+    reg  [31:0] in_0;
+|
+halcheck: *W,STYVAL (./tb_mux_4x1.v,5|0): Numeric value '31' used for identifier 'in_0'. Use constants to avoid portability issues.
+    reg  [31:0] in_1;
+|
+halcheck: *W,NUMSUF (./tb_mux_4x1.v,6|0): Identifier 'in_1' has a numeric value suffix.
+    reg  [31:0] in_1;
+|
+halcheck: *W,STYVAL (./tb_mux_4x1.v,6|0): Numeric value '31' used for identifier 'in_1'. Use constants to avoid portability issues.
+    reg  [31:0] in_2;
+|
+halcheck: *W,NUMSUF (./tb_mux_4x1.v,7|0): Identifier 'in_2' has a numeric value suffix.
+    reg  [31:0] in_2;
+|
+halcheck: *W,STYVAL (./tb_mux_4x1.v,7|0): Numeric value '31' used for identifier 'in_2'. Use constants to avoid portability issues.
+    reg  [31:0] in_3;
+|
+halcheck: *W,NUMSUF (./tb_mux_4x1.v,8|0): Identifier 'in_3' has a numeric value suffix.
+    reg  [31:0] in_3;
+|
+halcheck: *W,STYVAL (./tb_mux_4x1.v,8|0): Numeric value '31' used for identifier 'in_3'. Use constants to avoid portability issues.
+    reg  [ 1:0] select_line;
+|
+halcheck: *W,STYVAL (./tb_mux_4x1.v,9|0): Numeric value '1' used for identifier 'select_line'. Use constants to avoid portability issues.
+    reg [31:0] random_in_0;
+|
+halcheck: *W,NUMSUF (./tb_mux_4x1.v,23|0): Identifier 'random_in_0' has a numeric value suffix.
+    reg [31:0] random_in_0;
+|
+halcheck: *W,STYVAL (./tb_mux_4x1.v,23|0): Numeric value '31' used for identifier 'random_in_0'. Use constants to avoid portability issues.
+    reg [31:0] random_in_1;
+|
+halcheck: *W,NUMSUF (./tb_mux_4x1.v,24|0): Identifier 'random_in_1' has a numeric value suffix.
+    reg [31:0] random_in_1;
+|
+halcheck: *W,STYVAL (./tb_mux_4x1.v,24|0): Numeric value '31' used for identifier 'random_in_1'. Use constants to avoid portability issues.
+    reg [31:0] random_in_2;
+|
+halcheck: *W,NUMSUF (./tb_mux_4x1.v,25|0): Identifier 'random_in_2' has a numeric value suffix.
+    reg [31:0] random_in_2;
+|
+halcheck: *W,STYVAL (./tb_mux_4x1.v,25|0): Numeric value '31' used for identifier 'random_in_2'. Use constants to avoid portability issues.
+    reg [31:0] random_in_3;
+|
+halcheck: *W,NUMSUF (./tb_mux_4x1.v,26|0): Identifier 'random_in_3' has a numeric value suffix.
+    reg [31:0] random_in_3;
+|
+halcheck: *W,STYVAL (./tb_mux_4x1.v,26|0): Numeric value '31' used for identifier 'random_in_3'. Use constants to avoid portability issues.
+    reg [ 1:0] random_select;
+|
+halcheck: *W,STYVAL (./tb_mux_4x1.v,27|0): Numeric value '1' used for identifier 'random_select'. Use constants to avoid portability issues.
+    reg [31:0] expected_out;
+|
+halcheck: *W,STYVAL (./tb_mux_4x1.v,29|0): Numeric value '31' used for identifier 'expected_out'. Use constants to avoid portability issues.
+    initial begin
+|
+halcheck: *W,NOBLKN (./tb_mux_4x1.v,171|0): Each block should be labeled with a meaningful name.
+        if ($value$plusargs("SEED=%d", initial_seed))
+|
+halcheck: *W,NBGEND (./tb_mux_4x1.v,189|0): Missing begin/end statement in the 'if' block.
+        if ($value$plusargs("SEED=%d", initial_seed))
+|
+halcheck: *W,CONDSZ (./tb_mux_4x1.v,189|0): Expression in condition does not result in a single bit value in module/design-unit tb_mux_4x1.
+        if ($value$plusargs("SEED=%d", initial_seed))
+|
+halcheck: *W,BADSYS (./tb_mux_4x1.v,189|0): System task $value$plusargs in module 'tb_mux_4x1' is ignored.
+            $display("Using command-line seed: %0d", initial_seed);
+|
+halcheck: *W,BADSYS (./tb_mux_4x1.v,190|0): System task $display in module 'tb_mux_4x1' is ignored.
+            $display("Using default seed: %0d", initial_seed);
+|
+halcheck: *W,BADSYS (./tb_mux_4x1.v,192|0): System task $display in module 'tb_mux_4x1' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_mux_4x1.v,196|0): System task $display in module 'tb_mux_4x1' is ignored.
+        $display(" RV32I 4-TO-1 MULTIPLEXER UNIT VERIFICATION");
+|
+halcheck: *W,BADSYS (./tb_mux_4x1.v,197|0): System task $display in module 'tb_mux_4x1' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_mux_4x1.v,198|0): System task $display in module 'tb_mux_4x1' is ignored.
+        check_mux(
+|
+halcheck: *W,NEQPRM (./tb_mux_4x1.v,203|0): Size mismatch between formal 'test_name' and actual '"SELECT_IN_0"' parameters of function 'check_mux'.
+halcheck: (./tb_mux_4x1.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./tb_mux_4x1.v,209): Actual parameter '"SELECT_IN_0"' is of 88 bit(s).
+halcheck: (./tb_mux_4x1.v,203): Actual parameter will be padded with 232 bit(s).
+        check_mux(
+|
+halcheck: *W,NEQPRM (./tb_mux_4x1.v,212|0): Size mismatch between formal 'test_name' and actual '"SELECT_IN_1"' parameters of function 'check_mux'.
+halcheck: (./tb_mux_4x1.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./tb_mux_4x1.v,218): Actual parameter '"SELECT_IN_1"' is of 88 bit(s).
+halcheck: (./tb_mux_4x1.v,212): Actual parameter will be padded with 232 bit(s).
+        check_mux(
+|
+halcheck: *W,NEQPRM (./tb_mux_4x1.v,221|0): Size mismatch between formal 'test_name' and actual '"SELECT_IN_2"' parameters of function 'check_mux'.
+halcheck: (./tb_mux_4x1.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./tb_mux_4x1.v,227): Actual parameter '"SELECT_IN_2"' is of 88 bit(s).
+halcheck: (./tb_mux_4x1.v,221): Actual parameter will be padded with 232 bit(s).
+        check_mux(
+|
+halcheck: *W,NEQPRM (./tb_mux_4x1.v,230|0): Size mismatch between formal 'test_name' and actual '"SELECT_IN_3"' parameters of function 'check_mux'.
+halcheck: (./tb_mux_4x1.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./tb_mux_4x1.v,236): Actual parameter '"SELECT_IN_3"' is of 88 bit(s).
+halcheck: (./tb_mux_4x1.v,230): Actual parameter will be padded with 232 bit(s).
+        check_mux(
+|
+halcheck: *W,NEQPRM (./tb_mux_4x1.v,242|0): Size mismatch between formal 'test_name' and actual '"ZERO_FROM_IN_0"' parameters of function 'check_mux'.
+halcheck: (./tb_mux_4x1.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./tb_mux_4x1.v,248): Actual parameter '"ZERO_FROM_IN_0"' is of 112 bit(s).
+halcheck: (./tb_mux_4x1.v,242): Actual parameter will be padded with 208 bit(s).
+        check_mux(
+|
+halcheck: *W,NEQPRM (./tb_mux_4x1.v,251|0): Size mismatch between formal 'test_name' and actual '"ONES_FROM_IN_1"' parameters of function 'check_mux'.
+halcheck: (./tb_mux_4x1.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./tb_mux_4x1.v,257): Actual parameter '"ONES_FROM_IN_1"' is of 112 bit(s).
+halcheck: (./tb_mux_4x1.v,251): Actual parameter will be padded with 208 bit(s).
+        check_mux(
+|
+halcheck: *W,NEQPRM (./tb_mux_4x1.v,260|0): Size mismatch between formal 'test_name' and actual '"ALT_A_FROM_IN_2"' parameters of function 'check_mux'.
+halcheck: (./tb_mux_4x1.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./tb_mux_4x1.v,266): Actual parameter '"ALT_A_FROM_IN_2"' is of 120 bit(s).
+halcheck: (./tb_mux_4x1.v,260): Actual parameter will be padded with 200 bit(s).
+        check_mux(
+|
+halcheck: *W,NEQPRM (./tb_mux_4x1.v,269|0): Size mismatch between formal 'test_name' and actual '"ALT_5_FROM_IN_3"' parameters of function 'check_mux'.
+halcheck: (./tb_mux_4x1.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./tb_mux_4x1.v,275): Actual parameter '"ALT_5_FROM_IN_3"' is of 120 bit(s).
+halcheck: (./tb_mux_4x1.v,269): Actual parameter will be padded with 200 bit(s).
+        check_mux(
+|
+halcheck: *W,NEQPRM (./tb_mux_4x1.v,282|0): Size mismatch between formal 'test_name' and actual '"ONES_FROM_IN_0"' parameters of function 'check_mux'.
+halcheck: (./tb_mux_4x1.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./tb_mux_4x1.v,288): Actual parameter '"ONES_FROM_IN_0"' is of 112 bit(s).
+halcheck: (./tb_mux_4x1.v,282): Actual parameter will be padded with 208 bit(s).
+        check_mux(
+|
+halcheck: *W,NEQPRM (./tb_mux_4x1.v,291|0): Size mismatch between formal 'test_name' and actual '"ZERO_FROM_IN_1"' parameters of function 'check_mux'.
+halcheck: (./tb_mux_4x1.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./tb_mux_4x1.v,297): Actual parameter '"ZERO_FROM_IN_1"' is of 112 bit(s).
+halcheck: (./tb_mux_4x1.v,291): Actual parameter will be padded with 208 bit(s).
+        check_mux(
+|
+halcheck: *W,NEQPRM (./tb_mux_4x1.v,300|0): Size mismatch between formal 'test_name' and actual '"ZERO_FROM_IN_2"' parameters of function 'check_mux'.
+halcheck: (./tb_mux_4x1.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./tb_mux_4x1.v,306): Actual parameter '"ZERO_FROM_IN_2"' is of 112 bit(s).
+halcheck: (./tb_mux_4x1.v,300): Actual parameter will be padded with 208 bit(s).
+        check_mux(
+|
+halcheck: *W,NEQPRM (./tb_mux_4x1.v,309|0): Size mismatch between formal 'test_name' and actual '"ONES_FROM_IN_3"' parameters of function 'check_mux'.
+halcheck: (./tb_mux_4x1.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./tb_mux_4x1.v,315): Actual parameter '"ONES_FROM_IN_3"' is of 112 bit(s).
+halcheck: (./tb_mux_4x1.v,309): Actual parameter will be padded with 208 bit(s).
+        check_mux(
+|
+halcheck: *W,NEQPRM (./tb_mux_4x1.v,320|0): Size mismatch between formal 'test_name' and actual '"EQUAL_INPUT_SEL_0"' parameters of function 'check_mux'.
+halcheck: (./tb_mux_4x1.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./tb_mux_4x1.v,326): Actual parameter '"EQUAL_INPUT_SEL_0"' is of 136 bit(s).
+halcheck: (./tb_mux_4x1.v,320): Actual parameter will be padded with 184 bit(s).
+        check_mux(
+|
+halcheck: *W,NEQPRM (./tb_mux_4x1.v,329|0): Size mismatch between formal 'test_name' and actual '"EQUAL_INPUT_SEL_1"' parameters of function 'check_mux'.
+halcheck: (./tb_mux_4x1.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./tb_mux_4x1.v,335): Actual parameter '"EQUAL_INPUT_SEL_1"' is of 136 bit(s).
+halcheck: (./tb_mux_4x1.v,329): Actual parameter will be padded with 184 bit(s).
+        check_mux(
+|
+halcheck: *W,NEQPRM (./tb_mux_4x1.v,338|0): Size mismatch between formal 'test_name' and actual '"EQUAL_INPUT_SEL_2"' parameters of function 'check_mux'.
+halcheck: (./tb_mux_4x1.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./tb_mux_4x1.v,344): Actual parameter '"EQUAL_INPUT_SEL_2"' is of 136 bit(s).
+halcheck: (./tb_mux_4x1.v,338): Actual parameter will be padded with 184 bit(s).
+        check_mux(
+|
+halcheck: *W,NEQPRM (./tb_mux_4x1.v,347|0): Size mismatch between formal 'test_name' and actual '"EQUAL_INPUT_SEL_3"' parameters of function 'check_mux'.
+halcheck: (./tb_mux_4x1.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./tb_mux_4x1.v,353): Actual parameter '"EQUAL_INPUT_SEL_3"' is of 136 bit(s).
+halcheck: (./tb_mux_4x1.v,347): Actual parameter will be padded with 184 bit(s).
+        check_mux(
+|
+halcheck: *W,NEQPRM (./tb_mux_4x1.v,359|0): Size mismatch between formal 'test_name' and actual '"LSB_FROM_IN_0"' parameters of function 'check_mux'.
+halcheck: (./tb_mux_4x1.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./tb_mux_4x1.v,365): Actual parameter '"LSB_FROM_IN_0"' is of 104 bit(s).
+halcheck: (./tb_mux_4x1.v,359): Actual parameter will be padded with 216 bit(s).
+        check_mux(
+|
+halcheck: *W,NEQPRM (./tb_mux_4x1.v,368|0): Size mismatch between formal 'test_name' and actual '"BIT1_FROM_IN_1"' parameters of function 'check_mux'.
+halcheck: (./tb_mux_4x1.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./tb_mux_4x1.v,374): Actual parameter '"BIT1_FROM_IN_1"' is of 112 bit(s).
+halcheck: (./tb_mux_4x1.v,368): Actual parameter will be padded with 208 bit(s).
+        check_mux(
+|
+halcheck: *W,NEQPRM (./tb_mux_4x1.v,377|0): Size mismatch between formal 'test_name' and actual '"BIT30_FROM_IN_2"' parameters of function 'check_mux'.
+halcheck: (./tb_mux_4x1.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./tb_mux_4x1.v,383): Actual parameter '"BIT30_FROM_IN_2"' is of 120 bit(s).
+halcheck: (./tb_mux_4x1.v,377): Actual parameter will be padded with 200 bit(s).
+        check_mux(
+|
+halcheck: *W,NEQPRM (./tb_mux_4x1.v,386|0): Size mismatch between formal 'test_name' and actual '"MSB_FROM_IN_3"' parameters of function 'check_mux'.
+halcheck: (./tb_mux_4x1.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./tb_mux_4x1.v,392): Actual parameter '"MSB_FROM_IN_3"' is of 104 bit(s).
+halcheck: (./tb_mux_4x1.v,386): Actual parameter will be padded with 216 bit(s).
+        check_mux(
+|
+halcheck: *W,NEQPRM (./tb_mux_4x1.v,398|0): Size mismatch between formal 'test_name' and actual '"MAX_POS_FROM_IN_0"' parameters of function 'check_mux'.
+halcheck: (./tb_mux_4x1.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./tb_mux_4x1.v,404): Actual parameter '"MAX_POS_FROM_IN_0"' is of 136 bit(s).
+halcheck: (./tb_mux_4x1.v,398): Actual parameter will be padded with 184 bit(s).
+        check_mux(
+|
+halcheck: *W,NEQPRM (./tb_mux_4x1.v,407|0): Size mismatch between formal 'test_name' and actual '"MIN_NEG_FROM_IN_1"' parameters of function 'check_mux'.
+halcheck: (./tb_mux_4x1.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./tb_mux_4x1.v,413): Actual parameter '"MIN_NEG_FROM_IN_1"' is of 136 bit(s).
+halcheck: (./tb_mux_4x1.v,407): Actual parameter will be padded with 184 bit(s).
+        check_mux(
+|
+halcheck: *W,NEQPRM (./tb_mux_4x1.v,416|0): Size mismatch between formal 'test_name' and actual '"MINUS_ONE_FROM_IN_2...' parameters of function 'check_mux'.
+halcheck: (./tb_mux_4x1.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./tb_mux_4x1.v,422): Actual parameter '"MINUS_ONE_FROM_IN_2...' is of 152 bit(s).
+halcheck: (./tb_mux_4x1.v,416): Actual parameter will be padded with 168 bit(s).
+        check_mux(
+|
+halcheck: *W,NEQPRM (./tb_mux_4x1.v,425|0): Size mismatch between formal 'test_name' and actual '"ZERO_FROM_IN_3"' parameters of function 'check_mux'.
+halcheck: (./tb_mux_4x1.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./tb_mux_4x1.v,431): Actual parameter '"ZERO_FROM_IN_3"' is of 112 bit(s).
+halcheck: (./tb_mux_4x1.v,425): Actual parameter will be padded with 208 bit(s).
+        check_unknown_select(
+|
+halcheck: *W,NEQPRM (./tb_mux_4x1.v,437|0): Size mismatch between formal 'test_name' and actual '"SELECT_X0_DEFAULT"' parameters of function 'check_unknown_select'.
+halcheck: (./tb_mux_4x1.v,122): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./tb_mux_4x1.v,443): Actual parameter '"SELECT_X0_DEFAULT"' is of 136 bit(s).
+halcheck: (./tb_mux_4x1.v,437): Actual parameter will be padded with 184 bit(s).
+        check_unknown_select(
+|
+halcheck: *W,NEQPRM (./tb_mux_4x1.v,446|0): Size mismatch between formal 'test_name' and actual '"SELECT_0X_DEFAULT"' parameters of function 'check_unknown_select'.
+halcheck: (./tb_mux_4x1.v,122): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./tb_mux_4x1.v,452): Actual parameter '"SELECT_0X_DEFAULT"' is of 136 bit(s).
+halcheck: (./tb_mux_4x1.v,446): Actual parameter will be padded with 184 bit(s).
+        check_unknown_select(
+|
+halcheck: *W,NEQPRM (./tb_mux_4x1.v,455|0): Size mismatch between formal 'test_name' and actual '"SELECT_ZZ_DEFAULT"' parameters of function 'check_unknown_select'.
+halcheck: (./tb_mux_4x1.v,122): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./tb_mux_4x1.v,461): Actual parameter '"SELECT_ZZ_DEFAULT"' is of 136 bit(s).
+halcheck: (./tb_mux_4x1.v,455): Actual parameter will be padded with 184 bit(s).
+        check_unknown_select(
+|
+halcheck: *W,NEQPRM (./tb_mux_4x1.v,464|0): Size mismatch between formal 'test_name' and actual '"SELECT_XZ_DEFAULT"' parameters of function 'check_unknown_select'.
+halcheck: (./tb_mux_4x1.v,122): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./tb_mux_4x1.v,470): Actual parameter '"SELECT_XZ_DEFAULT"' is of 136 bit(s).
+halcheck: (./tb_mux_4x1.v,464): Actual parameter will be padded with 184 bit(s).
+        $display("------------------------------------------------------------");
+|
+halcheck: *W,BADSYS (./tb_mux_4x1.v,476|0): System task $display in module 'tb_mux_4x1' is ignored.
+        $display("Starting %0d random mux_4x1 tests", random_count);
+|
+halcheck: *W,BADSYS (./tb_mux_4x1.v,477|0): System task $display in module 'tb_mux_4x1' is ignored.
+        $display("------------------------------------------------------------");
+|
+halcheck: *W,BADSYS (./tb_mux_4x1.v,478|0): System task $display in module 'tb_mux_4x1' is ignored.
+            random_in_0   = $random(seed);
+|
+halcheck: *W,BADSYS (./tb_mux_4x1.v,481|0): System task $random in module 'tb_mux_4x1' is ignored.
+            random_in_1   = $random(seed);
+|
+halcheck: *W,BADSYS (./tb_mux_4x1.v,482|0): System task $random in module 'tb_mux_4x1' is ignored.
+            random_in_2   = $random(seed);
+|
+halcheck: *W,BADSYS (./tb_mux_4x1.v,483|0): System task $random in module 'tb_mux_4x1' is ignored.
+            random_in_3   = $random(seed);
+|
+halcheck: *W,BADSYS (./tb_mux_4x1.v,484|0): System task $random in module 'tb_mux_4x1' is ignored.
+            random_select = $random(seed);
+|
+halcheck: *W,UEASTR (./tb_mux_4x1.v,485|0): Unequal length operands in assignment in module/design-unit tb_mux_4x1. Length of RHS is greater than LHS.
+halcheck: (./tb_mux_4x1.v,485): LHS 'random_select' (unsigned) - 2 bit(s), RHS '$random(seed)' (unsigned) - 32 bit(s). 30 most significant bit(s) will be lost.
+            random_select = $random(seed);
+|
+halcheck: *W,BADSYS (./tb_mux_4x1.v,485|0): System task $random in module 'tb_mux_4x1' is ignored.
+            check_mux(
+|
+halcheck: *W,NEQPRM (./tb_mux_4x1.v,487|0): Size mismatch between formal 'test_name' and actual '"RANDOM"' parameters of function 'check_mux'.
+halcheck: (./tb_mux_4x1.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./tb_mux_4x1.v,493): Actual parameter '"RANDOM"' is of 48 bit(s).
+halcheck: (./tb_mux_4x1.v,487): Actual parameter will be padded with 272 bit(s).
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_mux_4x1.v,500|0): System task $display in module 'tb_mux_4x1' is ignored.
+        $display(" MUX_4X1 UNIT TEST SUMMARY");
+|
+halcheck: *W,BADSYS (./tb_mux_4x1.v,501|0): System task $display in module 'tb_mux_4x1' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_mux_4x1.v,502|0): System task $display in module 'tb_mux_4x1' is ignored.
+        $display("Directed tests : %0d", directed_count);
+|
+halcheck: *W,BADSYS (./tb_mux_4x1.v,503|0): System task $display in module 'tb_mux_4x1' is ignored.
+        $display("Random tests   : %0d", random_count);
+|
+halcheck: *W,BADSYS (./tb_mux_4x1.v,504|0): System task $display in module 'tb_mux_4x1' is ignored.
+        $display("Total tests    : %0d", test_count);
+|
+halcheck: *W,BADSYS (./tb_mux_4x1.v,505|0): System task $display in module 'tb_mux_4x1' is ignored.
+        $display("Pass count     : %0d", pass_count);
+|
+halcheck: *W,BADSYS (./tb_mux_4x1.v,506|0): System task $display in module 'tb_mux_4x1' is ignored.
+        $display("Fail count     : %0d", fail_count);
+|
+halcheck: *W,BADSYS (./tb_mux_4x1.v,507|0): System task $display in module 'tb_mux_4x1' is ignored.
+        $display("Initial seed   : %0d", initial_seed);
+|
+halcheck: *W,BADSYS (./tb_mux_4x1.v,508|0): System task $display in module 'tb_mux_4x1' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_mux_4x1.v,509|0): System task $display in module 'tb_mux_4x1' is ignored.
+            $display("[PASS] MUX_4X1 UNIT SIGNOFF");
+|
+halcheck: *W,BADSYS (./tb_mux_4x1.v,515|0): System task $display in module 'tb_mux_4x1' is ignored.
+            $display("* TEST PASS *");
+|
+halcheck: *W,BADSYS (./tb_mux_4x1.v,516|0): System task $display in module 'tb_mux_4x1' is ignored.
+            $finish;
+|
+halcheck: *W,BADSYS (./tb_mux_4x1.v,517|0): System task $finish in module 'tb_mux_4x1' is ignored.
+            $display("[FAIL] MUX_4X1 UNIT SIGNOFF");
+|
+halcheck: *W,BADSYS (./tb_mux_4x1.v,520|0): System task $display in module 'tb_mux_4x1' is ignored.
+            $display("* TEST FAIL *");
+|
+halcheck: *W,BADSYS (./tb_mux_4x1.v,521|0): System task $display in module 'tb_mux_4x1' is ignored.
+            $finish(1);
+|
+halcheck: *W,BADSYS (./tb_mux_4x1.v,522|0): System task $finish in module 'tb_mux_4x1' is ignored.
+        input [31:0] test_in_0;
+|
+halcheck: *W,NUMSUF (./tb_mux_4x1.v,47|0): Identifier 'test_in_0' has a numeric value suffix.
+        input [31:0] test_in_0;
+|
+halcheck: *W,STYVAL (./tb_mux_4x1.v,47|0): Numeric value '31' used for identifier 'test_in_0'. Use constants to avoid portability issues.
+        input [31:0] test_in_1;
+|
+halcheck: *W,NUMSUF (./tb_mux_4x1.v,48|0): Identifier 'test_in_1' has a numeric value suffix.
+        input [31:0] test_in_1;
+|
+halcheck: *W,STYVAL (./tb_mux_4x1.v,48|0): Numeric value '31' used for identifier 'test_in_1'. Use constants to avoid portability issues.
+        input [31:0] test_in_2;
+|
+halcheck: *W,NUMSUF (./tb_mux_4x1.v,49|0): Identifier 'test_in_2' has a numeric value suffix.
+        input [31:0] test_in_2;
+|
+halcheck: *W,STYVAL (./tb_mux_4x1.v,49|0): Numeric value '31' used for identifier 'test_in_2'. Use constants to avoid portability issues.
+        input [31:0] test_in_3;
+|
+halcheck: *W,NUMSUF (./tb_mux_4x1.v,50|0): Identifier 'test_in_3' has a numeric value suffix.
+        input [31:0] test_in_3;
+|
+halcheck: *W,STYVAL (./tb_mux_4x1.v,50|0): Numeric value '31' used for identifier 'test_in_3'. Use constants to avoid portability issues.
+        input [ 1:0] test_select;
+|
+halcheck: *W,STYVAL (./tb_mux_4x1.v,51|0): Numeric value '1' used for identifier 'test_select'. Use constants to avoid portability issues.
+        input [8*40-1:0] test_name;
+|
+halcheck: *W,STYVAL (./tb_mux_4x1.v,52|0): Numeric value '8' used for identifier 'test_name'. Use constants to avoid portability issues.
+            #1;
+|
+halcheck: *W,EMPSTM (./tb_mux_4x1.v,61|0): Module 'tb_mux_4x1' contains an empty statement.
+            case (test_select)
+|
+halcheck: *W,CDEFCV (./tb_mux_4x1.v,65|0): The case items of the case statement in module/design-unit tb_mux_4x1 cover all the numerical values of the case expression. The default clause is not required.
+            if (out === expected_out) begin
+|
+halcheck: *W,LRGOPR (./tb_mux_4x1.v,73|0): Arithmetic or relational operation performed on large operands in module/design-unit tb_mux_4x1.
+            if (out === expected_out) begin
+|
+halcheck: *E,METAEQ (./tb_mux_4x1.v,73|0): In module 'tb_mux_4x1', the === comparison operator is not supported.
+                if (test_count <= directed_count) begin
+|
+halcheck: *W,LRGOPR (./tb_mux_4x1.v,76|0): Arithmetic or relational operation performed on large operands in module/design-unit tb_mux_4x1.
+                    $display(
+|
+halcheck: *W,BADSYS (./tb_mux_4x1.v,77|0): System task $display in module 'tb_mux_4x1' is ignored.
+                $display(
+|
+halcheck: *W,BADSYS (./tb_mux_4x1.v,89|0): System task $display in module 'tb_mux_4x1' is ignored.
+                $display(
+|
+halcheck: *W,BADSYS (./tb_mux_4x1.v,96|0): System task $display in module 'tb_mux_4x1' is ignored.
+                $display(
+|
+halcheck: *W,BADSYS (./tb_mux_4x1.v,104|0): System task $display in module 'tb_mux_4x1' is ignored.
+            in_0        = test_in_0;
+|
+halcheck: *W,TSETGV (./tb_mux_4x1.v,55|0): Task 'check_mux' in module 'tb_mux_4x1' assigns a value to global variable 'in_0'.
+            in_1        = test_in_1;
+|
+halcheck: *W,TSETGV (./tb_mux_4x1.v,56|0): Task 'check_mux' in module 'tb_mux_4x1' assigns a value to global variable 'in_1'.
+            in_2        = test_in_2;
+|
+halcheck: *W,TSETGV (./tb_mux_4x1.v,57|0): Task 'check_mux' in module 'tb_mux_4x1' assigns a value to global variable 'in_2'.
+            in_3        = test_in_3;
+|
+halcheck: *W,TSETGV (./tb_mux_4x1.v,58|0): Task 'check_mux' in module 'tb_mux_4x1' assigns a value to global variable 'in_3'.
+            select_line = test_select;
+|
+halcheck: *W,TSETGV (./tb_mux_4x1.v,59|0): Task 'check_mux' in module 'tb_mux_4x1' assigns a value to global variable 'select_line'.
+            test_count = test_count + 1;
+|
+halcheck: *W,TSETGV (./tb_mux_4x1.v,63|0): Task 'check_mux' in module 'tb_mux_4x1' assigns a value to global variable 'test_count'.
+            test_count = test_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_mux_4x1.v,63|0): Task 'check_mux' in module 'tb_mux_4x1' uses global variable 'test_count'.
+                2'b00: expected_out = test_in_0;
+|
+halcheck: *W,TSETGV (./tb_mux_4x1.v,66|0): Task 'check_mux' in module 'tb_mux_4x1' assigns a value to global variable 'expected_out'.
+                2'b01: expected_out = test_in_1;
+|
+halcheck: *W,TSETGV (./tb_mux_4x1.v,67|0): Task 'check_mux' in module 'tb_mux_4x1' assigns a value to global variable 'expected_out'.
+                2'b10: expected_out = test_in_2;
+|
+halcheck: *W,TSETGV (./tb_mux_4x1.v,68|0): Task 'check_mux' in module 'tb_mux_4x1' assigns a value to global variable 'expected_out'.
+                2'b11: expected_out = test_in_3;
+|
+halcheck: *W,TSETGV (./tb_mux_4x1.v,69|0): Task 'check_mux' in module 'tb_mux_4x1' assigns a value to global variable 'expected_out'.
+                default: expected_out = test_in_0;
+|
+halcheck: *W,TSETGV (./tb_mux_4x1.v,70|0): Task 'check_mux' in module 'tb_mux_4x1' assigns a value to global variable 'expected_out'.
+            if (out === expected_out) begin
+|
+halcheck: *W,TUSEGV (./tb_mux_4x1.v,73|0): Task 'check_mux' in module 'tb_mux_4x1' uses global variable 'out'.
+            if (out === expected_out) begin
+|
+halcheck: *W,TUSEGV (./tb_mux_4x1.v,73|0): Task 'check_mux' in module 'tb_mux_4x1' uses global variable 'expected_out'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TSETGV (./tb_mux_4x1.v,74|0): Task 'check_mux' in module 'tb_mux_4x1' assigns a value to global variable 'pass_count'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_mux_4x1.v,74|0): Task 'check_mux' in module 'tb_mux_4x1' uses global variable 'pass_count'.
+                if (test_count <= directed_count) begin
+|
+halcheck: *W,TUSEGV (./tb_mux_4x1.v,76|0): Task 'check_mux' in module 'tb_mux_4x1' uses global variable 'test_count'.
+                if (test_count <= directed_count) begin
+|
+halcheck: *W,TUSEGV (./tb_mux_4x1.v,76|0): Task 'check_mux' in module 'tb_mux_4x1' uses global variable 'directed_count'.
+                    $display(
+|
+halcheck: *W,TUSEGV (./tb_mux_4x1.v,77|0): Task 'check_mux' in module 'tb_mux_4x1' uses global variable 'expected_out'.
+                    $display(
+|
+halcheck: *W,TUSEGV (./tb_mux_4x1.v,77|0): Task 'check_mux' in module 'tb_mux_4x1' uses global variable 'out'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TSETGV (./tb_mux_4x1.v,87|0): Task 'check_mux' in module 'tb_mux_4x1' assigns a value to global variable 'fail_count'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_mux_4x1.v,87|0): Task 'check_mux' in module 'tb_mux_4x1' uses global variable 'fail_count'.
+                $display(
+|
+halcheck: *W,TUSEGV (./tb_mux_4x1.v,89|0): Task 'check_mux' in module 'tb_mux_4x1' uses global variable 'test_count'.
+                $display(
+|
+halcheck: *W,TUSEGV (./tb_mux_4x1.v,104|0): Task 'check_mux' in module 'tb_mux_4x1' uses global variable 'expected_out'.
+                $display(
+|
+halcheck: *W,TUSEGV (./tb_mux_4x1.v,104|0): Task 'check_mux' in module 'tb_mux_4x1' uses global variable 'out'.
+    task check_unknown_select;
+|
+halcheck: *N,IDLENG (./tb_mux_4x1.v,116|0): Identifier name 'check_unknown_select' is not of appropriate length (4 to 16 characters).
+        input [31:0] test_in_0;
+|
+halcheck: *W,NUMSUF (./tb_mux_4x1.v,117|0): Identifier 'test_in_0' has a numeric value suffix.
+        input [31:0] test_in_0;
+|
+halcheck: *W,STYVAL (./tb_mux_4x1.v,117|0): Numeric value '31' used for identifier 'test_in_0'. Use constants to avoid portability issues.
+        input [31:0] test_in_1;
+|
+halcheck: *W,NUMSUF (./tb_mux_4x1.v,118|0): Identifier 'test_in_1' has a numeric value suffix.
+        input [31:0] test_in_1;
+|
+halcheck: *W,STYVAL (./tb_mux_4x1.v,118|0): Numeric value '31' used for identifier 'test_in_1'. Use constants to avoid portability issues.
+        input [31:0] test_in_2;
+|
+halcheck: *W,NUMSUF (./tb_mux_4x1.v,119|0): Identifier 'test_in_2' has a numeric value suffix.
+        input [31:0] test_in_2;
+|
+halcheck: *W,STYVAL (./tb_mux_4x1.v,119|0): Numeric value '31' used for identifier 'test_in_2'. Use constants to avoid portability issues.
+        input [31:0] test_in_3;
+|
+halcheck: *W,NUMSUF (./tb_mux_4x1.v,120|0): Identifier 'test_in_3' has a numeric value suffix.
+        input [31:0] test_in_3;
+|
+halcheck: *W,STYVAL (./tb_mux_4x1.v,120|0): Numeric value '31' used for identifier 'test_in_3'. Use constants to avoid portability issues.
+        input [ 1:0] test_select;
+|
+halcheck: *W,STYVAL (./tb_mux_4x1.v,121|0): Numeric value '1' used for identifier 'test_select'. Use constants to avoid portability issues.
+        input [8*40-1:0] test_name;
+|
+halcheck: *W,STYVAL (./tb_mux_4x1.v,122|0): Numeric value '8' used for identifier 'test_name'. Use constants to avoid portability issues.
+            #1;
+|
+halcheck: *W,EMPSTM (./tb_mux_4x1.v,131|0): Module 'tb_mux_4x1' contains an empty statement.
+            if (out === expected_out) begin
+|
+halcheck: *W,LRGOPR (./tb_mux_4x1.v,143|0): Arithmetic or relational operation performed on large operands in module/design-unit tb_mux_4x1.
+            if (out === expected_out) begin
+|
+halcheck: *E,METAEQ (./tb_mux_4x1.v,143|0): In module 'tb_mux_4x1', the === comparison operator is not supported.
+                $display(
+|
+halcheck: *W,BADSYS (./tb_mux_4x1.v,146|0): System task $display in module 'tb_mux_4x1' is ignored.
+                $display(
+|
+halcheck: *W,BADSYS (./tb_mux_4x1.v,157|0): System task $display in module 'tb_mux_4x1' is ignored.
+            in_0        = test_in_0;
+|
+halcheck: *W,TSETGV (./tb_mux_4x1.v,125|0): Task 'check_unknown_select' in module 'tb_mux_4x1' assigns a value to global variable 'in_0'.
+            in_1        = test_in_1;
+|
+halcheck: *W,TSETGV (./tb_mux_4x1.v,126|0): Task 'check_unknown_select' in module 'tb_mux_4x1' assigns a value to global variable 'in_1'.
+            in_2        = test_in_2;
+|
+halcheck: *W,TSETGV (./tb_mux_4x1.v,127|0): Task 'check_unknown_select' in module 'tb_mux_4x1' assigns a value to global variable 'in_2'.
+            in_3        = test_in_3;
+|
+halcheck: *W,TSETGV (./tb_mux_4x1.v,128|0): Task 'check_unknown_select' in module 'tb_mux_4x1' assigns a value to global variable 'in_3'.
+            select_line = test_select;
+|
+halcheck: *W,TSETGV (./tb_mux_4x1.v,129|0): Task 'check_unknown_select' in module 'tb_mux_4x1' assigns a value to global variable 'select_line'.
+            test_count   = test_count + 1;
+|
+halcheck: *W,TSETGV (./tb_mux_4x1.v,133|0): Task 'check_unknown_select' in module 'tb_mux_4x1' assigns a value to global variable 'test_count'.
+            test_count   = test_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_mux_4x1.v,133|0): Task 'check_unknown_select' in module 'tb_mux_4x1' uses global variable 'test_count'.
+            expected_out = test_in_0;
+|
+halcheck: *W,TSETGV (./tb_mux_4x1.v,134|0): Task 'check_unknown_select' in module 'tb_mux_4x1' assigns a value to global variable 'expected_out'.
+            if (out === expected_out) begin
+|
+halcheck: *W,TUSEGV (./tb_mux_4x1.v,143|0): Task 'check_unknown_select' in module 'tb_mux_4x1' uses global variable 'out'.
+            if (out === expected_out) begin
+|
+halcheck: *W,TUSEGV (./tb_mux_4x1.v,143|0): Task 'check_unknown_select' in module 'tb_mux_4x1' uses global variable 'expected_out'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TSETGV (./tb_mux_4x1.v,144|0): Task 'check_unknown_select' in module 'tb_mux_4x1' assigns a value to global variable 'pass_count'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_mux_4x1.v,144|0): Task 'check_unknown_select' in module 'tb_mux_4x1' uses global variable 'pass_count'.
+                $display(
+|
+halcheck: *W,TUSEGV (./tb_mux_4x1.v,146|0): Task 'check_unknown_select' in module 'tb_mux_4x1' uses global variable 'select_line'.
+                $display(
+|
+halcheck: *W,TUSEGV (./tb_mux_4x1.v,146|0): Task 'check_unknown_select' in module 'tb_mux_4x1' uses global variable 'expected_out'.
+                $display(
+|
+halcheck: *W,TUSEGV (./tb_mux_4x1.v,146|0): Task 'check_unknown_select' in module 'tb_mux_4x1' uses global variable 'out'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TSETGV (./tb_mux_4x1.v,155|0): Task 'check_unknown_select' in module 'tb_mux_4x1' assigns a value to global variable 'fail_count'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_mux_4x1.v,155|0): Task 'check_unknown_select' in module 'tb_mux_4x1' uses global variable 'fail_count'.
+                $display(
+|
+halcheck: *W,TUSEGV (./tb_mux_4x1.v,157|0): Task 'check_unknown_select' in module 'tb_mux_4x1' uses global variable 'select_line'.
+                $display(
+|
+halcheck: *W,TUSEGV (./tb_mux_4x1.v,157|0): Task 'check_unknown_select' in module 'tb_mux_4x1' uses global variable 'expected_out'.
+                $display(
+|
+halcheck: *W,TUSEGV (./tb_mux_4x1.v,157|0): Task 'check_unknown_select' in module 'tb_mux_4x1' uses global variable 'out'.
+    mux_4x1 dut (
+|
+halcheck: *N,IDLENG (./tb_mux_4x1.v,34|0): Identifier name 'dut' is not of appropriate length (4 to 16 characters).
+`timescale 1ns/1fs
+|
+halcheck: *N,CDNOTE (./mux_4x1.v,1|0): The compiler directive '`timescale' is used in the RTL.
+module mux_4x1 (
+|
+halcheck: *N,PRTCNT (./mux_4x1.v,2|0): Module/Entity 'mux_4x1' contains '6' ports.
+halcheck: (./mux_4x1.v,2): Number of Input ports: 5.
+halcheck: (./mux_4x1.v,2): Number of Output ports: 1.
+    input      [31:0] in_0,
+|
+halcheck: *W,NUMSUF (./mux_4x1.v,3|0): Identifier 'in_0' has a numeric value suffix.
+    input      [31:0] in_0,
+|
+halcheck: *W,STYVAL (./mux_4x1.v,3|0): Numeric value '31' used for identifier 'in_0'. Use constants to avoid portability issues.
+    input      [31:0] in_1,
+|
+halcheck: *W,NUMSUF (./mux_4x1.v,4|0): Identifier 'in_1' has a numeric value suffix.
+    input      [31:0] in_1,
+|
+halcheck: *W,STYVAL (./mux_4x1.v,4|0): Numeric value '31' used for identifier 'in_1'. Use constants to avoid portability issues.
+    input      [31:0] in_2,
+|
+halcheck: *W,NUMSUF (./mux_4x1.v,5|0): Identifier 'in_2' has a numeric value suffix.
+    input      [31:0] in_2,
+|
+halcheck: *W,STYVAL (./mux_4x1.v,5|0): Numeric value '31' used for identifier 'in_2'. Use constants to avoid portability issues.
+    input      [31:0] in_3,
+|
+halcheck: *W,NUMSUF (./mux_4x1.v,6|0): Identifier 'in_3' has a numeric value suffix.
+    input      [31:0] in_3,
+|
+halcheck: *W,STYVAL (./mux_4x1.v,6|0): Numeric value '31' used for identifier 'in_3'. Use constants to avoid portability issues.
+    input      [ 1:0] select_line,
+|
+halcheck: *W,STYVAL (./mux_4x1.v,7|0): Numeric value '1' used for identifier 'select_line'. Use constants to avoid portability issues.
+    output reg [31:0] out
+|
+halcheck: *W,STYVAL (./mux_4x1.v,8|0): Numeric value '31' used for identifier 'out'. Use constants to avoid portability issues.
+    output reg [31:0] out
+|
+halcheck: *W,KEYWOD (./mux_4x1.v,8|0): VHDL reserved word 'out' used as an identifier or label.
+    always @(*) begin
+|
+halcheck: *W,NOBLKN (./mux_4x1.v,10|0): Each block should be labeled with a meaningful name.
+        case (select_line)
+|
+halcheck: *W,CDEFCV (./mux_4x1.v,11|0): The case items of the case statement in module/design-unit dut cover all the numerical values of the case expression. The default clause is not required.
+halcheck: Total errors   = 2.
+halcheck: Total warnings = 182.
+
+  ==========================================================================
+Performing synthesizability checks 
+
+cfe64: 15.20.s086..-(): (c) Copyright 1995 - 2020 Cadence Design Systems, Inc.
+cfe64 Build : Mon Dec  7 22:53:08 IST 2020 ldvopt223
+halsynth: Loading design snapshot....
+halsynth: Traversing design hierarchy....
+    initial begin
+|
+halsynth: *W,INIUSP (./tb_mux_4x1.v,171|0): Module tb_mux_4x1 has an initial block or a variable declaration assignment, which is ignored by synthesis tools.
+halsynth: Total errors   = 0.
+halsynth: Total warnings = 1.
+
+  ==========================================================================
+Performing structural checks 
+
+halstruct(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+visadev(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+    mux_4x1 dut (
+|
+halstruct: *E,UNCONI (./tb_mux_4x1.v,34|0): Input port 'in_0' of entity/module 'mux_4x1' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_mux_4x1.dut'.
+halstruct: (./tb_mux_4x1.v,34): 'in_0[31:0]' mapped to actual expression 'in_0' which is undriven.
+    mux_4x1 dut (
+|
+halstruct: *E,UNCONI (./tb_mux_4x1.v,34|0): Input port 'in_1' of entity/module 'mux_4x1' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_mux_4x1.dut'.
+halstruct: (./tb_mux_4x1.v,34): 'in_1[31:0]' mapped to actual expression 'in_1' which is undriven.
+    mux_4x1 dut (
+|
+halstruct: *E,UNCONI (./tb_mux_4x1.v,34|0): Input port 'in_2' of entity/module 'mux_4x1' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_mux_4x1.dut'.
+halstruct: (./tb_mux_4x1.v,34): 'in_2[31:0]' mapped to actual expression 'in_2' which is undriven.
+    mux_4x1 dut (
+|
+halstruct: *E,UNCONI (./tb_mux_4x1.v,34|0): Input port 'in_3' of entity/module 'mux_4x1' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_mux_4x1.dut'.
+halstruct: (./tb_mux_4x1.v,34): 'in_3[31:0]' mapped to actual expression 'in_3' which is undriven.
+    mux_4x1 dut (
+|
+halstruct: *E,UNCONI (./tb_mux_4x1.v,34|0): Input port 'select_line' of entity/module 'mux_4x1' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_mux_4x1.dut'.
+halstruct: (./tb_mux_4x1.v,34): 'select_line[1:0]' mapped to actual expression 'select_line' which is undriven.
+    mux_4x1 dut (
+|
+halstruct: *W,UNCONO (./tb_mux_4x1.v,34|0): Port 'out' (which is being used as an output) of entity/module 'mux_4x1' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_mux_4x1.dut'.
+            2'b11:   out = in_3;
+|
+halstruct: *W,SYNPRT (./mux_4x1.v,15|0): Output port 'out' is assigned asynchronously.
+module tb_mux_4x1;
+|
+halstruct: *N,NUMDFF (./tb_mux_4x1.v,3|0): Number of single-bit D flip-flops present in the hierarchy is 0.
+halstruct: Design facts generated in 'hal.design_facts'.
+halstruct: Total errors   = 5.
+halstruct: Total warnings = 2.
+
+  ==========================================================================
+
+Analysis summary :
+
+ Errors   : (7)
+  METAEQ (2)      UNCONI (5)     
+
+ Warnings : (185)
+  BADSYS (36)     CDEFCV (2)      CONDSZ (1)      EMPSTM (2)     
+  INIUSP (1)      KEYWOD (2)      LRGOPR (3)      MAXLEN (7)     
+  NBGEND (1)      NEEDIO (1)      NEQPRM (29)     NOBLKN (2)     
+  NUMSUF (20)     STYVAL (30)     SYNPRT (1)      TSETGV (22)    
+  TUSEGV (23)     UEASTR (1)      UNCONO (1)     
+
+ Notes    : (6)
+  CDNOTE (2)      IDLENG (2)      NUMDFF (1)      PRTCNT (1)     
+
+Analysis complete.
+
+ ==========================================================================
+
+To analyze results, run following command :
+    ncbrowse -64bit -cdslib /home/ragesh/Documents/vlsid/simulation/mux_4x1/cds.lib -sortby severity -sortby category -sortby tag hal.log
+
