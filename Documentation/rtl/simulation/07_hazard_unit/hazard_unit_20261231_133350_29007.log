@@ -1,0 +1,80 @@
+xrun(64): 22.09-s003: (c) Copyright 1995-2022 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	22.09-s003: Started on Dec 31, 2026 at 13:33:51 IST
+xrun
+	-64bit
+	hazard_unit.v
+	tb_hazard_unit.v
+	-top tb_hazard_unit
+	-access +rwc
+	-input hazard_unit_20261231_133350_29007_probe.tcl
+	-coverage all
+	-covtest hazard_unit_20261231_133350_29007
+	-l /home/pranav_j/Pranav_Task/07_hazard_unit/hazard_unit_20261231_133350_29007.log
+file: hazard_unit.v
+	module worklib.hazard_unit:v
+		errors: 0, warnings: 0
+file: tb_hazard_unit.v
+	module worklib.tb_hazard_unit:v
+		errors: 0, warnings: 0
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+	Top level design units:
+		tb_hazard_unit
+
+	Extracting FSMs for coverage:
+		worklib.hazard_unit
+		worklib.tb_hazard_unit
+	Total FSMs extracted = 0
+	Building instance overlay tables: .................... Done
+	Enabling instrumentation for coverage types: block expression FSM toggle functional
+xmelab: *W,COVDCL: By default expression coverage is scored only for Verilog logical operators (|| and &&) and VHDL logical operators (OR, AND, NOR, and NAND), and is scored only in condition expressions. To score coverage for other operators and for expressions in other statements, use the "set_expr_coverable_operators" and "set_expr_coverable_statements" coverage configuration file commands with suitable options at elaboration.
+	Generating native compiled code:
+		worklib.hazard_unit:v <0x0f6954b9>
+			streams:   4, words:  9109
+		worklib.tb_hazard_unit:v <0x16e6700b>
+			streams:  16, words: 71513
+    integer i,j,k,m,n,seed,fd,total,errors,prev_total,prev_errors;
+            |
+xmelab: *W,COVUTA (./tb_hazard_unit.v,27|12): Toggle coverage is not supported for SystemVerilog integer, real, string, dynamic array, sparse memory and reference ports. It is also not supported for VHDL multi-dimensional array and array of record. There may also be other such objects in the design.
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 2       2
+		Registers:              44      44
+		Scalar wires:            8       -
+		Vectored wires:         12       -
+		Always blocks:           3       3
+		Initial blocks:          1       1
+		Cont. assignments:       3       7
+		Pseudo assignments:      9       9
+		Simulation timescale:  1fs
+	Writing initial simulation snapshot: worklib.tb_hazard_unit:v
+Loading snapshot worklib.tb_hazard_unit:v .................... Done
+xcelium> source /home/install/XCELIUM2209/tools/xcelium/files/xmsimrc
+xcelium> database -open waves -shm -into /home/pranav_j/Pranav_Task/07_hazard_unit/hazard_unit_20261231_133350_29007.shm -default
+Created default SHM database waves
+xcelium> probe -create -database waves tb_hazard_unit -all -depth all
+Created probe 1
+xcelium> run
+              Directed waveform examples tests=16 failed=0
+       Forwarding and valid independence tests=131072 failed=0
+         IF source usage and stall/flush tests=65536 failed=0
+  Load-use register triples including x0 tests=32768 failed=0
+                     Random combinations tests=10000 failed=0
+TOTAL=239392 PASSED=239392 FAILED=0
+FINAL RESULT : PASS
+Simulation complete via $finish(1) at time 2393920 NS + 0
+./tb_hazard_unit.v:176         $finish;
+xcelium> exit
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  tb_hazard_unit(tb_hazard_unit)
+  scope    :  scope
+  testname :  hazard_unit_20261231_133350_29007
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_078788dd_00000000.ucm
+  data               :  ./cov_work/scope/hazard_unit_20261231_133350_29007/icc_078788dd_00000000.ucd
+TOOL:	xrun(64)	22.09-s003: Exiting on Dec 31, 2026 at 13:34:00 IST  (total: 00:00:09)

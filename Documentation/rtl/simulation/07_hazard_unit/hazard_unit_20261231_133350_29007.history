@@ -1,0 +1,1 @@
+s1(31Dec2026:13:33:51):  xrun -64bit hazard_unit.v tb_hazard_unit.v -top tb_hazard_unit -access +rwc -input hazard_unit_20261231_133350_29007_probe.tcl -coverage all -covtest hazard_unit_20261231_133350_29007 -l /home/pranav_j/Pranav_Task/07_hazard_unit/hazard_unit_20261231_133350_29007.log 
