@@ -1,0 +1,80 @@
+xrun(64): 22.09-s003: (c) Copyright 1995-2022 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	22.09-s003: Started on Dec 31, 2026 at 11:49:39 IST
+xrun
+	-64bit
+	br_cond.v
+	tb_br_cond.v
+	-top tb_br_cond
+	-access +rwc
+	-coverage all
+	-covtest br_cond_20261231_114939_16830
+	-l br_cond_20261231_114939_16830.log
+file: br_cond.v
+	module worklib.br_cond:v
+		errors: 0, warnings: 0
+file: tb_br_cond.v
+	module worklib.tb_br_cond:v
+		errors: 0, warnings: 0
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+	Top level design units:
+		tb_br_cond
+
+	Extracting FSMs for coverage:
+		worklib.br_cond
+		worklib.tb_br_cond
+	Total FSMs extracted = 0
+	Building instance overlay tables: .................... Done
+	Enabling instrumentation for coverage types: block expression FSM toggle functional
+xmelab: *W,COVDCL: By default expression coverage is scored only for Verilog logical operators (|| and &&) and VHDL logical operators (OR, AND, NOR, and NAND), and is scored only in condition expressions. To score coverage for other operators and for expressions in other statements, use the "set_expr_coverable_operators" and "set_expr_coverable_statements" coverage configuration file commands with suitable options at elaboration.
+	Generating native compiled code:
+		worklib.br_cond:v <0x41453711>
+			streams:   1, words:  3572
+		worklib.tb_br_cond:v <0x551c254c>
+			streams:   5, words: 27599
+    reg [31:0] values [0:15];
+                    |
+xmelab: *W,COVMDD (./tb_br_cond.v,13|20): Toggle coverage for bit, logic, reg, wire, enum and struct multi-dimensional static arrays and vectors is not supported by default. To enable toggle coverage for enum multi-dimensional static arrays specify 'set_toggle_scoring -sv_enum enable_mda' and for other multi-dimensional static arrays, specify 'set_toggle_scoring -sv_mda [<max_bit_base2_exponent>] [-sv_mda_of_struct]' ccf command in the coverage configuration file.
+    integer taken [0:7];
+                |
+xmelab: *W,COVUTA (./tb_br_cond.v,15|16): Toggle coverage is not supported for SystemVerilog integer, real, string, dynamic array, sparse memory and reference ports. It is also not supported for VHDL multi-dimensional array and array of record. There may also be other such objects in the design.
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 2       2
+		Registers:              26      26
+		Scalar wires:            1       -
+		Vectored wires:          3       -
+		Always blocks:           1       1
+		Initial blocks:          1       1
+		Pseudo assignments:      3       3
+		Simulation timescale:  1fs
+	Writing initial simulation snapshot: worklib.tb_br_cond:v
+Loading snapshot worklib.tb_br_cond:v .................... Done
+xcelium> source /home/install/XCELIUM2209/tools/xcelium/files/xmsimrc
+xcelium> run
+000      BEQ taken=10016 not_taken=10304 failed=0
+001      BNE taken=10304 not_taken=10016 failed=0
+010 Reserved taken=0 not_taken=20320 failed=0
+011 Reserved taken=0 not_taken=20320 failed=0
+100      BLT taken=5178 not_taken=15142 failed=0
+101      BGE taken=15142 not_taken=5178 failed=0
+110     BLTU taken=5269 not_taken=15051 failed=0
+111     BGEU taken=15051 not_taken=5269 failed=0
+TOTAL=162560 PASSED=162560 FAILED=0
+FINAL RESULT : PASS
+Simulation complete via $finish(1) at time 1625600 NS + 0
+./tb_br_cond.v:125         $finish;
+xcelium> exit
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  tb_br_cond(tb_br_cond)
+  scope    :  scope
+  testname :  br_cond_20261231_114939_16830
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_6b418706_00000000.ucm
+  data               :  ./cov_work/scope/br_cond_20261231_114939_16830/icc_6b418706_00000000.ucd
+TOOL:	xrun(64)	22.09-s003: Exiting on Dec 31, 2026 at 11:49:47 IST  (total: 00:00:08)

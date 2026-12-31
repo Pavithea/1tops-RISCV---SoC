@@ -1,0 +1,10 @@
+000      BEQ taken=10016 not_taken=10304 failed=0
+001      BNE taken=10304 not_taken=10016 failed=0
+010 Reserved taken=0 not_taken=20320 failed=0
+011 Reserved taken=0 not_taken=20320 failed=0
+100      BLT taken=5178 not_taken=15142 failed=0
+101      BGE taken=15142 not_taken=5178 failed=0
+110     BLTU taken=5269 not_taken=15051 failed=0
+111     BGEU taken=15051 not_taken=5269 failed=0
+TOTAL=162560 PASSED=162560 FAILED=0
+FINAL RESULT : PASS

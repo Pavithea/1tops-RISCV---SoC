@@ -1,0 +1,1 @@
+s1(31Dec2026:11:49:39):  xrun -64bit br_cond.v tb_br_cond.v -top tb_br_cond -access +rwc -coverage all -covtest br_cond_20261231_114939_16830 -l br_cond_20261231_114939_16830.log 

@@ -1,0 +1,10 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+
+tb_br_cond
+-ACCESS
++rwc
+-COVERAGE
+all

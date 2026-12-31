@@ -1,0 +1,43 @@
+xrun(64): 22.09-s003: (c) Copyright 1995-2022 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	22.09-s003: Started on Dec 31, 2026 at 11:53:31 IST
+xrun
+	-64bit
+	br_cond.v
+	tb_br_cond.v
+	-top tb_br_cond
+	-access +rwc
+	-input br_cond_20261231_115331_17263_probe.tcl
+	-coverage all
+	-covtest br_cond_20261231_115331_17263
+	-l /home/pranav_j/Pranav_Task/03_br_cond/br_cond_20261231_115331_17263.log
+Loading snapshot worklib.tb_br_cond:v .................... Done
+xcelium> source /home/install/XCELIUM2209/tools/xcelium/files/xmsimrc
+xcelium> database -open waves -shm -into /home/pranav_j/Pranav_Task/03_br_cond/br_cond_20261231_115331_17263.shm -default
+Created default SHM database waves
+xcelium> probe -create -database waves tb_br_cond -all -depth all
+Created probe 1
+xcelium> run
+000      BEQ taken=10016 not_taken=10304 failed=0
+001      BNE taken=10304 not_taken=10016 failed=0
+010 Reserved taken=0 not_taken=20320 failed=0
+011 Reserved taken=0 not_taken=20320 failed=0
+100      BLT taken=5178 not_taken=15142 failed=0
+101      BGE taken=15142 not_taken=5178 failed=0
+110     BLTU taken=5269 not_taken=15051 failed=0
+111     BGEU taken=15051 not_taken=5269 failed=0
+TOTAL=162560 PASSED=162560 FAILED=0
+FINAL RESULT : PASS
+Simulation complete via $finish(1) at time 1625600 NS + 0
+./tb_br_cond.v:125         $finish;
+xcelium> exit
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  tb_br_cond(tb_br_cond)
+  scope    :  scope
+  testname :  br_cond_20261231_115331_17263
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_6b418706_00000000.ucm (reused)
+  data               :  ./cov_work/scope/br_cond_20261231_115331_17263/icc_6b418706_00000000.ucd
+TOOL:	xrun(64)	22.09-s003: Exiting on Dec 31, 2026 at 11:53:38 IST  (total: 00:00:07)
