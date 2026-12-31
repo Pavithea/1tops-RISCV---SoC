@@ -1,0 +1,1 @@
+s1(31Dec2026:13:19:45):  xrun -64bit controller.v tb_controller.v -top tb_controller -access +rwc -input controller_20261231_131945_27222_probe.tcl -coverage all -covtest controller_20261231_131945_27222 -l /home/pranav_j/Pranav_Task/06_controller/controller_20261231_131945_27222.log 

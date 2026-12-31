@@ -1,0 +1,81 @@
+xrun(64): 22.09-s003: (c) Copyright 1995-2022 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	22.09-s003: Started on Dec 31, 2026 at 13:19:45 IST
+xrun
+	-64bit
+	controller.v
+	tb_controller.v
+	-top tb_controller
+	-access +rwc
+	-input controller_20261231_131945_27222_probe.tcl
+	-coverage all
+	-covtest controller_20261231_131945_27222
+	-l /home/pranav_j/Pranav_Task/06_controller/controller_20261231_131945_27222.log
+file: controller.v
+	module worklib.controller:v
+		errors: 0, warnings: 0
+file: tb_controller.v
+	module worklib.tb_controller:v
+		errors: 0, warnings: 0
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+	Top level design units:
+		tb_controller
+
+	Extracting FSMs for coverage:
+		worklib.controller
+		worklib.tb_controller
+	Total FSMs extracted = 0
+	Building instance overlay tables: .................... Done
+	Enabling instrumentation for coverage types: block expression FSM toggle functional
+xmelab: *W,COVDCL: By default expression coverage is scored only for Verilog logical operators (|| and &&) and VHDL logical operators (OR, AND, NOR, and NAND), and is scored only in condition expressions. To score coverage for other operators and for expressions in other statements, use the "set_expr_coverable_operators" and "set_expr_coverable_statements" coverage configuration file commands with suitable options at elaboration.
+	Generating native compiled code:
+		worklib.controller:v <0x47dedacd>
+			streams:   1, words: 95787
+		worklib.tb_controller:v <0x48e204aa>
+			streams:   8, words: 37397
+    integer i,j,k,t,fd,seed,total,errors,prev_total,prev_errors,illegal_count;
+            |
+xmelab: *W,COVUTA (./tb_controller.v,37|12): Toggle coverage is not supported for SystemVerilog integer, real, string, dynamic array, sparse memory and reference ports. It is also not supported for VHDL multi-dimensional array and array of record. There may also be other such objects in the design.
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 2       2
+		Registers:              58      58
+		Scalar wires:           14       -
+		Vectored wires:         11       -
+		Always blocks:           1       1
+		Initial blocks:          1       1
+		Cont. assignments:       3       4
+		Pseudo assignments:      1       1
+		Simulation timescale:  1fs
+	Writing initial simulation snapshot: worklib.tb_controller:v
+Loading snapshot worklib.tb_controller:v .................... Done
+xcelium> source /home/install/XCELIUM2209/tools/xcelium/files/xmsimrc
+xcelium> database -open waves -shm -into /home/pranav_j/Pranav_Task/06_controller/controller_20261231_131945_27222.shm -default
+Created default SHM database waves
+xcelium> probe -create -database waves tb_controller -all -depth all
+Created probe 1
+xcelium> run
+                   Directed examples tests=20 failed=0
+  Opcode/funct3/funct7/both outcomes tests=262144 failed=0
+        SYSTEM funct12 with rs1=rd=0 tests=4096 failed=0
+   SYSTEM funct3/rs1/rd combinations tests=8192 failed=0
+                 Random instructions tests=10000 failed=0
+Expected illegal encodings tested=264428
+TOTAL=284452 PASSED=284452 FAILED=0
+FINAL RESULT : PASS
+Simulation complete via $finish(1) at time 2844520 NS + 0
+./tb_controller.v:202         $finish;
+xcelium> exit
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  tb_controller(tb_controller)
+  scope    :  scope
+  testname :  controller_20261231_131945_27222
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_7d56b8aa_00000000.ucm
+  data               :  ./cov_work/scope/controller_20261231_131945_27222/icc_7d56b8aa_00000000.ucd
+TOOL:	xrun(64)	22.09-s003: Exiting on Dec 31, 2026 at 13:19:53 IST  (total: 00:00:08)

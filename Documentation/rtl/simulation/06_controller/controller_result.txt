@@ -1,0 +1,8 @@
+                   Directed examples tests=20 failed=0
+  Opcode/funct3/funct7/both outcomes tests=262144 failed=0
+        SYSTEM funct12 with rs1=rd=0 tests=4096 failed=0
+   SYSTEM funct3/rs1/rd combinations tests=8192 failed=0
+                 Random instructions tests=10000 failed=0
+Expected illegal encodings tested=264428
+TOTAL=284452 PASSED=284452 FAILED=0
+FINAL RESULT : PASS
