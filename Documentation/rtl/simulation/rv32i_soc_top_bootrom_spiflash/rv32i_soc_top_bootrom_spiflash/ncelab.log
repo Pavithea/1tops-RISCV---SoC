@@ -1,0 +1,13 @@
+ncelab(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+  csr_reg csr_reg_i (
+                  |
+ncelab: *W,CUVWSI (./processor_soc.v,950|18): 1 input port was not connected:
+ncelab: (./csr_reg.v,18): addr
+
+        hazard_unit hazard_unit_i (
+                                |
+ncelab: *W,CUVWSI (./processor_soc.v,1000|32): 1 input port was not connected:
+ncelab: (./hazard_unit.v,7): load_valid_WB
+
+ncelab: Memory Usage - 49.9M program + 35.9M data = 85.9M total (Peak 89.1M)
+ncelab: CPU Usage - 0.0s system + 0.1s user = 0.1s total (0.1s, 87.8% cpu)
