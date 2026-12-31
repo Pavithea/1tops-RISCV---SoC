@@ -1,0 +1,374 @@
+ncsim(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+
+-------------------------------------
+Relinquished control to SimVision...
+ncsim> 
+ncsim> database -open waves -into waves.shm -default
+Created default SHM database waves
+ncsim> probe -create -shm tb_uart_baud_gen_dyn.baud_tick_x1 tb_uart_baud_gen_dyn.baud_tick_x16 tb_uart_baud_gen_dyn.clk tb_uart_baud_gen_dyn.directed_count tb_uart_baud_gen_dyn.divisor tb_uart_baud_gen_dyn.expected_period tb_uart_baud_gen_dyn.fail_count tb_uart_baud_gen_dyn.i tb_uart_baud_gen_dyn.initial_seed tb_uart_baud_gen_dyn.j tb_uart_baud_gen_dyn.observed_period tb_uart_baud_gen_dyn.pass_count tb_uart_baud_gen_dyn.random_count tb_uart_baud_gen_dyn.random_divisor tb_uart_baud_gen_dyn.rst_n tb_uart_baud_gen_dyn.seed tb_uart_baud_gen_dyn.test_count tb_uart_baud_gen_dyn.tick_count_x1 tb_uart_baud_gen_dyn.tick_count_x16
+Created probe 1
+ncsim> run
+Using default seed: 1
+============================================================
+ UART DYNAMIC BAUD GENERATOR VERIFICATION
+============================================================
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                     DIVISOR_ZERO divisor=1 period=1
+[PASS]                                     DIVISOR_ZERO divisor=1 period=1
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                  DIVISOR_ZERO_X1 divisor=1 x1_period=16
+[PASS]                                  DIVISOR_ZERO_X1 divisor=1 x1_period=16
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                  DIVISOR_ONE_X16 divisor=1 period=1
+[PASS]                                  DIVISOR_ONE_X16 divisor=1 period=1
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   DIVISOR_ONE_X1 divisor=1 x1_period=16
+[PASS]                                   DIVISOR_ONE_X1 divisor=1 x1_period=16
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                      DIVISOR_TWO divisor=2 period=2
+[PASS]                                      DIVISOR_TWO divisor=2 period=2
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                     DIVISOR_FOUR divisor=4 period=4
+[PASS]                                     DIVISOR_FOUR divisor=4 period=4
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                    DIVISOR_EIGHT divisor=8 period=8
+[PASS]                                    DIVISOR_EIGHT divisor=8 period=8
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                  DIVISOR_SIXTEEN divisor=16 period=16
+[PASS]                                  DIVISOR_SIXTEEN divisor=16 period=16
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                  DIVISOR_FOUR_X1 divisor=4 x1_period=64
+[PASS]                                  DIVISOR_FOUR_X1 divisor=4 x1_period=64
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                  MAXIMUM_DIVISOR divisor=65535 period=65535
+[PASS]                                  MAXIMUM_DIVISOR divisor=65535 period=65535
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                PULSE_WIDTH_CHECK x16_pulses=26 x1_pulses=1
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                           RUNTIME_DIVISOR_CHANGE divisor=8 period=8
+[PASS]                           RUNTIME_DIVISOR_CHANGE divisor=8 period=8
+[PASS] ASYNCHRONOUS_RESET
+[PASS] RESET_DURING_OPERATION
+------------------------------------------------------------
+Starting 100 randomized divisor tests
+------------------------------------------------------------
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=3584 period=3584
+[PASS]                                   RANDOM_DIVISOR divisor=3584 period=3584
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=33848 period=33848
+[PASS]                                   RANDOM_DIVISOR divisor=33848 period=33848
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=14726 period=14726
+[PASS]                                   RANDOM_DIVISOR divisor=14726 period=14726
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=3164 period=3164
+[PASS]                                   RANDOM_DIVISOR divisor=3164 period=3164
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=1998 period=1998
+[PASS]                                   RANDOM_DIVISOR divisor=1998 period=1998
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=38855 period=38855
+[PASS]                                   RANDOM_DIVISOR divisor=38855 period=38855
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=11462 period=11462
+[PASS]                                   RANDOM_DIVISOR divisor=11462 period=11462
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=25331 period=25331
+[PASS]                                   RANDOM_DIVISOR divisor=25331 period=25331
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=26563 period=26563
+[PASS]                                   RANDOM_DIVISOR divisor=26563 period=26563
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=18527 period=18527
+[PASS]                                   RANDOM_DIVISOR divisor=18527 period=18527
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=25927 period=25927
+[PASS]                                   RANDOM_DIVISOR divisor=25927 period=25927
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=8329 period=8329
+[PASS]                                   RANDOM_DIVISOR divisor=8329 period=8329
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=40062 period=40062
+[PASS]                                   RANDOM_DIVISOR divisor=40062 period=40062
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=6213 period=6213
+[PASS]                                   RANDOM_DIVISOR divisor=6213 period=6213
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=12381 period=12381
+[PASS]                                   RANDOM_DIVISOR divisor=12381 period=12381
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=8593 period=8593
+[PASS]                                   RANDOM_DIVISOR divisor=8593 period=8593
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=54126 period=54126
+[PASS]                                   RANDOM_DIVISOR divisor=54126 period=54126
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=17039 period=17039
+[PASS]                                   RANDOM_DIVISOR divisor=17039 period=17039
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=40252 period=40252
+[PASS]                                   RANDOM_DIVISOR divisor=40252 period=40252
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=713 period=713
+[PASS]                                   RANDOM_DIVISOR divisor=713 period=713
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=62947 period=62947
+[PASS]                                   RANDOM_DIVISOR divisor=62947 period=62947
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=49884 period=49884
+[PASS]                                   RANDOM_DIVISOR divisor=49884 period=49884
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=29228 period=29228
+[PASS]                                   RANDOM_DIVISOR divisor=29228 period=29228
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=8287 period=8287
+[PASS]                                   RANDOM_DIVISOR divisor=8287 period=8287
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=45073 period=45073
+[PASS]                                   RANDOM_DIVISOR divisor=45073 period=45073
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=21969 period=21969
+[PASS]                                   RANDOM_DIVISOR divisor=21969 period=21969
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=16128 period=16128
+[PASS]                                   RANDOM_DIVISOR divisor=16128 period=16128
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=38097 period=38097
+[PASS]                                   RANDOM_DIVISOR divisor=38097 period=38097
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=29183 period=29183
+[PASS]                                   RANDOM_DIVISOR divisor=29183 period=29183
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=29233 period=29233
+[PASS]                                   RANDOM_DIVISOR divisor=29233 period=29233
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=19558 period=19558
+[PASS]                                   RANDOM_DIVISOR divisor=19558 period=19558
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=15434 period=15434
+[PASS]                                   RANDOM_DIVISOR divisor=15434 period=15434
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=25493 period=25493
+[PASS]                                   RANDOM_DIVISOR divisor=25493 period=25493
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=23589 period=23589
+[PASS]                                   RANDOM_DIVISOR divisor=23589 period=23589
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=43799 period=43799
+[PASS]                                   RANDOM_DIVISOR divisor=43799 period=43799
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=46761 period=46761
+[PASS]                                   RANDOM_DIVISOR divisor=46761 period=46761
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=28355 period=28355
+[PASS]                                   RANDOM_DIVISOR divisor=28355 period=28355
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=2967 period=2967
+[PASS]                                   RANDOM_DIVISOR divisor=2967 period=2967
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=9116 period=9116
+[PASS]                                   RANDOM_DIVISOR divisor=9116 period=9116
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=23542 period=23542
+[PASS]                                   RANDOM_DIVISOR divisor=23542 period=23542
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=17920 period=17920
+[PASS]                                   RANDOM_DIVISOR divisor=17920 period=17920
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=15400 period=15400
+[PASS]                                   RANDOM_DIVISOR divisor=15400 period=15400
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=17063 period=17063
+[PASS]                                   RANDOM_DIVISOR divisor=17063 period=17063
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=18030 period=18030
+[PASS]                                   RANDOM_DIVISOR divisor=18030 period=18030
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=20741 period=20741
+[PASS]                                   RANDOM_DIVISOR divisor=20741 period=20741
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=27304 period=27304
+[PASS]                                   RANDOM_DIVISOR divisor=27304 period=27304
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=21924 period=21924
+[PASS]                                   RANDOM_DIVISOR divisor=21924 period=21924
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=21742 period=21742
+[PASS]                                   RANDOM_DIVISOR divisor=21742 period=21742
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=48409 period=48409
+[PASS]                                   RANDOM_DIVISOR divisor=48409 period=48409
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=54172 period=54172
+[PASS]                                   RANDOM_DIVISOR divisor=54172 period=54172
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=25752 period=25752
+[PASS]                                   RANDOM_DIVISOR divisor=25752 period=25752
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=9707 period=9707
+[PASS]                                   RANDOM_DIVISOR divisor=9707 period=9707
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=30667 period=30667
+[PASS]                                   RANDOM_DIVISOR divisor=30667 period=30667
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=29112 period=29112
+[PASS]                                   RANDOM_DIVISOR divisor=29112 period=29112
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=16869 period=16869
+[PASS]                                   RANDOM_DIVISOR divisor=16869 period=16869
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=4273 period=4273
+[PASS]                                   RANDOM_DIVISOR divisor=4273 period=4273
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=9831 period=9831
+[PASS]                                   RANDOM_DIVISOR divisor=9831 period=9831
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=65230 period=65230
+[PASS]                                   RANDOM_DIVISOR divisor=65230 period=65230
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=29195 period=29195
+[PASS]                                   RANDOM_DIVISOR divisor=29195 period=29195
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=12832 period=12832
+[PASS]                                   RANDOM_DIVISOR divisor=12832 period=12832
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=15367 period=15367
+[PASS]                                   RANDOM_DIVISOR divisor=15367 period=15367
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=64814 period=64814
+[PASS]                                   RANDOM_DIVISOR divisor=64814 period=64814
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=18689 period=18689
+[PASS]                                   RANDOM_DIVISOR divisor=18689 period=18689
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=27043 period=27043
+[PASS]                                   RANDOM_DIVISOR divisor=27043 period=27043
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=58776 period=58776
+[PASS]                                   RANDOM_DIVISOR divisor=58776 period=58776
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=41696 period=41696
+[PASS]                                   RANDOM_DIVISOR divisor=41696 period=41696
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=52279 period=52279
+[PASS]                                   RANDOM_DIVISOR divisor=52279 period=52279
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=20631 period=20631
+[PASS]                                   RANDOM_DIVISOR divisor=20631 period=20631
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=2213 period=2213
+[PASS]                                   RANDOM_DIVISOR divisor=2213 period=2213
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=61887 period=61887
+[PASS]                                   RANDOM_DIVISOR divisor=61887 period=61887
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=52194 period=52194
+[PASS]                                   RANDOM_DIVISOR divisor=52194 period=52194
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=17369 period=17369
+[PASS]                                   RANDOM_DIVISOR divisor=17369 period=17369
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=21828 period=21828
+[PASS]                                   RANDOM_DIVISOR divisor=21828 period=21828
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=40682 period=40682
+[PASS]                                   RANDOM_DIVISOR divisor=40682 period=40682
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=53666 period=53666
+[PASS]                                   RANDOM_DIVISOR divisor=53666 period=53666
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=23725 period=23725
+[PASS]                                   RANDOM_DIVISOR divisor=23725 period=23725
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=13567 period=13567
+[PASS]                                   RANDOM_DIVISOR divisor=13567 period=13567
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=11132 period=11132
+[PASS]                                   RANDOM_DIVISOR divisor=11132 period=11132
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=10274 period=10274
+[PASS]                                   RANDOM_DIVISOR divisor=10274 period=10274
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=31179 period=31179
+[PASS]                                   RANDOM_DIVISOR divisor=31179 period=31179
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=54797 period=54797
+[PASS]                                   RANDOM_DIVISOR divisor=54797 period=54797
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=53256 period=53256
+[PASS]                                   RANDOM_DIVISOR divisor=53256 period=53256
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=57023 period=57023
+[PASS]                                   RANDOM_DIVISOR divisor=57023 period=57023
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=13995 period=13995
+[PASS]                                   RANDOM_DIVISOR divisor=13995 period=13995
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=10160 period=10160
+[PASS]                                   RANDOM_DIVISOR divisor=10160 period=10160
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=36306 period=36306
+[PASS]                                   RANDOM_DIVISOR divisor=36306 period=36306
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=49626 period=49626
+[PASS]                                   RANDOM_DIVISOR divisor=49626 period=49626
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=61668 period=61668
+[PASS]                                   RANDOM_DIVISOR divisor=61668 period=61668
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=52258 period=52258
+[PASS]                                   RANDOM_DIVISOR divisor=52258 period=52258
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=6716 period=6716
+[PASS]                                   RANDOM_DIVISOR divisor=6716 period=6716
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=23015 period=23015
+[PASS]                                   RANDOM_DIVISOR divisor=23015 period=23015
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=49350 period=49350
+[PASS]                                   RANDOM_DIVISOR divisor=49350 period=49350
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=15304 period=15304
+[PASS]                                   RANDOM_DIVISOR divisor=15304 period=15304
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=62556 period=62556
+[PASS]                                   RANDOM_DIVISOR divisor=62556 period=62556
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=62667 period=62667
+[PASS]                                   RANDOM_DIVISOR divisor=62667 period=62667
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=34284 period=34284
+[PASS]                                   RANDOM_DIVISOR divisor=34284 period=34284
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=38695 period=38695
+[PASS]                                   RANDOM_DIVISOR divisor=38695 period=38695
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=23096 period=23096
+[PASS]                                   RANDOM_DIVISOR divisor=23096 period=23096
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=40115 period=40115
+[PASS]                                   RANDOM_DIVISOR divisor=40115 period=40115
+[PASS] ASYNCHRONOUS_RESET
+[PASS]                                   RANDOM_DIVISOR divisor=55806 period=55806
+[PASS]                                   RANDOM_DIVISOR divisor=55806 period=55806
+============================================================
+ UART_BAUD_GEN_DYN UNIT TEST SUMMARY
+============================================================
+Directed tests : 337
+Random tests   : 100
+Total tests    : 337
+Pass count     : 337
+Fail count     : 0
+Initial seed   : 1
+============================================================
+[PASS] UART_BAUD_GEN_DYN UNIT SIGNOFF
+* TEST PASS *
+Simulation complete via $finish(1) at time 88860676 NS + 0
+./tb_uart_baud_gen_dyn.v:544             $finish;
+ncsim> ^C
+ncsim> exit
+...Regained control from SimVision
+-------------------------------------
+ncsim: Memory Usage - 38.6M program + 295.1M data = 333.8M total (337.3M Peak)
+ncsim: CPU Usage - 1.2s system + 2.1s user = 3.3s total (106.9s, 3.1% cpu)

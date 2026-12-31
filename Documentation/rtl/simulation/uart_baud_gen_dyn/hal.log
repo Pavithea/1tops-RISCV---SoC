@@ -1,0 +1,836 @@
+hal(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+hal: Options:   -cdslib /home/ragesh/Documents/vlsid/sim/uart_baud_gen_dyn/cds.lib -logfile hal.log worklib.tb_uart_baud_gen_dyn:module.
+hal: Snapshot:  worklib.tb_uart_baud_gen_dyn:module.
+hal: Workspace: /home/ragesh/Documents/vlsid/sim/uart_baud_gen_dyn.
+hal: Date: Thu Dec 31 15:33:41 IST 2026.
+
+hal: Running on elaborated SNAPSHOT.....
+
+  ==========================================================================
+Performing lint checks 
+
+halcheck(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+visadev(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+module tb_uart_baud_gen_dyn;
+|
+halcheck: *N,IDLENG (./tb_uart_baud_gen_dyn.v,4|0): Identifier name 'tb_uart_baud_gen_dyn' is not of appropriate length (4 to 16 characters).
+`timescale 1ns/1fs
+|
+halcheck: *N,CDNOTE (./tb_uart_baud_gen_dyn.v,2|0): The compiler directive '`timescale' is used in the RTL.
+                                "[FAIL] %-28s divisor=%0d expected_period=%0d actual_period=%0d",
+|
+halcheck: *W,MAXLEN (./tb_uart_baud_gen_dyn.v,154|0): The HDL source line is 97 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_uart_baud_gen_dyn.v,349|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_uart_baud_gen_dyn.v,351|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("------------------------------------------------------------");
+|
+halcheck: *W,MAXLEN (./tb_uart_baud_gen_dyn.v,499|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("------------------------------------------------------------");
+|
+halcheck: *W,MAXLEN (./tb_uart_baud_gen_dyn.v,504|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_uart_baud_gen_dyn.v,524|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_uart_baud_gen_dyn.v,526|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_uart_baud_gen_dyn.v,537|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+module tb_uart_baud_gen_dyn;
+|
+halcheck: *W,NEEDIO (./tb_uart_baud_gen_dyn.v,4|0): Top-level module 'tb_uart_baud_gen_dyn' has no inputs/outputs/inouts.
+    reg [15:0] divisor;
+|
+halcheck: *W,STYVAL (./tb_uart_baud_gen_dyn.v,12|0): Numeric value '15' used for identifier 'divisor'. Use constants to avoid portability issues.
+    reg [15:0] random_divisor;
+|
+halcheck: *W,STYVAL (./tb_uart_baud_gen_dyn.v,38|0): Numeric value '15' used for identifier 'random_divisor'. Use constants to avoid portability issues.
+    integer tick_count_x16;
+|
+halcheck: *W,NUMSUF (./tb_uart_baud_gen_dyn.v,35|0): Identifier 'tick_count_x16' has a numeric value suffix.
+    integer tick_count_x1;
+|
+halcheck: *W,NUMSUF (./tb_uart_baud_gen_dyn.v,36|0): Identifier 'tick_count_x1' has a numeric value suffix.
+    initial begin
+|
+halcheck: *W,NOBLKN (./tb_uart_baud_gen_dyn.v,55|0): Each block should be labeled with a meaningful name.
+        forever #5 clk = ~clk;
+|
+halcheck: *W,SEPLIN (./tb_uart_baud_gen_dyn.v,57|0): Use a separate line for each HDL statement.
+    initial begin
+|
+halcheck: *W,NOBLKN (./tb_uart_baud_gen_dyn.v,328|0): Each block should be labeled with a meaningful name.
+        rst_n = 0;
+|
+halcheck: *W,IMPDTC (./tb_uart_baud_gen_dyn.v,330|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_baud_gen_dyn.
+        rst_n = 0;
+|
+halcheck: *W,INTTOB (./tb_uart_baud_gen_dyn.v,330|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_baud_gen_dyn.
+        rst_n = 0;
+|
+halcheck: *W,TRUNCZ (./tb_uart_baud_gen_dyn.v,330|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_baud_gen_dyn.
+        divisor = 1;
+|
+halcheck: *W,IMPDTC (./tb_uart_baud_gen_dyn.v,331|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_baud_gen_dyn.
+        divisor = 1;
+|
+halcheck: *W,TRUNCZ (./tb_uart_baud_gen_dyn.v,331|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_baud_gen_dyn.
+        if ($value$plusargs("SEED=%d", initial_seed))
+|
+halcheck: *W,NBGEND (./tb_uart_baud_gen_dyn.v,342|0): Missing begin/end statement in the 'if' block.
+        if ($value$plusargs("SEED=%d", initial_seed))
+|
+halcheck: *W,CONDSZ (./tb_uart_baud_gen_dyn.v,342|0): Expression in condition does not result in a single bit value in module/design-unit tb_uart_baud_gen_dyn.
+        if ($value$plusargs("SEED=%d", initial_seed))
+|
+halcheck: *W,BADSYS (./tb_uart_baud_gen_dyn.v,342|0): System task $value$plusargs in module 'tb_uart_baud_gen_dyn' is ignored.
+            $display("Using command-line seed: %0d", initial_seed);
+|
+halcheck: *W,BADSYS (./tb_uart_baud_gen_dyn.v,343|0): System task $display in module 'tb_uart_baud_gen_dyn' is ignored.
+            $display("Using default seed: %0d", initial_seed);
+|
+halcheck: *W,BADSYS (./tb_uart_baud_gen_dyn.v,345|0): System task $display in module 'tb_uart_baud_gen_dyn' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_uart_baud_gen_dyn.v,349|0): System task $display in module 'tb_uart_baud_gen_dyn' is ignored.
+        $display(" UART DYNAMIC BAUD GENERATOR VERIFICATION");
+|
+halcheck: *W,BADSYS (./tb_uart_baud_gen_dyn.v,350|0): System task $display in module 'tb_uart_baud_gen_dyn' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_uart_baud_gen_dyn.v,351|0): System task $display in module 'tb_uart_baud_gen_dyn' is ignored.
+        check_x16_period(
+|
+halcheck: *W,NEQPRM (./tb_uart_baud_gen_dyn.v,361|0): Size mismatch between formal 'test_name' and actual '"DIVISOR_ZERO"' parameters of function 'check_x16_period'.
+halcheck: (./tb_uart_baud_gen_dyn.v,99): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_uart_baud_gen_dyn.v,363): Actual parameter '"DIVISOR_ZERO"' is of 96 bit(s).
+halcheck: (./tb_uart_baud_gen_dyn.v,361): Actual parameter will be padded with 288 bit(s).
+        check_x1_generation(
+|
+halcheck: *W,NEQPRM (./tb_uart_baud_gen_dyn.v,368|0): Size mismatch between formal 'test_name' and actual '"DIVISOR_ZERO_X1"' parameters of function 'check_x1_generation'.
+halcheck: (./tb_uart_baud_gen_dyn.v,176): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_uart_baud_gen_dyn.v,370): Actual parameter '"DIVISOR_ZERO_X1"' is of 120 bit(s).
+halcheck: (./tb_uart_baud_gen_dyn.v,368): Actual parameter will be padded with 264 bit(s).
+        check_x16_period(
+|
+halcheck: *W,NEQPRM (./tb_uart_baud_gen_dyn.v,378|0): Size mismatch between formal 'test_name' and actual '"DIVISOR_ONE_X16"' parameters of function 'check_x16_period'.
+halcheck: (./tb_uart_baud_gen_dyn.v,99): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_uart_baud_gen_dyn.v,380): Actual parameter '"DIVISOR_ONE_X16"' is of 120 bit(s).
+halcheck: (./tb_uart_baud_gen_dyn.v,378): Actual parameter will be padded with 264 bit(s).
+        check_x1_generation(
+|
+halcheck: *W,NEQPRM (./tb_uart_baud_gen_dyn.v,385|0): Size mismatch between formal 'test_name' and actual '"DIVISOR_ONE_X1"' parameters of function 'check_x1_generation'.
+halcheck: (./tb_uart_baud_gen_dyn.v,176): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_uart_baud_gen_dyn.v,387): Actual parameter '"DIVISOR_ONE_X1"' is of 112 bit(s).
+halcheck: (./tb_uart_baud_gen_dyn.v,385): Actual parameter will be padded with 272 bit(s).
+        check_x16_period(
+|
+halcheck: *W,NEQPRM (./tb_uart_baud_gen_dyn.v,395|0): Size mismatch between formal 'test_name' and actual '"DIVISOR_TWO"' parameters of function 'check_x16_period'.
+halcheck: (./tb_uart_baud_gen_dyn.v,99): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_uart_baud_gen_dyn.v,397): Actual parameter '"DIVISOR_TWO"' is of 88 bit(s).
+halcheck: (./tb_uart_baud_gen_dyn.v,395): Actual parameter will be padded with 296 bit(s).
+        check_x16_period(
+|
+halcheck: *W,NEQPRM (./tb_uart_baud_gen_dyn.v,402|0): Size mismatch between formal 'test_name' and actual '"DIVISOR_FOUR"' parameters of function 'check_x16_period'.
+halcheck: (./tb_uart_baud_gen_dyn.v,99): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_uart_baud_gen_dyn.v,404): Actual parameter '"DIVISOR_FOUR"' is of 96 bit(s).
+halcheck: (./tb_uart_baud_gen_dyn.v,402): Actual parameter will be padded with 288 bit(s).
+        check_x16_period(
+|
+halcheck: *W,NEQPRM (./tb_uart_baud_gen_dyn.v,409|0): Size mismatch between formal 'test_name' and actual '"DIVISOR_EIGHT"' parameters of function 'check_x16_period'.
+halcheck: (./tb_uart_baud_gen_dyn.v,99): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_uart_baud_gen_dyn.v,411): Actual parameter '"DIVISOR_EIGHT"' is of 104 bit(s).
+halcheck: (./tb_uart_baud_gen_dyn.v,409): Actual parameter will be padded with 280 bit(s).
+        check_x16_period(
+|
+halcheck: *W,NEQPRM (./tb_uart_baud_gen_dyn.v,419|0): Size mismatch between formal 'test_name' and actual '"DIVISOR_SIXTEEN"' parameters of function 'check_x16_period'.
+halcheck: (./tb_uart_baud_gen_dyn.v,99): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_uart_baud_gen_dyn.v,421): Actual parameter '"DIVISOR_SIXTEEN"' is of 120 bit(s).
+halcheck: (./tb_uart_baud_gen_dyn.v,419): Actual parameter will be padded with 264 bit(s).
+        check_x1_generation(
+|
+halcheck: *W,NEQPRM (./tb_uart_baud_gen_dyn.v,426|0): Size mismatch between formal 'test_name' and actual '"DIVISOR_FOUR_X1"' parameters of function 'check_x1_generation'.
+halcheck: (./tb_uart_baud_gen_dyn.v,176): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_uart_baud_gen_dyn.v,428): Actual parameter '"DIVISOR_FOUR_X1"' is of 120 bit(s).
+halcheck: (./tb_uart_baud_gen_dyn.v,426): Actual parameter will be padded with 264 bit(s).
+        check_x16_period(
+|
+halcheck: *W,NEQPRM (./tb_uart_baud_gen_dyn.v,436|0): Size mismatch between formal 'test_name' and actual '"MAXIMUM_DIVISOR"' parameters of function 'check_x16_period'.
+halcheck: (./tb_uart_baud_gen_dyn.v,99): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_uart_baud_gen_dyn.v,438): Actual parameter '"MAXIMUM_DIVISOR"' is of 120 bit(s).
+halcheck: (./tb_uart_baud_gen_dyn.v,436): Actual parameter will be padded with 264 bit(s).
+        check_pulse_width(
+|
+halcheck: *W,NEQPRM (./tb_uart_baud_gen_dyn.v,446|0): Size mismatch between formal 'test_name' and actual '"PULSE_WIDTH_CHECK"' parameters of function 'check_pulse_width'.
+halcheck: (./tb_uart_baud_gen_dyn.v,250): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_uart_baud_gen_dyn.v,448): Actual parameter '"PULSE_WIDTH_CHECK"' is of 136 bit(s).
+halcheck: (./tb_uart_baud_gen_dyn.v,446): Actual parameter will be padded with 248 bit(s).
+        rst_n = 0;
+|
+halcheck: *W,IMPDTC (./tb_uart_baud_gen_dyn.v,472|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_baud_gen_dyn.
+        rst_n = 0;
+|
+halcheck: *W,INTTOB (./tb_uart_baud_gen_dyn.v,472|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_baud_gen_dyn.
+        rst_n = 0;
+|
+halcheck: *W,TRUNCZ (./tb_uart_baud_gen_dyn.v,472|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_baud_gen_dyn.
+        #1;
+|
+halcheck: *W,EMPSTM (./tb_uart_baud_gen_dyn.v,474|0): Module 'tb_uart_baud_gen_dyn' contains an empty statement.
+        if ((dut.div_cnt === 0) &&
+|
+halcheck: *E,METAEQ (./tb_uart_baud_gen_dyn.v,478|0): In module 'tb_uart_baud_gen_dyn', the === comparison operator is not supported.
+        if ((dut.div_cnt === 0) &&
+|
+halcheck: *W,ULCMPE (./tb_uart_baud_gen_dyn.v,478|0): Unequal length operands in equality operator encountered (padding produces incorrect result) in module/design-unit tb_uart_baud_gen_dyn. LHS operand is 16 bits, RHS operand is 32 bits.
+            (dut.x16_cnt === 0) &&
+|
+halcheck: *W,ULCMPE (./tb_uart_baud_gen_dyn.v,479|0): Unequal length operands in equality operator encountered (padding produces incorrect result) in module/design-unit tb_uart_baud_gen_dyn. LHS operand is 4 bits, RHS operand is 32 bits.
+            (baud_tick_x16 === 0) &&
+|
+halcheck: *W,ULCMPE (./tb_uart_baud_gen_dyn.v,480|0): Unequal length operands in equality operator encountered (padding produces incorrect result) in module/design-unit tb_uart_baud_gen_dyn. LHS operand is 1 bits, RHS operand is 32 bits.
+            (baud_tick_x1 === 0)) begin
+|
+halcheck: *W,ULCMPE (./tb_uart_baud_gen_dyn.v,481|0): Unequal length operands in equality operator encountered (padding produces incorrect result) in module/design-unit tb_uart_baud_gen_dyn. LHS operand is 1 bits, RHS operand is 32 bits.
+            $display("[PASS] RESET_DURING_OPERATION");
+|
+halcheck: *W,BADSYS (./tb_uart_baud_gen_dyn.v,484|0): System task $display in module 'tb_uart_baud_gen_dyn' is ignored.
+            $display("[FAIL] RESET_DURING_OPERATION");
+|
+halcheck: *W,BADSYS (./tb_uart_baud_gen_dyn.v,488|0): System task $display in module 'tb_uart_baud_gen_dyn' is ignored.
+        repeat (2) @(posedge clk);
+|
+halcheck: *W,SEPLIN (./tb_uart_baud_gen_dyn.v,491|0): Use a separate line for each HDL statement.
+        rst_n = 1;
+|
+halcheck: *W,IMPDTC (./tb_uart_baud_gen_dyn.v,494|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_baud_gen_dyn.
+        rst_n = 1;
+|
+halcheck: *W,INTTOB (./tb_uart_baud_gen_dyn.v,494|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_uart_baud_gen_dyn.
+        rst_n = 1;
+|
+halcheck: *W,TRUNCZ (./tb_uart_baud_gen_dyn.v,494|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_baud_gen_dyn.
+        $display("------------------------------------------------------------");
+|
+halcheck: *W,BADSYS (./tb_uart_baud_gen_dyn.v,499|0): System task $display in module 'tb_uart_baud_gen_dyn' is ignored.
+        $display(
+|
+halcheck: *W,BADSYS (./tb_uart_baud_gen_dyn.v,500|0): System task $display in module 'tb_uart_baud_gen_dyn' is ignored.
+        $display("------------------------------------------------------------");
+|
+halcheck: *W,BADSYS (./tb_uart_baud_gen_dyn.v,504|0): System task $display in module 'tb_uart_baud_gen_dyn' is ignored.
+            random_divisor = $random(seed);
+|
+halcheck: *W,UEASTR (./tb_uart_baud_gen_dyn.v,508|0): Unequal length operands in assignment in module/design-unit tb_uart_baud_gen_dyn. Length of RHS is greater than LHS.
+halcheck: (./tb_uart_baud_gen_dyn.v,508): LHS 'random_divisor' (unsigned) - 16 bit(s), RHS '$random(seed)' (unsigned) - 32 bit(s). 16 most significant bit(s) will be lost.
+            random_divisor = $random(seed);
+|
+halcheck: *W,BADSYS (./tb_uart_baud_gen_dyn.v,508|0): System task $random in module 'tb_uart_baud_gen_dyn' is ignored.
+            if (random_divisor == 0)
+|
+halcheck: *W,NBGEND (./tb_uart_baud_gen_dyn.v,510|0): Missing begin/end statement in the 'if' block.
+            if (random_divisor == 0)
+|
+halcheck: *W,ULCMPE (./tb_uart_baud_gen_dyn.v,510|0): Unequal length operands in equality operator encountered (padding produces incorrect result) in module/design-unit tb_uart_baud_gen_dyn. LHS operand is 16 bits, RHS operand is 32 bits.
+                random_divisor = 1;
+|
+halcheck: *W,IMPDTC (./tb_uart_baud_gen_dyn.v,511|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_uart_baud_gen_dyn.
+                random_divisor = 1;
+|
+halcheck: *W,TRUNCZ (./tb_uart_baud_gen_dyn.v,511|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_uart_baud_gen_dyn.
+            check_x16_period(
+|
+halcheck: *W,NEQPRM (./tb_uart_baud_gen_dyn.v,515|0): Size mismatch between formal 'test_name' and actual '"RANDOM_DIVISOR"' parameters of function 'check_x16_period'.
+halcheck: (./tb_uart_baud_gen_dyn.v,99): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_uart_baud_gen_dyn.v,517): Actual parameter '"RANDOM_DIVISOR"' is of 112 bit(s).
+halcheck: (./tb_uart_baud_gen_dyn.v,515): Actual parameter will be padded with 272 bit(s).
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_uart_baud_gen_dyn.v,524|0): System task $display in module 'tb_uart_baud_gen_dyn' is ignored.
+        $display(" UART_BAUD_GEN_DYN UNIT TEST SUMMARY");
+|
+halcheck: *W,BADSYS (./tb_uart_baud_gen_dyn.v,525|0): System task $display in module 'tb_uart_baud_gen_dyn' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_uart_baud_gen_dyn.v,526|0): System task $display in module 'tb_uart_baud_gen_dyn' is ignored.
+        $display("Directed tests : %0d", test_count);
+|
+halcheck: *W,BADSYS (./tb_uart_baud_gen_dyn.v,528|0): System task $display in module 'tb_uart_baud_gen_dyn' is ignored.
+        $display("Random tests   : %0d", random_count);
+|
+halcheck: *W,BADSYS (./tb_uart_baud_gen_dyn.v,529|0): System task $display in module 'tb_uart_baud_gen_dyn' is ignored.
+        $display("Total tests    : %0d", test_count);
+|
+halcheck: *W,BADSYS (./tb_uart_baud_gen_dyn.v,531|0): System task $display in module 'tb_uart_baud_gen_dyn' is ignored.
+        $display("Pass count     : %0d", pass_count);
+|
+halcheck: *W,BADSYS (./tb_uart_baud_gen_dyn.v,532|0): System task $display in module 'tb_uart_baud_gen_dyn' is ignored.
+        $display("Fail count     : %0d", fail_count);
+|
+halcheck: *W,BADSYS (./tb_uart_baud_gen_dyn.v,533|0): System task $display in module 'tb_uart_baud_gen_dyn' is ignored.
+        $display("Initial seed   : %0d", initial_seed);
+|
+halcheck: *W,BADSYS (./tb_uart_baud_gen_dyn.v,535|0): System task $display in module 'tb_uart_baud_gen_dyn' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_uart_baud_gen_dyn.v,537|0): System task $display in module 'tb_uart_baud_gen_dyn' is ignored.
+            $display("[PASS] UART_BAUD_GEN_DYN UNIT SIGNOFF");
+|
+halcheck: *W,BADSYS (./tb_uart_baud_gen_dyn.v,542|0): System task $display in module 'tb_uart_baud_gen_dyn' is ignored.
+            $display("* TEST PASS *");
+|
+halcheck: *W,BADSYS (./tb_uart_baud_gen_dyn.v,543|0): System task $display in module 'tb_uart_baud_gen_dyn' is ignored.
+            $finish;
+|
+halcheck: *W,BADSYS (./tb_uart_baud_gen_dyn.v,544|0): System task $finish in module 'tb_uart_baud_gen_dyn' is ignored.
+            $display("[FAIL] UART_BAUD_GEN_DYN UNIT SIGNOFF");
+|
+halcheck: *W,BADSYS (./tb_uart_baud_gen_dyn.v,548|0): System task $display in module 'tb_uart_baud_gen_dyn' is ignored.
+            $display("* TEST FAIL *");
+|
+halcheck: *W,BADSYS (./tb_uart_baud_gen_dyn.v,549|0): System task $display in module 'tb_uart_baud_gen_dyn' is ignored.
+            $finish(1);
+|
+halcheck: *W,BADSYS (./tb_uart_baud_gen_dyn.v,550|0): System task $finish in module 'tb_uart_baud_gen_dyn' is ignored.
+            repeat (3) @(posedge clk);
+|
+halcheck: *W,SEPLIN (./tb_uart_baud_gen_dyn.v,67|0): Use a separate line for each HDL statement.
+            #1;
+|
+halcheck: *W,EMPSTM (./tb_uart_baud_gen_dyn.v,69|0): Module 'tb_uart_baud_gen_dyn' contains an empty statement.
+            if ((baud_tick_x16 === 1'b0) &&
+|
+halcheck: *E,METAEQ (./tb_uart_baud_gen_dyn.v,73|0): In module 'tb_uart_baud_gen_dyn', the === comparison operator is not supported.
+                (dut.div_cnt   === 16'd0) &&
+|
+halcheck: *W,LRGOPR (./tb_uart_baud_gen_dyn.v,75|0): Arithmetic or relational operation performed on large operands in module/design-unit tb_uart_baud_gen_dyn.
+                $display("[PASS] ASYNCHRONOUS_RESET");
+|
+halcheck: *W,BADSYS (./tb_uart_baud_gen_dyn.v,79|0): System task $display in module 'tb_uart_baud_gen_dyn' is ignored.
+                $display("[FAIL] ASYNCHRONOUS_RESET");
+|
+halcheck: *W,BADSYS (./tb_uart_baud_gen_dyn.v,83|0): System task $display in module 'tb_uart_baud_gen_dyn' is ignored.
+            rst_n = 1'b0;
+|
+halcheck: *W,TSETGV (./tb_uart_baud_gen_dyn.v,65|0): Task 'apply_reset' in module 'tb_uart_baud_gen_dyn' assigns a value to global variable 'rst_n'.
+            repeat (3) @(posedge clk);
+|
+halcheck: *E,TCLKED (./tb_uart_baud_gen_dyn.v,67|0): Posedge of signal 'clk' used in task 'apply_reset'.
+            repeat (3) @(posedge clk);
+|
+halcheck: *W,TUSEGV (./tb_uart_baud_gen_dyn.v,67|0): Task 'apply_reset' in module 'tb_uart_baud_gen_dyn' uses global variable 'clk'.
+            test_count = test_count + 1;
+|
+halcheck: *W,TSETGV (./tb_uart_baud_gen_dyn.v,71|0): Task 'apply_reset' in module 'tb_uart_baud_gen_dyn' assigns a value to global variable 'test_count'.
+            test_count = test_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_uart_baud_gen_dyn.v,71|0): Task 'apply_reset' in module 'tb_uart_baud_gen_dyn' uses global variable 'test_count'.
+            if ((baud_tick_x16 === 1'b0) &&
+|
+halcheck: *W,TUSEGV (./tb_uart_baud_gen_dyn.v,73|0): Task 'apply_reset' in module 'tb_uart_baud_gen_dyn' uses global variable 'baud_tick_x16'.
+            if ((baud_tick_x16 === 1'b0) &&
+|
+halcheck: *W,TUSEGV (./tb_uart_baud_gen_dyn.v,73|0): Task 'apply_reset' in module 'tb_uart_baud_gen_dyn' uses global variable 'baud_tick_x1'.
+            if ((baud_tick_x16 === 1'b0) &&
+|
+halcheck: *W,TUSEGV (./tb_uart_baud_gen_dyn.v,73|0): Task 'apply_reset' in module 'tb_uart_baud_gen_dyn' uses global variable 'div_cnt'.
+            if ((baud_tick_x16 === 1'b0) &&
+|
+halcheck: *W,TUSEGV (./tb_uart_baud_gen_dyn.v,73|0): Task 'apply_reset' in module 'tb_uart_baud_gen_dyn' uses global variable 'x16_cnt'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TSETGV (./tb_uart_baud_gen_dyn.v,78|0): Task 'apply_reset' in module 'tb_uart_baud_gen_dyn' assigns a value to global variable 'pass_count'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_uart_baud_gen_dyn.v,78|0): Task 'apply_reset' in module 'tb_uart_baud_gen_dyn' uses global variable 'pass_count'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TSETGV (./tb_uart_baud_gen_dyn.v,82|0): Task 'apply_reset' in module 'tb_uart_baud_gen_dyn' assigns a value to global variable 'fail_count'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_uart_baud_gen_dyn.v,82|0): Task 'apply_reset' in module 'tb_uart_baud_gen_dyn' uses global variable 'fail_count'.
+            @(negedge clk);
+|
+halcheck: *E,TCLKED (./tb_uart_baud_gen_dyn.v,86|0): Negedge of signal 'clk' used in task 'apply_reset'.
+            @(negedge clk);
+|
+halcheck: *W,TUSEGV (./tb_uart_baud_gen_dyn.v,86|0): Task 'apply_reset' in module 'tb_uart_baud_gen_dyn' uses global variable 'clk'.
+            rst_n = 1'b1;
+|
+halcheck: *W,TSETGV (./tb_uart_baud_gen_dyn.v,87|0): Task 'apply_reset' in module 'tb_uart_baud_gen_dyn' assigns a value to global variable 'rst_n'.
+        input [15:0] test_divisor;
+|
+halcheck: *W,STYVAL (./tb_uart_baud_gen_dyn.v,98|0): Numeric value '15' used for identifier 'test_divisor'. Use constants to avoid portability issues.
+        input [8*48-1:0] test_name;
+|
+halcheck: *W,STYVAL (./tb_uart_baud_gen_dyn.v,99|0): Numeric value '8' used for identifier 'test_name'. Use constants to avoid portability issues.
+            effective_divisor =
+|
+halcheck: *W,IPSFOU (./tb_uart_baud_gen_dyn.v,110|0): Signal/Constant 'test_divisor' implicitly converted to type 'signed' from type 'unsigned'.
+            effective_divisor =
+|
+halcheck: *W,UEASPD (./tb_uart_baud_gen_dyn.v,110|0): Unequal length operands in assignment in module/design-unit tb_uart_baud_gen_dyn. Length of RHS is less than LHS.
+halcheck: (./tb_uart_baud_gen_dyn.v,110): LHS 'effective_divisor' (signed) - 32 bit(s), RHS 'test_divisor' (unsigned) - 16 bit(s). RHS will be padded by 16 bit(s).
+                (test_divisor == 0) ? 1 : test_divisor;
+|
+halcheck: *W,LRGOPR (./tb_uart_baud_gen_dyn.v,111|0): Arithmetic or relational operation performed on large operands in module/design-unit tb_uart_baud_gen_dyn.
+                (test_divisor == 0) ? 1 : test_divisor;
+|
+halcheck: *W,ULCMPE (./tb_uart_baud_gen_dyn.v,111|0): Unequal length operands in equality operator encountered (padding produces incorrect result) in module/design-unit tb_uart_baud_gen_dyn. LHS operand is 16 bits, RHS operand is 32 bits.
+                #1;
+|
+halcheck: *W,EMPSTM (./tb_uart_baud_gen_dyn.v,121|0): Module 'tb_uart_baud_gen_dyn' contains an empty statement.
+                if (baud_tick_x16 === 1'b1) begin
+|
+halcheck: *E,METAEQ (./tb_uart_baud_gen_dyn.v,125|0): In module 'tb_uart_baud_gen_dyn', the === comparison operator is not supported.
+                            current_cycle - previous_cycle;
+|
+halcheck: *W,LRGOPR (./tb_uart_baud_gen_dyn.v,134|0): Arithmetic or relational operation performed on large operands in module/design-unit tb_uart_baud_gen_dyn.
+                        if (observed_period == effective_divisor) begin
+|
+halcheck: *W,LRGOPR (./tb_uart_baud_gen_dyn.v,138|0): Arithmetic or relational operation performed on large operands in module/design-unit tb_uart_baud_gen_dyn.
+                            $display(
+|
+halcheck: *W,BADSYS (./tb_uart_baud_gen_dyn.v,142|0): System task $display in module 'tb_uart_baud_gen_dyn' is ignored.
+                            $display(
+|
+halcheck: *W,BADSYS (./tb_uart_baud_gen_dyn.v,153|0): System task $display in module 'tb_uart_baud_gen_dyn' is ignored.
+            divisor = test_divisor;
+|
+halcheck: *W,TSETGV (./tb_uart_baud_gen_dyn.v,108|0): Task 'check_x16_period' in module 'tb_uart_baud_gen_dyn' assigns a value to global variable 'divisor'.
+                @(posedge clk);
+|
+halcheck: *E,TCLKED (./tb_uart_baud_gen_dyn.v,120|0): Posedge of signal 'clk' used in task 'check_x16_period'.
+                @(posedge clk);
+|
+halcheck: *W,TUSEGV (./tb_uart_baud_gen_dyn.v,120|0): Task 'check_x16_period' in module 'tb_uart_baud_gen_dyn' uses global variable 'clk'.
+                if (baud_tick_x16 === 1'b1) begin
+|
+halcheck: *W,TUSEGV (./tb_uart_baud_gen_dyn.v,125|0): Task 'check_x16_period' in module 'tb_uart_baud_gen_dyn' uses global variable 'baud_tick_x16'.
+                        observed_period =
+|
+halcheck: *W,TSETGV (./tb_uart_baud_gen_dyn.v,133|0): Task 'check_x16_period' in module 'tb_uart_baud_gen_dyn' assigns a value to global variable 'observed_period'.
+                        test_count = test_count + 1;
+|
+halcheck: *W,TSETGV (./tb_uart_baud_gen_dyn.v,136|0): Task 'check_x16_period' in module 'tb_uart_baud_gen_dyn' assigns a value to global variable 'test_count'.
+                        test_count = test_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_uart_baud_gen_dyn.v,136|0): Task 'check_x16_period' in module 'tb_uart_baud_gen_dyn' uses global variable 'test_count'.
+                        if (observed_period == effective_divisor) begin
+|
+halcheck: *W,TUSEGV (./tb_uart_baud_gen_dyn.v,138|0): Task 'check_x16_period' in module 'tb_uart_baud_gen_dyn' uses global variable 'observed_period'.
+                            pass_count = pass_count + 1;
+|
+halcheck: *W,TSETGV (./tb_uart_baud_gen_dyn.v,140|0): Task 'check_x16_period' in module 'tb_uart_baud_gen_dyn' assigns a value to global variable 'pass_count'.
+                            pass_count = pass_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_uart_baud_gen_dyn.v,140|0): Task 'check_x16_period' in module 'tb_uart_baud_gen_dyn' uses global variable 'pass_count'.
+                            $display(
+|
+halcheck: *W,TUSEGV (./tb_uart_baud_gen_dyn.v,142|0): Task 'check_x16_period' in module 'tb_uart_baud_gen_dyn' uses global variable 'observed_period'.
+                            fail_count = fail_count + 1;
+|
+halcheck: *W,TSETGV (./tb_uart_baud_gen_dyn.v,151|0): Task 'check_x16_period' in module 'tb_uart_baud_gen_dyn' assigns a value to global variable 'fail_count'.
+                            fail_count = fail_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_uart_baud_gen_dyn.v,151|0): Task 'check_x16_period' in module 'tb_uart_baud_gen_dyn' uses global variable 'fail_count'.
+                            $display(
+|
+halcheck: *W,TUSEGV (./tb_uart_baud_gen_dyn.v,153|0): Task 'check_x16_period' in module 'tb_uart_baud_gen_dyn' uses global variable 'observed_period'.
+    task check_x1_generation;
+|
+halcheck: *N,IDLENG (./tb_uart_baud_gen_dyn.v,174|0): Identifier name 'check_x1_generation' is not of appropriate length (4 to 16 characters).
+        input [15:0] test_divisor;
+|
+halcheck: *W,STYVAL (./tb_uart_baud_gen_dyn.v,175|0): Numeric value '15' used for identifier 'test_divisor'. Use constants to avoid portability issues.
+        input [8*48-1:0] test_name;
+|
+halcheck: *W,STYVAL (./tb_uart_baud_gen_dyn.v,176|0): Numeric value '8' used for identifier 'test_name'. Use constants to avoid portability issues.
+        integer detected_x1;
+|
+halcheck: *W,NUMSUF (./tb_uart_baud_gen_dyn.v,181|0): Identifier 'detected_x1' has a numeric value suffix.
+            effective_divisor =
+|
+halcheck: *W,IPSFOU (./tb_uart_baud_gen_dyn.v,187|0): Signal/Constant 'test_divisor' implicitly converted to type 'signed' from type 'unsigned'.
+            effective_divisor =
+|
+halcheck: *W,UEASPD (./tb_uart_baud_gen_dyn.v,187|0): Unequal length operands in assignment in module/design-unit tb_uart_baud_gen_dyn. Length of RHS is less than LHS.
+halcheck: (./tb_uart_baud_gen_dyn.v,187): LHS 'effective_divisor' (signed) - 32 bit(s), RHS 'test_divisor' (unsigned) - 16 bit(s). RHS will be padded by 16 bit(s).
+                (test_divisor == 0) ? 1 : test_divisor;
+|
+halcheck: *W,LRGOPR (./tb_uart_baud_gen_dyn.v,188|0): Arithmetic or relational operation performed on large operands in module/design-unit tb_uart_baud_gen_dyn.
+                (test_divisor == 0) ? 1 : test_divisor;
+|
+halcheck: *W,ULCMPE (./tb_uart_baud_gen_dyn.v,188|0): Unequal length operands in equality operator encountered (padding produces incorrect result) in module/design-unit tb_uart_baud_gen_dyn. LHS operand is 16 bits, RHS operand is 32 bits.
+                #1;
+|
+halcheck: *W,EMPSTM (./tb_uart_baud_gen_dyn.v,200|0): Module 'tb_uart_baud_gen_dyn' contains an empty statement.
+                if (baud_tick_x1 === 1'b1) begin
+|
+halcheck: *E,METAEQ (./tb_uart_baud_gen_dyn.v,204|0): In module 'tb_uart_baud_gen_dyn', the === comparison operator is not supported.
+                            cycle_number - last_x1_cycle;
+|
+halcheck: *W,LRGOPR (./tb_uart_baud_gen_dyn.v,211|0): Arithmetic or relational operation performed on large operands in module/design-unit tb_uart_baud_gen_dyn.
+                        if (observed_period == expected_x1_period) begin
+|
+halcheck: *W,LRGOPR (./tb_uart_baud_gen_dyn.v,215|0): Arithmetic or relational operation performed on large operands in module/design-unit tb_uart_baud_gen_dyn.
+                            $display(
+|
+halcheck: *W,BADSYS (./tb_uart_baud_gen_dyn.v,219|0): System task $display in module 'tb_uart_baud_gen_dyn' is ignored.
+                            $display(
+|
+halcheck: *W,BADSYS (./tb_uart_baud_gen_dyn.v,230|0): System task $display in module 'tb_uart_baud_gen_dyn' is ignored.
+            divisor = test_divisor;
+|
+halcheck: *W,TSETGV (./tb_uart_baud_gen_dyn.v,185|0): Task 'check_x1_generation' in module 'tb_uart_baud_gen_dyn' assigns a value to global variable 'divisor'.
+                @(posedge clk);
+|
+halcheck: *E,TCLKED (./tb_uart_baud_gen_dyn.v,199|0): Posedge of signal 'clk' used in task 'check_x1_generation'.
+                @(posedge clk);
+|
+halcheck: *W,TUSEGV (./tb_uart_baud_gen_dyn.v,199|0): Task 'check_x1_generation' in module 'tb_uart_baud_gen_dyn' uses global variable 'clk'.
+                if (baud_tick_x1 === 1'b1) begin
+|
+halcheck: *W,TUSEGV (./tb_uart_baud_gen_dyn.v,204|0): Task 'check_x1_generation' in module 'tb_uart_baud_gen_dyn' uses global variable 'baud_tick_x1'.
+                        observed_period =
+|
+halcheck: *W,TSETGV (./tb_uart_baud_gen_dyn.v,210|0): Task 'check_x1_generation' in module 'tb_uart_baud_gen_dyn' assigns a value to global variable 'observed_period'.
+                        test_count = test_count + 1;
+|
+halcheck: *W,TSETGV (./tb_uart_baud_gen_dyn.v,213|0): Task 'check_x1_generation' in module 'tb_uart_baud_gen_dyn' assigns a value to global variable 'test_count'.
+                        test_count = test_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_uart_baud_gen_dyn.v,213|0): Task 'check_x1_generation' in module 'tb_uart_baud_gen_dyn' uses global variable 'test_count'.
+                        if (observed_period == expected_x1_period) begin
+|
+halcheck: *W,TUSEGV (./tb_uart_baud_gen_dyn.v,215|0): Task 'check_x1_generation' in module 'tb_uart_baud_gen_dyn' uses global variable 'observed_period'.
+                            pass_count = pass_count + 1;
+|
+halcheck: *W,TSETGV (./tb_uart_baud_gen_dyn.v,217|0): Task 'check_x1_generation' in module 'tb_uart_baud_gen_dyn' assigns a value to global variable 'pass_count'.
+                            pass_count = pass_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_uart_baud_gen_dyn.v,217|0): Task 'check_x1_generation' in module 'tb_uart_baud_gen_dyn' uses global variable 'pass_count'.
+                            $display(
+|
+halcheck: *W,TUSEGV (./tb_uart_baud_gen_dyn.v,219|0): Task 'check_x1_generation' in module 'tb_uart_baud_gen_dyn' uses global variable 'observed_period'.
+                            fail_count = fail_count + 1;
+|
+halcheck: *W,TSETGV (./tb_uart_baud_gen_dyn.v,228|0): Task 'check_x1_generation' in module 'tb_uart_baud_gen_dyn' assigns a value to global variable 'fail_count'.
+                            fail_count = fail_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_uart_baud_gen_dyn.v,228|0): Task 'check_x1_generation' in module 'tb_uart_baud_gen_dyn' uses global variable 'fail_count'.
+                            $display(
+|
+halcheck: *W,TUSEGV (./tb_uart_baud_gen_dyn.v,230|0): Task 'check_x1_generation' in module 'tb_uart_baud_gen_dyn' uses global variable 'observed_period'.
+    task check_pulse_width;
+|
+halcheck: *N,IDLENG (./tb_uart_baud_gen_dyn.v,248|0): Identifier name 'check_pulse_width' is not of appropriate length (4 to 16 characters).
+        input [15:0] test_divisor;
+|
+halcheck: *W,STYVAL (./tb_uart_baud_gen_dyn.v,249|0): Numeric value '15' used for identifier 'test_divisor'. Use constants to avoid portability issues.
+        input [8*48-1:0] test_name;
+|
+halcheck: *W,STYVAL (./tb_uart_baud_gen_dyn.v,250|0): Numeric value '8' used for identifier 'test_name'. Use constants to avoid portability issues.
+                #1;
+|
+halcheck: *W,EMPSTM (./tb_uart_baud_gen_dyn.v,267|0): Module 'tb_uart_baud_gen_dyn' contains an empty statement.
+                if (baud_tick_x16 === 1'b1)
+|
+halcheck: *W,NBGEND (./tb_uart_baud_gen_dyn.v,269|0): Missing begin/end statement in the 'if' block.
+                if (baud_tick_x16 === 1'b1)
+|
+halcheck: *E,METAEQ (./tb_uart_baud_gen_dyn.v,269|0): In module 'tb_uart_baud_gen_dyn', the === comparison operator is not supported.
+                if (baud_tick_x1 === 1'b1)
+|
+halcheck: *W,NBGEND (./tb_uart_baud_gen_dyn.v,272|0): Missing begin/end statement in the 'if' block.
+                if (baud_tick_x1 === 1'b1)
+|
+halcheck: *E,METAEQ (./tb_uart_baud_gen_dyn.v,272|0): In module 'tb_uart_baud_gen_dyn', the === comparison operator is not supported.
+                $display(
+|
+halcheck: *W,BADSYS (./tb_uart_baud_gen_dyn.v,281|0): System task $display in module 'tb_uart_baud_gen_dyn' is ignored.
+                $display(
+|
+halcheck: *W,BADSYS (./tb_uart_baud_gen_dyn.v,291|0): System task $display in module 'tb_uart_baud_gen_dyn' is ignored.
+            divisor = test_divisor;
+|
+halcheck: *W,TSETGV (./tb_uart_baud_gen_dyn.v,257|0): Task 'check_pulse_width' in module 'tb_uart_baud_gen_dyn' assigns a value to global variable 'divisor'.
+                @(posedge clk);
+|
+halcheck: *E,TCLKED (./tb_uart_baud_gen_dyn.v,266|0): Posedge of signal 'clk' used in task 'check_pulse_width'.
+                @(posedge clk);
+|
+halcheck: *W,TUSEGV (./tb_uart_baud_gen_dyn.v,266|0): Task 'check_pulse_width' in module 'tb_uart_baud_gen_dyn' uses global variable 'clk'.
+                if (baud_tick_x16 === 1'b1)
+|
+halcheck: *W,TUSEGV (./tb_uart_baud_gen_dyn.v,269|0): Task 'check_pulse_width' in module 'tb_uart_baud_gen_dyn' uses global variable 'baud_tick_x16'.
+                if (baud_tick_x1 === 1'b1)
+|
+halcheck: *W,TUSEGV (./tb_uart_baud_gen_dyn.v,272|0): Task 'check_pulse_width' in module 'tb_uart_baud_gen_dyn' uses global variable 'baud_tick_x1'.
+            test_count = test_count + 1;
+|
+halcheck: *W,TSETGV (./tb_uart_baud_gen_dyn.v,276|0): Task 'check_pulse_width' in module 'tb_uart_baud_gen_dyn' assigns a value to global variable 'test_count'.
+            test_count = test_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_uart_baud_gen_dyn.v,276|0): Task 'check_pulse_width' in module 'tb_uart_baud_gen_dyn' uses global variable 'test_count'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TSETGV (./tb_uart_baud_gen_dyn.v,279|0): Task 'check_pulse_width' in module 'tb_uart_baud_gen_dyn' assigns a value to global variable 'pass_count'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_uart_baud_gen_dyn.v,279|0): Task 'check_pulse_width' in module 'tb_uart_baud_gen_dyn' uses global variable 'pass_count'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TSETGV (./tb_uart_baud_gen_dyn.v,289|0): Task 'check_pulse_width' in module 'tb_uart_baud_gen_dyn' assigns a value to global variable 'fail_count'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_uart_baud_gen_dyn.v,289|0): Task 'check_pulse_width' in module 'tb_uart_baud_gen_dyn' uses global variable 'fail_count'.
+    task runtime_divisor_test;
+|
+halcheck: *N,IDLENG (./tb_uart_baud_gen_dyn.v,304|0): Identifier name 'runtime_divisor_test' is not of appropriate length (4 to 16 characters).
+        input [15:0] old_divisor;
+|
+halcheck: *W,STYVAL (./tb_uart_baud_gen_dyn.v,305|0): Numeric value '15' used for identifier 'old_divisor'. Use constants to avoid portability issues.
+        input [15:0] new_divisor;
+|
+halcheck: *W,STYVAL (./tb_uart_baud_gen_dyn.v,306|0): Numeric value '15' used for identifier 'new_divisor'. Use constants to avoid portability issues.
+            check_x16_period(
+|
+halcheck: *W,NEQPRM (./tb_uart_baud_gen_dyn.v,318|0): Size mismatch between formal 'test_name' and actual '"RUNTIME_DIVISOR_CHA...' parameters of function 'check_x16_period'.
+halcheck: (./tb_uart_baud_gen_dyn.v,99): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_uart_baud_gen_dyn.v,320): Actual parameter '"RUNTIME_DIVISOR_CHA...' is of 176 bit(s).
+halcheck: (./tb_uart_baud_gen_dyn.v,318): Actual parameter will be padded with 208 bit(s).
+            divisor = old_divisor;
+|
+halcheck: *W,TSETGV (./tb_uart_baud_gen_dyn.v,309|0): Task 'runtime_divisor_test' in module 'tb_uart_baud_gen_dyn' assigns a value to global variable 'divisor'.
+                @(posedge clk);
+|
+halcheck: *E,TCLKED (./tb_uart_baud_gen_dyn.v,312|0): Posedge of signal 'clk' used in task 'runtime_divisor_test'.
+                @(posedge clk);
+|
+halcheck: *W,TUSEGV (./tb_uart_baud_gen_dyn.v,312|0): Task 'runtime_divisor_test' in module 'tb_uart_baud_gen_dyn' uses global variable 'clk'.
+            @(negedge clk);
+|
+halcheck: *E,TCLKED (./tb_uart_baud_gen_dyn.v,314|0): Negedge of signal 'clk' used in task 'runtime_divisor_test'.
+            @(negedge clk);
+|
+halcheck: *W,TUSEGV (./tb_uart_baud_gen_dyn.v,314|0): Task 'runtime_divisor_test' in module 'tb_uart_baud_gen_dyn' uses global variable 'clk'.
+            divisor = new_divisor;
+|
+halcheck: *W,TSETGV (./tb_uart_baud_gen_dyn.v,315|0): Task 'runtime_divisor_test' in module 'tb_uart_baud_gen_dyn' assigns a value to global variable 'divisor'.
+            check_x16_period(
+|
+halcheck: *W,NEQPRM (./tb_uart_baud_gen_dyn.v,318|0): Size mismatch between formal 'test_name' and actual '"RUNTIME_DIVISOR_CHA...' parameters of function 'check_x16_period'.
+halcheck: (./tb_uart_baud_gen_dyn.v,99): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_uart_baud_gen_dyn.v,320): Actual parameter '"RUNTIME_DIVISOR_CHA...' is of 176 bit(s).
+halcheck: (./tb_uart_baud_gen_dyn.v,318): Actual parameter will be padded with 208 bit(s).
+    uart_baud_gen_dyn dut (
+|
+halcheck: *N,IDLENG (./tb_uart_baud_gen_dyn.v,43|0): Identifier name 'dut' is not of appropriate length (4 to 16 characters).
+module uart_baud_gen_dyn (
+|
+halcheck: *N,IDLENG (./uart_baud_gen_dyn.v,9|0): Identifier name 'uart_baud_gen_dyn' is not of appropriate length (4 to 16 characters).
+`timescale 1ns/1ps
+|
+halcheck: *N,CDNOTE (./uart_baud_gen_dyn.v,8|0): The compiler directive '`timescale' is used in the RTL.
+module uart_baud_gen_dyn (
+|
+halcheck: *N,PRTCNT (./uart_baud_gen_dyn.v,9|0): Module/Entity 'uart_baud_gen_dyn' contains '5' ports.
+halcheck: (./uart_baud_gen_dyn.v,9): Number of Input ports: 3.
+halcheck: (./uart_baud_gen_dyn.v,9): Number of Output ports: 2.
+    input  wire [15:0] divisor,       // DLM:DLL, 16-bit divisor latch value
+|
+halcheck: *W,STYVAL (./uart_baud_gen_dyn.v,13|0): Numeric value '15' used for identifier 'divisor'. Use constants to avoid portability issues.
+    wire [15:0] eff_divisor = (divisor == 16'd0) ? 16'd1 : divisor;
+|
+halcheck: *W,STYVAL (./uart_baud_gen_dyn.v,19|0): Numeric value '15' used for identifier 'eff_divisor'. Use constants to avoid portability issues.
+    reg [15:0] div_cnt;
+|
+halcheck: *W,STYVAL (./uart_baud_gen_dyn.v,21|0): Numeric value '15' used for identifier 'div_cnt'. Use constants to avoid portability issues.
+    reg [3:0]  x16_cnt;
+|
+halcheck: *W,STYVAL (./uart_baud_gen_dyn.v,22|0): Numeric value '3' used for identifier 'x16_cnt'. Use constants to avoid portability issues.
+    always @(posedge clk or negedge rst_n) begin
+|
+halcheck: *W,NOBLKN (./uart_baud_gen_dyn.v,24|0): Each block should be labeled with a meaningful name.
+            if (div_cnt >= eff_divisor - 1'b1) begin
+|
+halcheck: *W,PADMSB (./uart_baud_gen_dyn.v,29|0): Constant '1'b1' will be left-padded by 15 '0' bits.
+            if (div_cnt >= eff_divisor - 1'b1) begin
+|
+halcheck: *W,LRGOPR (./uart_baud_gen_dyn.v,29|0): Arithmetic or relational operation performed on large operands in module/design-unit dut.
+            if (div_cnt >= eff_divisor - 1'b1) begin
+|
+halcheck: *W,UELOPR (./uart_baud_gen_dyn.v,29|0): Unequal length operand in bit/arithmetic operator MINUS in module/design-unit dut.
+halcheck: (./uart_baud_gen_dyn.v,29): LHS operand 'eff_divisor' is 16 bits, RHS operand '1'b1' is 1 bits.
+                div_cnt       <= div_cnt + 1'b1;
+|
+halcheck: *W,POIASG (./uart_baud_gen_dyn.v,33|0): The result of addition operation may lead to a potential overflow in module/design-unit dut.
+halcheck: (./uart_baud_gen_dyn.v,33): LHS operand 'div_cnt' is 16 bit(s), RHS operand 'div_cnt + 1'b1' is 17 bit(s).
+halcheck: (./uart_baud_gen_dyn.v,33): Increase the size of LHS by 1 bit(s).
+                div_cnt       <= div_cnt + 1'b1;
+|
+halcheck: *W,PADMSB (./uart_baud_gen_dyn.v,33|0): Constant '1'b1' will be left-padded by 15 '0' bits.
+                div_cnt       <= div_cnt + 1'b1;
+|
+halcheck: *W,LRGOPR (./uart_baud_gen_dyn.v,33|0): Arithmetic or relational operation performed on large operands in module/design-unit dut.
+                div_cnt       <= div_cnt + 1'b1;
+|
+halcheck: *W,UELOPR (./uart_baud_gen_dyn.v,33|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit dut.
+halcheck: (./uart_baud_gen_dyn.v,33): LHS operand 'div_cnt' is 16 bits, RHS operand '1'b1' is 1 bits.
+    always @(posedge clk or negedge rst_n) begin
+|
+halcheck: *W,NOBLKN (./uart_baud_gen_dyn.v,39|0): Each block should be labeled with a meaningful name.
+                    x16_cnt <= x16_cnt + 1'b1;
+|
+halcheck: *W,POIASG (./uart_baud_gen_dyn.v,50|0): The result of addition operation may lead to a potential overflow in module/design-unit dut.
+halcheck: (./uart_baud_gen_dyn.v,50): LHS operand 'x16_cnt' is 4 bit(s), RHS operand 'x16_cnt + 1'b1' is 5 bit(s).
+halcheck: (./uart_baud_gen_dyn.v,50): Increase the size of LHS by 1 bit(s).
+                    x16_cnt <= x16_cnt + 1'b1;
+|
+halcheck: *W,PADMSB (./uart_baud_gen_dyn.v,50|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                    x16_cnt <= x16_cnt + 1'b1;
+|
+halcheck: *W,UELOPR (./uart_baud_gen_dyn.v,50|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit dut.
+halcheck: (./uart_baud_gen_dyn.v,50): LHS operand 'x16_cnt' is 4 bits, RHS operand '1'b1' is 1 bits.
+    wire [15:0] eff_divisor = (divisor == 16'd0) ? 16'd1 : divisor;
+|
+halcheck: *W,LRGOPR (./uart_baud_gen_dyn.v,19|0): Arithmetic or relational operation performed on large operands in module/design-unit dut.
+    integer directed_count;
+|
+halcheck: *W,URDINT (./tb_uart_baud_gen_dyn.v,24|0): Integer 'directed_count' defined in module 'tb_uart_baud_gen_dyn' does not drive any object, but is assigned at least once.
+    integer j;
+|
+halcheck: *W,URAINT (./tb_uart_baud_gen_dyn.v,28|0): Integer variable 'j' defined in module 'tb_uart_baud_gen_dyn' is unused (neither read nor assigned).
+    integer expected_period;
+|
+halcheck: *W,URAINT (./tb_uart_baud_gen_dyn.v,33|0): Integer variable 'expected_period' defined in module 'tb_uart_baud_gen_dyn' is unused (neither read nor assigned).
+    integer tick_count_x16;
+|
+halcheck: *W,URAINT (./tb_uart_baud_gen_dyn.v,35|0): Integer variable 'tick_count_x16' defined in module 'tb_uart_baud_gen_dyn' is unused (neither read nor assigned).
+    integer tick_count_x1;
+|
+halcheck: *W,URAINT (./tb_uart_baud_gen_dyn.v,36|0): Integer variable 'tick_count_x1' defined in module 'tb_uart_baud_gen_dyn' is unused (neither read nor assigned).
+module tb_uart_baud_gen_dyn;
+|
+halcheck: *W,MULTMS (./tb_uart_baud_gen_dyn.v,4|0): Multiple timescales exist in the design.
+halcheck: (./tb_uart_baud_gen_dyn.v,4): Module 'tb_uart_baud_gen_dyn' has timeunit/timeprecesion in 1ns/1fs.
+halcheck: (./uart_baud_gen_dyn.v,9): Module 'uart_baud_gen_dyn' has timeunit/timeprecesion in 1ns/1ps.
+halcheck: Total errors   = 13.
+halcheck: Total warnings = 196.
+
+  ==========================================================================
+Performing synthesizability checks 
+
+cfe64: 15.20.s086..-(): (c) Copyright 1995 - 2020 Cadence Design Systems, Inc.
+cfe64 Build : Mon Dec  7 22:53:08 IST 2020 ldvopt223
+halsynth: Loading design snapshot....
+halsynth: Traversing design hierarchy....
+            baud_tick_x1 <= 1'b0;
+|
+halsynth: *W,MULNBA (./uart_baud_gen_dyn.v,44|0): In module 'uart_baud_gen_dyn', register 'baud_tick_x1' has multiple non-blocking assignments.
+                    baud_tick_x1 <= 1'b1;
+|
+halsynth: (./uart_baud_gen_dyn.v,48|0): Source HDL information for the error/warning mentioned above.
+    initial begin
+|
+halsynth: *W,INIUSP (./tb_uart_baud_gen_dyn.v,55|0): Module tb_uart_baud_gen_dyn has an initial block or a variable declaration assignment, which is ignored by synthesis tools.
+    initial begin
+|
+halsynth: *W,INIUSP (./tb_uart_baud_gen_dyn.v,328|0): Module tb_uart_baud_gen_dyn has an initial block or a variable declaration assignment, which is ignored by synthesis tools.
+halsynth: Total errors   = 0.
+halsynth: Total warnings = 3.
+
+  ==========================================================================
+Performing structural checks 
+
+halstruct(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+visadev(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+module uart_baud_gen_dyn (
+|
+halstruct: *W,SYNASN (./uart_baud_gen_dyn.v,9|0): The module/design-unit 'uart_baud_gen_dyn' contains synchronous as well as asynchronous logic.
+halstruct: (./uart_baud_gen_dyn.v,19): One instance/occurence of asynchronous logic at 'tb_uart_baud_gen_dyn.dut.eff_divisor'.
+halstruct: (./uart_baud_gen_dyn.v,33): One instance/occurence of synchronous logic at 'tb_uart_baud_gen_dyn.dut.div_cnt'.
+    uart_baud_gen_dyn dut (
+|
+halstruct: *E,UNCONI (./tb_uart_baud_gen_dyn.v,43|0): Input port 'clk' of entity/module 'uart_baud_gen_dyn' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_uart_baud_gen_dyn.dut'.
+halstruct: (./tb_uart_baud_gen_dyn.v,43): 'clk' mapped to actual expression 'clk' which is undriven.
+    uart_baud_gen_dyn dut (
+|
+halstruct: *E,UNCONI (./tb_uart_baud_gen_dyn.v,43|0): Input port 'rst_n' of entity/module 'uart_baud_gen_dyn' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_uart_baud_gen_dyn.dut'.
+halstruct: (./tb_uart_baud_gen_dyn.v,43): 'rst_n' mapped to actual expression 'rst_n' which is undriven.
+    uart_baud_gen_dyn dut (
+|
+halstruct: *E,UNCONI (./tb_uart_baud_gen_dyn.v,43|0): Input port 'divisor' of entity/module 'uart_baud_gen_dyn' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_uart_baud_gen_dyn.dut'.
+halstruct: (./tb_uart_baud_gen_dyn.v,43): 'divisor[15:0]' mapped to actual expression 'divisor' which is undriven.
+    uart_baud_gen_dyn dut (
+|
+halstruct: *W,UNCONO (./tb_uart_baud_gen_dyn.v,43|0): Port 'baud_tick_x16' (which is being used as an output) of entity/module 'uart_baud_gen_dyn' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_uart_baud_gen_dyn.dut'.
+    uart_baud_gen_dyn dut (
+|
+halstruct: *W,UNCONO (./tb_uart_baud_gen_dyn.v,43|0): Port 'baud_tick_x1' (which is being used as an output) of entity/module 'uart_baud_gen_dyn' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_uart_baud_gen_dyn.dut'.
+                div_cnt       <= div_cnt + 1'b1;
+|
+halstruct: *N,FFASRT (./uart_baud_gen_dyn.v,33|0): Flip-flop 'div_cnt' has an asynchronous reset 'rst_n'.
+    input  wire        clk,
+|
+halstruct: *N,CLKINF (./uart_baud_gen_dyn.v,10|0): Signal 'tb_uart_baud_gen_dyn.dut.clk' was inferred as clock.
+halstruct: (./uart_baud_gen_dyn.v,10): Clock source is signal 'tb_uart_baud_gen_dyn.dut.clk'.
+halstruct: (./uart_baud_gen_dyn.v,33): Drives the flip-flop 'tb_uart_baud_gen_dyn.dut.div_cnt'.
+                div_cnt       <= div_cnt + 1'b1;
+|
+halstruct: *W,ACNCPI (./uart_baud_gen_dyn.v,33|0): Asynchronous reset 'rst_n' of latch/flip-flop 'tb_uart_baud_gen_dyn.dut.div_cnt' is not controllable from primary inputs.
+                div_cnt       <= div_cnt + 1'b1;
+|
+halstruct: *W,CLKNPI (./uart_baud_gen_dyn.v,33|0): Flip-flop 'tb_uart_baud_gen_dyn.dut.div_cnt' has clock 'clk' which is not derived from primary input.
+halstruct: (./tb_uart_baud_gen_dyn.v,9): Derived from local variable 'clk'.
+                baud_tick_x16 <= 1'b0;
+|
+halstruct: *N,FFASRT (./uart_baud_gen_dyn.v,34|0): Flip-flop 'baud_tick_x16' has an asynchronous reset 'rst_n'.
+                    x16_cnt <= x16_cnt + 1'b1;
+|
+halstruct: *N,FFASRT (./uart_baud_gen_dyn.v,50|0): Flip-flop 'x16_cnt' has an asynchronous reset 'rst_n'.
+            baud_tick_x1 <= 1'b0;
+|
+halstruct: *N,FFASRT (./uart_baud_gen_dyn.v,44|0): Flip-flop 'baud_tick_x1' has an asynchronous reset 'rst_n'.
+module tb_uart_baud_gen_dyn;
+|
+halstruct: *N,NUMDFF (./tb_uart_baud_gen_dyn.v,4|0): Number of single-bit D flip-flops present in the hierarchy is 22.
+halstruct: Design facts generated in 'hal.design_facts'.
+halstruct: Total errors   = 3.
+halstruct: Total warnings = 5.
+
+  ==========================================================================
+
+Analysis summary :
+
+ Errors   : (16)
+  METAEQ (6)      TCLKED (7)      UNCONI (3)     
+
+ Warnings : (204)
+  ACNCPI (1)      BADSYS (36)     CLKNPI (1)      CONDSZ (1)     
+  EMPSTM (5)      IMPDTC (5)      INIUSP (2)      INTTOB (3)     
+  IPSFOU (2)      LRGOPR (10)     MAXLEN (8)      MULNBA (1)     
+  MULTMS (1)      NBGEND (4)      NEEDIO (1)      NEQPRM (14)    
+  NOBLKN (4)      NUMSUF (3)      PADMSB (3)      POIASG (2)     
+  SEPLIN (3)      STYVAL (14)     SYNASN (1)      TRUNCZ (5)     
+  TSETGV (21)     TUSEGV (33)     UEASPD (2)      UEASTR (1)     
+  UELOPR (3)      ULCMPE (7)      UNCONO (2)      URAINT (4)     
+  URDINT (1)     
+
+ Notes    : (15)
+  CDNOTE (2)      CLKINF (1)      FFASRT (4)      IDLENG (6)     
+  NUMDFF (1)      PRTCNT (1)     
+
+Analysis complete.
+
+ ==========================================================================
+
+To analyze results, run following command :
+    ncbrowse -64bit -cdslib /home/ragesh/Documents/vlsid/sim/uart_baud_gen_dyn/cds.lib -sortby severity -sortby category -sortby tag hal.log
+
