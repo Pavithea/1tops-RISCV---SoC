@@ -1,0 +1,1874 @@
+hal(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+hal: Options:   -cdslib /home/ragesh/Documents/vlsid/sim/sync_fifo/cds.lib -logfile hal.log worklib.tb_sync_fifo:module.
+hal: Snapshot:  worklib.tb_sync_fifo:module.
+hal: Workspace: /home/ragesh/Documents/vlsid/sim/sync_fifo.
+hal: Date: Thu Dec 31 15:30:29 IST 2026.
+
+hal: Running on elaborated SNAPSHOT.....
+
+  ==========================================================================
+Performing lint checks 
+
+halcheck(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+visadev(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+`timescale 1ns/1fs
+|
+halcheck: *N,CDNOTE (./tb_sync_fifo.v,2|0): The compiler directive '`timescale' is used in the RTL.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_sync_fifo.v,321|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_sync_fifo.v,324|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("------------------------------------------------------------");
+|
+halcheck: *W,MAXLEN (./tb_sync_fifo.v,504|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("------------------------------------------------------------");
+|
+halcheck: *W,MAXLEN (./tb_sync_fifo.v,509|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_sync_fifo.v,527|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_sync_fifo.v,529|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_sync_fifo.v,540|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+module tb_sync_fifo;
+|
+halcheck: *W,NEEDIO (./tb_sync_fifo.v,4|0): Top-level module 'tb_sync_fifo' has no inputs/outputs/inouts.
+    parameter WIDTH = 8;
+|
+halcheck: *W,PRMVAL (./tb_sync_fifo.v,6|0): Bit width not specified for parameter 'WIDTH'.
+    parameter DEPTH = 16;
+|
+halcheck: *W,PRMVAL (./tb_sync_fifo.v,7|0): Bit width not specified for parameter 'DEPTH'.
+    parameter DEPTH = 16;
+|
+halcheck: *W,PRMBSE (./tb_sync_fifo.v,7|0): Base not specified for parameter 'DEPTH'.
+    initial begin
+|
+halcheck: *W,NOBLKN (./tb_sync_fifo.v,88|0): Each block should be labeled with a meaningful name.
+        forever #5 clk = ~clk;
+|
+halcheck: *W,SEPLIN (./tb_sync_fifo.v,90|0): Use a separate line for each HDL statement.
+    initial begin
+|
+halcheck: *W,NOBLKN (./tb_sync_fifo.v,294|0): Each block should be labeled with a meaningful name.
+        rst_n = 0;
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,296|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+        rst_n = 0;
+|
+halcheck: *W,INTTOB (./tb_sync_fifo.v,296|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_sync_fifo.
+        rst_n = 0;
+|
+halcheck: *W,TRUNCZ (./tb_sync_fifo.v,296|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_sync_fifo.
+        flush = 0;
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,297|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+        flush = 0;
+|
+halcheck: *W,INTTOB (./tb_sync_fifo.v,297|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_sync_fifo.
+        flush = 0;
+|
+halcheck: *W,TRUNCZ (./tb_sync_fifo.v,297|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_sync_fifo.
+        wr_en = 0;
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,299|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+        wr_en = 0;
+|
+halcheck: *W,INTTOB (./tb_sync_fifo.v,299|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_sync_fifo.
+        wr_en = 0;
+|
+halcheck: *W,TRUNCZ (./tb_sync_fifo.v,299|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_sync_fifo.
+        rd_en = 0;
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,300|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+        rd_en = 0;
+|
+halcheck: *W,INTTOB (./tb_sync_fifo.v,300|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_sync_fifo.
+        rd_en = 0;
+|
+halcheck: *W,TRUNCZ (./tb_sync_fifo.v,300|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_sync_fifo.
+        wr_data = 0;
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,302|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+        wr_data = 0;
+|
+halcheck: *W,TRUNCZ (./tb_sync_fifo.v,302|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_sync_fifo.
+        trigger_level = 1;
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,303|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+        trigger_level = 1;
+|
+halcheck: *W,TRUNCZ (./tb_sync_fifo.v,303|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_sync_fifo.
+        if ($value$plusargs("SEED=%d", initial_seed))
+|
+halcheck: *W,NBGEND (./tb_sync_fifo.v,314|0): Missing begin/end statement in the 'if' block.
+        if ($value$plusargs("SEED=%d", initial_seed))
+|
+halcheck: *W,CONDSZ (./tb_sync_fifo.v,314|0): Expression in condition does not result in a single bit value in module/design-unit tb_sync_fifo.
+        if ($value$plusargs("SEED=%d", initial_seed))
+|
+halcheck: *W,BADSYS (./tb_sync_fifo.v,314|0): System task $value$plusargs in module 'tb_sync_fifo' is ignored.
+            $display("Using command-line seed: %0d", initial_seed);
+|
+halcheck: *W,BADSYS (./tb_sync_fifo.v,315|0): System task $display in module 'tb_sync_fifo' is ignored.
+            $display("Using default seed: %0d", initial_seed);
+|
+halcheck: *W,BADSYS (./tb_sync_fifo.v,317|0): System task $display in module 'tb_sync_fifo' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_sync_fifo.v,321|0): System task $display in module 'tb_sync_fifo' is ignored.
+        $display(" SYNC FIFO UNIT VERIFICATION");
+|
+halcheck: *W,BADSYS (./tb_sync_fifo.v,322|0): System task $display in module 'tb_sync_fifo' is ignored.
+        $display(" WIDTH=%0d DEPTH=%0d", WIDTH, DEPTH);
+|
+halcheck: *W,BADSYS (./tb_sync_fifo.v,323|0): System task $display in module 'tb_sync_fifo' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_sync_fifo.v,324|0): System task $display in module 'tb_sync_fifo' is ignored.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,334|0): Size mismatch between formal 'wr' and actual '0' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,180): Formal parameter 'wr' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,335): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,334): 31 most significant bit(s) of the actual parameter will be lost.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,334|0): Size mismatch between formal 'rd' and actual '0' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,181): Formal parameter 'rd' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,335): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,334): 31 most significant bit(s) of the actual parameter will be lost.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,334|0): Size mismatch between formal 'trigger' and actual '1' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,183): Formal parameter 'trigger' is of 5 bit(s).
+halcheck: (./tb_sync_fifo.v,335): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,334): 27 most significant bit(s) of the actual parameter will be lost.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,334|0): Size mismatch between formal 'test_name' and actual '"EMPTY_FIFO_IDLE"' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,184): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_sync_fifo.v,336): Actual parameter '"EMPTY_FIFO_IDLE"' is of 120 bit(s).
+halcheck: (./tb_sync_fifo.v,334): Actual parameter will be padded with 264 bit(s).
+        fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,334|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+        fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,334|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,339|0): Size mismatch between formal 'wr' and actual '0' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,180): Formal parameter 'wr' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,340): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,339): 31 most significant bit(s) of the actual parameter will be lost.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,339|0): Size mismatch between formal 'rd' and actual '1' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,181): Formal parameter 'rd' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,340): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,339): 31 most significant bit(s) of the actual parameter will be lost.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,339|0): Size mismatch between formal 'trigger' and actual '1' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,183): Formal parameter 'trigger' is of 5 bit(s).
+halcheck: (./tb_sync_fifo.v,340): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,339): 27 most significant bit(s) of the actual parameter will be lost.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,339|0): Size mismatch between formal 'test_name' and actual '"EMPTY_FIFO_UNDERFLO...' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,184): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_sync_fifo.v,341): Actual parameter '"EMPTY_FIFO_UNDERFLO...' is of 160 bit(s).
+halcheck: (./tb_sync_fifo.v,339): Actual parameter will be padded with 224 bit(s).
+        fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,339|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+        fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,339|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,347|0): Size mismatch between formal 'wr' and actual '1' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,180): Formal parameter 'wr' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,348): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,347): 31 most significant bit(s) of the actual parameter will be lost.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,347|0): Size mismatch between formal 'rd' and actual '0' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,181): Formal parameter 'rd' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,348): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,347): 31 most significant bit(s) of the actual parameter will be lost.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,347|0): Size mismatch between formal 'trigger' and actual '1' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,183): Formal parameter 'trigger' is of 5 bit(s).
+halcheck: (./tb_sync_fifo.v,348): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,347): 27 most significant bit(s) of the actual parameter will be lost.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,347|0): Size mismatch between formal 'test_name' and actual '"SINGLE_WRITE"' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,184): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_sync_fifo.v,349): Actual parameter '"SINGLE_WRITE"' is of 96 bit(s).
+halcheck: (./tb_sync_fifo.v,347): Actual parameter will be padded with 288 bit(s).
+        fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,347|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+        fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,347|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,352|0): Size mismatch between formal 'wr' and actual '0' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,180): Formal parameter 'wr' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,353): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,352): 31 most significant bit(s) of the actual parameter will be lost.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,352|0): Size mismatch between formal 'rd' and actual '0' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,181): Formal parameter 'rd' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,353): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,352): 31 most significant bit(s) of the actual parameter will be lost.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,352|0): Size mismatch between formal 'trigger' and actual '1' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,183): Formal parameter 'trigger' is of 5 bit(s).
+halcheck: (./tb_sync_fifo.v,353): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,352): 27 most significant bit(s) of the actual parameter will be lost.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,352|0): Size mismatch between formal 'test_name' and actual '"SINGLE_WRITE_HOLD"' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,184): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_sync_fifo.v,354): Actual parameter '"SINGLE_WRITE_HOLD"' is of 136 bit(s).
+halcheck: (./tb_sync_fifo.v,352): Actual parameter will be padded with 248 bit(s).
+        fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,352|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+        fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,352|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,357|0): Size mismatch between formal 'wr' and actual '0' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,180): Formal parameter 'wr' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,358): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,357): 31 most significant bit(s) of the actual parameter will be lost.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,357|0): Size mismatch between formal 'rd' and actual '1' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,181): Formal parameter 'rd' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,358): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,357): 31 most significant bit(s) of the actual parameter will be lost.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,357|0): Size mismatch between formal 'trigger' and actual '1' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,183): Formal parameter 'trigger' is of 5 bit(s).
+halcheck: (./tb_sync_fifo.v,358): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,357): 27 most significant bit(s) of the actual parameter will be lost.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,357|0): Size mismatch between formal 'test_name' and actual '"SINGLE_READ"' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,184): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_sync_fifo.v,359): Actual parameter '"SINGLE_READ"' is of 88 bit(s).
+halcheck: (./tb_sync_fifo.v,357): Actual parameter will be padded with 296 bit(s).
+        fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,357|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+        fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,357|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,362|0): Size mismatch between formal 'wr' and actual '0' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,180): Formal parameter 'wr' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,363): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,362): 31 most significant bit(s) of the actual parameter will be lost.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,362|0): Size mismatch between formal 'rd' and actual '0' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,181): Formal parameter 'rd' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,363): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,362): 31 most significant bit(s) of the actual parameter will be lost.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,362|0): Size mismatch between formal 'trigger' and actual '1' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,183): Formal parameter 'trigger' is of 5 bit(s).
+halcheck: (./tb_sync_fifo.v,363): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,362): 27 most significant bit(s) of the actual parameter will be lost.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,362|0): Size mismatch between formal 'test_name' and actual '"EMPTY_AFTER_READ"' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,184): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_sync_fifo.v,364): Actual parameter '"EMPTY_AFTER_READ"' is of 128 bit(s).
+halcheck: (./tb_sync_fifo.v,362): Actual parameter will be padded with 256 bit(s).
+        fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,362|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+        fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,362|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,371|0): Size mismatch between formal 'wr' and actual '1' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,180): Formal parameter 'wr' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,372): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,371): 31 most significant bit(s) of the actual parameter will be lost.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,371|0): Size mismatch between formal 'rd' and actual '0' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,181): Formal parameter 'rd' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,372): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,371): 31 most significant bit(s) of the actual parameter will be lost.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,371|0): Size mismatch between formal 'data' and actual 'i' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,182): Formal parameter 'data' is of 8 bit(s).
+halcheck: (./tb_sync_fifo.v,43): Actual parameter 'i' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,371): 24 most significant bit(s) of the actual parameter will be lost.
+            fifo_transaction(
+|
+halcheck: *W,TFARGT (./tb_sync_fifo.v,371|0): Task/function call argument 3 is of wrong type (integer vs. reg).
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,371|0): Size mismatch between formal 'trigger' and actual '1' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,183): Formal parameter 'trigger' is of 5 bit(s).
+halcheck: (./tb_sync_fifo.v,373): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,371): 27 most significant bit(s) of the actual parameter will be lost.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,371|0): Size mismatch between formal 'test_name' and actual '"SEQUENTIAL_WRITE"' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,184): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_sync_fifo.v,374): Actual parameter '"SEQUENTIAL_WRITE"' is of 128 bit(s).
+halcheck: (./tb_sync_fifo.v,371): Actual parameter will be padded with 256 bit(s).
+            fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,371|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+            fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,371|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+            fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,371|0): Expression 'i' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,381|0): Size mismatch between formal 'wr' and actual '0' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,180): Formal parameter 'wr' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,382): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,381): 31 most significant bit(s) of the actual parameter will be lost.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,381|0): Size mismatch between formal 'rd' and actual '0' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,181): Formal parameter 'rd' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,382): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,381): 31 most significant bit(s) of the actual parameter will be lost.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,381|0): Size mismatch between formal 'trigger' and actual 'DEPTH' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,183): Formal parameter 'trigger' is of 5 bit(s).
+halcheck: (./tb_sync_fifo.v,7): Actual parameter 'DEPTH' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,381): 27 most significant bit(s) of the actual parameter will be lost.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,381|0): Size mismatch between formal 'test_name' and actual '"FIFO_FULL_CHECK"' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,184): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_sync_fifo.v,383): Actual parameter '"FIFO_FULL_CHECK"' is of 120 bit(s).
+halcheck: (./tb_sync_fifo.v,381): Actual parameter will be padded with 264 bit(s).
+        fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,381|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+        fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,381|0): Expression 'DEPTH' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,386|0): Size mismatch between formal 'wr' and actual '1' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,180): Formal parameter 'wr' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,387): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,386): 31 most significant bit(s) of the actual parameter will be lost.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,386|0): Size mismatch between formal 'rd' and actual '0' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,181): Formal parameter 'rd' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,387): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,386): 31 most significant bit(s) of the actual parameter will be lost.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,386|0): Size mismatch between formal 'trigger' and actual 'DEPTH' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,183): Formal parameter 'trigger' is of 5 bit(s).
+halcheck: (./tb_sync_fifo.v,7): Actual parameter 'DEPTH' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,386): 27 most significant bit(s) of the actual parameter will be lost.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,386|0): Size mismatch between formal 'test_name' and actual '"FIFO_OVERFLOW_PROTE...' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,184): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_sync_fifo.v,388): Actual parameter '"FIFO_OVERFLOW_PROTE...' is of 192 bit(s).
+halcheck: (./tb_sync_fifo.v,386): Actual parameter will be padded with 192 bit(s).
+        fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,386|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+        fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,386|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+        fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,386|0): Expression 'DEPTH' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,395|0): Size mismatch between formal 'wr' and actual '0' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,180): Formal parameter 'wr' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,396): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,395): 31 most significant bit(s) of the actual parameter will be lost.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,395|0): Size mismatch between formal 'rd' and actual '1' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,181): Formal parameter 'rd' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,396): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,395): 31 most significant bit(s) of the actual parameter will be lost.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,395|0): Size mismatch between formal 'trigger' and actual '1' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,183): Formal parameter 'trigger' is of 5 bit(s).
+halcheck: (./tb_sync_fifo.v,397): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,395): 27 most significant bit(s) of the actual parameter will be lost.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,395|0): Size mismatch between formal 'test_name' and actual '"SEQUENTIAL_READ"' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,184): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_sync_fifo.v,398): Actual parameter '"SEQUENTIAL_READ"' is of 120 bit(s).
+halcheck: (./tb_sync_fifo.v,395): Actual parameter will be padded with 264 bit(s).
+            fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,395|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+            fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,395|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,406|0): Size mismatch between formal 'wr' and actual '1' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,180): Formal parameter 'wr' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,407): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,406): 31 most significant bit(s) of the actual parameter will be lost.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,406|0): Size mismatch between formal 'rd' and actual '0' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,181): Formal parameter 'rd' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,407): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,406): 31 most significant bit(s) of the actual parameter will be lost.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,406|0): Size mismatch between formal 'data' and actual 'i' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,182): Formal parameter 'data' is of 8 bit(s).
+halcheck: (./tb_sync_fifo.v,43): Actual parameter 'i' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,406): 24 most significant bit(s) of the actual parameter will be lost.
+            fifo_transaction(
+|
+halcheck: *W,TFARGT (./tb_sync_fifo.v,406|0): Task/function call argument 3 is of wrong type (integer vs. reg).
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,406|0): Size mismatch between formal 'trigger' and actual 'i' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,183): Formal parameter 'trigger' is of 5 bit(s).
+halcheck: (./tb_sync_fifo.v,43): Actual parameter 'i' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,406): 27 most significant bit(s) of the actual parameter will be lost.
+            fifo_transaction(
+|
+halcheck: *W,TFARGT (./tb_sync_fifo.v,406|0): Task/function call argument 4 is of wrong type (integer vs. reg).
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,406|0): Size mismatch between formal 'test_name' and actual '"TRIGGER_LEVEL_WRITE...' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,184): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_sync_fifo.v,409): Actual parameter '"TRIGGER_LEVEL_WRITE...' is of 152 bit(s).
+halcheck: (./tb_sync_fifo.v,406): Actual parameter will be padded with 232 bit(s).
+            fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,406|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+            fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,406|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+            fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,406|0): Expression 'i' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,413|0): Size mismatch between formal 'wr' and actual '0' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,180): Formal parameter 'wr' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,414): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,413): 31 most significant bit(s) of the actual parameter will be lost.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,413|0): Size mismatch between formal 'rd' and actual '0' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,181): Formal parameter 'rd' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,414): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,413): 31 most significant bit(s) of the actual parameter will be lost.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,413|0): Size mismatch between formal 'trigger' and actual 'DEPTH' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,183): Formal parameter 'trigger' is of 5 bit(s).
+halcheck: (./tb_sync_fifo.v,7): Actual parameter 'DEPTH' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,413): 27 most significant bit(s) of the actual parameter will be lost.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,413|0): Size mismatch between formal 'test_name' and actual '"TRIGGER_AT_FULL"' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,184): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_sync_fifo.v,416): Actual parameter '"TRIGGER_AT_FULL"' is of 120 bit(s).
+halcheck: (./tb_sync_fifo.v,413): Actual parameter will be padded with 264 bit(s).
+        fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,413|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+        fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,413|0): Expression 'DEPTH' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,419|0): Size mismatch between formal 'wr' and actual '0' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,180): Formal parameter 'wr' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,420): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,419): 31 most significant bit(s) of the actual parameter will be lost.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,419|0): Size mismatch between formal 'rd' and actual '1' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,181): Formal parameter 'rd' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,420): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,419): 31 most significant bit(s) of the actual parameter will be lost.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,419|0): Size mismatch between formal 'trigger' and actual 'DEPTH' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,183): Formal parameter 'trigger' is of 5 bit(s).
+halcheck: (./tb_sync_fifo.v,7): Actual parameter 'DEPTH' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,419): 27 most significant bit(s) of the actual parameter will be lost.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,419|0): Size mismatch between formal 'test_name' and actual '"TRIGGER_BELOW_LEVEL...' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,184): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_sync_fifo.v,422): Actual parameter '"TRIGGER_BELOW_LEVEL...' is of 152 bit(s).
+halcheck: (./tb_sync_fifo.v,419): Actual parameter will be padded with 232 bit(s).
+        fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,419|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+        fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,419|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+        fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,419|0): Expression 'DEPTH' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+        apply_flush("FLUSH_BEFORE_SIMULTANEOUS");
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,428|0): Size mismatch between formal 'test_name' and actual '"FLUSH_BEFORE_SIMULT...' parameters of function 'apply_flush'.
+halcheck: (./tb_sync_fifo.v,271): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_sync_fifo.v,428): Actual parameter '"FLUSH_BEFORE_SIMULT...' is of 200 bit(s).
+halcheck: (./tb_sync_fifo.v,428): Actual parameter will be padded with 184 bit(s).
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,431|0): Size mismatch between formal 'wr' and actual '1' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,180): Formal parameter 'wr' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,432): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,431): 31 most significant bit(s) of the actual parameter will be lost.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,431|0): Size mismatch between formal 'rd' and actual '0' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,181): Formal parameter 'rd' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,432): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,431): 31 most significant bit(s) of the actual parameter will be lost.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,431|0): Size mismatch between formal 'data' and actual '8'h30 + i' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,182): Formal parameter 'data' is of 8 bit(s).
+halcheck: (./tb_sync_fifo.v,432): Actual parameter '8'h30 + i' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,431): 24 most significant bit(s) of the actual parameter will be lost.
+                1, 0, 8'h30 + i,
+|
+halcheck: *W,MXUANS (./tb_sync_fifo.v,432|0): Expression '8'h30 + i' in module/design-unit tb_sync_fifo has both signed and unsigned variables/constants.
+halcheck: (./tb_sync_fifo.v,432): Variable 'i' is signed.
+halcheck: (./tb_sync_fifo.v,432): Constant '8'h30' is unsigned.
+                1, 0, 8'h30 + i,
+|
+halcheck: *W,UELOPR (./tb_sync_fifo.v,432|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit tb_sync_fifo.
+halcheck: (./tb_sync_fifo.v,432): LHS operand '8'h30' is 8 bits, RHS operand 'i' is 32 bits.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,431|0): Size mismatch between formal 'trigger' and actual '4' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,183): Formal parameter 'trigger' is of 5 bit(s).
+halcheck: (./tb_sync_fifo.v,433): Actual parameter '4' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,431): 27 most significant bit(s) of the actual parameter will be lost.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,431|0): Size mismatch between formal 'test_name' and actual '"SIMULTANEOUS_SETUP"' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,184): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_sync_fifo.v,434): Actual parameter '"SIMULTANEOUS_SETUP"' is of 144 bit(s).
+halcheck: (./tb_sync_fifo.v,431): Actual parameter will be padded with 240 bit(s).
+            fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,431|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+            fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,431|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+            fifo_transaction(
+|
+halcheck: *W,IMPTYP (./tb_sync_fifo.v,431|0): Expression '8'h30 + i' implicitly converted to type 'register' from type 'integer'.
+            fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,431|0): Expression '4' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,439|0): Size mismatch between formal 'wr' and actual '1' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,180): Formal parameter 'wr' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,440): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,439): 31 most significant bit(s) of the actual parameter will be lost.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,439|0): Size mismatch between formal 'rd' and actual '1' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,181): Formal parameter 'rd' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,440): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,439): 31 most significant bit(s) of the actual parameter will be lost.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,439|0): Size mismatch between formal 'data' and actual '8'h80 + i' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,182): Formal parameter 'data' is of 8 bit(s).
+halcheck: (./tb_sync_fifo.v,440): Actual parameter '8'h80 + i' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,439): 24 most significant bit(s) of the actual parameter will be lost.
+                1, 1, 8'h80 + i,
+|
+halcheck: *W,MXUANS (./tb_sync_fifo.v,440|0): Expression '8'h80 + i' in module/design-unit tb_sync_fifo has both signed and unsigned variables/constants.
+halcheck: (./tb_sync_fifo.v,440): Variable 'i' is signed.
+halcheck: (./tb_sync_fifo.v,440): Constant '8'h80' is unsigned.
+                1, 1, 8'h80 + i,
+|
+halcheck: *W,UELOPR (./tb_sync_fifo.v,440|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit tb_sync_fifo.
+halcheck: (./tb_sync_fifo.v,440): LHS operand '8'h80' is 8 bits, RHS operand 'i' is 32 bits.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,439|0): Size mismatch between formal 'trigger' and actual '4' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,183): Formal parameter 'trigger' is of 5 bit(s).
+halcheck: (./tb_sync_fifo.v,441): Actual parameter '4' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,439): 27 most significant bit(s) of the actual parameter will be lost.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,439|0): Size mismatch between formal 'test_name' and actual '"SIMULTANEOUS_READ_W...' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,184): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_sync_fifo.v,442): Actual parameter '"SIMULTANEOUS_READ_W...' is of 184 bit(s).
+halcheck: (./tb_sync_fifo.v,439): Actual parameter will be padded with 200 bit(s).
+            fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,439|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+            fifo_transaction(
+|
+halcheck: *W,IMPTYP (./tb_sync_fifo.v,439|0): Expression '8'h80 + i' implicitly converted to type 'register' from type 'integer'.
+            fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,439|0): Expression '4' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+        apply_flush("FLUSH_BEFORE_WRAPAROUND");
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,449|0): Size mismatch between formal 'test_name' and actual '"FLUSH_BEFORE_WRAPAR...' parameters of function 'apply_flush'.
+halcheck: (./tb_sync_fifo.v,271): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_sync_fifo.v,449): Actual parameter '"FLUSH_BEFORE_WRAPAR...' is of 184 bit(s).
+halcheck: (./tb_sync_fifo.v,449): Actual parameter will be padded with 200 bit(s).
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,452|0): Size mismatch between formal 'wr' and actual '1' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,180): Formal parameter 'wr' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,453): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,452): 31 most significant bit(s) of the actual parameter will be lost.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,452|0): Size mismatch between formal 'rd' and actual '0' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,181): Formal parameter 'rd' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,453): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,452): 31 most significant bit(s) of the actual parameter will be lost.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,452|0): Size mismatch between formal 'data' and actual '8'h40 + i' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,182): Formal parameter 'data' is of 8 bit(s).
+halcheck: (./tb_sync_fifo.v,453): Actual parameter '8'h40 + i' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,452): 24 most significant bit(s) of the actual parameter will be lost.
+                1, 0, 8'h40 + i,
+|
+halcheck: *W,MXUANS (./tb_sync_fifo.v,453|0): Expression '8'h40 + i' in module/design-unit tb_sync_fifo has both signed and unsigned variables/constants.
+halcheck: (./tb_sync_fifo.v,453): Variable 'i' is signed.
+halcheck: (./tb_sync_fifo.v,453): Constant '8'h40' is unsigned.
+                1, 0, 8'h40 + i,
+|
+halcheck: *W,UELOPR (./tb_sync_fifo.v,453|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit tb_sync_fifo.
+halcheck: (./tb_sync_fifo.v,453): LHS operand '8'h40' is 8 bits, RHS operand 'i' is 32 bits.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,452|0): Size mismatch between formal 'trigger' and actual '1' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,183): Formal parameter 'trigger' is of 5 bit(s).
+halcheck: (./tb_sync_fifo.v,454): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,452): 27 most significant bit(s) of the actual parameter will be lost.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,452|0): Size mismatch between formal 'test_name' and actual '"WRAPAROUND_INITIAL_...' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,184): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_sync_fifo.v,455): Actual parameter '"WRAPAROUND_INITIAL_...' is of 192 bit(s).
+halcheck: (./tb_sync_fifo.v,452): Actual parameter will be padded with 192 bit(s).
+            fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,452|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+            fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,452|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+            fifo_transaction(
+|
+halcheck: *W,IMPTYP (./tb_sync_fifo.v,452|0): Expression '8'h40 + i' implicitly converted to type 'register' from type 'integer'.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,460|0): Size mismatch between formal 'wr' and actual '0' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,180): Formal parameter 'wr' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,461): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,460): 31 most significant bit(s) of the actual parameter will be lost.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,460|0): Size mismatch between formal 'rd' and actual '1' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,181): Formal parameter 'rd' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,461): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,460): 31 most significant bit(s) of the actual parameter will be lost.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,460|0): Size mismatch between formal 'trigger' and actual '1' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,183): Formal parameter 'trigger' is of 5 bit(s).
+halcheck: (./tb_sync_fifo.v,462): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,460): 27 most significant bit(s) of the actual parameter will be lost.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,460|0): Size mismatch between formal 'test_name' and actual '"WRAPAROUND_INITIAL_...' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,184): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_sync_fifo.v,463): Actual parameter '"WRAPAROUND_INITIAL_...' is of 184 bit(s).
+halcheck: (./tb_sync_fifo.v,460): Actual parameter will be padded with 200 bit(s).
+            fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,460|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+            fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,460|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,468|0): Size mismatch between formal 'wr' and actual '1' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,180): Formal parameter 'wr' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,469): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,468): 31 most significant bit(s) of the actual parameter will be lost.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,468|0): Size mismatch between formal 'rd' and actual '0' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,181): Formal parameter 'rd' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,469): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,468): 31 most significant bit(s) of the actual parameter will be lost.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,468|0): Size mismatch between formal 'data' and actual '8'hc0 + i' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,182): Formal parameter 'data' is of 8 bit(s).
+halcheck: (./tb_sync_fifo.v,469): Actual parameter '8'hc0 + i' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,468): 24 most significant bit(s) of the actual parameter will be lost.
+                1, 0, 8'hC0 + i,
+|
+halcheck: *W,MXUANS (./tb_sync_fifo.v,469|0): Expression '8'hc0 + i' in module/design-unit tb_sync_fifo has both signed and unsigned variables/constants.
+halcheck: (./tb_sync_fifo.v,469): Variable 'i' is signed.
+halcheck: (./tb_sync_fifo.v,469): Constant '8'hc0' is unsigned.
+                1, 0, 8'hC0 + i,
+|
+halcheck: *W,UELOPR (./tb_sync_fifo.v,469|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit tb_sync_fifo.
+halcheck: (./tb_sync_fifo.v,469): LHS operand '8'hc0' is 8 bits, RHS operand 'i' is 32 bits.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,468|0): Size mismatch between formal 'trigger' and actual '1' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,183): Formal parameter 'trigger' is of 5 bit(s).
+halcheck: (./tb_sync_fifo.v,470): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,468): 27 most significant bit(s) of the actual parameter will be lost.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,468|0): Size mismatch between formal 'test_name' and actual '"WRAPAROUND_NEW_WRIT...' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,184): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_sync_fifo.v,471): Actual parameter '"WRAPAROUND_NEW_WRIT...' is of 160 bit(s).
+halcheck: (./tb_sync_fifo.v,468): Actual parameter will be padded with 224 bit(s).
+            fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,468|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+            fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,468|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+            fifo_transaction(
+|
+halcheck: *W,IMPTYP (./tb_sync_fifo.v,468|0): Expression '8'hc0 + i' implicitly converted to type 'register' from type 'integer'.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,476|0): Size mismatch between formal 'wr' and actual '0' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,180): Formal parameter 'wr' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,477): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,476): 31 most significant bit(s) of the actual parameter will be lost.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,476|0): Size mismatch between formal 'rd' and actual '1' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,181): Formal parameter 'rd' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,477): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,476): 31 most significant bit(s) of the actual parameter will be lost.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,476|0): Size mismatch between formal 'trigger' and actual '1' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,183): Formal parameter 'trigger' is of 5 bit(s).
+halcheck: (./tb_sync_fifo.v,478): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,476): 27 most significant bit(s) of the actual parameter will be lost.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,476|0): Size mismatch between formal 'test_name' and actual '"WRAPAROUND_FINAL_RE...' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,184): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_sync_fifo.v,479): Actual parameter '"WRAPAROUND_FINAL_RE...' is of 168 bit(s).
+halcheck: (./tb_sync_fifo.v,476): Actual parameter will be padded with 216 bit(s).
+            fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,476|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+            fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,476|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,487|0): Size mismatch between formal 'wr' and actual '1' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,180): Formal parameter 'wr' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,488): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,487): 31 most significant bit(s) of the actual parameter will be lost.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,487|0): Size mismatch between formal 'rd' and actual '0' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,181): Formal parameter 'rd' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,488): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,487): 31 most significant bit(s) of the actual parameter will be lost.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,487|0): Size mismatch between formal 'data' and actual '8'h50 + i' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,182): Formal parameter 'data' is of 8 bit(s).
+halcheck: (./tb_sync_fifo.v,488): Actual parameter '8'h50 + i' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,487): 24 most significant bit(s) of the actual parameter will be lost.
+                1, 0, 8'h50 + i,
+|
+halcheck: *W,MXUANS (./tb_sync_fifo.v,488|0): Expression '8'h50 + i' in module/design-unit tb_sync_fifo has both signed and unsigned variables/constants.
+halcheck: (./tb_sync_fifo.v,488): Variable 'i' is signed.
+halcheck: (./tb_sync_fifo.v,488): Constant '8'h50' is unsigned.
+                1, 0, 8'h50 + i,
+|
+halcheck: *W,UELOPR (./tb_sync_fifo.v,488|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit tb_sync_fifo.
+halcheck: (./tb_sync_fifo.v,488): LHS operand '8'h50' is 8 bits, RHS operand 'i' is 32 bits.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,487|0): Size mismatch between formal 'trigger' and actual '1' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,183): Formal parameter 'trigger' is of 5 bit(s).
+halcheck: (./tb_sync_fifo.v,489): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,487): 27 most significant bit(s) of the actual parameter will be lost.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,487|0): Size mismatch between formal 'test_name' and actual '"WRITE_BEFORE_FLUSH"' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,184): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_sync_fifo.v,490): Actual parameter '"WRITE_BEFORE_FLUSH"' is of 144 bit(s).
+halcheck: (./tb_sync_fifo.v,487): Actual parameter will be padded with 240 bit(s).
+            fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,487|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+            fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,487|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+            fifo_transaction(
+|
+halcheck: *W,IMPTYP (./tb_sync_fifo.v,487|0): Expression '8'h50 + i' implicitly converted to type 'register' from type 'integer'.
+        apply_flush("FIFO_FLUSH_CHECK");
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,494|0): Size mismatch between formal 'test_name' and actual '"FIFO_FLUSH_CHECK"' parameters of function 'apply_flush'.
+halcheck: (./tb_sync_fifo.v,271): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_sync_fifo.v,494): Actual parameter '"FIFO_FLUSH_CHECK"' is of 128 bit(s).
+halcheck: (./tb_sync_fifo.v,494): Actual parameter will be padded with 256 bit(s).
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,496|0): Size mismatch between formal 'wr' and actual '0' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,180): Formal parameter 'wr' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,497): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,496): 31 most significant bit(s) of the actual parameter will be lost.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,496|0): Size mismatch between formal 'rd' and actual '0' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,181): Formal parameter 'rd' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,497): Actual parameter '0' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,496): 31 most significant bit(s) of the actual parameter will be lost.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,496|0): Size mismatch between formal 'trigger' and actual '1' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,183): Formal parameter 'trigger' is of 5 bit(s).
+halcheck: (./tb_sync_fifo.v,497): Actual parameter '1' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,496): 27 most significant bit(s) of the actual parameter will be lost.
+        fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,496|0): Size mismatch between formal 'test_name' and actual '"EMPTY_AFTER_FLUSH"' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,184): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_sync_fifo.v,498): Actual parameter '"EMPTY_AFTER_FLUSH"' is of 136 bit(s).
+halcheck: (./tb_sync_fifo.v,496): Actual parameter will be padded with 248 bit(s).
+        fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,496|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+        fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,496|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+        $display("------------------------------------------------------------");
+|
+halcheck: *W,BADSYS (./tb_sync_fifo.v,504|0): System task $display in module 'tb_sync_fifo' is ignored.
+        $display(
+|
+halcheck: *W,BADSYS (./tb_sync_fifo.v,505|0): System task $display in module 'tb_sync_fifo' is ignored.
+        $display("------------------------------------------------------------");
+|
+halcheck: *W,BADSYS (./tb_sync_fifo.v,509|0): System task $display in module 'tb_sync_fifo' is ignored.
+            random_data = $random(seed);
+|
+halcheck: *W,UEASTR (./tb_sync_fifo.v,513|0): Unequal length operands in assignment in module/design-unit tb_sync_fifo. Length of RHS is greater than LHS.
+halcheck: (./tb_sync_fifo.v,513): LHS 'random_data' (unsigned) - 8 bit(s), RHS '$random(seed)' (unsigned) - 32 bit(s). 24 most significant bit(s) will be lost.
+            random_data = $random(seed);
+|
+halcheck: *W,BADSYS (./tb_sync_fifo.v,513|0): System task $random in module 'tb_sync_fifo' is ignored.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,515|0): Size mismatch between formal 'wr' and actual '$random(seed)' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,180): Formal parameter 'wr' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,516): Actual parameter '$random(seed)' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,515): 31 most significant bit(s) of the actual parameter will be lost.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,515|0): Size mismatch between formal 'rd' and actual '$random(seed)' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,181): Formal parameter 'rd' is of 1 bit(s).
+halcheck: (./tb_sync_fifo.v,517): Actual parameter '$random(seed)' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,515): 31 most significant bit(s) of the actual parameter will be lost.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,515|0): Size mismatch between formal 'trigger' and actual '$random(seed) % (DEP...' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,183): Formal parameter 'trigger' is of 5 bit(s).
+halcheck: (./tb_sync_fifo.v,519): Actual parameter '$random(seed) % (DEP...' is of 32 bit(s).
+halcheck: (./tb_sync_fifo.v,515): 27 most significant bit(s) of the actual parameter will be lost.
+            fifo_transaction(
+|
+halcheck: *W,NEQPRM (./tb_sync_fifo.v,515|0): Size mismatch between formal 'test_name' and actual '"RANDOM_TRANSACTION"' parameters of function 'fifo_transaction'.
+halcheck: (./tb_sync_fifo.v,184): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_sync_fifo.v,520): Actual parameter '"RANDOM_TRANSACTION"' is of 144 bit(s).
+halcheck: (./tb_sync_fifo.v,515): Actual parameter will be padded with 240 bit(s).
+            fifo_transaction(
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,515|0): Expression '$random(seed) % (DEPTH + 1)' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_sync_fifo.v,527|0): System task $display in module 'tb_sync_fifo' is ignored.
+        $display(" SYNC_FIFO UNIT TEST SUMMARY");
+|
+halcheck: *W,BADSYS (./tb_sync_fifo.v,528|0): System task $display in module 'tb_sync_fifo' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_sync_fifo.v,529|0): System task $display in module 'tb_sync_fifo' is ignored.
+        $display("Directed tests : %0d", test_count - random_count);
+|
+halcheck: *W,BADSYS (./tb_sync_fifo.v,531|0): System task $display in module 'tb_sync_fifo' is ignored.
+        $display("Random tests   : %0d", random_count);
+|
+halcheck: *W,BADSYS (./tb_sync_fifo.v,532|0): System task $display in module 'tb_sync_fifo' is ignored.
+        $display("Total tests    : %0d", test_count);
+|
+halcheck: *W,BADSYS (./tb_sync_fifo.v,533|0): System task $display in module 'tb_sync_fifo' is ignored.
+        $display("Pass count     : %0d", pass_count);
+|
+halcheck: *W,BADSYS (./tb_sync_fifo.v,535|0): System task $display in module 'tb_sync_fifo' is ignored.
+        $display("Fail count     : %0d", fail_count);
+|
+halcheck: *W,BADSYS (./tb_sync_fifo.v,536|0): System task $display in module 'tb_sync_fifo' is ignored.
+        $display("Initial seed   : %0d", initial_seed);
+|
+halcheck: *W,BADSYS (./tb_sync_fifo.v,538|0): System task $display in module 'tb_sync_fifo' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_sync_fifo.v,540|0): System task $display in module 'tb_sync_fifo' is ignored.
+            $display("[PASS] SYNC_FIFO UNIT SIGNOFF");
+|
+halcheck: *W,BADSYS (./tb_sync_fifo.v,545|0): System task $display in module 'tb_sync_fifo' is ignored.
+            $display("* TEST PASS *");
+|
+halcheck: *W,BADSYS (./tb_sync_fifo.v,546|0): System task $display in module 'tb_sync_fifo' is ignored.
+            $finish;
+|
+halcheck: *W,BADSYS (./tb_sync_fifo.v,547|0): System task $finish in module 'tb_sync_fifo' is ignored.
+            $display("[FAIL] SYNC_FIFO UNIT SIGNOFF");
+|
+halcheck: *W,BADSYS (./tb_sync_fifo.v,551|0): System task $display in module 'tb_sync_fifo' is ignored.
+            $display("* TEST FAIL *");
+|
+halcheck: *W,BADSYS (./tb_sync_fifo.v,552|0): System task $display in module 'tb_sync_fifo' is ignored.
+            $finish(1);
+|
+halcheck: *W,BADSYS (./tb_sync_fifo.v,553|0): System task $finish in module 'tb_sync_fifo' is ignored.
+    task reset_reference_model;
+|
+halcheck: *N,IDLENG (./tb_sync_fifo.v,96|0): Identifier name 'reset_reference_model' is not of appropriate length (4 to 16 characters).
+            expected_data = 0;
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,101|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+            expected_data = 0;
+|
+halcheck: *W,TRUNCZ (./tb_sync_fifo.v,101|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_sync_fifo.
+            ref_wr_ptr = 0;
+|
+halcheck: *W,TSETGV (./tb_sync_fifo.v,98|0): Task 'reset_reference_model' in module 'tb_sync_fifo' assigns a value to global variable 'ref_wr_ptr'.
+            ref_rd_ptr = 0;
+|
+halcheck: *W,TSETGV (./tb_sync_fifo.v,99|0): Task 'reset_reference_model' in module 'tb_sync_fifo' assigns a value to global variable 'ref_rd_ptr'.
+            ref_count  = 0;
+|
+halcheck: *W,TSETGV (./tb_sync_fifo.v,100|0): Task 'reset_reference_model' in module 'tb_sync_fifo' assigns a value to global variable 'ref_count'.
+            expected_data = 0;
+|
+halcheck: *W,TSETGV (./tb_sync_fifo.v,101|0): Task 'reset_reference_model' in module 'tb_sync_fifo' assigns a value to global variable 'expected_data'.
+        input [8*48-1:0] test_name;
+|
+halcheck: *W,STYVAL (./tb_sync_fifo.v,109|0): Numeric value '8' used for identifier 'test_name'. Use constants to avoid portability issues.
+            #1;
+|
+halcheck: *W,EMPSTM (./tb_sync_fifo.v,112|0): Module 'tb_sync_fifo' contains an empty statement.
+            expected_trigger = (ref_count >= trigger_level);
+|
+halcheck: *W,LRGOPR (./tb_sync_fifo.v,116|0): Arithmetic or relational operation performed on large operands in module/design-unit tb_sync_fifo.
+            expected_trigger = (ref_count >= trigger_level);
+|
+halcheck: *W,MXUANS (./tb_sync_fifo.v,116|0): Expression 'ref_count >= tri...' in module/design-unit tb_sync_fifo has both signed and unsigned variables/constants.
+halcheck: (./tb_sync_fifo.v,116): Variable 'ref_count' is signed.
+halcheck: (./tb_sync_fifo.v,116): Variable 'trigger_level' is unsigned.
+            expected_trigger = (ref_count >= trigger_level);
+|
+halcheck: *W,ULRELE (./tb_sync_fifo.v,116|0): Unequal length operands in relational operator (padding produces incorrect result) in module/design-unit tb_sync_fifo -- LHS operand is 32 bits, RHS operand is 5 bits.
+                (count === ref_count) &&
+|
+halcheck: *W,MXUANS (./tb_sync_fifo.v,122|0): Expression '(full === expect...' in module/design-unit tb_sync_fifo has both signed and unsigned variables/constants.
+halcheck: (./tb_sync_fifo.v,122): Variable 'ref_count' is signed.
+halcheck: (./tb_sync_fifo.v,122): Variable 'expected_trigger' is unsigned.
+halcheck: (./tb_sync_fifo.v,122): Variable 'at_or_above_trigger' is unsigned.
+halcheck: (./tb_sync_fifo.v,122): Variable 'count' is unsigned.
+halcheck: (./tb_sync_fifo.v,122): Variable 'expected_empty' is unsigned.
+halcheck: (./tb_sync_fifo.v,122): Variable 'empty' is unsigned.
+halcheck: (./tb_sync_fifo.v,122): Variable 'expected_full' is unsigned.
+halcheck: (./tb_sync_fifo.v,122): Variable 'full' is unsigned.
+            if ((full === expected_full) &&
+|
+halcheck: *E,METAEQ (./tb_sync_fifo.v,120|0): In module 'tb_sync_fifo', the === comparison operator is not supported.
+                (count === ref_count) &&
+|
+halcheck: *W,LRGOPR (./tb_sync_fifo.v,122|0): Arithmetic or relational operation performed on large operands in module/design-unit tb_sync_fifo.
+                (count === ref_count) &&
+|
+halcheck: *W,ULCMPE (./tb_sync_fifo.v,122|0): Unequal length operands in equality operator encountered (padding produces incorrect result) in module/design-unit tb_sync_fifo. LHS operand is 5 bits, RHS operand is 32 bits.
+                if (test_count <= directed_count) begin
+|
+halcheck: *W,LRGOPR (./tb_sync_fifo.v,127|0): Arithmetic or relational operation performed on large operands in module/design-unit tb_sync_fifo.
+                    $display(
+|
+halcheck: *W,BADSYS (./tb_sync_fifo.v,128|0): System task $display in module 'tb_sync_fifo' is ignored.
+                $display("[FAIL] %-28s test=%0d", test_name, test_count);
+|
+halcheck: *W,BADSYS (./tb_sync_fifo.v,141|0): System task $display in module 'tb_sync_fifo' is ignored.
+                $display(
+|
+halcheck: *W,BADSYS (./tb_sync_fifo.v,143|0): System task $display in module 'tb_sync_fifo' is ignored.
+                $display(
+|
+halcheck: *W,BADSYS (./tb_sync_fifo.v,151|0): System task $display in module 'tb_sync_fifo' is ignored.
+                if (rd_data !== reference_mem[ref_rd_ptr]) begin
+|
+halcheck: *E,METAEQ (./tb_sync_fifo.v,162|0): In module 'tb_sync_fifo', the !== comparison operator is not supported.
+                    $display(
+|
+halcheck: *W,BADSYS (./tb_sync_fifo.v,166|0): System task $display in module 'tb_sync_fifo' is ignored.
+            expected_full    = (ref_count == DEPTH);
+|
+halcheck: *W,TSETGV (./tb_sync_fifo.v,114|0): Task 'check_fifo' in module 'tb_sync_fifo' assigns a value to global variable 'expected_full'.
+            expected_full    = (ref_count == DEPTH);
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,114|0): Task 'check_fifo' in module 'tb_sync_fifo' uses global variable 'ref_count'.
+            expected_empty   = (ref_count == 0);
+|
+halcheck: *W,TSETGV (./tb_sync_fifo.v,115|0): Task 'check_fifo' in module 'tb_sync_fifo' assigns a value to global variable 'expected_empty'.
+            expected_empty   = (ref_count == 0);
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,115|0): Task 'check_fifo' in module 'tb_sync_fifo' uses global variable 'ref_count'.
+            expected_trigger = (ref_count >= trigger_level);
+|
+halcheck: *W,TSETGV (./tb_sync_fifo.v,116|0): Task 'check_fifo' in module 'tb_sync_fifo' assigns a value to global variable 'expected_trigger'.
+            expected_trigger = (ref_count >= trigger_level);
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,116|0): Task 'check_fifo' in module 'tb_sync_fifo' uses global variable 'ref_count'.
+            expected_trigger = (ref_count >= trigger_level);
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,116|0): Task 'check_fifo' in module 'tb_sync_fifo' uses global variable 'trigger_level'.
+            test_count = test_count + 1;
+|
+halcheck: *W,TSETGV (./tb_sync_fifo.v,118|0): Task 'check_fifo' in module 'tb_sync_fifo' assigns a value to global variable 'test_count'.
+            test_count = test_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,118|0): Task 'check_fifo' in module 'tb_sync_fifo' uses global variable 'test_count'.
+            if ((full === expected_full) &&
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,120|0): Task 'check_fifo' in module 'tb_sync_fifo' uses global variable 'full'.
+            if ((full === expected_full) &&
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,120|0): Task 'check_fifo' in module 'tb_sync_fifo' uses global variable 'expected_full'.
+            if ((full === expected_full) &&
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,120|0): Task 'check_fifo' in module 'tb_sync_fifo' uses global variable 'empty'.
+            if ((full === expected_full) &&
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,120|0): Task 'check_fifo' in module 'tb_sync_fifo' uses global variable 'expected_empty'.
+            if ((full === expected_full) &&
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,120|0): Task 'check_fifo' in module 'tb_sync_fifo' uses global variable 'count'.
+            if ((full === expected_full) &&
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,120|0): Task 'check_fifo' in module 'tb_sync_fifo' uses global variable 'ref_count'.
+            if ((full === expected_full) &&
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,120|0): Task 'check_fifo' in module 'tb_sync_fifo' uses global variable 'at_or_above_trigger'.
+            if ((full === expected_full) &&
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,120|0): Task 'check_fifo' in module 'tb_sync_fifo' uses global variable 'expected_trigger'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TSETGV (./tb_sync_fifo.v,125|0): Task 'check_fifo' in module 'tb_sync_fifo' assigns a value to global variable 'pass_count'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,125|0): Task 'check_fifo' in module 'tb_sync_fifo' uses global variable 'pass_count'.
+                if (test_count <= directed_count) begin
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,127|0): Task 'check_fifo' in module 'tb_sync_fifo' uses global variable 'test_count'.
+                if (test_count <= directed_count) begin
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,127|0): Task 'check_fifo' in module 'tb_sync_fifo' uses global variable 'directed_count'.
+                    $display(
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,128|0): Task 'check_fifo' in module 'tb_sync_fifo' uses global variable 'count'.
+                    $display(
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,128|0): Task 'check_fifo' in module 'tb_sync_fifo' uses global variable 'full'.
+                    $display(
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,128|0): Task 'check_fifo' in module 'tb_sync_fifo' uses global variable 'empty'.
+                    $display(
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,128|0): Task 'check_fifo' in module 'tb_sync_fifo' uses global variable 'at_or_above_trigger'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TSETGV (./tb_sync_fifo.v,139|0): Task 'check_fifo' in module 'tb_sync_fifo' assigns a value to global variable 'fail_count'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,139|0): Task 'check_fifo' in module 'tb_sync_fifo' uses global variable 'fail_count'.
+                $display("[FAIL] %-28s test=%0d", test_name, test_count);
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,141|0): Task 'check_fifo' in module 'tb_sync_fifo' uses global variable 'test_count'.
+                $display(
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,143|0): Task 'check_fifo' in module 'tb_sync_fifo' uses global variable 'ref_count'.
+                $display(
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,143|0): Task 'check_fifo' in module 'tb_sync_fifo' uses global variable 'expected_full'.
+                $display(
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,143|0): Task 'check_fifo' in module 'tb_sync_fifo' uses global variable 'expected_empty'.
+                $display(
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,143|0): Task 'check_fifo' in module 'tb_sync_fifo' uses global variable 'expected_trigger'.
+                $display(
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,151|0): Task 'check_fifo' in module 'tb_sync_fifo' uses global variable 'count'.
+                $display(
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,151|0): Task 'check_fifo' in module 'tb_sync_fifo' uses global variable 'full'.
+                $display(
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,151|0): Task 'check_fifo' in module 'tb_sync_fifo' uses global variable 'empty'.
+                $display(
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,151|0): Task 'check_fifo' in module 'tb_sync_fifo' uses global variable 'at_or_above_trigger'.
+            if (ref_count > 0) begin
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,161|0): Task 'check_fifo' in module 'tb_sync_fifo' uses global variable 'ref_count'.
+                if (rd_data !== reference_mem[ref_rd_ptr]) begin
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,162|0): Task 'check_fifo' in module 'tb_sync_fifo' uses global variable 'rd_data'.
+                if (rd_data !== reference_mem[ref_rd_ptr]) begin
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,162|0): Task 'check_fifo' in module 'tb_sync_fifo' uses global variable 'reference_mem'.
+                    fail_count = fail_count + 1;
+|
+halcheck: *W,TSETGV (./tb_sync_fifo.v,164|0): Task 'check_fifo' in module 'tb_sync_fifo' assigns a value to global variable 'fail_count'.
+                    fail_count = fail_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,164|0): Task 'check_fifo' in module 'tb_sync_fifo' uses global variable 'fail_count'.
+                    $display(
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,166|0): Task 'check_fifo' in module 'tb_sync_fifo' uses global variable 'reference_mem'.
+                    $display(
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,166|0): Task 'check_fifo' in module 'tb_sync_fifo' uses global variable 'rd_data'.
+        input [8*48-1:0] test_name;
+|
+halcheck: *W,STYVAL (./tb_sync_fifo.v,184|0): Numeric value '8' used for identifier 'test_name'. Use constants to avoid portability issues.
+            do_write = wr && (ref_count < DEPTH);
+|
+halcheck: *W,MXUANS (./tb_sync_fifo.v,198|0): Expression 'wr && (ref_count...' in module/design-unit tb_sync_fifo has both signed and unsigned variables/constants.
+halcheck: (./tb_sync_fifo.v,198): Variable 'ref_count' is signed.
+halcheck: (./tb_sync_fifo.v,198): Variable 'wr' is unsigned.
+            do_read  = rd && (ref_count > 0);
+|
+halcheck: *W,MXUANS (./tb_sync_fifo.v,199|0): Expression 'rd && (ref_count...' in module/design-unit tb_sync_fifo has both signed and unsigned variables/constants.
+halcheck: (./tb_sync_fifo.v,199): Variable 'ref_count' is signed.
+halcheck: (./tb_sync_fifo.v,199): Variable 'rd' is unsigned.
+            #2;
+|
+halcheck: *W,EMPSTM (./tb_sync_fifo.v,217|0): Module 'tb_sync_fifo' contains an empty statement.
+            wr_en = 0;
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,223|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+            wr_en = 0;
+|
+halcheck: *W,INTTOB (./tb_sync_fifo.v,223|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_sync_fifo.
+            wr_en = 0;
+|
+halcheck: *W,TRUNCZ (./tb_sync_fifo.v,223|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_sync_fifo.
+            rd_en = 0;
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,224|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+            rd_en = 0;
+|
+halcheck: *W,INTTOB (./tb_sync_fifo.v,224|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_sync_fifo.
+            rd_en = 0;
+|
+halcheck: *W,TRUNCZ (./tb_sync_fifo.v,224|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_sync_fifo.
+            @(negedge clk);
+|
+halcheck: *E,TCLKED (./tb_sync_fifo.v,190|0): Negedge of signal 'clk' used in task 'fifo_transaction'.
+            @(negedge clk);
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,190|0): Task 'fifo_transaction' in module 'tb_sync_fifo' uses global variable 'clk'.
+            wr_en         = wr;
+|
+halcheck: *W,TSETGV (./tb_sync_fifo.v,192|0): Task 'fifo_transaction' in module 'tb_sync_fifo' assigns a value to global variable 'wr_en'.
+            rd_en         = rd;
+|
+halcheck: *W,TSETGV (./tb_sync_fifo.v,193|0): Task 'fifo_transaction' in module 'tb_sync_fifo' assigns a value to global variable 'rd_en'.
+            wr_data       = data;
+|
+halcheck: *W,TSETGV (./tb_sync_fifo.v,194|0): Task 'fifo_transaction' in module 'tb_sync_fifo' assigns a value to global variable 'wr_data'.
+            trigger_level = trigger;
+|
+halcheck: *W,TSETGV (./tb_sync_fifo.v,195|0): Task 'fifo_transaction' in module 'tb_sync_fifo' assigns a value to global variable 'trigger_level'.
+            do_write = wr && (ref_count < DEPTH);
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,198|0): Task 'fifo_transaction' in module 'tb_sync_fifo' uses global variable 'ref_count'.
+            do_read  = rd && (ref_count > 0);
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,199|0): Task 'fifo_transaction' in module 'tb_sync_fifo' uses global variable 'ref_count'.
+                reference_mem[ref_wr_ptr] = data;
+|
+halcheck: *W,TSETGV (./tb_sync_fifo.v,202|0): Task 'fifo_transaction' in module 'tb_sync_fifo' assigns a value to global variable 'reference_mem'.
+                ref_wr_ptr = (ref_wr_ptr + 1) % DEPTH;
+|
+halcheck: *W,TSETGV (./tb_sync_fifo.v,203|0): Task 'fifo_transaction' in module 'tb_sync_fifo' assigns a value to global variable 'ref_wr_ptr'.
+                ref_wr_ptr = (ref_wr_ptr + 1) % DEPTH;
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,203|0): Task 'fifo_transaction' in module 'tb_sync_fifo' uses global variable 'ref_wr_ptr'.
+                ref_rd_ptr = (ref_rd_ptr + 1) % DEPTH;
+|
+halcheck: *W,TSETGV (./tb_sync_fifo.v,207|0): Task 'fifo_transaction' in module 'tb_sync_fifo' assigns a value to global variable 'ref_rd_ptr'.
+                ref_rd_ptr = (ref_rd_ptr + 1) % DEPTH;
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,207|0): Task 'fifo_transaction' in module 'tb_sync_fifo' uses global variable 'ref_rd_ptr'.
+                2'b10: ref_count = ref_count + 1;
+|
+halcheck: *W,TSETGV (./tb_sync_fifo.v,211|0): Task 'fifo_transaction' in module 'tb_sync_fifo' assigns a value to global variable 'ref_count'.
+                2'b10: ref_count = ref_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,211|0): Task 'fifo_transaction' in module 'tb_sync_fifo' uses global variable 'ref_count'.
+                2'b01: ref_count = ref_count - 1;
+|
+halcheck: *W,TSETGV (./tb_sync_fifo.v,212|0): Task 'fifo_transaction' in module 'tb_sync_fifo' assigns a value to global variable 'ref_count'.
+                2'b01: ref_count = ref_count - 1;
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,212|0): Task 'fifo_transaction' in module 'tb_sync_fifo' uses global variable 'ref_count'.
+                default: ref_count = ref_count;
+|
+halcheck: *W,TSETGV (./tb_sync_fifo.v,213|0): Task 'fifo_transaction' in module 'tb_sync_fifo' assigns a value to global variable 'ref_count'.
+                default: ref_count = ref_count;
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,213|0): Task 'fifo_transaction' in module 'tb_sync_fifo' uses global variable 'ref_count'.
+            @(posedge clk);
+|
+halcheck: *E,TCLKED (./tb_sync_fifo.v,216|0): Posedge of signal 'clk' used in task 'fifo_transaction'.
+            @(posedge clk);
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,216|0): Task 'fifo_transaction' in module 'tb_sync_fifo' uses global variable 'clk'.
+            @(negedge clk);
+|
+halcheck: *E,TCLKED (./tb_sync_fifo.v,221|0): Negedge of signal 'clk' used in task 'fifo_transaction'.
+            @(negedge clk);
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,221|0): Task 'fifo_transaction' in module 'tb_sync_fifo' uses global variable 'clk'.
+            wr_en = 0;
+|
+halcheck: *W,TSETGV (./tb_sync_fifo.v,223|0): Task 'fifo_transaction' in module 'tb_sync_fifo' assigns a value to global variable 'wr_en'.
+            rd_en = 0;
+|
+halcheck: *W,TSETGV (./tb_sync_fifo.v,224|0): Task 'fifo_transaction' in module 'tb_sync_fifo' assigns a value to global variable 'rd_en'.
+            rst_n = 0;
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,235|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+            rst_n = 0;
+|
+halcheck: *W,INTTOB (./tb_sync_fifo.v,235|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_sync_fifo.
+            rst_n = 0;
+|
+halcheck: *W,TRUNCZ (./tb_sync_fifo.v,235|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_sync_fifo.
+            flush = 0;
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,236|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+            flush = 0;
+|
+halcheck: *W,INTTOB (./tb_sync_fifo.v,236|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_sync_fifo.
+            flush = 0;
+|
+halcheck: *W,TRUNCZ (./tb_sync_fifo.v,236|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_sync_fifo.
+            wr_en = 0;
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,237|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+            wr_en = 0;
+|
+halcheck: *W,INTTOB (./tb_sync_fifo.v,237|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_sync_fifo.
+            wr_en = 0;
+|
+halcheck: *W,TRUNCZ (./tb_sync_fifo.v,237|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_sync_fifo.
+            rd_en = 0;
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,238|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+            rd_en = 0;
+|
+halcheck: *W,INTTOB (./tb_sync_fifo.v,238|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_sync_fifo.
+            rd_en = 0;
+|
+halcheck: *W,TRUNCZ (./tb_sync_fifo.v,238|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_sync_fifo.
+            repeat (3) @(posedge clk);
+|
+halcheck: *W,SEPLIN (./tb_sync_fifo.v,242|0): Use a separate line for each HDL statement.
+            #1;
+|
+halcheck: *W,EMPSTM (./tb_sync_fifo.v,244|0): Module 'tb_sync_fifo' contains an empty statement.
+            if ((count === 0) &&
+|
+halcheck: *E,METAEQ (./tb_sync_fifo.v,246|0): In module 'tb_sync_fifo', the === comparison operator is not supported.
+            if ((count === 0) &&
+|
+halcheck: *W,ULCMPE (./tb_sync_fifo.v,246|0): Unequal length operands in equality operator encountered (padding produces incorrect result) in module/design-unit tb_sync_fifo. LHS operand is 5 bits, RHS operand is 32 bits.
+                $display("[PASS] RESET_INITIALIZATION");
+|
+halcheck: *W,BADSYS (./tb_sync_fifo.v,253|0): System task $display in module 'tb_sync_fifo' is ignored.
+                $display("[FAIL] RESET_INITIALIZATION");
+|
+halcheck: *W,BADSYS (./tb_sync_fifo.v,259|0): System task $display in module 'tb_sync_fifo' is ignored.
+            rst_n = 1;
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,263|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+            rst_n = 1;
+|
+halcheck: *W,INTTOB (./tb_sync_fifo.v,263|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_sync_fifo.
+            rst_n = 1;
+|
+halcheck: *W,TRUNCZ (./tb_sync_fifo.v,263|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_sync_fifo.
+            @(negedge clk);
+|
+halcheck: *E,TCLKED (./tb_sync_fifo.v,233|0): Negedge of signal 'clk' used in task 'apply_reset'.
+            @(negedge clk);
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,233|0): Task 'apply_reset' in module 'tb_sync_fifo' uses global variable 'clk'.
+            rst_n = 0;
+|
+halcheck: *W,TSETGV (./tb_sync_fifo.v,235|0): Task 'apply_reset' in module 'tb_sync_fifo' assigns a value to global variable 'rst_n'.
+            flush = 0;
+|
+halcheck: *W,TSETGV (./tb_sync_fifo.v,236|0): Task 'apply_reset' in module 'tb_sync_fifo' assigns a value to global variable 'flush'.
+            wr_en = 0;
+|
+halcheck: *W,TSETGV (./tb_sync_fifo.v,237|0): Task 'apply_reset' in module 'tb_sync_fifo' assigns a value to global variable 'wr_en'.
+            rd_en = 0;
+|
+halcheck: *W,TSETGV (./tb_sync_fifo.v,238|0): Task 'apply_reset' in module 'tb_sync_fifo' assigns a value to global variable 'rd_en'.
+            repeat (3) @(posedge clk);
+|
+halcheck: *E,TCLKED (./tb_sync_fifo.v,242|0): Posedge of signal 'clk' used in task 'apply_reset'.
+            repeat (3) @(posedge clk);
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,242|0): Task 'apply_reset' in module 'tb_sync_fifo' uses global variable 'clk'.
+            if ((count === 0) &&
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,246|0): Task 'apply_reset' in module 'tb_sync_fifo' uses global variable 'count'.
+            if ((count === 0) &&
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,246|0): Task 'apply_reset' in module 'tb_sync_fifo' uses global variable 'empty'.
+            if ((count === 0) &&
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,246|0): Task 'apply_reset' in module 'tb_sync_fifo' uses global variable 'full'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TSETGV (./tb_sync_fifo.v,250|0): Task 'apply_reset' in module 'tb_sync_fifo' assigns a value to global variable 'pass_count'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,250|0): Task 'apply_reset' in module 'tb_sync_fifo' uses global variable 'pass_count'.
+                test_count = test_count + 1;
+|
+halcheck: *W,TSETGV (./tb_sync_fifo.v,251|0): Task 'apply_reset' in module 'tb_sync_fifo' assigns a value to global variable 'test_count'.
+                test_count = test_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,251|0): Task 'apply_reset' in module 'tb_sync_fifo' uses global variable 'test_count'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TSETGV (./tb_sync_fifo.v,256|0): Task 'apply_reset' in module 'tb_sync_fifo' assigns a value to global variable 'fail_count'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,256|0): Task 'apply_reset' in module 'tb_sync_fifo' uses global variable 'fail_count'.
+                test_count = test_count + 1;
+|
+halcheck: *W,TSETGV (./tb_sync_fifo.v,257|0): Task 'apply_reset' in module 'tb_sync_fifo' assigns a value to global variable 'test_count'.
+                test_count = test_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,257|0): Task 'apply_reset' in module 'tb_sync_fifo' uses global variable 'test_count'.
+            @(negedge clk);
+|
+halcheck: *E,TCLKED (./tb_sync_fifo.v,262|0): Negedge of signal 'clk' used in task 'apply_reset'.
+            @(negedge clk);
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,262|0): Task 'apply_reset' in module 'tb_sync_fifo' uses global variable 'clk'.
+            rst_n = 1;
+|
+halcheck: *W,TSETGV (./tb_sync_fifo.v,263|0): Task 'apply_reset' in module 'tb_sync_fifo' assigns a value to global variable 'rst_n'.
+        input [8*48-1:0] test_name;
+|
+halcheck: *W,STYVAL (./tb_sync_fifo.v,271|0): Numeric value '8' used for identifier 'test_name'. Use constants to avoid portability issues.
+            flush = 1;
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,276|0): Expression '1' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+            flush = 1;
+|
+halcheck: *W,INTTOB (./tb_sync_fifo.v,276|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_sync_fifo.
+            flush = 1;
+|
+halcheck: *W,TRUNCZ (./tb_sync_fifo.v,276|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_sync_fifo.
+            #2;
+|
+halcheck: *W,EMPSTM (./tb_sync_fifo.v,279|0): Module 'tb_sync_fifo' contains an empty statement.
+            flush = 0;
+|
+halcheck: *W,IMPDTC (./tb_sync_fifo.v,283|0): Expression '0' implicitly converted to type 'unsigned' from type 'signed' in module/design-unit tb_sync_fifo.
+            flush = 0;
+|
+halcheck: *W,INTTOB (./tb_sync_fifo.v,283|0): Assigning a 0 or 1 (32 bits) to a single-bit variable in module/design-unit tb_sync_fifo.
+            flush = 0;
+|
+halcheck: *W,TRUNCZ (./tb_sync_fifo.v,283|0): Truncation in constant conversion without a loss of bits in module/design-unit tb_sync_fifo.
+            @(negedge clk);
+|
+halcheck: *E,TCLKED (./tb_sync_fifo.v,274|0): Negedge of signal 'clk' used in task 'apply_flush'.
+            @(negedge clk);
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,274|0): Task 'apply_flush' in module 'tb_sync_fifo' uses global variable 'clk'.
+            flush = 1;
+|
+halcheck: *W,TSETGV (./tb_sync_fifo.v,276|0): Task 'apply_flush' in module 'tb_sync_fifo' assigns a value to global variable 'flush'.
+            @(posedge clk);
+|
+halcheck: *E,TCLKED (./tb_sync_fifo.v,278|0): Posedge of signal 'clk' used in task 'apply_flush'.
+            @(posedge clk);
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,278|0): Task 'apply_flush' in module 'tb_sync_fifo' uses global variable 'clk'.
+            flush = 0;
+|
+halcheck: *W,TSETGV (./tb_sync_fifo.v,283|0): Task 'apply_flush' in module 'tb_sync_fifo' assigns a value to global variable 'flush'.
+            @(negedge clk);
+|
+halcheck: *E,TCLKED (./tb_sync_fifo.v,287|0): Negedge of signal 'clk' used in task 'apply_flush'.
+            @(negedge clk);
+|
+halcheck: *W,TUSEGV (./tb_sync_fifo.v,287|0): Task 'apply_flush' in module 'tb_sync_fifo' uses global variable 'clk'.
+    ) dut (
+|
+halcheck: *N,IDLENG (./tb_sync_fifo.v,70|0): Identifier name 'dut' is not of appropriate length (4 to 16 characters).
+`timescale 1ns/1ps
+|
+halcheck: *N,CDNOTE (./sync_fifo.v,7|0): The compiler directive '`timescale' is used in the RTL.
+module sync_fifo #(
+|
+halcheck: *N,PRTCNT (./sync_fifo.v,8|0): Module/Entity 'sync_fifo' contains '12' ports.
+halcheck: (./sync_fifo.v,8): Number of Input ports: 7.
+halcheck: (./sync_fifo.v,8): Number of Output ports: 5.
+    parameter integer DEPTH = 16
+|
+halcheck: *W,PRMBSE (./sync_fifo.v,10|0): Base not specified for parameter 'DEPTH'.
+    always @(posedge clk or negedge rst_n) begin
+|
+halcheck: *W,NOBLKN (./sync_fifo.v,35|0): Each block should be labeled with a meaningful name.
+                wr_ptr      <= wr_ptr + 1'b1;
+|
+halcheck: *W,POIASG (./sync_fifo.v,47|0): The result of addition operation may lead to a potential overflow in module/design-unit dut.
+halcheck: (./sync_fifo.v,47): LHS operand 'wr_ptr' is 4 bit(s), RHS operand 'wr_ptr + 1'b1' is 5 bit(s).
+halcheck: (./sync_fifo.v,47): Increase the size of LHS by 1 bit(s).
+                wr_ptr      <= wr_ptr + 1'b1;
+|
+halcheck: *W,PADMSB (./sync_fifo.v,47|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                wr_ptr      <= wr_ptr + 1'b1;
+|
+halcheck: *W,UELOPR (./sync_fifo.v,47|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit dut.
+halcheck: (./sync_fifo.v,47): LHS operand 'wr_ptr' is 4 bits, RHS operand '1'b1' is 1 bits.
+            if (do_read)
+|
+halcheck: *W,NBGEND (./sync_fifo.v,49|0): Missing begin/end statement in the 'if' block.
+                rd_ptr <= rd_ptr + 1'b1;
+|
+halcheck: *W,POIASG (./sync_fifo.v,50|0): The result of addition operation may lead to a potential overflow in module/design-unit dut.
+halcheck: (./sync_fifo.v,50): LHS operand 'rd_ptr' is 4 bit(s), RHS operand 'rd_ptr + 1'b1' is 5 bit(s).
+halcheck: (./sync_fifo.v,50): Increase the size of LHS by 1 bit(s).
+                rd_ptr <= rd_ptr + 1'b1;
+|
+halcheck: *W,PADMSB (./sync_fifo.v,50|0): Constant '1'b1' will be left-padded by 3 '0' bits.
+                rd_ptr <= rd_ptr + 1'b1;
+|
+halcheck: *W,UELOPR (./sync_fifo.v,50|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit dut.
+halcheck: (./sync_fifo.v,50): LHS operand 'rd_ptr' is 4 bits, RHS operand '1'b1' is 1 bits.
+                2'b10: fill_count <= fill_count + 1'b1;
+|
+halcheck: *W,POIASG (./sync_fifo.v,53|0): The result of addition operation may lead to a potential overflow in module/design-unit dut.
+halcheck: (./sync_fifo.v,53): LHS operand 'fill_count' is 5 bit(s), RHS operand 'fill_count + 1'b1' is 6 bit(s).
+halcheck: (./sync_fifo.v,53): Increase the size of LHS by 1 bit(s).
+                2'b10: fill_count <= fill_count + 1'b1;
+|
+halcheck: *W,PADMSB (./sync_fifo.v,53|0): Constant '1'b1' will be left-padded by 4 '0' bits.
+                2'b10: fill_count <= fill_count + 1'b1;
+|
+halcheck: *W,UELOPR (./sync_fifo.v,53|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit dut.
+halcheck: (./sync_fifo.v,53): LHS operand 'fill_count' is 5 bits, RHS operand '1'b1' is 1 bits.
+                2'b01: fill_count <= fill_count - 1'b1;
+|
+halcheck: *W,PADMSB (./sync_fifo.v,54|0): Constant '1'b1' will be left-padded by 4 '0' bits.
+                2'b01: fill_count <= fill_count - 1'b1;
+|
+halcheck: *W,UELOPR (./sync_fifo.v,54|0): Unequal length operand in bit/arithmetic operator MINUS in module/design-unit dut.
+halcheck: (./sync_fifo.v,54): LHS operand 'fill_count' is 5 bits, RHS operand '1'b1' is 1 bits.
+    assign full                = (fill_count == DEPTH);
+|
+halcheck: *W,ULCMPE (./sync_fifo.v,61|0): Unequal length operands in equality operator encountered (padding produces incorrect result) in module/design-unit dut. LHS operand is 5 bits, RHS operand is 32 bits.
+    assign empty               = (fill_count == 0);
+|
+halcheck: *W,ULCMPE (./sync_fifo.v,62|0): Unequal length operands in equality operator encountered (padding produces incorrect result) in module/design-unit dut. LHS operand is 5 bits, RHS operand is 32 bits.
+    reg [WIDTH-1:0] expected_data;
+|
+halcheck: *W,URDREG (./tb_sync_fifo.v,56|0): Local register variable 'expected_data' is not read, but is assigned at least once in module 'tb_sync_fifo'.
+    reg [WIDTH-1:0] reference_mem [0:DEPTH-1];
+|
+halcheck: *W,URAREG (./tb_sync_fifo.v,50|0): Local register variable 'reference_mem[0]' defined in module 'tb_sync_fifo' is unused (neither read nor assigned).
+    reg [WIDTH-1:0] reference_mem [0:DEPTH-1];
+|
+halcheck: *W,URAREG (./tb_sync_fifo.v,50|0): Local register variable 'reference_mem[1]' defined in module 'tb_sync_fifo' is unused (neither read nor assigned).
+    reg [WIDTH-1:0] reference_mem [0:DEPTH-1];
+|
+halcheck: *W,URAREG (./tb_sync_fifo.v,50|0): Local register variable 'reference_mem[2]' defined in module 'tb_sync_fifo' is unused (neither read nor assigned).
+    reg [WIDTH-1:0] reference_mem [0:DEPTH-1];
+|
+halcheck: *W,URAREG (./tb_sync_fifo.v,50|0): Local register variable 'reference_mem[3]' defined in module 'tb_sync_fifo' is unused (neither read nor assigned).
+    reg [WIDTH-1:0] reference_mem [0:DEPTH-1];
+|
+halcheck: *W,URAREG (./tb_sync_fifo.v,50|0): Local register variable 'reference_mem[4]' defined in module 'tb_sync_fifo' is unused (neither read nor assigned).
+    reg [WIDTH-1:0] reference_mem [0:DEPTH-1];
+|
+halcheck: *W,URAREG (./tb_sync_fifo.v,50|0): Local register variable 'reference_mem[5]' defined in module 'tb_sync_fifo' is unused (neither read nor assigned).
+    reg [WIDTH-1:0] reference_mem [0:DEPTH-1];
+|
+halcheck: *W,URAREG (./tb_sync_fifo.v,50|0): Local register variable 'reference_mem[6]' defined in module 'tb_sync_fifo' is unused (neither read nor assigned).
+    reg [WIDTH-1:0] reference_mem [0:DEPTH-1];
+|
+halcheck: *W,URAREG (./tb_sync_fifo.v,50|0): Local register variable 'reference_mem[7]' defined in module 'tb_sync_fifo' is unused (neither read nor assigned).
+    reg [WIDTH-1:0] reference_mem [0:DEPTH-1];
+|
+halcheck: *W,URAREG (./tb_sync_fifo.v,50|0): Local register variable 'reference_mem[8]' defined in module 'tb_sync_fifo' is unused (neither read nor assigned).
+    reg [WIDTH-1:0] reference_mem [0:DEPTH-1];
+|
+halcheck: *W,URAREG (./tb_sync_fifo.v,50|0): Local register variable 'reference_mem[9]' defined in module 'tb_sync_fifo' is unused (neither read nor assigned).
+    reg [WIDTH-1:0] reference_mem [0:DEPTH-1];
+|
+halcheck: *W,URAREG (./tb_sync_fifo.v,50|0): Local register variable 'reference_mem[10]' defined in module 'tb_sync_fifo' is unused (neither read nor assigned).
+    reg [WIDTH-1:0] reference_mem [0:DEPTH-1];
+|
+halcheck: *W,URAREG (./tb_sync_fifo.v,50|0): Local register variable 'reference_mem[11]' defined in module 'tb_sync_fifo' is unused (neither read nor assigned).
+    reg [WIDTH-1:0] reference_mem [0:DEPTH-1];
+|
+halcheck: *W,URAREG (./tb_sync_fifo.v,50|0): Local register variable 'reference_mem[12]' defined in module 'tb_sync_fifo' is unused (neither read nor assigned).
+    reg [WIDTH-1:0] reference_mem [0:DEPTH-1];
+|
+halcheck: *W,URAREG (./tb_sync_fifo.v,50|0): Local register variable 'reference_mem[13]' defined in module 'tb_sync_fifo' is unused (neither read nor assigned).
+    reg [WIDTH-1:0] reference_mem [0:DEPTH-1];
+|
+halcheck: *W,URAREG (./tb_sync_fifo.v,50|0): Local register variable 'reference_mem[14]' defined in module 'tb_sync_fifo' is unused (neither read nor assigned).
+    reg [WIDTH-1:0] reference_mem [0:DEPTH-1];
+|
+halcheck: *W,URAREG (./tb_sync_fifo.v,50|0): Local register variable 'reference_mem[15]' defined in module 'tb_sync_fifo' is unused (neither read nor assigned).
+module tb_sync_fifo;
+|
+halcheck: *W,MULTMS (./tb_sync_fifo.v,4|0): Multiple timescales exist in the design.
+halcheck: (./tb_sync_fifo.v,4): Module 'tb_sync_fifo' has timeunit/timeprecesion in 1ns/1fs.
+halcheck: (./sync_fifo.v,8): Module 'sync_fifo' has timeunit/timeprecesion in 1ns/1ps.
+halcheck: Total errors   = 12.
+halcheck: Total warnings = 405.
+
+  ==========================================================================
+Performing synthesizability checks 
+
+cfe64: 15.20.s086..-(): (c) Copyright 1995 - 2020 Cadence Design Systems, Inc.
+cfe64 Build : Mon Dec  7 22:53:08 IST 2020 ldvopt223
+halsynth: Loading design snapshot....
+halsynth: Traversing design hierarchy....
+    reg [WIDTH-1:0] mem [0:DEPTH-1];
+|
+halsynth: *W,VLGMEM (./sync_fifo.v,27|0): Module sync_fifo has Verilog memories. For large memories, processing may take some time.
+    always @(posedge clk or negedge rst_n) begin
+|
+halsynth: *W,FFASMX (./sync_fifo.v,35|0): In the specified always/process block, descriptions of flip-flops with and without asynchronous set/reset are mixed. Flip-flops without asynchronous set/reset are: mem[15][7:0], mem[14][7:0], mem[13][7:0], mem[12][7:0], mem[11][7:0], mem[10][7:0], mem[9][7:0], mem[8][7:0], mem[7][7:0], mem[6][7:0], mem[5][7:0], mem[4][7:0], mem[3][7:0], mem[2][7:0], mem[1][7:0], mem[0][7:0].
+    reg [WIDTH-1:0] reference_mem [0:DEPTH-1];
+|
+halsynth: *W,VLGMEM (./tb_sync_fifo.v,50|0): Module tb_sync_fifo has Verilog memories. For large memories, processing may take some time.
+    initial begin
+|
+halsynth: *W,INIUSP (./tb_sync_fifo.v,88|0): Module tb_sync_fifo has an initial block or a variable declaration assignment, which is ignored by synthesis tools.
+    initial begin
+|
+halsynth: *W,INIUSP (./tb_sync_fifo.v,294|0): Module tb_sync_fifo has an initial block or a variable declaration assignment, which is ignored by synthesis tools.
+halsynth: Total errors   = 0.
+halsynth: Total warnings = 5.
+
+  ==========================================================================
+Performing structural checks 
+
+halstruct(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+visadev(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+    wire [PTR_W:0] count;
+|
+halstruct: *W,DFDRVS (./tb_sync_fifo.v,31|0): Drivers of sub-parts of vector 'count' are not of same type.
+halstruct: (./tb_sync_fifo.v,70): Instance output.
+halstruct: (./tb_sync_fifo.v,70): count[4:1] : Wire.
+    ) dut (
+|
+halstruct: *N,INFNOT (./tb_sync_fifo.v,70|0): Ignoring wire 'count[0]' with no fanout to module/design-unit outputs or child instances.
+    ) dut (
+|
+halstruct: *N,INFNOT (./tb_sync_fifo.v,70|0): Ignoring wire 'count[4:1]' with no fanout to module/design-unit outputs or child instances.
+module sync_fifo #(
+|
+halstruct: *W,SYNASN (./sync_fifo.v,8|0): The module/design-unit 'sync_fifo' contains synchronous as well as asynchronous logic.
+halstruct: (./sync_fifo.v,64): One instance/occurence of asynchronous logic at 'tb_sync_fifo.dut.at_or_above_trigger'.
+halstruct: (./sync_fifo.v,47): One instance/occurence of synchronous logic at 'tb_sync_fifo.dut.wr_ptr'.
+    ) dut (
+|
+halstruct: *E,UNCONI (./tb_sync_fifo.v,70|0): Input port 'clk' of entity/module 'sync_fifo' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_sync_fifo.dut'.
+halstruct: (./tb_sync_fifo.v,70): 'clk' mapped to actual expression 'clk' which is undriven.
+    ) dut (
+|
+halstruct: *E,UNCONI (./tb_sync_fifo.v,70|0): Input port 'rst_n' of entity/module 'sync_fifo' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_sync_fifo.dut'.
+halstruct: (./tb_sync_fifo.v,70): 'rst_n' mapped to actual expression 'rst_n' which is undriven.
+    ) dut (
+|
+halstruct: *E,UNCONI (./tb_sync_fifo.v,70|0): Input port 'flush' of entity/module 'sync_fifo' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_sync_fifo.dut'.
+halstruct: (./tb_sync_fifo.v,70): 'flush' mapped to actual expression 'flush' which is undriven.
+    ) dut (
+|
+halstruct: *E,UNCONI (./tb_sync_fifo.v,70|0): Input port 'wr_en' of entity/module 'sync_fifo' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_sync_fifo.dut'.
+halstruct: (./tb_sync_fifo.v,70): 'wr_en' mapped to actual expression 'wr_en' which is undriven.
+    ) dut (
+|
+halstruct: *E,UNCONI (./tb_sync_fifo.v,70|0): Input port 'wr_data' of entity/module 'sync_fifo' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_sync_fifo.dut'.
+halstruct: (./tb_sync_fifo.v,70): 'wr_data[7:0]' mapped to actual expression 'wr_data' which is undriven.
+    ) dut (
+|
+halstruct: *W,UNCONO (./tb_sync_fifo.v,70|0): Port 'full' (which is being used as an output) of entity/module 'sync_fifo' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_sync_fifo.dut'.
+    ) dut (
+|
+halstruct: *E,UNCONI (./tb_sync_fifo.v,70|0): Input port 'rd_en' of entity/module 'sync_fifo' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_sync_fifo.dut'.
+halstruct: (./tb_sync_fifo.v,70): 'rd_en' mapped to actual expression 'rd_en' which is undriven.
+    ) dut (
+|
+halstruct: *W,UNCONO (./tb_sync_fifo.v,70|0): Port 'rd_data' (which is being used as an output) of entity/module 'sync_fifo' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_sync_fifo.dut'.
+    ) dut (
+|
+halstruct: *W,UNCONO (./tb_sync_fifo.v,70|0): Port 'empty' (which is being used as an output) of entity/module 'sync_fifo' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_sync_fifo.dut'.
+    ) dut (
+|
+halstruct: *E,UNCONI (./tb_sync_fifo.v,70|0): Input port 'trigger_level' of entity/module 'sync_fifo' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_sync_fifo.dut'.
+halstruct: (./tb_sync_fifo.v,70): 'trigger_level' mapped to actual expression 'trigger_level[0]' which is undriven.
+    ) dut (
+|
+halstruct: *W,UNCONO (./tb_sync_fifo.v,70|0): Port 'at_or_above_trigger' (which is being used as an output) of entity/module 'sync_fifo' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_sync_fifo.dut'.
+    ) dut (
+|
+halstruct: *W,UNCONO (./tb_sync_fifo.v,70|0): Port 'count' (which is being used as an output) of entity/module 'sync_fifo' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_sync_fifo.dut'.
+halstruct: (./tb_sync_fifo.v,70): 'count[0]' is not connected.
+    assign full                = (fill_count == DEPTH);
+|
+halstruct: *W,SYNPRT (./sync_fifo.v,61|0): Output port 'full' is assigned asynchronously.
+    assign empty               = (fill_count == 0);
+|
+halstruct: *W,SYNPRT (./sync_fifo.v,62|0): Output port 'empty' is assigned asynchronously.
+    assign at_or_above_trigger = (fill_count >= trigger_level);
+|
+halstruct: *W,SYNPRT (./sync_fifo.v,64|0): Output port 'at_or_above_trigger' is assigned asynchronously.
+                wr_ptr      <= wr_ptr + 1'b1;
+|
+halstruct: *N,FFASRT (./sync_fifo.v,47|0): Flip-flop 'wr_ptr' has an asynchronous reset 'rst_n'.
+    input  wire                   clk,
+|
+halstruct: *N,CLKINF (./sync_fifo.v,12|0): Signal 'tb_sync_fifo.dut.clk' was inferred as clock.
+halstruct: (./sync_fifo.v,12): Clock source is signal 'tb_sync_fifo.dut.clk'.
+halstruct: (./sync_fifo.v,47): Drives the flip-flop 'tb_sync_fifo.dut.wr_ptr'.
+                wr_ptr      <= wr_ptr + 1'b1;
+|
+halstruct: *W,ACNCPI (./sync_fifo.v,47|0): Asynchronous reset 'rst_n' of latch/flip-flop 'tb_sync_fifo.dut.wr_ptr' is not controllable from primary inputs.
+                wr_ptr      <= wr_ptr + 1'b1;
+|
+halstruct: *W,CLKNPI (./sync_fifo.v,47|0): Flip-flop 'tb_sync_fifo.dut.wr_ptr' has clock 'clk' which is not derived from primary input.
+halstruct: (./tb_sync_fifo.v,14): Derived from local variable 'clk'.
+                rd_ptr <= rd_ptr + 1'b1;
+|
+halstruct: *N,FFASRT (./sync_fifo.v,50|0): Flip-flop 'rd_ptr' has an asynchronous reset 'rst_n'.
+                2'b01: fill_count <= fill_count - 1'b1;
+|
+halstruct: *N,FFASRT (./sync_fifo.v,54|0): Flip-flop 'fill_count' has an asynchronous reset 'rst_n'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,FFWNSR (./sync_fifo.v,46|0): Flip-flop 'mem[15][7:0]' does not have any set or reset.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_sync_fifo.dut.rst_n' drives the data pin of flip-flop 'tb_sync_fifo.dut.mem[15][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,FFWNSR (./sync_fifo.v,46|0): Flip-flop 'mem[14][7:0]' does not have any set or reset.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_sync_fifo.dut.rst_n' drives the data pin of flip-flop 'tb_sync_fifo.dut.mem[14][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,FFWNSR (./sync_fifo.v,46|0): Flip-flop 'mem[13][7:0]' does not have any set or reset.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_sync_fifo.dut.rst_n' drives the data pin of flip-flop 'tb_sync_fifo.dut.mem[13][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,FFWNSR (./sync_fifo.v,46|0): Flip-flop 'mem[12][7:0]' does not have any set or reset.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_sync_fifo.dut.rst_n' drives the data pin of flip-flop 'tb_sync_fifo.dut.mem[12][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,FFWNSR (./sync_fifo.v,46|0): Flip-flop 'mem[11][7:0]' does not have any set or reset.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_sync_fifo.dut.rst_n' drives the data pin of flip-flop 'tb_sync_fifo.dut.mem[11][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,FFWNSR (./sync_fifo.v,46|0): Flip-flop 'mem[10][7:0]' does not have any set or reset.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_sync_fifo.dut.rst_n' drives the data pin of flip-flop 'tb_sync_fifo.dut.mem[10][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,FFWNSR (./sync_fifo.v,46|0): Flip-flop 'mem[9][7:0]' does not have any set or reset.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_sync_fifo.dut.rst_n' drives the data pin of flip-flop 'tb_sync_fifo.dut.mem[9][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,FFWNSR (./sync_fifo.v,46|0): Flip-flop 'mem[8][7:0]' does not have any set or reset.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_sync_fifo.dut.rst_n' drives the data pin of flip-flop 'tb_sync_fifo.dut.mem[8][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,FFWNSR (./sync_fifo.v,46|0): Flip-flop 'mem[7][7:0]' does not have any set or reset.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_sync_fifo.dut.rst_n' drives the data pin of flip-flop 'tb_sync_fifo.dut.mem[7][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,FFWNSR (./sync_fifo.v,46|0): Flip-flop 'mem[6][7:0]' does not have any set or reset.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_sync_fifo.dut.rst_n' drives the data pin of flip-flop 'tb_sync_fifo.dut.mem[6][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,FFWNSR (./sync_fifo.v,46|0): Flip-flop 'mem[5][7:0]' does not have any set or reset.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_sync_fifo.dut.rst_n' drives the data pin of flip-flop 'tb_sync_fifo.dut.mem[5][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,FFWNSR (./sync_fifo.v,46|0): Flip-flop 'mem[4][7:0]' does not have any set or reset.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_sync_fifo.dut.rst_n' drives the data pin of flip-flop 'tb_sync_fifo.dut.mem[4][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,FFWNSR (./sync_fifo.v,46|0): Flip-flop 'mem[3][7:0]' does not have any set or reset.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_sync_fifo.dut.rst_n' drives the data pin of flip-flop 'tb_sync_fifo.dut.mem[3][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,FFWNSR (./sync_fifo.v,46|0): Flip-flop 'mem[2][7:0]' does not have any set or reset.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_sync_fifo.dut.rst_n' drives the data pin of flip-flop 'tb_sync_fifo.dut.mem[2][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,FFWNSR (./sync_fifo.v,46|0): Flip-flop 'mem[1][7:0]' does not have any set or reset.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_sync_fifo.dut.rst_n' drives the data pin of flip-flop 'tb_sync_fifo.dut.mem[1][7:0]'.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,FFWNSR (./sync_fifo.v,46|0): Flip-flop 'mem[0][7:0]' does not have any set or reset.
+                mem[wr_ptr] <= wr_data;
+|
+halstruct: *W,RSTDAT (./sync_fifo.v,46|0): Reset signal 'tb_sync_fifo.dut.rst_n' drives the data pin of flip-flop 'tb_sync_fifo.dut.mem[0][7:0]'.
+module tb_sync_fifo;
+|
+halstruct: *N,NUMDFF (./tb_sync_fifo.v,4|0): Number of single-bit D flip-flops present in the hierarchy is 141.
+halstruct: Design facts generated in 'hal.design_facts'.
+halstruct: Total errors   = 7.
+halstruct: Total warnings = 44.
+
+  ==========================================================================
+
+Analysis summary :
+
+ Errors   : (19)
+  METAEQ (3)      TCLKED (9)      UNCONI (7)     
+
+ Warnings : (454)
+  ACNCPI (1)      BADSYS (34)     CLKNPI (1)      CONDSZ (1)     
+  DFDRVS (1)      EMPSTM (4)      FFASMX (1)      FFWNSR (16)    
+  IMPDTC (64)     IMPTYP (5)      INIUSP (2)      INTTOB (13)    
+  LRGOPR (3)      MAXLEN (7)      MULTMS (1)      MXUANS (9)     
+  NBGEND (2)      NEEDIO (1)      NEQPRM (98)     NOBLKN (3)     
+  PADMSB (4)      POIASG (3)      PRMBSE (2)      PRMVAL (2)     
+  RSTDAT (16)     SEPLIN (2)      STYVAL (3)      SYNASN (1)     
+  SYNPRT (3)      TFARGT (3)      TRUNCZ (16)     TSETGV (34)    
+  TUSEGV (59)     UEASTR (1)      UELOPR (9)      ULCMPE (4)     
+  ULRELE (1)      UNCONO (5)      URAREG (16)     URDREG (1)     
+  VLGMEM (2)     
+
+ Notes    : (12)
+  CDNOTE (2)      CLKINF (1)      FFASRT (3)      IDLENG (2)     
+  INFNOT (2)      NUMDFF (1)      PRTCNT (1)     
+
+Analysis complete.
+
+ ==========================================================================
+
+To analyze results, run following command :
+    ncbrowse -64bit -cdslib /home/ragesh/Documents/vlsid/sim/sync_fifo/cds.lib -sortby severity -sortby category -sortby tag hal.log
+

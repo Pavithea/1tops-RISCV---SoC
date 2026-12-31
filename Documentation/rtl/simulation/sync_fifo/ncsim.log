@@ -1,0 +1,35 @@
+ncsim(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+
+-------------------------------------
+Relinquished control to SimVision...
+ncsim> 
+ncsim> database -open waves -into waves.shm -default
+Created default SHM database waves
+ncsim> probe -create -shm tb_sync_fifo.at_or_above_trigger tb_sync_fifo.clk tb_sync_fifo.count tb_sync_fifo.directed_count tb_sync_fifo.empty tb_sync_fifo.expected_data tb_sync_fifo.expected_empty tb_sync_fifo.expected_full tb_sync_fifo.expected_trigger tb_sync_fifo.fail_count tb_sync_fifo.flush tb_sync_fifo.full tb_sync_fifo.i tb_sync_fifo.initial_seed tb_sync_fifo.pass_count tb_sync_fifo.random_count tb_sync_fifo.random_data tb_sync_fifo.rd_data tb_sync_fifo.rd_en tb_sync_fifo.ref_count tb_sync_fifo.ref_rd_ptr tb_sync_fifo.ref_wr_ptr tb_sync_fifo.reference_mem tb_sync_fifo.rst_n tb_sync_fifo.seed tb_sync_fifo.test_count tb_sync_fifo.trigger_level tb_sync_fifo.wr_data tb_sync_fifo.wr_en
+Created probe 1
+ncsim> run
+Using default seed: 1
+============================================================
+ SYNC FIFO UNIT VERIFICATION
+ WIDTH=8 DEPTH=16
+============================================================
+[PASS] RESET_INITIALIZATION
+------------------------------------------------------------
+Starting 100000 random FIFO transactions
+------------------------------------------------------------
+============================================================
+ SYNC_FIFO UNIT TEST SUMMARY
+============================================================
+Directed tests : 137
+Random tests   : 100000
+Total tests    : 100137
+Pass count     : 100137
+Fail count     : 0
+Initial seed   : 1
+============================================================
+[PASS] SYNC_FIFO UNIT SIGNOFF
+* TEST PASS *
+Simulation complete via $finish(1) at time 2002760 NS + 0
+./tb_sync_fifo.v:547             $finish;
+ncsim> ncsim: Memory Usage - 38.6M program + 300.1M data = 338.7M total (341.4M Peak)
+ncsim: CPU Usage - 0.4s system + 0.3s user = 0.7s total (76.1s, 0.9% cpu)
