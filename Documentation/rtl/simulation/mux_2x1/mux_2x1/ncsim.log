@@ -1,0 +1,53 @@
+ncsim(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+
+-------------------------------------
+Relinquished control to SimVision...
+ncsim> 
+ncsim> database -open waves -into waves.shm -default
+Created default SHM database waves
+ncsim> probe -create -shm tb_mux_2x1.directed_count tb_mux_2x1.expected_out tb_mux_2x1.fail_count tb_mux_2x1.i tb_mux_2x1.in_0 tb_mux_2x1.in_1 tb_mux_2x1.initial_seed tb_mux_2x1.out tb_mux_2x1.pass_count tb_mux_2x1.random_count tb_mux_2x1.random_in_0 tb_mux_2x1.random_in_1 tb_mux_2x1.random_select tb_mux_2x1.seed tb_mux_2x1.select_line tb_mux_2x1.test_count
+Created probe 1
+ncsim> run
+Using default seed: 1
+============================================================
+ RV32I 2-TO-1 MULTIPLEXER UNIT VERIFICATION
+============================================================
+[PASS]                              SELECT_IN_0 sel=0 in_0=11111111 in_1=22222222 out=11111111
+[PASS]                              SELECT_IN_1 sel=1 in_0=11111111 in_1=22222222 out=22222222
+[PASS]                           ZERO_FROM_IN_0 sel=0 in_0=00000000 in_1=ffffffff out=00000000
+[PASS]                           ONES_FROM_IN_1 sel=1 in_0=00000000 in_1=ffffffff out=ffffffff
+[PASS]                           ONES_FROM_IN_0 sel=0 in_0=ffffffff in_1=00000000 out=ffffffff
+[PASS]                           ZERO_FROM_IN_1 sel=1 in_0=ffffffff in_1=00000000 out=00000000
+[PASS]                          ALT_A_FROM_IN_0 sel=0 in_0=aaaaaaaa in_1=55555555 out=aaaaaaaa
+[PASS]                          ALT_5_FROM_IN_1 sel=1 in_0=aaaaaaaa in_1=55555555 out=55555555
+[PASS]                        EQUAL_INPUT_SEL_0 sel=0 in_0=12345678 in_1=12345678 out=12345678
+[PASS]                        EQUAL_INPUT_SEL_1 sel=1 in_0=12345678 in_1=12345678 out=12345678
+[PASS]                            LSB_FROM_IN_0 sel=0 in_0=00000001 in_1=80000000 out=00000001
+[PASS]                            MSB_FROM_IN_1 sel=1 in_0=00000001 in_1=80000000 out=80000000
+[PASS]                        MAX_POS_FROM_IN_0 sel=0 in_0=7fffffff in_1=80000000 out=7fffffff
+[PASS]                        MIN_NEG_FROM_IN_1 sel=1 in_0=7fffffff in_1=80000000 out=80000000
+[PASS]                         SELECT_X_DEFAULT sel=x expected=cafe1234 actual=cafe1234
+[PASS]                         SELECT_Z_DEFAULT sel=z expected=13579bdf actual=13579bdf
+------------------------------------------------------------
+Starting 10000 random mux_2x1 tests
+------------------------------------------------------------
+============================================================
+ MUX_2X1 UNIT TEST SUMMARY
+============================================================
+Directed tests : 16
+Random tests   : 10000
+Total tests    : 10016
+Pass count     : 10016
+Fail count     : 0
+Initial seed   : 1
+============================================================
+[PASS] MUX_2X1 UNIT SIGNOFF
+* TEST PASS *
+Simulation complete via $finish(1) at time 10016 NS + 0
+./tb_mux_2x1.v:348             $finish;
+ncsim> ^C
+ncsim> exit
+...Regained control from SimVision
+-------------------------------------
+ncsim: Memory Usage - 38.6M program + 294.0M data = 332.6M total (336.2M Peak)
+ncsim: CPU Usage - 2.5s system + 1.3s user = 3.8s total (489.2s, 0.8% cpu)
