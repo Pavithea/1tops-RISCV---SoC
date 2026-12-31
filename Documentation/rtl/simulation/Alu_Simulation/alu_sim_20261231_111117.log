@@ -1,0 +1,126 @@
+xrun(64): 22.09-s003: (c) Copyright 1995-2022 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	22.09-s003: Started on Dec 31, 2026 at 11:11:17 IST
+xrun
+	-64bit
+	csla_bec_block.v
+	rv32i_csla_bec_32_.v
+	adder_unit.v
+	alu.v
+	tb_alu.v
+	-top tb_alu
+	-access +rwc
+	-coverage all
+	-covtest alu_20261231_111117
+	-l alu_sim_20261231_111117.log
+file: csla_bec_block.v
+	module worklib.csla_bec_block:v
+		errors: 0, warnings: 0
+file: rv32i_csla_bec_32_.v
+	module worklib.rv32i_csla_bec_32_:v
+		errors: 0, warnings: 0
+file: adder_unit.v
+	module worklib.adder_unit:v
+		errors: 0, warnings: 0
+file: alu.v
+	module worklib.alu:v
+		errors: 0, warnings: 0
+file: tb_alu.v
+	module worklib.tb_alu:v
+		errors: 0, warnings: 0
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+	Top level design units:
+		tb_alu
+
+	Extracting FSMs for coverage:
+		worklib.adder_unit
+		worklib.alu
+		worklib.tb_alu
+	Total FSMs extracted = 0
+	Building instance overlay tables: .................... Done
+	Enabling instrumentation for coverage types: block expression FSM toggle functional
+xmelab: *W,COVDCL: By default expression coverage is scored only for Verilog logical operators (|| and &&) and VHDL logical operators (OR, AND, NOR, and NAND), and is scored only in condition expressions. To score coverage for other operators and for expressions in other statements, use the "set_expr_coverable_operators" and "set_expr_coverable_statements" coverage configuration file commands with suitable options at elaboration.
+	Generating native compiled code:
+		worklib.adder_unit:v <0x492a3dcf>
+			streams:   2, words:   303
+		worklib.alu:v <0x5ecbd58a>
+			streams:   2, words:  5262
+		worklib.tb_alu:v <0x22f820d8>
+			streams:   5, words: 46229
+    integer total_count;
+                      |
+xmelab: *W,COVUTA (./tb_alu.v,17|22): Toggle coverage is not supported for SystemVerilog integer, real, string, dynamic array, sparse memory and reference ports. It is also not supported for VHDL multi-dimensional array and array of record. There may also be other such objects in the design.
+    reg [31:0] values [0:63];
+                    |
+xmelab: *W,COVMDD (./tb_alu.v,28|20): Toggle coverage for bit, logic, reg, wire, enum and struct multi-dimensional static arrays and vectors is not supported by default. To enable toggle coverage for enum multi-dimensional static arrays specify 'set_toggle_scoring -sv_enum enable_mda' and for other multi-dimensional static arrays, specify 'set_toggle_scoring -sv_mda [<max_bit_base2_exponent>] [-sv_mda_of_struct]' ccf command in the coverage configuration file.
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 3       3
+		Registers:              18      18
+		Scalar wires:            1       -
+		Vectored wires:          6       -
+		Always blocks:           1       1
+		Initial blocks:          1       1
+		Cont. assignments:       3       3
+		Pseudo assignments:      3       3
+		Simulation timescale:  1fs
+	Writing initial simulation snapshot: worklib.tb_alu:v
+Loading snapshot worklib.tb_alu:v .................... Done
+xcelium> source /home/install/XCELIUM2209/tools/xcelium/files/xmsimrc
+xcelium> run
+==========================================
+          ALU VERIFICATION STARTED        
+==========================================
+Running directed and corner case tests...
+Directed testing completed.
+Running shift operation tests...
+Shift testing completed.
+Running randomized tests...
+Randomized testing completed.
+==========================================
+           OPCODE WISE RESULTS            
+==========================================
+OP=0000 | TOTAL=14096 | PASS=14096 | FAIL=0
+OP=0001 | TOTAL=14096 | PASS=14096 | FAIL=0
+OP=0010 | TOTAL=14128 | PASS=14128 | FAIL=0
+OP=0011 | TOTAL=14096 | PASS=14096 | FAIL=0
+OP=0100 | TOTAL=14096 | PASS=14096 | FAIL=0
+OP=0101 | TOTAL=14096 | PASS=14096 | FAIL=0
+OP=0110 | TOTAL=14128 | PASS=14128 | FAIL=0
+OP=0111 | TOTAL=14128 | PASS=14128 | FAIL=0
+OP=1000 | TOTAL=14096 | PASS=14096 | FAIL=0
+OP=1001 | TOTAL=14096 | PASS=14096 | FAIL=0
+OP=1010 | TOTAL=14096 | PASS=14096 | FAIL=0
+OP=1011 | TOTAL=14096 | PASS=14096 | FAIL=0
+OP=1100 | TOTAL=14096 | PASS=14096 | FAIL=0
+OP=1101 | TOTAL=14096 | PASS=14096 | FAIL=0
+OP=1110 | TOTAL=14096 | PASS=14096 | FAIL=0
+OP=1111 | TOTAL=14096 | PASS=14096 | FAIL=0
+==========================================
+         ALU VERIFICATION SUMMARY         
+==========================================
+DIRECTED TESTS   : 65536
+SHIFT TESTS      : 96
+RANDOM TESTS     : 160000
+TOTAL TEST CASES : 225632
+PASSED           : 225632
+FAILED           : 0
+PASS PERCENTAGE  : 100.00%
+FINAL RESULT     : PASS
+==========================================
+Simulation complete via $finish(1) at time 2256320 NS + 0
+./tb_alu.v:390         $finish;
+xcelium> exit
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  tb_alu(tb_alu)
+  scope    :  scope
+  testname :  alu_20261231_111117
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_248a6c82_00000000.ucm
+  data               :  ./cov_work/scope/alu_20261231_111117/icc_248a6c82_00000000.ucd
+TOOL:	xrun(64)	22.09-s003: Exiting on Dec 31, 2026 at 11:11:25 IST  (total: 00:00:08)

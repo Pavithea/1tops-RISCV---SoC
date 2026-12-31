@@ -1,0 +1,84 @@
+xrun(64): 22.09-s003: (c) Copyright 1995-2022 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	22.09-s003: Started on Dec 31, 2026 at 12:05:35 IST
+xrun
+	-64bit
+	csla_bec_block.v
+	rv32i_csla_bec_32_.v
+	adder_unit.v
+	alu.v
+	tb_alu.v
+	-top tb_alu
+	-access +rwc
+	-input alu_20261231_120535_19123_probe.tcl
+	-coverage all
+	-covtest alu_20261231_120535_19123
+	-l /home/pranav_j/Pranav_Task/01_alu/alu_20261231_120535_19123.log
+Loading snapshot worklib.tb_alu:v .................... Done
+xcelium> source /home/install/XCELIUM2209/tools/xcelium/files/xmsimrc
+xcelium> database -open waves -shm -into /home/pranav_j/Pranav_Task/01_alu/alu_20261231_120535_19123.shm -default
+Created default SHM database waves
+xcelium> probe -create -database waves tb_alu.aluop
+Created probe 1
+xcelium> probe -create -database waves tb_alu.opr_a
+Created probe 2
+xcelium> probe -create -database waves tb_alu.opr_b
+Created probe 3
+xcelium> probe -create -database waves tb_alu.expected
+Created probe 4
+xcelium> probe -create -database waves tb_alu.opr_res
+Created probe 5
+xcelium> run
+==========================================
+          ALU VERIFICATION STARTED        
+==========================================
+Running directed and corner case tests...
+Directed testing completed.
+Running shift operation tests...
+Shift testing completed.
+Running randomized tests...
+Randomized testing completed.
+==========================================
+           OPCODE WISE RESULTS            
+==========================================
+OP=0000 | TOTAL=14096 | PASS=14096 | FAIL=0
+OP=0001 | TOTAL=14096 | PASS=14096 | FAIL=0
+OP=0010 | TOTAL=14128 | PASS=14128 | FAIL=0
+OP=0011 | TOTAL=14096 | PASS=14096 | FAIL=0
+OP=0100 | TOTAL=14096 | PASS=14096 | FAIL=0
+OP=0101 | TOTAL=14096 | PASS=14096 | FAIL=0
+OP=0110 | TOTAL=14128 | PASS=14128 | FAIL=0
+OP=0111 | TOTAL=14128 | PASS=14128 | FAIL=0
+OP=1000 | TOTAL=14096 | PASS=14096 | FAIL=0
+OP=1001 | TOTAL=14096 | PASS=14096 | FAIL=0
+OP=1010 | TOTAL=14096 | PASS=14096 | FAIL=0
+OP=1011 | TOTAL=14096 | PASS=14096 | FAIL=0
+OP=1100 | TOTAL=14096 | PASS=14096 | FAIL=0
+OP=1101 | TOTAL=14096 | PASS=14096 | FAIL=0
+OP=1110 | TOTAL=14096 | PASS=14096 | FAIL=0
+OP=1111 | TOTAL=14096 | PASS=14096 | FAIL=0
+==========================================
+         ALU VERIFICATION SUMMARY         
+==========================================
+DIRECTED TESTS   : 65536
+SHIFT TESTS      : 96
+RANDOM TESTS     : 160000
+TOTAL TEST CASES : 225632
+PASSED           : 225632
+FAILED           : 0
+PASS PERCENTAGE  : 100.00%
+FINAL RESULT     : PASS
+==========================================
+Simulation complete via $finish(1) at time 2256320 NS + 0
+./tb_alu.v:390         $finish;
+xcelium> exit
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  tb_alu(tb_alu)
+  scope    :  scope
+  testname :  alu_20261231_120535_19123
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_248a6c82_00000000.ucm (reused)
+  data               :  ./cov_work/scope/alu_20261231_120535_19123/icc_248a6c82_00000000.ucd
+TOOL:	xrun(64)	22.09-s003: Exiting on Dec 31, 2026 at 12:05:42 IST  (total: 00:00:07)
