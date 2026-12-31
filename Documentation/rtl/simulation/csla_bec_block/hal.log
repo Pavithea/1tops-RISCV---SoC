@@ -1,0 +1,346 @@
+hal(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+hal: Options:   -cdslib /home/ragesh/Documents/vlsid/sim/csla_bec_block/cds.lib -logfile hal.log worklib.tb_csla_bec_block:module.
+hal: Snapshot:  worklib.tb_csla_bec_block:module.
+hal: Workspace: /home/ragesh/Documents/vlsid/sim/csla_bec_block.
+hal: Date: Thu Dec 31 15:21:37 IST 2026.
+
+hal: Running on elaborated SNAPSHOT.....
+
+  ==========================================================================
+Performing lint checks 
+
+halcheck(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+visadev(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+module tb_csla_bec_block;
+|
+halcheck: *N,IDLENG (./tb_csla_bec_block.v,3|0): Identifier name 'tb_csla_bec_block' is not of appropriate length (4 to 16 characters).
+`timescale 1ns/1fs
+|
+halcheck: *N,CDNOTE (./tb_csla_bec_block.v,1|0): The compiler directive '`timescale' is used in the RTL.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_csla_bec_block.v,128|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_csla_bec_block.v,130|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_csla_bec_block.v,133|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_csla_bec_block.v,166|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_csla_bec_block.v,168|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_csla_bec_block.v,174|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+module tb_csla_bec_block;
+|
+halcheck: *W,NEEDIO (./tb_csla_bec_block.v,3|0): Top-level module 'tb_csla_bec_block' has no inputs/outputs/inouts.
+    wire [3:0] sum;
+|
+halcheck: *W,STYVAL (./tb_csla_bec_block.v,9|0): Numeric value '3' used for identifier 'sum'. Use constants to avoid portability issues.
+    reg  [3:0] a;
+|
+halcheck: *W,STYVAL (./tb_csla_bec_block.v,5|0): Numeric value '3' used for identifier 'a'. Use constants to avoid portability issues.
+    reg  [3:0] b;
+|
+halcheck: *W,STYVAL (./tb_csla_bec_block.v,6|0): Numeric value '3' used for identifier 'b'. Use constants to avoid portability issues.
+    reg [4:0] expected_result;
+|
+halcheck: *W,STYVAL (./tb_csla_bec_block.v,20|0): Numeric value '4' used for identifier 'expected_result'. Use constants to avoid portability issues.
+    reg [4:0] actual_result;
+|
+halcheck: *W,STYVAL (./tb_csla_bec_block.v,21|0): Numeric value '4' used for identifier 'actual_result'. Use constants to avoid portability issues.
+    initial begin
+|
+halcheck: *W,NOBLKN (./tb_csla_bec_block.v,118|0): Each block should be labeled with a meaningful name.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_csla_bec_block.v,128|0): System task $display in module 'tb_csla_bec_block' is ignored.
+        $display(" CSLA_BEC_BLOCK EXHAUSTIVE UNIT VERIFICATION");
+|
+halcheck: *W,BADSYS (./tb_csla_bec_block.v,129|0): System task $display in module 'tb_csla_bec_block' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_csla_bec_block.v,130|0): System task $display in module 'tb_csla_bec_block' is ignored.
+        $display("Testing every possible a, b and cin combination");
+|
+halcheck: *W,BADSYS (./tb_csla_bec_block.v,131|0): System task $display in module 'tb_csla_bec_block' is ignored.
+        $display("Expected combinations: 16 x 16 x 2 = 512");
+|
+halcheck: *W,BADSYS (./tb_csla_bec_block.v,132|0): System task $display in module 'tb_csla_bec_block' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_csla_bec_block.v,133|0): System task $display in module 'tb_csla_bec_block' is ignored.
+                    check_addition(
+|
+halcheck: *W,TFARGT (./tb_csla_bec_block.v,145|0): Task/function call argument 1 is of wrong type (integer vs. reg).
+                    check_addition(
+|
+halcheck: *W,TFARGT (./tb_csla_bec_block.v,145|0): Task/function call argument 2 is of wrong type (integer vs. reg).
+                    check_addition(
+|
+halcheck: *W,TFARGT (./tb_csla_bec_block.v,145|0): Task/function call argument 3 is of wrong type (integer vs. reg).
+        #1;
+|
+halcheck: *W,EMPSTM (./tb_csla_bec_block.v,160|0): Module 'tb_csla_bec_block' contains an empty statement.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_csla_bec_block.v,166|0): System task $display in module 'tb_csla_bec_block' is ignored.
+        $display(" CSLA_BEC_BLOCK UNIT TEST SUMMARY");
+|
+halcheck: *W,BADSYS (./tb_csla_bec_block.v,167|0): System task $display in module 'tb_csla_bec_block' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_csla_bec_block.v,168|0): System task $display in module 'tb_csla_bec_block' is ignored.
+        $display("Verification type : EXHAUSTIVE");
+|
+halcheck: *W,BADSYS (./tb_csla_bec_block.v,169|0): System task $display in module 'tb_csla_bec_block' is ignored.
+        $display("Expected tests    : 512");
+|
+halcheck: *W,BADSYS (./tb_csla_bec_block.v,170|0): System task $display in module 'tb_csla_bec_block' is ignored.
+        $display("Total tests       : %0d", test_count);
+|
+halcheck: *W,BADSYS (./tb_csla_bec_block.v,171|0): System task $display in module 'tb_csla_bec_block' is ignored.
+        $display("Pass count        : %0d", pass_count);
+|
+halcheck: *W,BADSYS (./tb_csla_bec_block.v,172|0): System task $display in module 'tb_csla_bec_block' is ignored.
+        $display("Fail count        : %0d", fail_count);
+|
+halcheck: *W,BADSYS (./tb_csla_bec_block.v,173|0): System task $display in module 'tb_csla_bec_block' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_csla_bec_block.v,174|0): System task $display in module 'tb_csla_bec_block' is ignored.
+            $display("[PASS] CSLA_BEC_BLOCK UNIT SIGNOFF");
+|
+halcheck: *W,BADSYS (./tb_csla_bec_block.v,180|0): System task $display in module 'tb_csla_bec_block' is ignored.
+            $display("* TEST PASS *");
+|
+halcheck: *W,BADSYS (./tb_csla_bec_block.v,181|0): System task $display in module 'tb_csla_bec_block' is ignored.
+            $finish;
+|
+halcheck: *W,BADSYS (./tb_csla_bec_block.v,182|0): System task $finish in module 'tb_csla_bec_block' is ignored.
+            $display("[FAIL] CSLA_BEC_BLOCK UNIT SIGNOFF");
+|
+halcheck: *W,BADSYS (./tb_csla_bec_block.v,185|0): System task $display in module 'tb_csla_bec_block' is ignored.
+            $display("* TEST FAIL *");
+|
+halcheck: *W,BADSYS (./tb_csla_bec_block.v,186|0): System task $display in module 'tb_csla_bec_block' is ignored.
+            $finish(1);
+|
+halcheck: *W,BADSYS (./tb_csla_bec_block.v,187|0): System task $finish in module 'tb_csla_bec_block' is ignored.
+        input [3:0] test_a;
+|
+halcheck: *W,STYVAL (./tb_csla_bec_block.v,38|0): Numeric value '3' used for identifier 'test_a'. Use constants to avoid portability issues.
+        input [3:0] test_b;
+|
+halcheck: *W,STYVAL (./tb_csla_bec_block.v,39|0): Numeric value '3' used for identifier 'test_b'. Use constants to avoid portability issues.
+            #1;
+|
+halcheck: *W,EMPSTM (./tb_csla_bec_block.v,47|0): Module 'tb_csla_bec_block' contains an empty statement.
+                            + test_cin;
+|
+halcheck: *W,UELOPR (./tb_csla_bec_block.v,51|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit tb_csla_bec_block.
+halcheck: (./tb_csla_bec_block.v,51): LHS operand '{1'b0,test_a} + {1'b...' is 5 bits, RHS operand 'test_cin' is 1 bits.
+            if (actual_result === expected_result) begin
+|
+halcheck: *E,METAEQ (./tb_csla_bec_block.v,57|0): In module 'tb_csla_bec_block', the === comparison operator is not supported.
+                    $display(
+|
+halcheck: *W,BADSYS (./tb_csla_bec_block.v,77|0): System task $display in module 'tb_csla_bec_block' is ignored.
+                $display(
+|
+halcheck: *W,BADSYS (./tb_csla_bec_block.v,90|0): System task $display in module 'tb_csla_bec_block' is ignored.
+                $display(
+|
+halcheck: *W,BADSYS (./tb_csla_bec_block.v,98|0): System task $display in module 'tb_csla_bec_block' is ignored.
+                $display(
+|
+halcheck: *W,BADSYS (./tb_csla_bec_block.v,105|0): System task $display in module 'tb_csla_bec_block' is ignored.
+            a   = test_a;
+|
+halcheck: *W,TSETGV (./tb_csla_bec_block.v,43|0): Task 'check_addition' in module 'tb_csla_bec_block' assigns a value to global variable 'a'.
+            b   = test_b;
+|
+halcheck: *W,TSETGV (./tb_csla_bec_block.v,44|0): Task 'check_addition' in module 'tb_csla_bec_block' assigns a value to global variable 'b'.
+            cin = test_cin;
+|
+halcheck: *W,TSETGV (./tb_csla_bec_block.v,45|0): Task 'check_addition' in module 'tb_csla_bec_block' assigns a value to global variable 'cin'.
+            expected_result = {1'b0, test_a}
+|
+halcheck: *W,TSETGV (./tb_csla_bec_block.v,49|0): Task 'check_addition' in module 'tb_csla_bec_block' assigns a value to global variable 'expected_result'.
+            actual_result = {cout, sum};
+|
+halcheck: *W,TSETGV (./tb_csla_bec_block.v,53|0): Task 'check_addition' in module 'tb_csla_bec_block' assigns a value to global variable 'actual_result'.
+            actual_result = {cout, sum};
+|
+halcheck: *W,TUSEGV (./tb_csla_bec_block.v,53|0): Task 'check_addition' in module 'tb_csla_bec_block' uses global variable 'cout'.
+            actual_result = {cout, sum};
+|
+halcheck: *W,TUSEGV (./tb_csla_bec_block.v,53|0): Task 'check_addition' in module 'tb_csla_bec_block' uses global variable 'sum'.
+            test_count = test_count + 1;
+|
+halcheck: *W,TSETGV (./tb_csla_bec_block.v,55|0): Task 'check_addition' in module 'tb_csla_bec_block' assigns a value to global variable 'test_count'.
+            test_count = test_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_csla_bec_block.v,55|0): Task 'check_addition' in module 'tb_csla_bec_block' uses global variable 'test_count'.
+            if (actual_result === expected_result) begin
+|
+halcheck: *W,TUSEGV (./tb_csla_bec_block.v,57|0): Task 'check_addition' in module 'tb_csla_bec_block' uses global variable 'actual_result'.
+            if (actual_result === expected_result) begin
+|
+halcheck: *W,TUSEGV (./tb_csla_bec_block.v,57|0): Task 'check_addition' in module 'tb_csla_bec_block' uses global variable 'expected_result'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TSETGV (./tb_csla_bec_block.v,58|0): Task 'check_addition' in module 'tb_csla_bec_block' assigns a value to global variable 'pass_count'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_csla_bec_block.v,58|0): Task 'check_addition' in module 'tb_csla_bec_block' uses global variable 'pass_count'.
+                    $display(
+|
+halcheck: *W,TUSEGV (./tb_csla_bec_block.v,77|0): Task 'check_addition' in module 'tb_csla_bec_block' uses global variable 'expected_result'.
+                    $display(
+|
+halcheck: *W,TUSEGV (./tb_csla_bec_block.v,77|0): Task 'check_addition' in module 'tb_csla_bec_block' uses global variable 'actual_result'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TSETGV (./tb_csla_bec_block.v,88|0): Task 'check_addition' in module 'tb_csla_bec_block' assigns a value to global variable 'fail_count'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_csla_bec_block.v,88|0): Task 'check_addition' in module 'tb_csla_bec_block' uses global variable 'fail_count'.
+                $display(
+|
+halcheck: *W,TUSEGV (./tb_csla_bec_block.v,90|0): Task 'check_addition' in module 'tb_csla_bec_block' uses global variable 'test_count'.
+                $display(
+|
+halcheck: *W,TUSEGV (./tb_csla_bec_block.v,98|0): Task 'check_addition' in module 'tb_csla_bec_block' uses global variable 'expected_result'.
+                $display(
+|
+halcheck: *W,TUSEGV (./tb_csla_bec_block.v,105|0): Task 'check_addition' in module 'tb_csla_bec_block' uses global variable 'cout'.
+                $display(
+|
+halcheck: *W,TUSEGV (./tb_csla_bec_block.v,105|0): Task 'check_addition' in module 'tb_csla_bec_block' uses global variable 'sum'.
+                $display(
+|
+halcheck: *W,TUSEGV (./tb_csla_bec_block.v,105|0): Task 'check_addition' in module 'tb_csla_bec_block' uses global variable 'actual_result'.
+    csla_bec_block dut (
+|
+halcheck: *N,IDLENG (./tb_csla_bec_block.v,26|0): Identifier name 'dut' is not of appropriate length (4 to 16 characters).
+`timescale 1ns/1fs
+|
+halcheck: *N,CDNOTE (./csla_bec_block.v,1|0): The compiler directive '`timescale' is used in the RTL.
+module csla_bec_block (
+|
+halcheck: *N,PRTCNT (./csla_bec_block.v,6|0): Module/Entity 'csla_bec_block' contains '5' ports.
+halcheck: (./csla_bec_block.v,6): Number of Input ports: 3.
+halcheck: (./csla_bec_block.v,6): Number of Output ports: 2.
+    input  [3:0] a,
+|
+halcheck: *W,STYVAL (./csla_bec_block.v,7|0): Numeric value '3' used for identifier 'a'. Use constants to avoid portability issues.
+    input  [3:0] b,
+|
+halcheck: *W,STYVAL (./csla_bec_block.v,8|0): Numeric value '3' used for identifier 'b'. Use constants to avoid portability issues.
+    output [3:0] sum,
+|
+halcheck: *W,STYVAL (./csla_bec_block.v,10|0): Numeric value '3' used for identifier 'sum'. Use constants to avoid portability issues.
+    wire [3:0] sum0;
+|
+halcheck: *W,NUMSUF (./csla_bec_block.v,14|0): Identifier 'sum0' has a numeric value suffix.
+    wire [3:0] sum0;
+|
+halcheck: *W,STYVAL (./csla_bec_block.v,14|0): Numeric value '3' used for identifier 'sum0'. Use constants to avoid portability issues.
+    wire [4:0] bec;
+|
+halcheck: *W,STYVAL (./csla_bec_block.v,26|0): Numeric value '4' used for identifier 'bec'. Use constants to avoid portability issues.
+halcheck: Total errors   = 1.
+halcheck: Total warnings = 74.
+
+  ==========================================================================
+Performing synthesizability checks 
+
+cfe64: 15.20.s086..-(): (c) Copyright 1995 - 2020 Cadence Design Systems, Inc.
+cfe64 Build : Mon Dec  7 22:53:08 IST 2020 ldvopt223
+halsynth: Loading design snapshot....
+halsynth: Traversing design hierarchy....
+    initial begin
+|
+halsynth: *W,INIUSP (./tb_csla_bec_block.v,118|0): Module tb_csla_bec_block has an initial block or a variable declaration assignment, which is ignored by synthesis tools.
+halsynth: Total errors   = 0.
+halsynth: Total warnings = 1.
+
+  ==========================================================================
+Performing structural checks 
+
+halstruct(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+visadev(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+    csla_bec_block dut (
+|
+halstruct: *E,UNCONI (./tb_csla_bec_block.v,26|0): Input port 'a' of entity/module 'csla_bec_block' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_csla_bec_block.dut'.
+halstruct: (./tb_csla_bec_block.v,26): 'a[1]' mapped to actual expression 'a' which is undriven.
+halstruct: (./tb_csla_bec_block.v,26): 'a[2]' mapped to actual expression 'a' which is undriven.
+halstruct: (./tb_csla_bec_block.v,26): 'a[3]' mapped to actual expression 'a' which is undriven.
+halstruct: (./tb_csla_bec_block.v,26): 'a[0]' mapped to actual expression 'a' which is undriven.
+    csla_bec_block dut (
+|
+halstruct: *E,UNCONI (./tb_csla_bec_block.v,26|0): Input port 'b' of entity/module 'csla_bec_block' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_csla_bec_block.dut'.
+halstruct: (./tb_csla_bec_block.v,26): 'b[1]' mapped to actual expression 'b' which is undriven.
+halstruct: (./tb_csla_bec_block.v,26): 'b[2]' mapped to actual expression 'b' which is undriven.
+halstruct: (./tb_csla_bec_block.v,26): 'b[3]' mapped to actual expression 'b' which is undriven.
+halstruct: (./tb_csla_bec_block.v,26): 'b[0]' mapped to actual expression 'b' which is undriven.
+    csla_bec_block dut (
+|
+halstruct: *E,UNCONI (./tb_csla_bec_block.v,26|0): Input port 'cin' of entity/module 'csla_bec_block' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_csla_bec_block.dut'.
+halstruct: (./tb_csla_bec_block.v,26): 'cin' mapped to actual expression 'cin' which is undriven.
+    csla_bec_block dut (
+|
+halstruct: *W,UNCONO (./tb_csla_bec_block.v,26|0): Port 'sum' (which is being used as an output) of entity/module 'csla_bec_block' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_csla_bec_block.dut'.
+    csla_bec_block dut (
+|
+halstruct: *W,UNCONO (./tb_csla_bec_block.v,26|0): Port 'cout' (which is being used as an output) of entity/module 'csla_bec_block' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_csla_bec_block.dut'.
+    assign sum[0] = cin ? bec[0] : sum0[0];
+|
+halstruct: *W,SYNPRT (./csla_bec_block.v,34|0): Output port 'sum[0]' is assigned asynchronously.
+    assign sum[1] = cin ? bec[1] : sum0[1];
+|
+halstruct: *W,SYNPRT (./csla_bec_block.v,35|0): Output port 'sum[1]' is assigned asynchronously.
+    assign sum[2] = cin ? bec[2] : sum0[2];
+|
+halstruct: *W,SYNPRT (./csla_bec_block.v,36|0): Output port 'sum[2]' is assigned asynchronously.
+    assign sum[3] = cin ? bec[3] : sum0[3];
+|
+halstruct: *W,SYNPRT (./csla_bec_block.v,37|0): Output port 'sum[3]' is assigned asynchronously.
+    assign cout   = cin ? bec[4] : c4;
+|
+halstruct: *W,SYNPRT (./csla_bec_block.v,38|0): Output port 'cout' is assigned asynchronously.
+module tb_csla_bec_block;
+|
+halstruct: *N,NUMDFF (./tb_csla_bec_block.v,3|0): Number of single-bit D flip-flops present in the hierarchy is 0.
+halstruct: Design facts generated in 'hal.design_facts'.
+halstruct: Total errors   = 3.
+halstruct: Total warnings = 7.
+
+  ==========================================================================
+
+Analysis summary :
+
+ Errors   : (4)
+  METAEQ (1)      UNCONI (3)     
+
+ Warnings : (82)
+  BADSYS (25)     EMPSTM (2)      INIUSP (1)      MAXLEN (6)     
+  NEEDIO (1)      NOBLKN (1)      NUMSUF (1)      STYVAL (12)    
+  SYNPRT (5)      TFARGT (3)      TSETGV (8)      TUSEGV (14)    
+  UELOPR (1)      UNCONO (2)     
+
+ Notes    : (6)
+  CDNOTE (2)      IDLENG (2)      NUMDFF (1)      PRTCNT (1)     
+
+Analysis complete.
+
+ ==========================================================================
+
+To analyze results, run following command :
+    ncbrowse -64bit -cdslib /home/ragesh/Documents/vlsid/sim/csla_bec_block/cds.lib -sortby severity -sortby category -sortby tag hal.log
+

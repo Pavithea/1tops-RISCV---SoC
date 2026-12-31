@@ -1,0 +1,43 @@
+ncsim(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+
+-------------------------------------
+Relinquished control to SimVision...
+ncsim> 
+ncsim> database -open waves -into waves.shm -default
+Created default SHM database waves
+ncsim> probe -create -shm tb_csla_bec_block.a tb_csla_bec_block.a_index tb_csla_bec_block.actual_result tb_csla_bec_block.b tb_csla_bec_block.b_index tb_csla_bec_block.cin tb_csla_bec_block.cin_index tb_csla_bec_block.cout tb_csla_bec_block.expected_result tb_csla_bec_block.fail_count tb_csla_bec_block.pass_count tb_csla_bec_block.sum tb_csla_bec_block.test_count
+Created probe 1
+ncsim> run
+============================================================
+ CSLA_BEC_BLOCK EXHAUSTIVE UNIT VERIFICATION
+============================================================
+Testing every possible a, b and cin combination
+Expected combinations: 16 x 16 x 2 = 512
+============================================================
+[PASS] a=0 b=0 cin=0 expected=00 actual=00
+[PASS] a=0 b=0 cin=1 expected=01 actual=01
+[PASS] a=7 b=8 cin=0 expected=0f actual=0f
+[PASS] a=7 b=8 cin=1 expected=10 actual=10
+[PASS] a=a b=5 cin=0 expected=0f actual=0f
+[PASS] a=a b=5 cin=1 expected=10 actual=10
+[PASS] a=f b=f cin=0 expected=1e actual=1e
+[PASS] a=f b=f cin=1 expected=1f actual=1f
+============================================================
+ CSLA_BEC_BLOCK UNIT TEST SUMMARY
+============================================================
+Verification type : EXHAUSTIVE
+Expected tests    : 512
+Total tests       : 512
+Pass count        : 512
+Fail count        : 0
+============================================================
+[PASS] CSLA_BEC_BLOCK UNIT SIGNOFF
+* TEST PASS *
+Simulation complete via $finish(1) at time 513 NS + 0
+./tb_csla_bec_block.v:182             $finish;
+ncsim> ^C
+ncsim> exit
+...Regained control from SimVision
+-------------------------------------
+ncsim: Memory Usage - 38.6M program + 304.0M data = 342.6M total (346.2M Peak)
+ncsim: CPU Usage - 0.4s system + 0.2s user = 0.6s total (81.8s, 0.7% cpu)
