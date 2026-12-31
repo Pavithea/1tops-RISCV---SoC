@@ -1,0 +1,27 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-INPUT
+csr_reg_20261231_141738_33693_probe.tcl
+-COVTEST
+csr_reg_20261231_141738_33693
+-MESSAGES
++EMGRLOG
+/home/pranav_j/Pranav_Task/08_csr_reg/csr_reg_20261231_141738_33693.log
+-XLSTIME
+1798706858
+-XLKEEP
+-XLMODE
+./xcelium.d/run.lnx8664.22.09.d
+-RUNMODE
+-CDSLIB
+./xcelium.d/run.lnx8664.22.09.d/cds.lib
+-HDLVAR
+./xcelium.d/run.lnx8664.22.09.d/hdl.var
+-XLNAME
+xrun
+-XLVERSION
+"TOOL:	xrun(64)	22.09-s003"
+-XLNAME
+./xcelium.d/run.lnx8664.22.09.d/seceece26.sece.ac.in_33736

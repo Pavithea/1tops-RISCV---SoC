@@ -1,0 +1,19 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-64bit
+csr_reg.v
+tb_csr_reg.v
+-top
+tb_csr_reg
+-access
++rwc
+-input
+csr_reg_20261231_141738_33693_probe.tcl
+-coverage
+all
+-covtest
+csr_reg_20261231_141738_33693
+-l
+/home/pranav_j/Pranav_Task/08_csr_reg/csr_reg_20261231_141738_33693.log

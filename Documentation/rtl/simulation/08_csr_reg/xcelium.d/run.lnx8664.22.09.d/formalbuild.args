@@ -1,0 +1,11 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
++NoArgsToLog
+-64bit
+-COVERAGE
+all
+-COVTEST
+csr_reg_20261231_141738_33693
+-UPDATE

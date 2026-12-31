@@ -1,0 +1,84 @@
+xrun(64): 22.09-s003: (c) Copyright 1995-2022 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	22.09-s003: Started on Dec 31, 2026 at 14:17:38 IST
+xrun
+	-64bit
+	csr_reg.v
+	tb_csr_reg.v
+	-top tb_csr_reg
+	-access +rwc
+	-input csr_reg_20261231_141738_33693_probe.tcl
+	-coverage all
+	-covtest csr_reg_20261231_141738_33693
+	-l /home/pranav_j/Pranav_Task/08_csr_reg/csr_reg_20261231_141738_33693.log
+file: csr_reg.v
+	module worklib.csr_reg:v
+		errors: 0, warnings: 0
+file: tb_csr_reg.v
+	module worklib.tb_csr_reg:v
+		errors: 0, warnings: 0
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+	Top level design units:
+		tb_csr_reg
+
+	Extracting FSMs for coverage:
+		worklib.csr_reg
+		worklib.tb_csr_reg
+	Total FSMs extracted = 0
+	Building instance overlay tables: .................... Done
+	Enabling instrumentation for coverage types: block expression FSM toggle functional
+xmelab: *W,COVDCL: By default expression coverage is scored only for Verilog logical operators (|| and &&) and VHDL logical operators (OR, AND, NOR, and NAND), and is scored only in condition expressions. To score coverage for other operators and for expressions in other statements, use the "set_expr_coverable_operators" and "set_expr_coverable_statements" coverage configuration file commands with suitable options at elaboration.
+	Generating native compiled code:
+		worklib.csr_reg:v <0x2485e971>
+			streams:  57, words: 44463
+		worklib.tb_csr_reg:v <0x493174be>
+			streams:  26, words: 75166
+    reg [11:0] addresses [0:15];
+                       |
+xmelab: *W,COVMDD (./tb_csr_reg.v,22|23): Toggle coverage for bit, logic, reg, wire, enum and struct multi-dimensional static arrays and vectors is not supported by default. To enable toggle coverage for enum multi-dimensional static arrays specify 'set_toggle_scoring -sv_enum enable_mda' and for other multi-dimensional static arrays, specify 'set_toggle_scoring -sv_mda [<max_bit_base2_exponent>] [-sv_mda_of_struct]' ccf command in the coverage configuration file.
+    integer fd,i,j,k,seed,cycles,errors,last_cycles,last_errors;
+             |
+xmelab: *W,COVUTA (./tb_csr_reg.v,34|13): Toggle coverage is not supported for SystemVerilog integer, real, string, dynamic array, sparse memory and reference ports. It is also not supported for VHDL multi-dimensional array and array of record. There may also be other such objects in the design.
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 2       2
+		Registers:              79      79
+		Scalar wires:           28       -
+		Vectored wires:         23       -
+		Always blocks:           3       3
+		Initial blocks:          1       1
+		Cont. assignments:      20      33
+		Pseudo assignments:     15      15
+		Simulation timescale:  1fs
+	Writing initial simulation snapshot: worklib.tb_csr_reg:v
+Loading snapshot worklib.tb_csr_reg:v .................... Done
+xcelium> source /home/install/XCELIUM2209/tools/xcelium/files/xmsimrc
+xcelium> database -open waves -shm -into /home/pranav_j/Pranav_Task/08_csr_reg/csr_reg_20261231_141738_33693.shm -default
+Created default SHM database waves
+xcelium> probe -create -database waves tb_csr_reg -all -depth all
+Created probe 1
+xcelium> run
+        Directed CSR, trap and reset cycles=25 failed=0
+Reset and complete address read scan cycles=4111 failed=0
+    CSR operations and source fields cycles=4096 failed=0
+     Global enable x masks x pending cycles=896 failed=0
+  Reset/exception/IRQ/MRET conflicts cycles=56 failed=0
+       Random accesses and retention cycles=10015 failed=0
+TOTAL=19199 PASSED=19199 FAILED=0
+FINAL RESULT : PASS
+Simulation complete via $finish(1) at time 191998 NS + 0
+./tb_csr_reg.v:256         $fclose(fd); $finish;
+xcelium> exit
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  tb_csr_reg(tb_csr_reg)
+  scope    :  scope
+  testname :  csr_reg_20261231_141738_33693
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_7b838171_00000000.ucm
+  data               :  ./cov_work/scope/csr_reg_20261231_141738_33693/icc_7b838171_00000000.ucd
+TOOL:	xrun(64)	22.09-s003: Exiting on Dec 31, 2026 at 14:17:49 IST  (total: 00:00:11)

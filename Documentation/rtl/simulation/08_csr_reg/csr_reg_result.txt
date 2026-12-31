@@ -1,0 +1,8 @@
+        Directed CSR, trap and reset cycles=25 failed=0
+Reset and complete address read scan cycles=4111 failed=0
+    CSR operations and source fields cycles=4096 failed=0
+     Global enable x masks x pending cycles=896 failed=0
+  Reset/exception/IRQ/MRET conflicts cycles=56 failed=0
+       Random accesses and retention cycles=10015 failed=0
+TOTAL=19199 PASSED=19199 FAILED=0
+FINAL RESULT : PASS
