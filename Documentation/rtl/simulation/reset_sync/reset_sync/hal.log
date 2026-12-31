@@ -1,0 +1,412 @@
+hal(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+hal: Options:   -cdslib /home/ragesh/Documents/vlsid/simulation/reset_sync/cds.lib -logfile hal.log worklib.tb_reset_sync:module.
+hal: Snapshot:  worklib.tb_reset_sync:module.
+hal: Workspace: /home/ragesh/Documents/vlsid/simulation/reset_sync.
+hal: Date: Thu Dec 31 13:17:03 IST 2026.
+
+hal: Running on elaborated SNAPSHOT.....
+
+  ==========================================================================
+Performing lint checks 
+
+halcheck(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+visadev(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+`timescale 1ns/1fs
+|
+halcheck: *N,CDNOTE (./reset_sync_tb.v,2|0): The compiler directive '`timescale' is used in the RTL.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./reset_sync_tb.v,119|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./reset_sync_tb.v,121|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("------------------------------------------------------------");
+|
+halcheck: *W,MAXLEN (./reset_sync_tb.v,247|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("------------------------------------------------------------");
+|
+halcheck: *W,MAXLEN (./reset_sync_tb.v,249|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./reset_sync_tb.v,312|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./reset_sync_tb.v,314|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./reset_sync_tb.v,323|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./reset_sync_tb.v,334|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+module tb_reset_sync;
+|
+halcheck: *W,DIFFMN (./reset_sync_tb.v,11|0): Module name 'tb_reset_sync' differs from file name 'reset_sync_tb.v'.
+module tb_reset_sync;
+|
+halcheck: *W,NEEDIO (./reset_sync_tb.v,11|0): Top-level module 'tb_reset_sync' has no inputs/outputs/inouts.
+    initial begin
+|
+halcheck: *W,NOBLKN (./reset_sync_tb.v,42|0): Each block should be labeled with a meaningful name.
+        forever #5 clk = ~clk;
+|
+halcheck: *W,SEPLIN (./reset_sync_tb.v,44|0): Use a separate line for each HDL statement.
+    initial begin
+|
+halcheck: *W,NOBLKN (./reset_sync_tb.v,98|0): Each block should be labeled with a meaningful name.
+        if ($value$plusargs("SEED=%d", initial_seed))
+|
+halcheck: *W,NBGEND (./reset_sync_tb.v,112|0): Missing begin/end statement in the 'if' block.
+        if ($value$plusargs("SEED=%d", initial_seed))
+|
+halcheck: *W,CONDSZ (./reset_sync_tb.v,112|0): Expression in condition does not result in a single bit value in module/design-unit tb_reset_sync.
+        if ($value$plusargs("SEED=%d", initial_seed))
+|
+halcheck: *W,BADSYS (./reset_sync_tb.v,112|0): System task $value$plusargs in module 'tb_reset_sync' is ignored.
+            $display("Using command-line seed: %0d", initial_seed);
+|
+halcheck: *W,BADSYS (./reset_sync_tb.v,113|0): System task $display in module 'tb_reset_sync' is ignored.
+            $display("Using default seed: %0d", initial_seed);
+|
+halcheck: *W,BADSYS (./reset_sync_tb.v,115|0): System task $display in module 'tb_reset_sync' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./reset_sync_tb.v,119|0): System task $display in module 'tb_reset_sync' is ignored.
+        $display("       RESET SYNCHRONIZER UNIT VERIFICATION");
+|
+halcheck: *W,BADSYS (./reset_sync_tb.v,120|0): System task $display in module 'tb_reset_sync' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./reset_sync_tb.v,121|0): System task $display in module 'tb_reset_sync' is ignored.
+        check_reset(
+|
+halcheck: *W,NEQPRM (./reset_sync_tb.v,129|0): Size mismatch between formal 'test_name' and actual '"ASYNC_RESET_ASSERTI...' parameters of function 'check_reset'.
+halcheck: (./reset_sync_tb.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./reset_sync_tb.v,131): Actual parameter '"ASYNC_RESET_ASSERTI...' is of 168 bit(s).
+halcheck: (./reset_sync_tb.v,129): Actual parameter will be padded with 152 bit(s).
+            check_reset(
+|
+halcheck: *W,NEQPRM (./reset_sync_tb.v,140|0): Size mismatch between formal 'test_name' and actual '"RESET_HELD_ACTIVE"' parameters of function 'check_reset'.
+halcheck: (./reset_sync_tb.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./reset_sync_tb.v,142): Actual parameter '"RESET_HELD_ACTIVE"' is of 136 bit(s).
+halcheck: (./reset_sync_tb.v,140): Actual parameter will be padded with 184 bit(s).
+        check_reset(
+|
+halcheck: *W,NEQPRM (./reset_sync_tb.v,153|0): Size mismatch between formal 'test_name' and actual '"RESET_AFTER_DEASSER...' parameters of function 'check_reset'.
+halcheck: (./reset_sync_tb.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./reset_sync_tb.v,155): Actual parameter '"RESET_AFTER_DEASSER...' is of 184 bit(s).
+halcheck: (./reset_sync_tb.v,153): Actual parameter will be padded with 136 bit(s).
+        check_reset(
+|
+halcheck: *W,NEQPRM (./reset_sync_tb.v,164|0): Size mismatch between formal 'test_name' and actual '"FIRST_CLOCK_EDGE"' parameters of function 'check_reset'.
+halcheck: (./reset_sync_tb.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./reset_sync_tb.v,166): Actual parameter '"FIRST_CLOCK_EDGE"' is of 128 bit(s).
+halcheck: (./reset_sync_tb.v,164): Actual parameter will be padded with 192 bit(s).
+        check_reset(
+|
+halcheck: *W,NEQPRM (./reset_sync_tb.v,175|0): Size mismatch between formal 'test_name' and actual '"SECOND_CLOCK_EDGE"' parameters of function 'check_reset'.
+halcheck: (./reset_sync_tb.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./reset_sync_tb.v,177): Actual parameter '"SECOND_CLOCK_EDGE"' is of 136 bit(s).
+halcheck: (./reset_sync_tb.v,175): Actual parameter will be padded with 184 bit(s).
+            check_reset(
+|
+halcheck: *W,NEQPRM (./reset_sync_tb.v,187|0): Size mismatch between formal 'test_name' and actual '"NORMAL_OPERATION"' parameters of function 'check_reset'.
+halcheck: (./reset_sync_tb.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./reset_sync_tb.v,189): Actual parameter '"NORMAL_OPERATION"' is of 128 bit(s).
+halcheck: (./reset_sync_tb.v,187): Actual parameter will be padded with 192 bit(s).
+        check_reset(
+|
+halcheck: *W,NEQPRM (./reset_sync_tb.v,199|0): Size mismatch between formal 'test_name' and actual '"ASYNC_ASSERT_DURING...' parameters of function 'check_reset'.
+halcheck: (./reset_sync_tb.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./reset_sync_tb.v,201): Actual parameter '"ASYNC_ASSERT_DURING...' is of 232 bit(s).
+halcheck: (./reset_sync_tb.v,199): Actual parameter will be padded with 88 bit(s).
+            check_reset(
+|
+halcheck: *W,NEQPRM (./reset_sync_tb.v,211|0): Size mismatch between formal 'test_name' and actual '"MULTIPLE_CYCLE_RESE...' parameters of function 'check_reset'.
+halcheck: (./reset_sync_tb.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./reset_sync_tb.v,213): Actual parameter '"MULTIPLE_CYCLE_RESE...' is of 160 bit(s).
+halcheck: (./reset_sync_tb.v,211): Actual parameter will be padded with 160 bit(s).
+        check_reset(
+|
+halcheck: *W,NEQPRM (./reset_sync_tb.v,224|0): Size mismatch between formal 'test_name' and actual '"SECOND_RESET_RELEAS...' parameters of function 'check_reset'.
+halcheck: (./reset_sync_tb.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./reset_sync_tb.v,226): Actual parameter '"SECOND_RESET_RELEAS...' is of 160 bit(s).
+halcheck: (./reset_sync_tb.v,224): Actual parameter will be padded with 160 bit(s).
+        check_reset(
+|
+halcheck: *W,NEQPRM (./reset_sync_tb.v,231|0): Size mismatch between formal 'test_name' and actual '"SECOND_RELEASE_FIRS...' parameters of function 'check_reset'.
+halcheck: (./reset_sync_tb.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./reset_sync_tb.v,233): Actual parameter '"SECOND_RELEASE_FIRS...' is of 200 bit(s).
+halcheck: (./reset_sync_tb.v,231): Actual parameter will be padded with 120 bit(s).
+        check_reset(
+|
+halcheck: *W,NEQPRM (./reset_sync_tb.v,238|0): Size mismatch between formal 'test_name' and actual '"SECOND_RELEASE_SECO...' parameters of function 'check_reset'.
+halcheck: (./reset_sync_tb.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./reset_sync_tb.v,240): Actual parameter '"SECOND_RELEASE_SECO...' is of 208 bit(s).
+halcheck: (./reset_sync_tb.v,238): Actual parameter will be padded with 112 bit(s).
+        $display("------------------------------------------------------------");
+|
+halcheck: *W,BADSYS (./reset_sync_tb.v,247|0): System task $display in module 'tb_reset_sync' is ignored.
+        $display("Starting %0d randomized reset tests", random_count);
+|
+halcheck: *W,BADSYS (./reset_sync_tb.v,248|0): System task $display in module 'tb_reset_sync' is ignored.
+        $display("------------------------------------------------------------");
+|
+halcheck: *W,BADSYS (./reset_sync_tb.v,249|0): System task $display in module 'tb_reset_sync' is ignored.
+            delay_cycles = ($random(seed) & 32'h00000003);
+|
+halcheck: *W,IPUFSE (./reset_sync_tb.v,254|0): Expression '$random(seed) & 32'h3' implicitly converted to type 'signed' from type 'unsigned' in module/design-unit tb_reset_sync.
+            delay_cycles = ($random(seed) & 32'h00000003);
+|
+halcheck: *W,BADSYS (./reset_sync_tb.v,254|0): System task $random in module 'tb_reset_sync' is ignored.
+            check_reset(
+|
+halcheck: *W,NEQPRM (./reset_sync_tb.v,263|0): Size mismatch between formal 'test_name' and actual '"RANDOM_ASYNC_ASSERT...' parameters of function 'check_reset'.
+halcheck: (./reset_sync_tb.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./reset_sync_tb.v,265): Actual parameter '"RANDOM_ASYNC_ASSERT...' is of 176 bit(s).
+halcheck: (./reset_sync_tb.v,263): Actual parameter will be padded with 144 bit(s).
+            delay_cycles = (($random(seed) & 32'h00000003) + 1);
+|
+halcheck: *W,IPUFSE (./reset_sync_tb.v,269|0): Expression '($random(seed) & 32'h3) + 1' implicitly converted to type 'signed' from type 'unsigned' in module/design-unit tb_reset_sync.
+            delay_cycles = (($random(seed) & 32'h00000003) + 1);
+|
+halcheck: *W,BADSYS (./reset_sync_tb.v,269|0): System task $random in module 'tb_reset_sync' is ignored.
+                check_reset(
+|
+halcheck: *W,NEQPRM (./reset_sync_tb.v,274|0): Size mismatch between formal 'test_name' and actual '"RANDOM_RESET_HOLD"' parameters of function 'check_reset'.
+halcheck: (./reset_sync_tb.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./reset_sync_tb.v,276): Actual parameter '"RANDOM_RESET_HOLD"' is of 136 bit(s).
+halcheck: (./reset_sync_tb.v,274): Actual parameter will be padded with 184 bit(s).
+            check_reset(
+|
+halcheck: *W,NEQPRM (./reset_sync_tb.v,284|0): Size mismatch between formal 'test_name' and actual '"RANDOM_RESET_RELEAS...' parameters of function 'check_reset'.
+halcheck: (./reset_sync_tb.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./reset_sync_tb.v,286): Actual parameter '"RANDOM_RESET_RELEAS...' is of 160 bit(s).
+halcheck: (./reset_sync_tb.v,284): Actual parameter will be padded with 160 bit(s).
+            check_reset(
+|
+halcheck: *W,NEQPRM (./reset_sync_tb.v,292|0): Size mismatch between formal 'test_name' and actual '"RANDOM_FIRST_CLOCK"' parameters of function 'check_reset'.
+halcheck: (./reset_sync_tb.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./reset_sync_tb.v,294): Actual parameter '"RANDOM_FIRST_CLOCK"' is of 144 bit(s).
+halcheck: (./reset_sync_tb.v,292): Actual parameter will be padded with 176 bit(s).
+            check_reset(
+|
+halcheck: *W,NEQPRM (./reset_sync_tb.v,300|0): Size mismatch between formal 'test_name' and actual '"RANDOM_SECOND_CLOCK...' parameters of function 'check_reset'.
+halcheck: (./reset_sync_tb.v,52): Formal parameter 'test_name' is of 320 bit(s).
+halcheck: (./reset_sync_tb.v,302): Actual parameter '"RANDOM_SECOND_CLOCK...' is of 152 bit(s).
+halcheck: (./reset_sync_tb.v,300): Actual parameter will be padded with 168 bit(s).
+        $display("");
+|
+halcheck: *W,BADSYS (./reset_sync_tb.v,311|0): System task $display in module 'tb_reset_sync' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./reset_sync_tb.v,312|0): System task $display in module 'tb_reset_sync' is ignored.
+        $display("          RESET_SYNC UNIT TEST SUMMARY");
+|
+halcheck: *W,BADSYS (./reset_sync_tb.v,313|0): System task $display in module 'tb_reset_sync' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./reset_sync_tb.v,314|0): System task $display in module 'tb_reset_sync' is ignored.
+        $display("Directed tests : %0d", directed_count);
+|
+halcheck: *W,BADSYS (./reset_sync_tb.v,316|0): System task $display in module 'tb_reset_sync' is ignored.
+        $display("Random cycles  : %0d", random_count);
+|
+halcheck: *W,BADSYS (./reset_sync_tb.v,317|0): System task $display in module 'tb_reset_sync' is ignored.
+        $display("Total checks   : %0d", test_count);
+|
+halcheck: *W,BADSYS (./reset_sync_tb.v,318|0): System task $display in module 'tb_reset_sync' is ignored.
+        $display("Pass count     : %0d", pass_count);
+|
+halcheck: *W,BADSYS (./reset_sync_tb.v,319|0): System task $display in module 'tb_reset_sync' is ignored.
+        $display("Fail count     : %0d", fail_count);
+|
+halcheck: *W,BADSYS (./reset_sync_tb.v,320|0): System task $display in module 'tb_reset_sync' is ignored.
+        $display("Initial seed   : %0d", initial_seed);
+|
+halcheck: *W,BADSYS (./reset_sync_tb.v,321|0): System task $display in module 'tb_reset_sync' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./reset_sync_tb.v,323|0): System task $display in module 'tb_reset_sync' is ignored.
+            $display("[PASS] RESET_SYNC UNIT SIGNOFF");
+|
+halcheck: *W,BADSYS (./reset_sync_tb.v,326|0): System task $display in module 'tb_reset_sync' is ignored.
+            $display("* TEST PASS *");
+|
+halcheck: *W,BADSYS (./reset_sync_tb.v,327|0): System task $display in module 'tb_reset_sync' is ignored.
+            $display("[FAIL] RESET_SYNC UNIT SIGNOFF");
+|
+halcheck: *W,BADSYS (./reset_sync_tb.v,330|0): System task $display in module 'tb_reset_sync' is ignored.
+            $display("* TEST FAIL *");
+|
+halcheck: *W,BADSYS (./reset_sync_tb.v,331|0): System task $display in module 'tb_reset_sync' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./reset_sync_tb.v,334|0): System task $display in module 'tb_reset_sync' is ignored.
+        $finish;
+|
+halcheck: *W,BADSYS (./reset_sync_tb.v,336|0): System task $finish in module 'tb_reset_sync' is ignored.
+        input [8*40-1:0] test_name;
+|
+halcheck: *W,STYVAL (./reset_sync_tb.v,52|0): Numeric value '8' used for identifier 'test_name'. Use constants to avoid portability issues.
+            #1;
+|
+halcheck: *W,EMPSTM (./reset_sync_tb.v,55|0): Module 'tb_reset_sync' contains an empty statement.
+            if (srst === expected_srst) begin
+|
+halcheck: *E,METAEQ (./reset_sync_tb.v,59|0): In module 'tb_reset_sync', the === comparison operator is not supported.
+                if (test_count <= directed_count) begin
+|
+halcheck: *W,LRGOPR (./reset_sync_tb.v,63|0): Arithmetic or relational operation performed on large operands in module/design-unit tb_reset_sync.
+                    $display(
+|
+halcheck: *W,BADSYS (./reset_sync_tb.v,64|0): System task $display in module 'tb_reset_sync' is ignored.
+                $display(
+|
+halcheck: *W,BADSYS (./reset_sync_tb.v,78|0): System task $display in module 'tb_reset_sync' is ignored.
+                $display(
+|
+halcheck: *W,BADSYS (./reset_sync_tb.v,84|0): System task $display in module 'tb_reset_sync' is ignored.
+            test_count = test_count + 1;
+|
+halcheck: *W,TSETGV (./reset_sync_tb.v,57|0): Task 'check_reset' in module 'tb_reset_sync' assigns a value to global variable 'test_count'.
+            test_count = test_count + 1;
+|
+halcheck: *W,TUSEGV (./reset_sync_tb.v,57|0): Task 'check_reset' in module 'tb_reset_sync' uses global variable 'test_count'.
+            if (srst === expected_srst) begin
+|
+halcheck: *W,TUSEGV (./reset_sync_tb.v,59|0): Task 'check_reset' in module 'tb_reset_sync' uses global variable 'srst'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TSETGV (./reset_sync_tb.v,61|0): Task 'check_reset' in module 'tb_reset_sync' assigns a value to global variable 'pass_count'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TUSEGV (./reset_sync_tb.v,61|0): Task 'check_reset' in module 'tb_reset_sync' uses global variable 'pass_count'.
+                if (test_count <= directed_count) begin
+|
+halcheck: *W,TUSEGV (./reset_sync_tb.v,63|0): Task 'check_reset' in module 'tb_reset_sync' uses global variable 'test_count'.
+                if (test_count <= directed_count) begin
+|
+halcheck: *W,TUSEGV (./reset_sync_tb.v,63|0): Task 'check_reset' in module 'tb_reset_sync' uses global variable 'directed_count'.
+                    $display(
+|
+halcheck: *W,TUSEGV (./reset_sync_tb.v,64|0): Task 'check_reset' in module 'tb_reset_sync' uses global variable 'arst_n'.
+                    $display(
+|
+halcheck: *W,TUSEGV (./reset_sync_tb.v,64|0): Task 'check_reset' in module 'tb_reset_sync' uses global variable 'srst'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TSETGV (./reset_sync_tb.v,76|0): Task 'check_reset' in module 'tb_reset_sync' assigns a value to global variable 'fail_count'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TUSEGV (./reset_sync_tb.v,76|0): Task 'check_reset' in module 'tb_reset_sync' uses global variable 'fail_count'.
+                $display(
+|
+halcheck: *W,TUSEGV (./reset_sync_tb.v,78|0): Task 'check_reset' in module 'tb_reset_sync' uses global variable 'test_count'.
+                $display(
+|
+halcheck: *W,TUSEGV (./reset_sync_tb.v,84|0): Task 'check_reset' in module 'tb_reset_sync' uses global variable 'arst_n'.
+                $display(
+|
+halcheck: *W,TUSEGV (./reset_sync_tb.v,84|0): Task 'check_reset' in module 'tb_reset_sync' uses global variable 'srst'.
+    reset_sync dut (
+|
+halcheck: *N,IDLENG (./reset_sync_tb.v,33|0): Identifier name 'dut' is not of appropriate length (4 to 16 characters).
+`timescale 1ns/1fs
+|
+halcheck: *N,CDNOTE (./reset_sync.v,1|0): The compiler directive '`timescale' is used in the RTL.
+module reset_sync (
+|
+halcheck: *N,PRTCNT (./reset_sync.v,10|0): Module/Entity 'reset_sync' contains '3' ports.
+halcheck: (./reset_sync.v,10): Number of Input ports: 2.
+halcheck: (./reset_sync.v,10): Number of Output ports: 1.
+    always @(posedge clk or negedge arst_n) begin
+|
+halcheck: *W,NOBLKN (./reset_sync.v,18|0): Each block should be labeled with a meaningful name.
+halcheck: Total errors   = 1.
+halcheck: Total warnings = 82.
+
+  ==========================================================================
+Performing synthesizability checks 
+
+cfe64: 15.20.s086..-(): (c) Copyright 1995 - 2020 Cadence Design Systems, Inc.
+cfe64 Build : Mon Dec  7 22:53:08 IST 2020 ldvopt223
+halsynth: Loading design snapshot....
+halsynth: Traversing design hierarchy....
+    initial begin
+|
+halsynth: *W,INIUSP (./reset_sync_tb.v,42|0): Module tb_reset_sync has an initial block or a variable declaration assignment, which is ignored by synthesis tools.
+    initial begin
+|
+halsynth: *W,INIUSP (./reset_sync_tb.v,98|0): Module tb_reset_sync has an initial block or a variable declaration assignment, which is ignored by synthesis tools.
+halsynth: Total errors   = 0.
+halsynth: Total warnings = 2.
+
+  ==========================================================================
+Performing structural checks 
+
+halstruct(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+visadev(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+    reset_sync dut (
+|
+halstruct: *E,UNCONI (./reset_sync_tb.v,33|0): Input port 'clk' of entity/module 'reset_sync' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_reset_sync.dut'.
+halstruct: (./reset_sync_tb.v,33): 'clk' mapped to actual expression 'clk' which is undriven.
+    reset_sync dut (
+|
+halstruct: *E,UNCONI (./reset_sync_tb.v,33|0): Input port 'arst_n' of entity/module 'reset_sync' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_reset_sync.dut'.
+halstruct: (./reset_sync_tb.v,33): 'arst_n' mapped to actual expression 'arst_n' which is undriven.
+    reset_sync dut (
+|
+halstruct: *W,UNCONO (./reset_sync_tb.v,33|0): Port 'srst' (which is being used as an output) of entity/module 'reset_sync' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_reset_sync.dut'.
+            sync_ff1 <= 1'b0;
+|
+halstruct: *N,FFASRT (./reset_sync.v,23|0): Flip-flop 'sync_ff1' has an asynchronous set 'arst_n'.
+            sync_ff1 <= 1'b0;
+|
+halstruct: *W,FFCSTD (./reset_sync.v,23|0): Inferred flip-flop 'sync_ff1' has a constant data input.
+    input  wire clk,
+|
+halstruct: *N,CLKINF (./reset_sync.v,11|0): Signal 'tb_reset_sync.dut.clk' was inferred as clock.
+halstruct: (./reset_sync.v,11): Clock source is signal 'tb_reset_sync.dut.clk'.
+halstruct: (./reset_sync.v,23): Drives the flip-flop 'tb_reset_sync.dut.sync_ff1'.
+            sync_ff1 <= 1'b0;
+|
+halstruct: *W,ACNCPI (./reset_sync.v,23|0): Asynchronous set 'arst_n' of latch/flip-flop 'tb_reset_sync.dut.sync_ff1' is not controllable from primary inputs.
+            sync_ff1 <= 1'b0;
+|
+halstruct: *W,CLKNPI (./reset_sync.v,23|0): Flip-flop 'tb_reset_sync.dut.sync_ff1' has clock 'clk' which is not derived from primary input.
+halstruct: (./reset_sync_tb.v,13): Derived from local variable 'clk'.
+            sync_ff2 <= sync_ff1;
+|
+halstruct: *N,FFASRT (./reset_sync.v,24|0): Flip-flop 'sync_ff2' has an asynchronous set 'arst_n'.
+module tb_reset_sync;
+|
+halstruct: *N,NUMDFF (./reset_sync_tb.v,11|0): Number of single-bit D flip-flops present in the hierarchy is 2.
+halstruct: Design facts generated in 'hal.design_facts'.
+halstruct: Total errors   = 2.
+halstruct: Total warnings = 4.
+
+  ==========================================================================
+
+Analysis summary :
+
+ Errors   : (3)
+  METAEQ (1)      UNCONI (2)     
+
+ Warnings : (88)
+  ACNCPI (1)      BADSYS (31)     CLKNPI (1)      CONDSZ (1)     
+  DIFFMN (1)      EMPSTM (1)      FFCSTD (1)      INIUSP (2)     
+  IPUFSE (2)      LRGOPR (1)      MAXLEN (8)      NBGEND (1)     
+  NEEDIO (1)      NEQPRM (16)     NOBLKN (3)      SEPLIN (1)     
+  STYVAL (1)      TSETGV (3)      TUSEGV (11)     UNCONO (1)     
+
+ Notes    : (8)
+  CDNOTE (2)      CLKINF (1)      FFASRT (2)      IDLENG (1)     
+  NUMDFF (1)      PRTCNT (1)     
+
+Analysis complete.
+
+ ==========================================================================
+
+To analyze results, run following command :
+    ncbrowse -64bit -cdslib /home/ragesh/Documents/vlsid/simulation/reset_sync/cds.lib -sortby severity -sortby category -sortby tag hal.log
+

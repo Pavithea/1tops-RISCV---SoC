@@ -1,0 +1,47 @@
+ncsim(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+
+-------------------------------------
+Relinquished control to SimVision...
+ncsim> 
+ncsim> database -open waves -into waves.shm -default
+Created default SHM database waves
+ncsim> probe -create -shm tb_reset_sync.arst_n tb_reset_sync.clk tb_reset_sync.delay_cycles tb_reset_sync.directed_count tb_reset_sync.fail_count tb_reset_sync.i tb_reset_sync.initial_seed tb_reset_sync.pass_count tb_reset_sync.random_count tb_reset_sync.seed tb_reset_sync.srst tb_reset_sync.test_count
+Created probe 1
+ncsim> run
+Using default seed: 1
+============================================================
+       RESET SYNCHRONIZER UNIT VERIFICATION
+============================================================
+[PASS]                    ASYNC_RESET_ASSERTION arst_n=0 expected=1 actual=1
+[PASS]                        RESET_HELD_ACTIVE arst_n=0 expected=1 actual=1
+[PASS]                        RESET_HELD_ACTIVE arst_n=0 expected=1 actual=1
+[PASS]                        RESET_HELD_ACTIVE arst_n=0 expected=1 actual=1
+[PASS]                  RESET_AFTER_DEASSERTION arst_n=1 expected=1 actual=1
+[PASS]                         FIRST_CLOCK_EDGE arst_n=1 expected=1 actual=1
+[PASS]                        SECOND_CLOCK_EDGE arst_n=1 expected=0 actual=0
+[PASS]                         NORMAL_OPERATION arst_n=1 expected=0 actual=0
+[PASS]                         NORMAL_OPERATION arst_n=1 expected=0 actual=0
+[PASS]                         NORMAL_OPERATION arst_n=1 expected=0 actual=0
+[PASS]            ASYNC_ASSERT_DURING_OPERATION arst_n=0 expected=1 actual=1
+[PASS]                     MULTIPLE_CYCLE_RESET arst_n=0 expected=1 actual=1
+------------------------------------------------------------
+Starting 1000 randomized reset tests
+------------------------------------------------------------
+
+============================================================
+          RESET_SYNC UNIT TEST SUMMARY
+============================================================
+Directed tests : 12
+Random cycles  : 1000
+Total checks   : 6531
+Pass count     : 6531
+Fail count     : 0
+Initial seed   : 1
+============================================================
+[PASS] RESET_SYNC UNIT SIGNOFF
+* TEST PASS *
+============================================================
+Simulation complete via $finish(1) at time 52716 NS + 0
+./reset_sync_tb.v:336         $finish;
+ncsim> ncsim: Memory Usage - 38.6M program + 294.9M data = 333.6M total (336.3M Peak)
+ncsim: CPU Usage - 5.2s system + 2.9s user = 8.1s total (1002.7s, 0.8% cpu)
