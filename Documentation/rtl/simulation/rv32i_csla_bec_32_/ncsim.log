@@ -1,0 +1,67 @@
+ncsim(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+
+-------------------------------------
+Relinquished control to SimVision...
+ncsim> 
+ncsim> database -open waves -into waves.shm -default
+Created default SHM database waves
+ncsim> probe -create -shm tb_rv32i_csla_bec_32.a tb_rv32i_csla_bec_32.actual_result tb_rv32i_csla_bec_32.b tb_rv32i_csla_bec_32.cin tb_rv32i_csla_bec_32.cout tb_rv32i_csla_bec_32.directed_count tb_rv32i_csla_bec_32.expected_result tb_rv32i_csla_bec_32.fail_count tb_rv32i_csla_bec_32.i tb_rv32i_csla_bec_32.initial_seed tb_rv32i_csla_bec_32.pass_count tb_rv32i_csla_bec_32.random_a tb_rv32i_csla_bec_32.random_b tb_rv32i_csla_bec_32.random_cin tb_rv32i_csla_bec_32.random_count tb_rv32i_csla_bec_32.seed tb_rv32i_csla_bec_32.sum tb_rv32i_csla_bec_32.test_count
+Created probe 1
+ncsim> run
+Using default seed: 1
+============================================================
+ RV32I 32-BIT CSLA-BEC ADDER UNIT VERIFICATION
+============================================================
+[PASS]                              ZERO_PLUS_ZERO_CIN0 a=00000000 b=00000000 cin=0 expected=000000000 actual=000000000
+[PASS]                              ZERO_PLUS_ZERO_CIN1 a=00000000 b=00000000 cin=1 expected=000000001 actual=000000001
+[PASS]                                     ONE_PLUS_ONE a=00000001 b=00000001 cin=0 expected=000000002 actual=000000002
+[PASS]                                ONE_PLUS_ONE_CIN1 a=00000001 b=00000001 cin=1 expected=000000003 actual=000000003
+[PASS]                                    MAX_PLUS_ZERO a=ffffffff b=00000000 cin=0 expected=0ffffffff actual=0ffffffff
+[PASS]                                     MAX_PLUS_CIN a=ffffffff b=00000000 cin=1 expected=100000000 actual=100000000
+[PASS]                                     MAX_PLUS_ONE a=ffffffff b=00000001 cin=0 expected=100000000 actual=100000000
+[PASS]                                     MAX_PLUS_MAX a=ffffffff b=ffffffff cin=0 expected=1fffffffe actual=1fffffffe
+[PASS]                                MAX_PLUS_MAX_CIN1 a=ffffffff b=ffffffff cin=1 expected=1ffffffff actual=1ffffffff
+[PASS]                                 MAX_POS_PLUS_ONE a=7fffffff b=00000001 cin=0 expected=080000000 actual=080000000
+[PASS]                             MIN_NEG_PLUS_MIN_NEG a=80000000 b=80000000 cin=0 expected=100000000 actual=100000000
+[PASS]                             MIN_NEG_PLUS_MAX_POS a=80000000 b=7fffffff cin=0 expected=0ffffffff actual=0ffffffff
+[PASS]                              BOUNDARIES_WITH_CIN a=80000000 b=7fffffff cin=1 expected=100000000 actual=100000000
+[PASS]                          ALTERNATING_COMPLEMENTS a=aaaaaaaa b=55555555 cin=0 expected=0ffffffff actual=0ffffffff
+[PASS]                             ALTERNATING_WITH_CIN a=aaaaaaaa b=55555555 cin=1 expected=100000000 actual=100000000
+[PASS]                                 ALT_A_PLUS_ALT_A a=aaaaaaaa b=aaaaaaaa cin=0 expected=155555554 actual=155555554
+[PASS]                                 ALT_5_PLUS_ALT_5 a=55555555 b=55555555 cin=0 expected=0aaaaaaaa actual=0aaaaaaaa
+[PASS]                               CARRY_BIT3_TO_BIT4 a=0000000f b=00000001 cin=0 expected=000000010 actual=000000010
+[PASS]                               CARRY_BIT7_TO_BIT8 a=000000ff b=00000001 cin=0 expected=000000100 actual=000000100
+[PASS]                             CARRY_BIT11_TO_BIT12 a=00000fff b=00000001 cin=0 expected=000001000 actual=000001000
+[PASS]                             CARRY_BIT15_TO_BIT16 a=0000ffff b=00000001 cin=0 expected=000010000 actual=000010000
+[PASS]                             CARRY_BIT19_TO_BIT20 a=000fffff b=00000001 cin=0 expected=000100000 actual=000100000
+[PASS]                             CARRY_BIT23_TO_BIT24 a=00ffffff b=00000001 cin=0 expected=001000000 actual=001000000
+[PASS]                             CARRY_BIT27_TO_BIT28 a=0fffffff b=00000001 cin=0 expected=010000000 actual=010000000
+[PASS]                              CARRY_BIT31_TO_COUT a=ffffffff b=00000001 cin=0 expected=100000000 actual=100000000
+[PASS]                              LONG_CARRY_CHAIN_16 a=0000ffff b=ffff0001 cin=0 expected=100000000 actual=100000000
+[PASS]                              LONG_CARRY_CHAIN_24 a=00ffffff b=ff000001 cin=0 expected=100000000 actual=100000000
+[PASS]                           CIN_PROPAGATES_31_BITS a=7fffffff b=00000000 cin=1 expected=080000000 actual=080000000
+[PASS]                             CIN_FULL_WIDTH_CARRY a=fffffff0 b=0000000f cin=1 expected=100000000 actual=100000000
+[PASS]                              ARBITRARY_PATTERN_1 a=12345678 b=87654321 cin=0 expected=099999999 actual=099999999
+[PASS]                              ARBITRARY_PATTERN_2 a=deadbeef b=cafebabe cin=0 expected=1a9ac79ad actual=1a9ac79ad
+[PASS]                              ARBITRARY_PATTERN_3 a=13579bdf b=2468ace0 cin=1 expected=037c048c0 actual=037c048c0
+------------------------------------------------------------
+Starting 100000 random 32-bit adder tests
+------------------------------------------------------------
+============================================================
+ RV32I_CSLA_BEC_32 UNIT TEST SUMMARY
+============================================================
+Directed tests : 32
+Random tests   : 100000
+Total tests    : 100032
+Pass count     : 100032
+Fail count     : 0
+Initial seed   : 1
+============================================================
+[PASS] RV32I_CSLA_BEC_32 UNIT SIGNOFF
+* TEST PASS *
+Simulation complete via $finish(1) at time 100033 NS + 0
+./tb_rv32i_csla_bec_32.v:375             $finish;
+ncsim> ^C
+ncsim> exit
+ncsim: Memory Usage - 38.6M program + 298.1M data = 336.7M total (340.3M Peak)
+ncsim: CPU Usage - 0.9s system + 0.8s user = 1.7s total (172.3s, 1.0% cpu)

@@ -1,0 +1,715 @@
+hal(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+hal: Options:   -cdslib /home/ragesh/Documents/vlsid/sim/rv32i_csla_bec_32_/cds.lib -logfile hal.log worklib.tb_rv32i_csla_bec_32:module.
+hal: Snapshot:  worklib.tb_rv32i_csla_bec_32:module.
+hal: Workspace: /home/ragesh/Documents/vlsid/sim/rv32i_csla_bec_32_.
+hal: Date: Thu Dec 31 15:24:48 IST 2026.
+
+hal: Running on elaborated SNAPSHOT.....
+
+  ==========================================================================
+Performing lint checks 
+
+halcheck(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+visadev(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+module tb_rv32i_csla_bec_32;
+|
+halcheck: *N,IDLENG (./tb_rv32i_csla_bec_32.v,3|0): Identifier name 'tb_rv32i_csla_bec_32' is not of appropriate length (4 to 16 characters).
+`timescale 1ns/1fs
+|
+halcheck: *N,CDNOTE (./tb_rv32i_csla_bec_32.v,1|0): The compiler directive '`timescale' is used in the RTL.
+                        "[PASS] %-28s a=%08h b=%08h cin=%b expected=%09h actual=%09h",
+|
+halcheck: *W,MAXLEN (./tb_rv32i_csla_bec_32.v,70|0): The HDL source line is 86 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_rv32i_csla_bec_32.v,138|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_rv32i_csla_bec_32.v,140|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("------------------------------------------------------------");
+|
+halcheck: *W,MAXLEN (./tb_rv32i_csla_bec_32.v,326|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("------------------------------------------------------------");
+|
+halcheck: *W,MAXLEN (./tb_rv32i_csla_bec_32.v,331|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_rv32i_csla_bec_32.v,358|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_rv32i_csla_bec_32.v,360|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_rv32i_csla_bec_32.v,367|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+module tb_rv32i_csla_bec_32;
+|
+halcheck: *W,NEEDIO (./tb_rv32i_csla_bec_32.v,3|0): Top-level module 'tb_rv32i_csla_bec_32' has no inputs/outputs/inouts.
+    wire [31:0] sum;
+|
+halcheck: *W,STYVAL (./tb_rv32i_csla_bec_32.v,9|0): Numeric value '31' used for identifier 'sum'. Use constants to avoid portability issues.
+    reg  [31:0] a;
+|
+halcheck: *W,STYVAL (./tb_rv32i_csla_bec_32.v,5|0): Numeric value '31' used for identifier 'a'. Use constants to avoid portability issues.
+    reg  [31:0] b;
+|
+halcheck: *W,STYVAL (./tb_rv32i_csla_bec_32.v,6|0): Numeric value '31' used for identifier 'b'. Use constants to avoid portability issues.
+    reg [31:0] random_a;
+|
+halcheck: *W,STYVAL (./tb_rv32i_csla_bec_32.v,22|0): Numeric value '31' used for identifier 'random_a'. Use constants to avoid portability issues.
+    reg [31:0] random_b;
+|
+halcheck: *W,STYVAL (./tb_rv32i_csla_bec_32.v,23|0): Numeric value '31' used for identifier 'random_b'. Use constants to avoid portability issues.
+    reg [32:0] expected_result;
+|
+halcheck: *W,STYVAL (./tb_rv32i_csla_bec_32.v,26|0): Numeric value '32' used for identifier 'expected_result'. Use constants to avoid portability issues.
+    reg [32:0] actual_result;
+|
+halcheck: *W,STYVAL (./tb_rv32i_csla_bec_32.v,27|0): Numeric value '32' used for identifier 'actual_result'. Use constants to avoid portability issues.
+    initial begin
+|
+halcheck: *W,NOBLKN (./tb_rv32i_csla_bec_32.v,116|0): Each block should be labeled with a meaningful name.
+        if ($value$plusargs("SEED=%d", initial_seed))
+|
+halcheck: *W,NBGEND (./tb_rv32i_csla_bec_32.v,131|0): Missing begin/end statement in the 'if' block.
+        if ($value$plusargs("SEED=%d", initial_seed))
+|
+halcheck: *W,CONDSZ (./tb_rv32i_csla_bec_32.v,131|0): Expression in condition does not result in a single bit value in module/design-unit tb_rv32i_csla_bec_32.
+        if ($value$plusargs("SEED=%d", initial_seed))
+|
+halcheck: *W,BADSYS (./tb_rv32i_csla_bec_32.v,131|0): System task $value$plusargs in module 'tb_rv32i_csla_bec_32' is ignored.
+            $display("Using command-line seed: %0d", initial_seed);
+|
+halcheck: *W,BADSYS (./tb_rv32i_csla_bec_32.v,132|0): System task $display in module 'tb_rv32i_csla_bec_32' is ignored.
+            $display("Using default seed: %0d", initial_seed);
+|
+halcheck: *W,BADSYS (./tb_rv32i_csla_bec_32.v,134|0): System task $display in module 'tb_rv32i_csla_bec_32' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_rv32i_csla_bec_32.v,138|0): System task $display in module 'tb_rv32i_csla_bec_32' is ignored.
+        $display(" RV32I 32-BIT CSLA-BEC ADDER UNIT VERIFICATION");
+|
+halcheck: *W,BADSYS (./tb_rv32i_csla_bec_32.v,139|0): System task $display in module 'tb_rv32i_csla_bec_32' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_rv32i_csla_bec_32.v,140|0): System task $display in module 'tb_rv32i_csla_bec_32' is ignored.
+        check_addition(
+|
+halcheck: *W,NEQPRM (./tb_rv32i_csla_bec_32.v,145|0): Size mismatch between formal 'test_name' and actual '"ZERO_PLUS_ZERO_CIN0...' parameters of function 'check_addition'.
+halcheck: (./tb_rv32i_csla_bec_32.v,47): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,147): Actual parameter '"ZERO_PLUS_ZERO_CIN0...' is of 152 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,145): Actual parameter will be padded with 232 bit(s).
+        check_addition(
+|
+halcheck: *W,NEQPRM (./tb_rv32i_csla_bec_32.v,150|0): Size mismatch between formal 'test_name' and actual '"ZERO_PLUS_ZERO_CIN1...' parameters of function 'check_addition'.
+halcheck: (./tb_rv32i_csla_bec_32.v,47): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,152): Actual parameter '"ZERO_PLUS_ZERO_CIN1...' is of 152 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,150): Actual parameter will be padded with 232 bit(s).
+        check_addition(
+|
+halcheck: *W,NEQPRM (./tb_rv32i_csla_bec_32.v,155|0): Size mismatch between formal 'test_name' and actual '"ONE_PLUS_ONE"' parameters of function 'check_addition'.
+halcheck: (./tb_rv32i_csla_bec_32.v,47): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,157): Actual parameter '"ONE_PLUS_ONE"' is of 96 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,155): Actual parameter will be padded with 288 bit(s).
+        check_addition(
+|
+halcheck: *W,NEQPRM (./tb_rv32i_csla_bec_32.v,160|0): Size mismatch between formal 'test_name' and actual '"ONE_PLUS_ONE_CIN1"' parameters of function 'check_addition'.
+halcheck: (./tb_rv32i_csla_bec_32.v,47): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,162): Actual parameter '"ONE_PLUS_ONE_CIN1"' is of 136 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,160): Actual parameter will be padded with 248 bit(s).
+        check_addition(
+|
+halcheck: *W,NEQPRM (./tb_rv32i_csla_bec_32.v,168|0): Size mismatch between formal 'test_name' and actual '"MAX_PLUS_ZERO"' parameters of function 'check_addition'.
+halcheck: (./tb_rv32i_csla_bec_32.v,47): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,170): Actual parameter '"MAX_PLUS_ZERO"' is of 104 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,168): Actual parameter will be padded with 280 bit(s).
+        check_addition(
+|
+halcheck: *W,NEQPRM (./tb_rv32i_csla_bec_32.v,173|0): Size mismatch between formal 'test_name' and actual '"MAX_PLUS_CIN"' parameters of function 'check_addition'.
+halcheck: (./tb_rv32i_csla_bec_32.v,47): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,175): Actual parameter '"MAX_PLUS_CIN"' is of 96 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,173): Actual parameter will be padded with 288 bit(s).
+        check_addition(
+|
+halcheck: *W,NEQPRM (./tb_rv32i_csla_bec_32.v,178|0): Size mismatch between formal 'test_name' and actual '"MAX_PLUS_ONE"' parameters of function 'check_addition'.
+halcheck: (./tb_rv32i_csla_bec_32.v,47): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,180): Actual parameter '"MAX_PLUS_ONE"' is of 96 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,178): Actual parameter will be padded with 288 bit(s).
+        check_addition(
+|
+halcheck: *W,NEQPRM (./tb_rv32i_csla_bec_32.v,183|0): Size mismatch between formal 'test_name' and actual '"MAX_PLUS_MAX"' parameters of function 'check_addition'.
+halcheck: (./tb_rv32i_csla_bec_32.v,47): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,185): Actual parameter '"MAX_PLUS_MAX"' is of 96 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,183): Actual parameter will be padded with 288 bit(s).
+        check_addition(
+|
+halcheck: *W,NEQPRM (./tb_rv32i_csla_bec_32.v,188|0): Size mismatch between formal 'test_name' and actual '"MAX_PLUS_MAX_CIN1"' parameters of function 'check_addition'.
+halcheck: (./tb_rv32i_csla_bec_32.v,47): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,190): Actual parameter '"MAX_PLUS_MAX_CIN1"' is of 136 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,188): Actual parameter will be padded with 248 bit(s).
+        check_addition(
+|
+halcheck: *W,NEQPRM (./tb_rv32i_csla_bec_32.v,196|0): Size mismatch between formal 'test_name' and actual '"MAX_POS_PLUS_ONE"' parameters of function 'check_addition'.
+halcheck: (./tb_rv32i_csla_bec_32.v,47): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,198): Actual parameter '"MAX_POS_PLUS_ONE"' is of 128 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,196): Actual parameter will be padded with 256 bit(s).
+        check_addition(
+|
+halcheck: *W,NEQPRM (./tb_rv32i_csla_bec_32.v,201|0): Size mismatch between formal 'test_name' and actual '"MIN_NEG_PLUS_MIN_NE...' parameters of function 'check_addition'.
+halcheck: (./tb_rv32i_csla_bec_32.v,47): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,203): Actual parameter '"MIN_NEG_PLUS_MIN_NE...' is of 160 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,201): Actual parameter will be padded with 224 bit(s).
+        check_addition(
+|
+halcheck: *W,NEQPRM (./tb_rv32i_csla_bec_32.v,206|0): Size mismatch between formal 'test_name' and actual '"MIN_NEG_PLUS_MAX_PO...' parameters of function 'check_addition'.
+halcheck: (./tb_rv32i_csla_bec_32.v,47): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,208): Actual parameter '"MIN_NEG_PLUS_MAX_PO...' is of 160 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,206): Actual parameter will be padded with 224 bit(s).
+        check_addition(
+|
+halcheck: *W,NEQPRM (./tb_rv32i_csla_bec_32.v,211|0): Size mismatch between formal 'test_name' and actual '"BOUNDARIES_WITH_CIN...' parameters of function 'check_addition'.
+halcheck: (./tb_rv32i_csla_bec_32.v,47): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,213): Actual parameter '"BOUNDARIES_WITH_CIN...' is of 152 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,211): Actual parameter will be padded with 232 bit(s).
+        check_addition(
+|
+halcheck: *W,NEQPRM (./tb_rv32i_csla_bec_32.v,219|0): Size mismatch between formal 'test_name' and actual '"ALTERNATING_COMPLEM...' parameters of function 'check_addition'.
+halcheck: (./tb_rv32i_csla_bec_32.v,47): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,221): Actual parameter '"ALTERNATING_COMPLEM...' is of 184 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,219): Actual parameter will be padded with 200 bit(s).
+        check_addition(
+|
+halcheck: *W,NEQPRM (./tb_rv32i_csla_bec_32.v,224|0): Size mismatch between formal 'test_name' and actual '"ALTERNATING_WITH_CI...' parameters of function 'check_addition'.
+halcheck: (./tb_rv32i_csla_bec_32.v,47): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,226): Actual parameter '"ALTERNATING_WITH_CI...' is of 160 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,224): Actual parameter will be padded with 224 bit(s).
+        check_addition(
+|
+halcheck: *W,NEQPRM (./tb_rv32i_csla_bec_32.v,229|0): Size mismatch between formal 'test_name' and actual '"ALT_A_PLUS_ALT_A"' parameters of function 'check_addition'.
+halcheck: (./tb_rv32i_csla_bec_32.v,47): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,231): Actual parameter '"ALT_A_PLUS_ALT_A"' is of 128 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,229): Actual parameter will be padded with 256 bit(s).
+        check_addition(
+|
+halcheck: *W,NEQPRM (./tb_rv32i_csla_bec_32.v,234|0): Size mismatch between formal 'test_name' and actual '"ALT_5_PLUS_ALT_5"' parameters of function 'check_addition'.
+halcheck: (./tb_rv32i_csla_bec_32.v,47): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,236): Actual parameter '"ALT_5_PLUS_ALT_5"' is of 128 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,234): Actual parameter will be padded with 256 bit(s).
+        check_addition(
+|
+halcheck: *W,NEQPRM (./tb_rv32i_csla_bec_32.v,242|0): Size mismatch between formal 'test_name' and actual '"CARRY_BIT3_TO_BIT4"' parameters of function 'check_addition'.
+halcheck: (./tb_rv32i_csla_bec_32.v,47): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,244): Actual parameter '"CARRY_BIT3_TO_BIT4"' is of 144 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,242): Actual parameter will be padded with 240 bit(s).
+        check_addition(
+|
+halcheck: *W,NEQPRM (./tb_rv32i_csla_bec_32.v,247|0): Size mismatch between formal 'test_name' and actual '"CARRY_BIT7_TO_BIT8"' parameters of function 'check_addition'.
+halcheck: (./tb_rv32i_csla_bec_32.v,47): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,249): Actual parameter '"CARRY_BIT7_TO_BIT8"' is of 144 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,247): Actual parameter will be padded with 240 bit(s).
+        check_addition(
+|
+halcheck: *W,NEQPRM (./tb_rv32i_csla_bec_32.v,252|0): Size mismatch between formal 'test_name' and actual '"CARRY_BIT11_TO_BIT1...' parameters of function 'check_addition'.
+halcheck: (./tb_rv32i_csla_bec_32.v,47): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,254): Actual parameter '"CARRY_BIT11_TO_BIT1...' is of 160 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,252): Actual parameter will be padded with 224 bit(s).
+        check_addition(
+|
+halcheck: *W,NEQPRM (./tb_rv32i_csla_bec_32.v,257|0): Size mismatch between formal 'test_name' and actual '"CARRY_BIT15_TO_BIT1...' parameters of function 'check_addition'.
+halcheck: (./tb_rv32i_csla_bec_32.v,47): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,259): Actual parameter '"CARRY_BIT15_TO_BIT1...' is of 160 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,257): Actual parameter will be padded with 224 bit(s).
+        check_addition(
+|
+halcheck: *W,NEQPRM (./tb_rv32i_csla_bec_32.v,262|0): Size mismatch between formal 'test_name' and actual '"CARRY_BIT19_TO_BIT2...' parameters of function 'check_addition'.
+halcheck: (./tb_rv32i_csla_bec_32.v,47): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,264): Actual parameter '"CARRY_BIT19_TO_BIT2...' is of 160 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,262): Actual parameter will be padded with 224 bit(s).
+        check_addition(
+|
+halcheck: *W,NEQPRM (./tb_rv32i_csla_bec_32.v,267|0): Size mismatch between formal 'test_name' and actual '"CARRY_BIT23_TO_BIT2...' parameters of function 'check_addition'.
+halcheck: (./tb_rv32i_csla_bec_32.v,47): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,269): Actual parameter '"CARRY_BIT23_TO_BIT2...' is of 160 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,267): Actual parameter will be padded with 224 bit(s).
+        check_addition(
+|
+halcheck: *W,NEQPRM (./tb_rv32i_csla_bec_32.v,272|0): Size mismatch between formal 'test_name' and actual '"CARRY_BIT27_TO_BIT2...' parameters of function 'check_addition'.
+halcheck: (./tb_rv32i_csla_bec_32.v,47): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,274): Actual parameter '"CARRY_BIT27_TO_BIT2...' is of 160 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,272): Actual parameter will be padded with 224 bit(s).
+        check_addition(
+|
+halcheck: *W,NEQPRM (./tb_rv32i_csla_bec_32.v,277|0): Size mismatch between formal 'test_name' and actual '"CARRY_BIT31_TO_COUT...' parameters of function 'check_addition'.
+halcheck: (./tb_rv32i_csla_bec_32.v,47): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,279): Actual parameter '"CARRY_BIT31_TO_COUT...' is of 152 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,277): Actual parameter will be padded with 232 bit(s).
+        check_addition(
+|
+halcheck: *W,NEQPRM (./tb_rv32i_csla_bec_32.v,285|0): Size mismatch between formal 'test_name' and actual '"LONG_CARRY_CHAIN_16...' parameters of function 'check_addition'.
+halcheck: (./tb_rv32i_csla_bec_32.v,47): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,287): Actual parameter '"LONG_CARRY_CHAIN_16...' is of 152 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,285): Actual parameter will be padded with 232 bit(s).
+        check_addition(
+|
+halcheck: *W,NEQPRM (./tb_rv32i_csla_bec_32.v,290|0): Size mismatch between formal 'test_name' and actual '"LONG_CARRY_CHAIN_24...' parameters of function 'check_addition'.
+halcheck: (./tb_rv32i_csla_bec_32.v,47): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,292): Actual parameter '"LONG_CARRY_CHAIN_24...' is of 152 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,290): Actual parameter will be padded with 232 bit(s).
+        check_addition(
+|
+halcheck: *W,NEQPRM (./tb_rv32i_csla_bec_32.v,295|0): Size mismatch between formal 'test_name' and actual '"CIN_PROPAGATES_31_B...' parameters of function 'check_addition'.
+halcheck: (./tb_rv32i_csla_bec_32.v,47): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,297): Actual parameter '"CIN_PROPAGATES_31_B...' is of 176 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,295): Actual parameter will be padded with 208 bit(s).
+        check_addition(
+|
+halcheck: *W,NEQPRM (./tb_rv32i_csla_bec_32.v,300|0): Size mismatch between formal 'test_name' and actual '"CIN_FULL_WIDTH_CARR...' parameters of function 'check_addition'.
+halcheck: (./tb_rv32i_csla_bec_32.v,47): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,302): Actual parameter '"CIN_FULL_WIDTH_CARR...' is of 160 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,300): Actual parameter will be padded with 224 bit(s).
+        check_addition(
+|
+halcheck: *W,NEQPRM (./tb_rv32i_csla_bec_32.v,308|0): Size mismatch between formal 'test_name' and actual '"ARBITRARY_PATTERN_1...' parameters of function 'check_addition'.
+halcheck: (./tb_rv32i_csla_bec_32.v,47): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,310): Actual parameter '"ARBITRARY_PATTERN_1...' is of 152 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,308): Actual parameter will be padded with 232 bit(s).
+        check_addition(
+|
+halcheck: *W,NEQPRM (./tb_rv32i_csla_bec_32.v,313|0): Size mismatch between formal 'test_name' and actual '"ARBITRARY_PATTERN_2...' parameters of function 'check_addition'.
+halcheck: (./tb_rv32i_csla_bec_32.v,47): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,315): Actual parameter '"ARBITRARY_PATTERN_2...' is of 152 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,313): Actual parameter will be padded with 232 bit(s).
+        check_addition(
+|
+halcheck: *W,NEQPRM (./tb_rv32i_csla_bec_32.v,318|0): Size mismatch between formal 'test_name' and actual '"ARBITRARY_PATTERN_3...' parameters of function 'check_addition'.
+halcheck: (./tb_rv32i_csla_bec_32.v,47): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,320): Actual parameter '"ARBITRARY_PATTERN_3...' is of 152 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,318): Actual parameter will be padded with 232 bit(s).
+        $display("------------------------------------------------------------");
+|
+halcheck: *W,BADSYS (./tb_rv32i_csla_bec_32.v,326|0): System task $display in module 'tb_rv32i_csla_bec_32' is ignored.
+        $display(
+|
+halcheck: *W,BADSYS (./tb_rv32i_csla_bec_32.v,327|0): System task $display in module 'tb_rv32i_csla_bec_32' is ignored.
+        $display("------------------------------------------------------------");
+|
+halcheck: *W,BADSYS (./tb_rv32i_csla_bec_32.v,331|0): System task $display in module 'tb_rv32i_csla_bec_32' is ignored.
+            random_a   = $random(seed);
+|
+halcheck: *W,BADSYS (./tb_rv32i_csla_bec_32.v,334|0): System task $random in module 'tb_rv32i_csla_bec_32' is ignored.
+            random_b   = $random(seed);
+|
+halcheck: *W,BADSYS (./tb_rv32i_csla_bec_32.v,335|0): System task $random in module 'tb_rv32i_csla_bec_32' is ignored.
+            random_cin = $random(seed);
+|
+halcheck: *W,UEASTR (./tb_rv32i_csla_bec_32.v,336|0): Unequal length operands in assignment in module/design-unit tb_rv32i_csla_bec_32. Length of RHS is greater than LHS.
+halcheck: (./tb_rv32i_csla_bec_32.v,336): LHS 'random_cin' (unsigned) - 1 bit(s), RHS '$random(seed)' (unsigned) - 32 bit(s). 31 most significant bit(s) will be lost.
+            random_cin = $random(seed);
+|
+halcheck: *W,BADSYS (./tb_rv32i_csla_bec_32.v,336|0): System task $random in module 'tb_rv32i_csla_bec_32' is ignored.
+            check_addition(
+|
+halcheck: *W,NEQPRM (./tb_rv32i_csla_bec_32.v,338|0): Size mismatch between formal 'test_name' and actual '"RANDOM"' parameters of function 'check_addition'.
+halcheck: (./tb_rv32i_csla_bec_32.v,47): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,342): Actual parameter '"RANDOM"' is of 48 bit(s).
+halcheck: (./tb_rv32i_csla_bec_32.v,338): Actual parameter will be padded with 336 bit(s).
+        #1;
+|
+halcheck: *W,EMPSTM (./tb_rv32i_csla_bec_32.v,354|0): Module 'tb_rv32i_csla_bec_32' contains an empty statement.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_rv32i_csla_bec_32.v,358|0): System task $display in module 'tb_rv32i_csla_bec_32' is ignored.
+        $display(" RV32I_CSLA_BEC_32 UNIT TEST SUMMARY");
+|
+halcheck: *W,BADSYS (./tb_rv32i_csla_bec_32.v,359|0): System task $display in module 'tb_rv32i_csla_bec_32' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_rv32i_csla_bec_32.v,360|0): System task $display in module 'tb_rv32i_csla_bec_32' is ignored.
+        $display("Directed tests : %0d", directed_count);
+|
+halcheck: *W,BADSYS (./tb_rv32i_csla_bec_32.v,361|0): System task $display in module 'tb_rv32i_csla_bec_32' is ignored.
+        $display("Random tests   : %0d", random_count);
+|
+halcheck: *W,BADSYS (./tb_rv32i_csla_bec_32.v,362|0): System task $display in module 'tb_rv32i_csla_bec_32' is ignored.
+        $display("Total tests    : %0d", test_count);
+|
+halcheck: *W,BADSYS (./tb_rv32i_csla_bec_32.v,363|0): System task $display in module 'tb_rv32i_csla_bec_32' is ignored.
+        $display("Pass count     : %0d", pass_count);
+|
+halcheck: *W,BADSYS (./tb_rv32i_csla_bec_32.v,364|0): System task $display in module 'tb_rv32i_csla_bec_32' is ignored.
+        $display("Fail count     : %0d", fail_count);
+|
+halcheck: *W,BADSYS (./tb_rv32i_csla_bec_32.v,365|0): System task $display in module 'tb_rv32i_csla_bec_32' is ignored.
+        $display("Initial seed   : %0d", initial_seed);
+|
+halcheck: *W,BADSYS (./tb_rv32i_csla_bec_32.v,366|0): System task $display in module 'tb_rv32i_csla_bec_32' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_rv32i_csla_bec_32.v,367|0): System task $display in module 'tb_rv32i_csla_bec_32' is ignored.
+            $display("[PASS] RV32I_CSLA_BEC_32 UNIT SIGNOFF");
+|
+halcheck: *W,BADSYS (./tb_rv32i_csla_bec_32.v,373|0): System task $display in module 'tb_rv32i_csla_bec_32' is ignored.
+            $display("* TEST PASS *");
+|
+halcheck: *W,BADSYS (./tb_rv32i_csla_bec_32.v,374|0): System task $display in module 'tb_rv32i_csla_bec_32' is ignored.
+            $finish;
+|
+halcheck: *W,BADSYS (./tb_rv32i_csla_bec_32.v,375|0): System task $finish in module 'tb_rv32i_csla_bec_32' is ignored.
+            $display("[FAIL] RV32I_CSLA_BEC_32 UNIT SIGNOFF");
+|
+halcheck: *W,BADSYS (./tb_rv32i_csla_bec_32.v,378|0): System task $display in module 'tb_rv32i_csla_bec_32' is ignored.
+            $display("* TEST FAIL *");
+|
+halcheck: *W,BADSYS (./tb_rv32i_csla_bec_32.v,379|0): System task $display in module 'tb_rv32i_csla_bec_32' is ignored.
+            $finish(1);
+|
+halcheck: *W,BADSYS (./tb_rv32i_csla_bec_32.v,380|0): System task $finish in module 'tb_rv32i_csla_bec_32' is ignored.
+        input [31:0] test_a;
+|
+halcheck: *W,STYVAL (./tb_rv32i_csla_bec_32.v,44|0): Numeric value '31' used for identifier 'test_a'. Use constants to avoid portability issues.
+        input [31:0] test_b;
+|
+halcheck: *W,STYVAL (./tb_rv32i_csla_bec_32.v,45|0): Numeric value '31' used for identifier 'test_b'. Use constants to avoid portability issues.
+        input [8*48-1:0] test_name;
+|
+halcheck: *W,STYVAL (./tb_rv32i_csla_bec_32.v,47|0): Numeric value '8' used for identifier 'test_name'. Use constants to avoid portability issues.
+            #1;
+|
+halcheck: *W,EMPSTM (./tb_rv32i_csla_bec_32.v,54|0): Module 'tb_rv32i_csla_bec_32' contains an empty statement.
+                {1'b0, test_a} +
+|
+halcheck: *W,LRGOPR (./tb_rv32i_csla_bec_32.v,57|0): Arithmetic or relational operation performed on large operands in module/design-unit tb_rv32i_csla_bec_32.
+                {1'b0, test_b} +
+|
+halcheck: *W,LRGOPR (./tb_rv32i_csla_bec_32.v,58|0): Arithmetic or relational operation performed on large operands in module/design-unit tb_rv32i_csla_bec_32.
+                {1'b0, test_b} +
+|
+halcheck: *W,UELOPR (./tb_rv32i_csla_bec_32.v,58|0): Unequal length operand in bit/arithmetic operator PLUS in module/design-unit tb_rv32i_csla_bec_32.
+halcheck: (./tb_rv32i_csla_bec_32.v,58): LHS operand '{1'b0,test_a} + {1'b...' is 33 bits, RHS operand 'test_cin' is 1 bits.
+            if (actual_result === expected_result) begin
+|
+halcheck: *W,LRGOPR (./tb_rv32i_csla_bec_32.v,65|0): Arithmetic or relational operation performed on large operands in module/design-unit tb_rv32i_csla_bec_32.
+            if (actual_result === expected_result) begin
+|
+halcheck: *E,METAEQ (./tb_rv32i_csla_bec_32.v,65|0): In module 'tb_rv32i_csla_bec_32', the === comparison operator is not supported.
+                if (test_count <= directed_count) begin
+|
+halcheck: *W,LRGOPR (./tb_rv32i_csla_bec_32.v,68|0): Arithmetic or relational operation performed on large operands in module/design-unit tb_rv32i_csla_bec_32.
+                    $display(
+|
+halcheck: *W,BADSYS (./tb_rv32i_csla_bec_32.v,69|0): System task $display in module 'tb_rv32i_csla_bec_32' is ignored.
+                $display(
+|
+halcheck: *W,BADSYS (./tb_rv32i_csla_bec_32.v,83|0): System task $display in module 'tb_rv32i_csla_bec_32' is ignored.
+                $display(
+|
+halcheck: *W,BADSYS (./tb_rv32i_csla_bec_32.v,89|0): System task $display in module 'tb_rv32i_csla_bec_32' is ignored.
+                $display(
+|
+halcheck: *W,BADSYS (./tb_rv32i_csla_bec_32.v,96|0): System task $display in module 'tb_rv32i_csla_bec_32' is ignored.
+                $display(
+|
+halcheck: *W,BADSYS (./tb_rv32i_csla_bec_32.v,103|0): System task $display in module 'tb_rv32i_csla_bec_32' is ignored.
+            a   = test_a;
+|
+halcheck: *W,TSETGV (./tb_rv32i_csla_bec_32.v,50|0): Task 'check_addition' in module 'tb_rv32i_csla_bec_32' assigns a value to global variable 'a'.
+            b   = test_b;
+|
+halcheck: *W,TSETGV (./tb_rv32i_csla_bec_32.v,51|0): Task 'check_addition' in module 'tb_rv32i_csla_bec_32' assigns a value to global variable 'b'.
+            cin = test_cin;
+|
+halcheck: *W,TSETGV (./tb_rv32i_csla_bec_32.v,52|0): Task 'check_addition' in module 'tb_rv32i_csla_bec_32' assigns a value to global variable 'cin'.
+            expected_result =
+|
+halcheck: *W,TSETGV (./tb_rv32i_csla_bec_32.v,56|0): Task 'check_addition' in module 'tb_rv32i_csla_bec_32' assigns a value to global variable 'expected_result'.
+            actual_result = {cout, sum};
+|
+halcheck: *W,TSETGV (./tb_rv32i_csla_bec_32.v,61|0): Task 'check_addition' in module 'tb_rv32i_csla_bec_32' assigns a value to global variable 'actual_result'.
+            actual_result = {cout, sum};
+|
+halcheck: *W,TUSEGV (./tb_rv32i_csla_bec_32.v,61|0): Task 'check_addition' in module 'tb_rv32i_csla_bec_32' uses global variable 'cout'.
+            actual_result = {cout, sum};
+|
+halcheck: *W,TUSEGV (./tb_rv32i_csla_bec_32.v,61|0): Task 'check_addition' in module 'tb_rv32i_csla_bec_32' uses global variable 'sum'.
+            test_count = test_count + 1;
+|
+halcheck: *W,TSETGV (./tb_rv32i_csla_bec_32.v,63|0): Task 'check_addition' in module 'tb_rv32i_csla_bec_32' assigns a value to global variable 'test_count'.
+            test_count = test_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_rv32i_csla_bec_32.v,63|0): Task 'check_addition' in module 'tb_rv32i_csla_bec_32' uses global variable 'test_count'.
+            if (actual_result === expected_result) begin
+|
+halcheck: *W,TUSEGV (./tb_rv32i_csla_bec_32.v,65|0): Task 'check_addition' in module 'tb_rv32i_csla_bec_32' uses global variable 'actual_result'.
+            if (actual_result === expected_result) begin
+|
+halcheck: *W,TUSEGV (./tb_rv32i_csla_bec_32.v,65|0): Task 'check_addition' in module 'tb_rv32i_csla_bec_32' uses global variable 'expected_result'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TSETGV (./tb_rv32i_csla_bec_32.v,66|0): Task 'check_addition' in module 'tb_rv32i_csla_bec_32' assigns a value to global variable 'pass_count'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_rv32i_csla_bec_32.v,66|0): Task 'check_addition' in module 'tb_rv32i_csla_bec_32' uses global variable 'pass_count'.
+                if (test_count <= directed_count) begin
+|
+halcheck: *W,TUSEGV (./tb_rv32i_csla_bec_32.v,68|0): Task 'check_addition' in module 'tb_rv32i_csla_bec_32' uses global variable 'test_count'.
+                if (test_count <= directed_count) begin
+|
+halcheck: *W,TUSEGV (./tb_rv32i_csla_bec_32.v,68|0): Task 'check_addition' in module 'tb_rv32i_csla_bec_32' uses global variable 'directed_count'.
+                    $display(
+|
+halcheck: *W,TUSEGV (./tb_rv32i_csla_bec_32.v,69|0): Task 'check_addition' in module 'tb_rv32i_csla_bec_32' uses global variable 'expected_result'.
+                    $display(
+|
+halcheck: *W,TUSEGV (./tb_rv32i_csla_bec_32.v,69|0): Task 'check_addition' in module 'tb_rv32i_csla_bec_32' uses global variable 'actual_result'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TSETGV (./tb_rv32i_csla_bec_32.v,81|0): Task 'check_addition' in module 'tb_rv32i_csla_bec_32' assigns a value to global variable 'fail_count'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_rv32i_csla_bec_32.v,81|0): Task 'check_addition' in module 'tb_rv32i_csla_bec_32' uses global variable 'fail_count'.
+                $display(
+|
+halcheck: *W,TUSEGV (./tb_rv32i_csla_bec_32.v,83|0): Task 'check_addition' in module 'tb_rv32i_csla_bec_32' uses global variable 'test_count'.
+                $display(
+|
+halcheck: *W,TUSEGV (./tb_rv32i_csla_bec_32.v,96|0): Task 'check_addition' in module 'tb_rv32i_csla_bec_32' uses global variable 'expected_result'.
+                $display(
+|
+halcheck: *W,TUSEGV (./tb_rv32i_csla_bec_32.v,103|0): Task 'check_addition' in module 'tb_rv32i_csla_bec_32' uses global variable 'cout'.
+                $display(
+|
+halcheck: *W,TUSEGV (./tb_rv32i_csla_bec_32.v,103|0): Task 'check_addition' in module 'tb_rv32i_csla_bec_32' uses global variable 'sum'.
+                $display(
+|
+halcheck: *W,TUSEGV (./tb_rv32i_csla_bec_32.v,103|0): Task 'check_addition' in module 'tb_rv32i_csla_bec_32' uses global variable 'actual_result'.
+    rv32i_csla_bec_32_ dut (
+|
+halcheck: *N,IDLENG (./tb_rv32i_csla_bec_32.v,32|0): Identifier name 'dut' is not of appropriate length (4 to 16 characters).
+module rv32i_csla_bec_32_ (
+|
+halcheck: *N,IDLENG (./rv32i_csla_bec_32_.v,6|0): Identifier name 'rv32i_csla_bec_32_' is not of appropriate length (4 to 16 characters).
+`timescale 1ns/1fs
+|
+halcheck: *N,CDNOTE (./rv32i_csla_bec_32_.v,1|0): The compiler directive '`timescale' is used in the RTL.
+module rv32i_csla_bec_32_ (
+|
+halcheck: *N,PRTCNT (./rv32i_csla_bec_32_.v,6|0): Module/Entity 'rv32i_csla_bec_32_' contains '5' ports.
+halcheck: (./rv32i_csla_bec_32_.v,6): Number of Input ports: 3.
+halcheck: (./rv32i_csla_bec_32_.v,6): Number of Output ports: 2.
+    csla_bec_block blk1(a[7:4]  , b[7:4]  , c1, s1, c2);
+|
+halcheck: *W,CBYNAM (./rv32i_csla_bec_32_.v,30|0): Port connections for instance 'blk1' of module 'csla_bec_block' should be made by name rather than by positional ordered list.
+    csla_bec_block blk2(a[11:8] , b[11:8] , c2, s2, c3);
+|
+halcheck: *W,CBYNAM (./rv32i_csla_bec_32_.v,31|0): Port connections for instance 'blk2' of module 'csla_bec_block' should be made by name rather than by positional ordered list.
+    csla_bec_block blk3(a[15:12], b[15:12], c3, s3, c4);
+|
+halcheck: *W,CBYNAM (./rv32i_csla_bec_32_.v,32|0): Port connections for instance 'blk3' of module 'csla_bec_block' should be made by name rather than by positional ordered list.
+    csla_bec_block blk4(a[19:16], b[19:16], c4, s4, c5);
+|
+halcheck: *W,CBYNAM (./rv32i_csla_bec_32_.v,33|0): Port connections for instance 'blk4' of module 'csla_bec_block' should be made by name rather than by positional ordered list.
+    csla_bec_block blk5(a[23:20], b[23:20], c5, s5, c6);
+|
+halcheck: *W,CBYNAM (./rv32i_csla_bec_32_.v,34|0): Port connections for instance 'blk5' of module 'csla_bec_block' should be made by name rather than by positional ordered list.
+    csla_bec_block blk6(a[27:24], b[27:24], c6, s6, c7);
+|
+halcheck: *W,CBYNAM (./rv32i_csla_bec_32_.v,35|0): Port connections for instance 'blk6' of module 'csla_bec_block' should be made by name rather than by positional ordered list.
+    csla_bec_block blk7(a[31:28], b[31:28], c7, s7, c8);
+|
+halcheck: *W,CBYNAM (./rv32i_csla_bec_32_.v,36|0): Port connections for instance 'blk7' of module 'csla_bec_block' should be made by name rather than by positional ordered list.
+    input  [31:0] a,
+|
+halcheck: *W,STYVAL (./rv32i_csla_bec_32_.v,7|0): Numeric value '31' used for identifier 'a'. Use constants to avoid portability issues.
+    input  [31:0] b,
+|
+halcheck: *W,STYVAL (./rv32i_csla_bec_32_.v,8|0): Numeric value '31' used for identifier 'b'. Use constants to avoid portability issues.
+    output [31:0] sum,
+|
+halcheck: *W,STYVAL (./rv32i_csla_bec_32_.v,10|0): Numeric value '31' used for identifier 'sum'. Use constants to avoid portability issues.
+    wire [3:0] s0;
+|
+halcheck: *W,NUMSUF (./rv32i_csla_bec_32_.v,14|0): Identifier 's0' has a numeric value suffix.
+    wire [3:0] s0;
+|
+halcheck: *W,STYVAL (./rv32i_csla_bec_32_.v,14|0): Numeric value '3' used for identifier 's0'. Use constants to avoid portability issues.
+    wire [3:0] s1,s2,s3,s4,s5,s6,s7;
+|
+halcheck: *W,NUMSUF (./rv32i_csla_bec_32_.v,28|0): Identifier 's1' has a numeric value suffix.
+    wire [3:0] s1,s2,s3,s4,s5,s6,s7;
+|
+halcheck: *W,STYVAL (./rv32i_csla_bec_32_.v,28|0): Numeric value '3' used for identifier 's1'. Use constants to avoid portability issues.
+    wire [3:0] s1,s2,s3,s4,s5,s6,s7;
+|
+halcheck: *W,NUMSUF (./rv32i_csla_bec_32_.v,28|0): Identifier 's2' has a numeric value suffix.
+    wire [3:0] s1,s2,s3,s4,s5,s6,s7;
+|
+halcheck: *W,NUMSUF (./rv32i_csla_bec_32_.v,28|0): Identifier 's3' has a numeric value suffix.
+    wire [3:0] s1,s2,s3,s4,s5,s6,s7;
+|
+halcheck: *W,NUMSUF (./rv32i_csla_bec_32_.v,28|0): Identifier 's4' has a numeric value suffix.
+    wire [3:0] s1,s2,s3,s4,s5,s6,s7;
+|
+halcheck: *W,NUMSUF (./rv32i_csla_bec_32_.v,28|0): Identifier 's5' has a numeric value suffix.
+    wire [3:0] s1,s2,s3,s4,s5,s6,s7;
+|
+halcheck: *W,NUMSUF (./rv32i_csla_bec_32_.v,28|0): Identifier 's6' has a numeric value suffix.
+    wire [3:0] s1,s2,s3,s4,s5,s6,s7;
+|
+halcheck: *W,NUMSUF (./rv32i_csla_bec_32_.v,28|0): Identifier 's7' has a numeric value suffix.
+`timescale 1ns/1fs
+|
+halcheck: *N,CDNOTE (./csla_bec_block.v,1|0): The compiler directive '`timescale' is used in the RTL.
+module csla_bec_block (
+|
+halcheck: *N,PRTCNT (./csla_bec_block.v,6|0): Module/Entity 'csla_bec_block' contains '5' ports.
+halcheck: (./csla_bec_block.v,6): Number of Input ports: 3.
+halcheck: (./csla_bec_block.v,6): Number of Output ports: 2.
+    input  [3:0] a,
+|
+halcheck: *W,STYVAL (./csla_bec_block.v,7|0): Numeric value '3' used for identifier 'a'. Use constants to avoid portability issues.
+    input  [3:0] b,
+|
+halcheck: *W,STYVAL (./csla_bec_block.v,8|0): Numeric value '3' used for identifier 'b'. Use constants to avoid portability issues.
+    output [3:0] sum,
+|
+halcheck: *W,STYVAL (./csla_bec_block.v,10|0): Numeric value '3' used for identifier 'sum'. Use constants to avoid portability issues.
+    wire [3:0] sum0;
+|
+halcheck: *W,NUMSUF (./csla_bec_block.v,14|0): Identifier 'sum0' has a numeric value suffix.
+    wire [3:0] sum0;
+|
+halcheck: *W,STYVAL (./csla_bec_block.v,14|0): Numeric value '3' used for identifier 'sum0'. Use constants to avoid portability issues.
+    wire [4:0] bec;
+|
+halcheck: *W,STYVAL (./csla_bec_block.v,26|0): Numeric value '4' used for identifier 'bec'. Use constants to avoid portability issues.
+halcheck: Total errors   = 1.
+halcheck: Total warnings = 146.
+
+  ==========================================================================
+Performing synthesizability checks 
+
+cfe64: 15.20.s086..-(): (c) Copyright 1995 - 2020 Cadence Design Systems, Inc.
+cfe64 Build : Mon Dec  7 22:53:08 IST 2020 ldvopt223
+halsynth: Loading design snapshot....
+halsynth: Traversing design hierarchy....
+    initial begin
+|
+halsynth: *W,INIUSP (./tb_rv32i_csla_bec_32.v,116|0): Module tb_rv32i_csla_bec_32 has an initial block or a variable declaration assignment, which is ignored by synthesis tools.
+halsynth: Total errors   = 0.
+halsynth: Total warnings = 1.
+
+  ==========================================================================
+Performing structural checks 
+
+halstruct(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+visadev(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+    rv32i_csla_bec_32_ dut (
+|
+halstruct: *E,UNCONI (./tb_rv32i_csla_bec_32.v,32|0): Input port 'a' of entity/module 'rv32i_csla_bec_32_' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_rv32i_csla_bec_32.dut'.
+halstruct: (./tb_rv32i_csla_bec_32.v,32): 'a[27:24]' mapped to actual expression 'a' which is undriven.
+halstruct: (./tb_rv32i_csla_bec_32.v,32): 'a[23:20]' mapped to actual expression 'a' which is undriven.
+halstruct: (./tb_rv32i_csla_bec_32.v,32): 'a[19:16]' mapped to actual expression 'a' which is undriven.
+halstruct: (./tb_rv32i_csla_bec_32.v,32): 'a[15:12]' mapped to actual expression 'a' which is undriven.
+halstruct: (./tb_rv32i_csla_bec_32.v,32): 'a[11:8]' mapped to actual expression 'a' which is undriven.
+halstruct: (./tb_rv32i_csla_bec_32.v,32): 'a[7:4]' mapped to actual expression 'a' which is undriven.
+halstruct: (./tb_rv32i_csla_bec_32.v,32): 'a[0]' mapped to actual expression 'a' which is undriven.
+halstruct: (./tb_rv32i_csla_bec_32.v,32): 'a[1]' mapped to actual expression 'a' which is undriven.
+halstruct: (./tb_rv32i_csla_bec_32.v,32): 'a[2]' mapped to actual expression 'a' which is undriven.
+halstruct: (./tb_rv32i_csla_bec_32.v,32): 'a[3]' mapped to actual expression 'a' which is undriven.
+halstruct: (./tb_rv32i_csla_bec_32.v,32): 'a[31:28]' mapped to actual expression 'a' which is undriven.
+    rv32i_csla_bec_32_ dut (
+|
+halstruct: *E,UNCONI (./tb_rv32i_csla_bec_32.v,32|0): Input port 'b' of entity/module 'rv32i_csla_bec_32_' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_rv32i_csla_bec_32.dut'.
+halstruct: (./tb_rv32i_csla_bec_32.v,32): 'b[27:24]' mapped to actual expression 'b' which is undriven.
+halstruct: (./tb_rv32i_csla_bec_32.v,32): 'b[23:20]' mapped to actual expression 'b' which is undriven.
+halstruct: (./tb_rv32i_csla_bec_32.v,32): 'b[19:16]' mapped to actual expression 'b' which is undriven.
+halstruct: (./tb_rv32i_csla_bec_32.v,32): 'b[15:12]' mapped to actual expression 'b' which is undriven.
+halstruct: (./tb_rv32i_csla_bec_32.v,32): 'b[11:8]' mapped to actual expression 'b' which is undriven.
+halstruct: (./tb_rv32i_csla_bec_32.v,32): 'b[7:4]' mapped to actual expression 'b' which is undriven.
+halstruct: (./tb_rv32i_csla_bec_32.v,32): 'b[0]' mapped to actual expression 'b' which is undriven.
+halstruct: (./tb_rv32i_csla_bec_32.v,32): 'b[1]' mapped to actual expression 'b' which is undriven.
+halstruct: (./tb_rv32i_csla_bec_32.v,32): 'b[2]' mapped to actual expression 'b' which is undriven.
+halstruct: (./tb_rv32i_csla_bec_32.v,32): 'b[3]' mapped to actual expression 'b' which is undriven.
+halstruct: (./tb_rv32i_csla_bec_32.v,32): 'b[31:28]' mapped to actual expression 'b' which is undriven.
+    rv32i_csla_bec_32_ dut (
+|
+halstruct: *E,UNCONI (./tb_rv32i_csla_bec_32.v,32|0): Input port 'cin' of entity/module 'rv32i_csla_bec_32_' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_rv32i_csla_bec_32.dut'.
+halstruct: (./tb_rv32i_csla_bec_32.v,32): 'cin' mapped to actual expression 'cin' which is undriven.
+    rv32i_csla_bec_32_ dut (
+|
+halstruct: *W,UNCONO (./tb_rv32i_csla_bec_32.v,32|0): Port 'sum' (which is being used as an output) of entity/module 'rv32i_csla_bec_32_' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_rv32i_csla_bec_32.dut'.
+    rv32i_csla_bec_32_ dut (
+|
+halstruct: *W,UNCONO (./tb_rv32i_csla_bec_32.v,32|0): Port 'cout' (which is being used as an output) of entity/module 'rv32i_csla_bec_32_' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_rv32i_csla_bec_32.dut'.
+    assign sum[3:0] = s0;
+|
+halstruct: *W,SYNPRT (./rv32i_csla_bec_32_.v,25|0): Output port 'sum[3:0]' is assigned asynchronously.
+    assign sum[7:4]   = s1;
+|
+halstruct: *W,SYNPRT (./rv32i_csla_bec_32_.v,38|0): Output port 'sum[7:4]' is assigned asynchronously.
+    assign sum[11:8]  = s2;
+|
+halstruct: *W,SYNPRT (./rv32i_csla_bec_32_.v,39|0): Output port 'sum[11:8]' is assigned asynchronously.
+    assign sum[15:12] = s3;
+|
+halstruct: *W,SYNPRT (./rv32i_csla_bec_32_.v,40|0): Output port 'sum[15:12]' is assigned asynchronously.
+    assign sum[19:16] = s4;
+|
+halstruct: *W,SYNPRT (./rv32i_csla_bec_32_.v,41|0): Output port 'sum[19:16]' is assigned asynchronously.
+    assign sum[23:20] = s5;
+|
+halstruct: *W,SYNPRT (./rv32i_csla_bec_32_.v,42|0): Output port 'sum[23:20]' is assigned asynchronously.
+    assign sum[27:24] = s6;
+|
+halstruct: *W,SYNPRT (./rv32i_csla_bec_32_.v,43|0): Output port 'sum[27:24]' is assigned asynchronously.
+    assign sum[31:28] = s7;
+|
+halstruct: *W,SYNPRT (./rv32i_csla_bec_32_.v,44|0): Output port 'sum[31:28]' is assigned asynchronously.
+    assign cout = c8;
+|
+halstruct: *W,SYNPRT (./rv32i_csla_bec_32_.v,45|0): Output port 'cout' is assigned asynchronously.
+    assign sum[0] = cin ? bec[0] : sum0[0];
+|
+halstruct: *W,SYNPRT (./csla_bec_block.v,34|0): Output port 'sum[0]' is assigned asynchronously.
+    assign sum[1] = cin ? bec[1] : sum0[1];
+|
+halstruct: *W,SYNPRT (./csla_bec_block.v,35|0): Output port 'sum[1]' is assigned asynchronously.
+    assign sum[2] = cin ? bec[2] : sum0[2];
+|
+halstruct: *W,SYNPRT (./csla_bec_block.v,36|0): Output port 'sum[2]' is assigned asynchronously.
+    assign sum[3] = cin ? bec[3] : sum0[3];
+|
+halstruct: *W,SYNPRT (./csla_bec_block.v,37|0): Output port 'sum[3]' is assigned asynchronously.
+    assign cout   = cin ? bec[4] : c4;
+|
+halstruct: *W,SYNPRT (./csla_bec_block.v,38|0): Output port 'cout' is assigned asynchronously.
+module tb_rv32i_csla_bec_32;
+|
+halstruct: *N,NUMDFF (./tb_rv32i_csla_bec_32.v,3|0): Number of single-bit D flip-flops present in the hierarchy is 0.
+halstruct: Design facts generated in 'hal.design_facts'.
+halstruct: Total errors   = 3.
+halstruct: Total warnings = 16.
+
+  ==========================================================================
+
+Analysis summary :
+
+ Errors   : (4)
+  METAEQ (1)      UNCONI (3)     
+
+ Warnings : (163)
+  BADSYS (33)     CBYNAM (7)      CONDSZ (1)      EMPSTM (2)     
+  INIUSP (1)      LRGOPR (4)      MAXLEN (8)      NBGEND (1)     
+  NEEDIO (1)      NEQPRM (33)     NOBLKN (1)      NUMSUF (9)     
+  STYVAL (20)     SYNPRT (14)     TSETGV (8)      TUSEGV (16)    
+  UEASTR (1)      UELOPR (1)      UNCONO (2)     
+
+ Notes    : (9)
+  CDNOTE (3)      IDLENG (3)      NUMDFF (1)      PRTCNT (2)     
+
+Analysis complete.
+
+ ==========================================================================
+
+To analyze results, run following command :
+    ncbrowse -64bit -cdslib /home/ragesh/Documents/vlsid/sim/rv32i_csla_bec_32_/cds.lib -sortby severity -sortby category -sortby tag hal.log
+
