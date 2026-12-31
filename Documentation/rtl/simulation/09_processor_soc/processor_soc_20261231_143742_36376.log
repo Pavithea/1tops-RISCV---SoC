@@ -1,0 +1,194 @@
+xrun(64): 22.09-s003: (c) Copyright 1995-2022 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	22.09-s003: Started on Dec 31, 2026 at 14:37:42 IST
+xrun
+	-64bit
+	/home/pranav_j/Pranav_Task/rtl_final/rtl/csla_bec_block.v
+	/home/pranav_j/Pranav_Task/rtl_final/rtl/rv32i_csla_bec_32_.v
+	/home/pranav_j/Pranav_Task/rtl_final/rtl/adder_unit.v
+	/home/pranav_j/Pranav_Task/rtl_final/rtl/alu.v
+	/home/pranav_j/Pranav_Task/rtl_final/rtl/mux_2x1.v
+	/home/pranav_j/Pranav_Task/rtl_final/rtl/mux_4x1.v
+	/home/pranav_j/Pranav_Task/rtl_final/rtl/pc.v
+	/home/pranav_j/Pranav_Task/rtl_final/rtl/reg_file.v
+	/home/pranav_j/Pranav_Task/rtl_final/rtl/br_cond.v
+	/home/pranav_j/Pranav_Task/rtl_final/rtl/controller.v
+	/home/pranav_j/Pranav_Task/rtl_final/rtl/hazard_unit.v
+	/home/pranav_j/Pranav_Task/rtl_final/rtl/csr_reg.v
+	/home/pranav_j/Pranav_Task/rtl_final/rtl/inst_dec.v
+	/home/pranav_j/Pranav_Task/rtl_final/rtl/imm_gen.v
+	processor_soc.v
+	tb_processor_soc.v
+	-top tb_processor_soc
+	-access +rwc
+	-input processor_soc_20261231_143742_36376_probe.tcl
+	-coverage all
+	-covtest processor_soc_20261231_143742_36376
+	-l /home/pranav_j/Pranav_Task/09_processor_soc/processor_soc_20261231_143742_36376.log
+file: /home/pranav_j/Pranav_Task/rtl_final/rtl/csla_bec_block.v
+	module worklib.csla_bec_block:v
+		errors: 0, warnings: 0
+file: /home/pranav_j/Pranav_Task/rtl_final/rtl/rv32i_csla_bec_32_.v
+	module worklib.rv32i_csla_bec_32_:v
+		errors: 0, warnings: 0
+file: /home/pranav_j/Pranav_Task/rtl_final/rtl/adder_unit.v
+	module worklib.adder_unit:v
+		errors: 0, warnings: 0
+file: /home/pranav_j/Pranav_Task/rtl_final/rtl/alu.v
+	module worklib.alu:v
+		errors: 0, warnings: 0
+file: /home/pranav_j/Pranav_Task/rtl_final/rtl/mux_2x1.v
+	module worklib.mux_2x1:v
+		errors: 0, warnings: 0
+file: /home/pranav_j/Pranav_Task/rtl_final/rtl/mux_4x1.v
+	module worklib.mux_4x1:v
+		errors: 0, warnings: 0
+file: /home/pranav_j/Pranav_Task/rtl_final/rtl/pc.v
+	module worklib.pc:v
+		errors: 0, warnings: 0
+file: /home/pranav_j/Pranav_Task/rtl_final/rtl/reg_file.v
+	module worklib.reg_file:v
+		errors: 0, warnings: 0
+file: /home/pranav_j/Pranav_Task/rtl_final/rtl/br_cond.v
+	module worklib.br_cond:v
+		errors: 0, warnings: 0
+file: /home/pranav_j/Pranav_Task/rtl_final/rtl/controller.v
+	module worklib.controller:v
+		errors: 0, warnings: 0
+file: /home/pranav_j/Pranav_Task/rtl_final/rtl/hazard_unit.v
+	module worklib.hazard_unit:v
+		errors: 0, warnings: 0
+file: /home/pranav_j/Pranav_Task/rtl_final/rtl/csr_reg.v
+	module worklib.csr_reg:v
+		errors: 0, warnings: 0
+file: /home/pranav_j/Pranav_Task/rtl_final/rtl/inst_dec.v
+	module worklib.inst_dec:v
+		errors: 0, warnings: 0
+file: /home/pranav_j/Pranav_Task/rtl_final/rtl/imm_gen.v
+	module worklib.imm_gen:v
+		errors: 0, warnings: 0
+file: processor_soc.v
+	module worklib.processor_soc:v
+		errors: 0, warnings: 0
+file: tb_processor_soc.v
+	module worklib.tb_processor_soc:v
+		errors: 0, warnings: 0
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+  csr_reg csr_reg_i (
+                  |
+xmelab: *W,CUVWSI (./processor_soc.v,950|18): 1 input port was not connected:
+xmelab: (../rtl_final/rtl/csr_reg.v,18): addr
+
+        hazard_unit hazard_unit_i (
+                                |
+xmelab: *W,CUVWSI (./processor_soc.v,1000|32): 1 input port was not connected:
+xmelab: (../rtl_final/rtl/hazard_unit.v,7): load_valid_WB
+
+	Top level design units:
+		tb_processor_soc
+
+	Extracting FSMs for coverage:
+		worklib.adder_unit
+		worklib.mux_2x1
+		worklib.pc
+		worklib.inst_dec
+		worklib.reg_file
+		worklib.controller
+		worklib.imm_gen
+		worklib.alu
+		worklib.br_cond
+		worklib.csr_reg
+		worklib.mux_4x1
+		worklib.hazard_unit
+		worklib.processor_soc
+		worklib.tb_processor_soc
+	Total FSMs extracted = 0
+	Building instance overlay tables: .................... Done
+	Enabling instrumentation for coverage types: block expression FSM toggle functional
+xmelab: *W,COVDCL: By default expression coverage is scored only for Verilog logical operators (|| and &&) and VHDL logical operators (OR, AND, NOR, and NAND), and is scored only in condition expressions. To score coverage for other operators and for expressions in other statements, use the "set_expr_coverable_operators" and "set_expr_coverable_statements" coverage configuration file commands with suitable options at elaboration.
+	Generating native compiled code:
+		worklib.hazard_unit:v <0x0f6954b9>
+			streams:   4, words:  9109
+		worklib.mux_4x1:v <0x43fafa0f>
+			streams:   1, words:  1801
+		worklib.csr_reg:v <0x44e0efb6>
+			streams:  57, words: 44419
+		worklib.br_cond:v <0x41453711>
+			streams:   1, words:  3572
+		worklib.alu:v <0x5ecbd58a>
+			streams:   2, words:  5262
+		worklib.imm_gen:v <0x52e8ace0>
+			streams:   1, words:  5785
+		worklib.controller:v <0x47dedacd>
+			streams:   1, words: 95787
+		worklib.reg_file:v <0x3e71b95f>
+			streams:   4, words:  3243
+		worklib.inst_dec:v <0x09c76295>
+			streams:   1, words:   612
+		worklib.pc:v <0x4700f05c>
+			streams:   2, words:   849
+		worklib.mux_2x1:v <0x6afc6053>
+			streams:   1, words:  1122
+		worklib.adder_unit:v <0x70095502>
+			streams:   2, words:   303
+		worklib.processor_soc:v <0x2ee71814>
+			streams: 101, words: 85765
+		worklib.tb_processor_soc:v <0x7e137e2f>
+			streams:  28, words: 62623
+    reg [31:0] reg_mem [1:31];
+                     |
+xmelab: *W,COVMDD (../rtl_final/rtl/reg_file.v,13|21): Toggle coverage for bit, logic, reg, wire, enum and struct multi-dimensional static arrays and vectors is not supported by default. To enable toggle coverage for enum multi-dimensional static arrays specify 'set_toggle_scoring -sv_enum enable_mda' and for other multi-dimensional static arrays, specify 'set_toggle_scoring -sv_mda [<max_bit_base2_exponent>] [-sv_mda_of_struct]' ccf command in the coverage configuration file.
+    integer i;
+            |
+xmelab: *W,COVUTA (../rtl_final/rtl/reg_file.v,14|12): Toggle coverage is not supported for SystemVerilog integer, real, string, dynamic array, sparse memory and reference ports. It is also not supported for VHDL multi-dimensional array and array of record. There may also be other such objects in the design.
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                18      14
+		Registers:             142     139
+		Scalar wires:          100       -
+		Vectored wires:         85       -
+		Always blocks:          33      30
+		Initial blocks:          1       1
+		Cont. assignments:      64     109
+		Pseudo assignments:     34      34
+		Simulation timescale:  1fs
+	Writing initial simulation snapshot: worklib.tb_processor_soc:v
+Loading snapshot worklib.tb_processor_soc:v .................... Done
+xcelium> source /home/install/XCELIUM2209/tools/xcelium/files/xmsimrc
+xcelium> database -open waves -shm -into /home/pranav_j/Pranav_Task/09_processor_soc/processor_soc_20261231_143742_36376.shm -default
+Created default SHM database waves
+xcelium> probe -create -database waves tb_processor_soc -all -depth all
+Created probe 1
+xcelium> run
+Case 0 cycles=60 writes=12 redirects=0 errors=0
+Case 1 cycles=40 writes=7 redirects=2 errors=0
+Case 2 cycles=40 writes=7 redirects=2 errors=0
+Case 3 cycles=40 writes=7 redirects=2 errors=0
+Case 4 cycles=40 writes=7 redirects=2 errors=0
+Case 5 cycles=40 writes=7 redirects=2 errors=0
+Case 6 cycles=40 writes=7 redirects=2 errors=0
+Case 7 cycles=41 writes=7 redirects=2 errors=0
+Case 8 cycles=41 writes=7 redirects=2 errors=0
+Case 9 cycles=40 writes=7 redirects=2 errors=0
+Case 10 cycles=40 writes=7 redirects=2 errors=0
+Case 11 cycles=32 writes=7 redirects=1 errors=0
+Case 12 cycles=32 writes=7 redirects=1 errors=0
+Case 13 cycles=32 writes=7 redirects=1 errors=0
+TOTAL=14 PASSED=14 FAILED=0
+FINAL RESULT : PASS
+Simulation complete via $finish(1) at time 6140 NS + 0
+./tb_processor_soc.v:213         $fclose(fd); $finish;
+xcelium> exit
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  tb_processor_soc(tb_processor_soc)
+  scope    :  scope
+  testname :  processor_soc_20261231_143742_36376
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_0df14bb1_00000000.ucm
+  data               :  ./cov_work/scope/processor_soc_20261231_143742_36376/icc_0df14bb1_00000000.ucd
+TOOL:	xrun(64)	22.09-s003: Exiting on Dec 31, 2026 at 14:37:48 IST  (total: 00:00:06)

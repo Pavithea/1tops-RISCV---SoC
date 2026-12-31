@@ -1,0 +1,16 @@
+Case 0 cycles=60 writes=12 redirects=0 errors=0
+Case 1 cycles=40 writes=7 redirects=2 errors=0
+Case 2 cycles=40 writes=7 redirects=2 errors=0
+Case 3 cycles=40 writes=7 redirects=2 errors=0
+Case 4 cycles=40 writes=7 redirects=2 errors=0
+Case 5 cycles=40 writes=7 redirects=2 errors=0
+Case 6 cycles=40 writes=7 redirects=2 errors=0
+Case 7 cycles=41 writes=7 redirects=2 errors=0
+Case 8 cycles=41 writes=7 redirects=2 errors=0
+Case 9 cycles=40 writes=7 redirects=2 errors=0
+Case 10 cycles=40 writes=7 redirects=2 errors=0
+Case 11 cycles=32 writes=7 redirects=1 errors=0
+Case 12 cycles=32 writes=7 redirects=1 errors=0
+Case 13 cycles=32 writes=7 redirects=1 errors=0
+TOTAL=14 PASSED=14 FAILED=0
+FINAL RESULT : PASS

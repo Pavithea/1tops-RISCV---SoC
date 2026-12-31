@@ -1,0 +1,17 @@
+1788848452 /home/pranav_j/cds.lib
+1784308276 /home/pranav_j/Pranav_Task/rtl_final/rtl/csla_bec_block.v
+1784308276 /home/pranav_j/Pranav_Task/rtl_final/rtl/rv32i_csla_bec_32_.v
+1790404151 /home/pranav_j/Pranav_Task/rtl_final/rtl/adder_unit.v
+1784308274 /home/pranav_j/Pranav_Task/rtl_final/rtl/alu.v
+1784308276 /home/pranav_j/Pranav_Task/rtl_final/rtl/mux_2x1.v
+1784308276 /home/pranav_j/Pranav_Task/rtl_final/rtl/mux_4x1.v
+1784308276 /home/pranav_j/Pranav_Task/rtl_final/rtl/pc.v
+1784826844 /home/pranav_j/Pranav_Task/rtl_final/rtl/reg_file.v
+1784308276 /home/pranav_j/Pranav_Task/rtl_final/rtl/br_cond.v
+1784681000 /home/pranav_j/Pranav_Task/rtl_final/rtl/controller.v
+1784826698 /home/pranav_j/Pranav_Task/rtl_final/rtl/hazard_unit.v
+1785104412 /home/pranav_j/Pranav_Task/rtl_final/rtl/csr_reg.v
+1784308276 /home/pranav_j/Pranav_Task/rtl_final/rtl/inst_dec.v
+1784308276 /home/pranav_j/Pranav_Task/rtl_final/rtl/imm_gen.v
+1794950866 /home/pranav_j/Pranav_Task/09_processor_soc/processor_soc.v
+1798707906 /home/pranav_j/Pranav_Task/09_processor_soc/tb_processor_soc.v

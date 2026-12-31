@@ -1,0 +1,33 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-64bit
+/home/pranav_j/Pranav_Task/rtl_final/rtl/csla_bec_block.v
+/home/pranav_j/Pranav_Task/rtl_final/rtl/rv32i_csla_bec_32_.v
+/home/pranav_j/Pranav_Task/rtl_final/rtl/adder_unit.v
+/home/pranav_j/Pranav_Task/rtl_final/rtl/alu.v
+/home/pranav_j/Pranav_Task/rtl_final/rtl/mux_2x1.v
+/home/pranav_j/Pranav_Task/rtl_final/rtl/mux_4x1.v
+/home/pranav_j/Pranav_Task/rtl_final/rtl/pc.v
+/home/pranav_j/Pranav_Task/rtl_final/rtl/reg_file.v
+/home/pranav_j/Pranav_Task/rtl_final/rtl/br_cond.v
+/home/pranav_j/Pranav_Task/rtl_final/rtl/controller.v
+/home/pranav_j/Pranav_Task/rtl_final/rtl/hazard_unit.v
+/home/pranav_j/Pranav_Task/rtl_final/rtl/csr_reg.v
+/home/pranav_j/Pranav_Task/rtl_final/rtl/inst_dec.v
+/home/pranav_j/Pranav_Task/rtl_final/rtl/imm_gen.v
+processor_soc.v
+tb_processor_soc.v
+-top
+tb_processor_soc
+-access
++rwc
+-input
+processor_soc_20261231_143742_36376_probe.tcl
+-coverage
+all
+-covtest
+processor_soc_20261231_143742_36376
+-l
+/home/pranav_j/Pranav_Task/09_processor_soc/processor_soc_20261231_143742_36376.log

@@ -1,0 +1,34 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-XLMODE
+./xcelium.d/run.lnx8664.22.09.d
+-RUNMODE
+/home/pranav_j/Pranav_Task/rtl_final/rtl/csla_bec_block.v
+/home/pranav_j/Pranav_Task/rtl_final/rtl/rv32i_csla_bec_32_.v
+/home/pranav_j/Pranav_Task/rtl_final/rtl/adder_unit.v
+/home/pranav_j/Pranav_Task/rtl_final/rtl/alu.v
+/home/pranav_j/Pranav_Task/rtl_final/rtl/mux_2x1.v
+/home/pranav_j/Pranav_Task/rtl_final/rtl/mux_4x1.v
+/home/pranav_j/Pranav_Task/rtl_final/rtl/pc.v
+/home/pranav_j/Pranav_Task/rtl_final/rtl/reg_file.v
+/home/pranav_j/Pranav_Task/rtl_final/rtl/br_cond.v
+/home/pranav_j/Pranav_Task/rtl_final/rtl/controller.v
+/home/pranav_j/Pranav_Task/rtl_final/rtl/hazard_unit.v
+/home/pranav_j/Pranav_Task/rtl_final/rtl/csr_reg.v
+/home/pranav_j/Pranav_Task/rtl_final/rtl/inst_dec.v
+/home/pranav_j/Pranav_Task/rtl_final/rtl/imm_gen.v
+processor_soc.v
+tb_processor_soc.v
+-CDSLIB
+./xcelium.d/run.lnx8664.22.09.d/cdsrun.lib
+-HDLVAR
+./xcelium.d/run.lnx8664.22.09.d/hdlrun.var
+-no_analogsolver
+-MESSAGES
+-UPDATE
+-XLLIBSTORE
+./xcelium.d/run.lnx8664.22.09.d/xllibs
+-ALLOWUNBOUND
+-hastop
