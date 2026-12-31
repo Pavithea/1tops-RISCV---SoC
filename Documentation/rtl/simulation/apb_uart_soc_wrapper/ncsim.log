@@ -1,0 +1,142 @@
+ncsim(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+
+-------------------------------------
+Relinquished control to SimVision...
+ncsim> 
+ncsim> database -open waves -into waves.shm -default
+Created default SHM database waves
+ncsim> probe -create -shm tb_apb_uart_soc_wrapper.PADDR tb_apb_uart_soc_wrapper.PENABLE tb_apb_uart_soc_wrapper.PRDATA tb_apb_uart_soc_wrapper.PREADY tb_apb_uart_soc_wrapper.PSEL tb_apb_uart_soc_wrapper.PSLVERR tb_apb_uart_soc_wrapper.PSTRB tb_apb_uart_soc_wrapper.PWDATA tb_apb_uart_soc_wrapper.PWRITE tb_apb_uart_soc_wrapper.clk tb_apb_uart_soc_wrapper.failed_tests tb_apb_uart_soc_wrapper.passed_tests tb_apb_uart_soc_wrapper.read_error tb_apb_uart_soc_wrapper.read_value tb_apb_uart_soc_wrapper.rst tb_apb_uart_soc_wrapper.timeout_count tb_apb_uart_soc_wrapper.total_tests tb_apb_uart_soc_wrapper.uart_irq tb_apb_uart_soc_wrapper.uart_rx tb_apb_uart_soc_wrapper.uart_tx
+Created probe 1
+ncsim> run
+
+================================================
+     APB UART SOC WRAPPER TEST STARTED
+================================================
+
+---- TEST 1: RESET AND DEFAULT VALUES ----
+[PASS] UART TX idle after reset | Actual=1 Expected=1
+[PASS] APB read PSLVERR | Actual=0 Expected=0
+[PASS] Default LCR | Actual=0x00000003 Expected=0x00000003
+[PASS] APB read PSLVERR | Actual=0 Expected=0
+[PASS] Default SCR | Actual=0x00000000 Expected=0x00000000
+[PASS] APB read PSLVERR | Actual=0 Expected=0
+[PASS] Default IER | Actual=0x00000000 Expected=0x00000000
+
+---- TEST 2: SCR REGISTER ACCESS ----
+[PASS] APB write PSLVERR | Actual=0 Expected=0
+[PASS] APB read PSLVERR | Actual=0 Expected=0
+[PASS] SCR readback A5 | Actual=0x000000a5 Expected=0x000000a5
+[PASS] APB write PSLVERR | Actual=0 Expected=0
+[PASS] APB read PSLVERR | Actual=0 Expected=0
+[PASS] SCR readback 5A | Actual=0x0000005a Expected=0x0000005a
+
+---- TEST 3: DLAB AND DIVISOR ACCESS ----
+[PASS] APB write PSLVERR | Actual=0 Expected=0
+[PASS] APB write PSLVERR | Actual=0 Expected=0
+[PASS] APB write PSLVERR | Actual=0 Expected=0
+[PASS] APB read PSLVERR | Actual=0 Expected=0
+[PASS] DLL readback | Actual=0x00000034 Expected=0x00000034
+[PASS] APB read PSLVERR | Actual=0 Expected=0
+[PASS] DLM readback | Actual=0x00000012 Expected=0x00000012
+[PASS] APB write PSLVERR | Actual=0 Expected=0
+[PASS] APB read PSLVERR | Actual=0 Expected=0
+[PASS] IER remains zero | Actual=0x00000000 Expected=0x00000000
+
+---- TEST 4: VALID REGISTER OFFSETS ----
+[PASS] APB write PSLVERR | Actual=0 Expected=0
+[PASS] APB read PSLVERR | Actual=0 Expected=0
+[PASS] Valid LCR | Actual=0x0000001b Expected=0x0000001b
+[PASS] APB write PSLVERR | Actual=0 Expected=0
+[PASS] APB read PSLVERR | Actual=0 Expected=0
+[PASS] Valid MCR | Actual=0x0000000b Expected=0x0000000b
+[PASS] APB write PSLVERR | Actual=0 Expected=0
+[PASS] APB read PSLVERR | Actual=0 Expected=0
+[PASS] Valid IIR/FCR | Actual=0x000000c1 Expected=0x000000c1
+[PASS] Valid MSR access | Actual=0 Expected=0
+[PASS] APB write PSLVERR | Actual=0 Expected=0
+[PASS] APB write PSLVERR | Actual=0 Expected=0
+
+---- TEST 5: ADDRESS BELOW WINDOW ----
+[PASS] Invalid read PSLVERR | Actual=1 Expected=1
+[PASS] Below-window PRDATA | Actual=0x00000000 Expected=0x00000000
+
+---- TEST 6: ADDRESS ABOVE WINDOW ----
+[PASS] Invalid read PSLVERR | Actual=1 Expected=1
+[PASS] Above-window PRDATA | Actual=0x00000000 Expected=0x00000000
+
+---- TEST 7: INVALID REGISTER OFFSET ----
+[PASS] Invalid read PSLVERR | Actual=1 Expected=1
+[PASS] Invalid offset PRDATA | Actual=0x00000000 Expected=0x00000000
+[PASS] APB write PSLVERR | Actual=1 Expected=1
+
+---- TEST 8: PSTRB = 0000 ----
+[PASS] APB write PSLVERR | Actual=1 Expected=1
+[PASS] APB read PSLVERR | Actual=0 Expected=0
+[PASS] R unchanged after rejected write | Actual=0x0000005a Expected=0x0000005a
+
+---- TEST 9: PSTRB = 0010 ----
+[PASS] APB write PSLVERR | Actual=1 Expected=1
+[PASS] APB read PSLVERR | Actual=0 Expected=0
+[PASS] SCR unchanged after lane-1 write | Actual=0x0000005a Expected=0x0000005a
+
+---- TEST 10: PSTRB = 0001 ----
+[PASS] APB write PSLVERR | Actual=0 Expected=0
+[PASS] APB read PSLVERR | Actual=0 Expected=0
+[PASS] SCR updated with lane-0 write | Actual=0x000000c3 Expected=0x000000c3
+
+---- TEST 11: READ OPERATIONS IGNORE PSTRB ----
+[PASS] APB read PSLVERR | Actual=0 Expected=0
+[PASS] Read with PSTRB 0000 | Actual=0x000000c3 Expected=0x000000c3
+[PASS] APB read PSLVERR | Actual=0 Expected=0
+[PASS] Read with PSTRB 0010 | Actual=0x000000c3 Expected=0x000000c3
+[PASS] APB read PSLVERR | Actual=0 Expected=0
+[PASS] Read with PSTRB 1111 | Actual=0x000000c3 Expected=0x000000c3
+
+---- TEST 12: ADDRESS ALIASING ----
+[PASS] APB write PSLVERR | Actual=1 Expected=1
+[PASS] APB read PSLVERR | Actual=0 Expected=0
+[PASS] SCR unchanged after alias access | Actual=0x000000c3 Expected=0x000000c3
+
+---- TEST 13: UART TX CONNECTIVITY ----
+[PASS] APB write PSLVERR | Actual=0 Expected=0
+[PASS] APB write PSLVERR | Actual=0 Expected=0
+[PASS] APB write PSLVERR | Actual=0 Expected=0
+[PASS] APB write PSLVERR | Actual=0 Expected=0
+[PASS] TX idle before transmission | Actual=1 Expected=1
+[PASS] APB write PSLVERR | Actual=0 Expected=0
+[PASS] UART TX start bit | Actual=0 Expected=0
+[PASS] LSR read successful | Actual=0 Expected=0
+[PASS] LSR THRE after TX | Actual=0x00000060 Expected=0x00000020
+[PASS] LSR TEMT after TX | Actual=0x00000060 Expected=0x00000040
+[PASS] ART TX idle after complete frame | Actual=1 Expected=1
+
+---- TEST 14: UART RX LOOPBACK ----
+[PASS] APB write PSLVERR | Actual=0 Expected=0
+[PASS] APB write PSLVERR | Actual=0 Expected=0
+[PASS] APB write PSLVERR | Actual=0 Expected=0
+[PASS] APB write PSLVERR | Actual=0 Expected=0
+[PASS] APB write PSLVERR | Actual=0 Expected=0
+[PASS] APB write PSLVERR | Actual=0 Expected=0
+[PASS] APB write PSLVERR | Actual=0 Expected=0
+[PASS] RX data ready | Actual=1 Expected=1
+[PASS] RBR read successful | Actual=0 Expected=0
+[PASS] Loopback received byte | Actual=0x0000005a Expected=0x0000005a
+
+---- TEST 15: UART INTERRUPT ----
+[PASS] APB write PSLVERR | Actual=0 Expected=0
+[PASS] UART IRQ asserted | Actual=1 Expected=1
+[PASS] APB write PSLVERR | Actual=0 Expected=0
+[PASS] UART IRQ deasserted | Actual=0 Expected=0
+
+================================================
+       APB UART SOC WRAPPER TEST SUMMARY
+================================================
+Total tests  : 85
+Passed tests : 85
+Failed tests : 0
+================================================
+          ALL TESTS PASSED
+================================================
+Simulation complete via $finish(1) at time 33765 NS + 0
+./tb_apb_uart_soc_wrapper.v:814         $finish;
+ncsim> 
