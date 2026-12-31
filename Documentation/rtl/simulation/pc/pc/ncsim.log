@@ -1,0 +1,50 @@
+ncsim(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+
+-------------------------------------
+Relinquished control to SimVision...
+ncsim> 
+ncsim> database -open waves -into waves.shm -default
+Created default SHM database waves
+ncsim> probe -create -shm tb_pc.clk tb_pc.directed_count tb_pc.en tb_pc.expected_pc tb_pc.fail_count tb_pc.i tb_pc.initial_seed tb_pc.pass_count tb_pc.pc_in tb_pc.pc_out tb_pc.random_count tb_pc.random_en tb_pc.random_pc_in tb_pc.random_rst tb_pc.rst tb_pc.seed tb_pc.test_count
+Created probe 1
+ncsim> run
+Using default seed: 1
+============================================================
+ RV32I PROGRAM COUNTER UNIT VERIFICATION
+============================================================
+Reset type : synchronous active-high
+Clock      : 10 ns period
+============================================================
+[PASS]                                     RESET_EN_LOW rst=1 en=0 pc_in=12345678 expected=00000000 actual=00000000
+[PASS]                       RESET_PRIORITY_OVER_ENABLE rst=1 en=1 pc_in=deadbeef expected=00000000 actual=00000000
+[PASS]                                 LOAD_PC_00000004 rst=0 en=1 pc_in=00000004 expected=00000004 actual=00000004
+[PASS]                              HOLD_PC_AT_00000004 rst=0 en=0 pc_in=aaaaaaaa expected=00000004 actual=00000004
+[PASS]                                LOAD_ARBITRARY_PC rst=0 en=1 pc_in=12345678 expected=12345678 actual=12345678
+[PASS]                         HOLD_WITH_CHANGING_INPUT rst=0 en=0 pc_in=87654321 expected=12345678 actual=12345678
+[PASS]                              BACK_TO_BACK_LOAD_1 rst=0 en=1 pc_in=00000008 expected=00000008 actual=00000008
+[PASS]                              BACK_TO_BACK_LOAD_2 rst=0 en=1 pc_in=0000000c expected=0000000c actual=0000000c
+[PASS]                           RESET_DURING_OPERATION rst=1 en=1 pc_in=ffffffff expected=00000000 actual=00000000
+[PASS]                                 HOLD_AFTER_RESET rst=0 en=0 pc_in=11111111 expected=00000000 actual=00000000
+[PASS]                                    LOAD_ALL_ONES rst=0 en=1 pc_in=ffffffff expected=ffffffff actual=ffffffff
+[PASS]                           LOAD_ZERO_USING_ENABLE rst=0 en=1 pc_in=00000000 expected=00000000 actual=00000000
+[PASS]                                     SECOND_RESET rst=1 en=0 pc_in=cafebabe expected=00000000 actual=00000000
+[PASS]                                LOAD_PROGRAM_BASE rst=0 en=1 pc_in=00010000 expected=00010000 actual=00010000
+------------------------------------------------------------
+Starting 10000 random PC cycles
+------------------------------------------------------------
+============================================================
+ PC UNIT TEST SUMMARY
+============================================================
+Directed tests : 14
+Random cycles  : 10000
+Total tests    : 10014
+Pass count     : 10014
+Fail count     : 0
+Initial seed   : 1
+============================================================
+[PASS] PC UNIT SIGNOFF
+* TEST PASS *
+Simulation complete via $finish(1) at time 100146 NS + 0
+./tb_pc.v:335             $finish;
+ncsim> ncsim: Memory Usage - 38.6M program + 294.9M data = 333.6M total (336.3M Peak)
+ncsim: CPU Usage - 2.5s system + 1.2s user = 3.7s total (471.7s, 0.8% cpu)

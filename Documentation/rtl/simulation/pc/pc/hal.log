@@ -1,0 +1,497 @@
+hal(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+hal: Options:   -cdslib /home/ragesh/Documents/vlsid/simulation/pc/cds.lib -logfile hal.log worklib.tb_pc:module.
+hal: Snapshot:  worklib.tb_pc:module.
+hal: Workspace: /home/ragesh/Documents/vlsid/simulation/pc.
+hal: Date: Thu Dec 31 15:01:19 IST 2026.
+
+hal: Running on elaborated SNAPSHOT.....
+
+  ==========================================================================
+Performing lint checks 
+
+halcheck(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+visadev(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+`timescale 1ns/1fs
+|
+halcheck: *N,CDNOTE (./tb_pc.v,1|0): The compiler directive '`timescale' is used in the RTL.
+                        "[PASS] %-28s rst=%b en=%b pc_in=%08h expected=%08h actual=%08h",
+|
+halcheck: *W,MAXLEN (./tb_pc.v,95|0): The HDL source line is 89 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_pc.v,162|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_pc.v,164|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_pc.v,167|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("------------------------------------------------------------");
+|
+halcheck: *W,MAXLEN (./tb_pc.v,288|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("------------------------------------------------------------");
+|
+halcheck: *W,MAXLEN (./tb_pc.v,293|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_pc.v,317|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_pc.v,319|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+        $display("============================================================");
+|
+halcheck: *W,MAXLEN (./tb_pc.v,326|0): The HDL source line is 81 characters, which exceeds the recommended length of 80 characters.
+module tb_pc;
+|
+halcheck: *W,NEEDIO (./tb_pc.v,3|0): Top-level module 'tb_pc' has no inputs/outputs/inouts.
+    wire [31:0] pc_out;
+|
+halcheck: *W,STYVAL (./tb_pc.v,10|0): Numeric value '31' used for identifier 'pc_out'. Use constants to avoid portability issues.
+    reg  [31:0] pc_in;
+|
+halcheck: *W,STYVAL (./tb_pc.v,8|0): Numeric value '31' used for identifier 'pc_in'. Use constants to avoid portability issues.
+    reg  [31:0] random_pc_in;
+|
+halcheck: *W,STYVAL (./tb_pc.v,24|0): Numeric value '31' used for identifier 'random_pc_in'. Use constants to avoid portability issues.
+    reg  [31:0] expected_pc;
+|
+halcheck: *W,STYVAL (./tb_pc.v,26|0): Numeric value '31' used for identifier 'expected_pc'. Use constants to avoid portability issues.
+    initial begin
+|
+halcheck: *W,NOBLKN (./tb_pc.v,42|0): Each block should be labeled with a meaningful name.
+        forever #5 clk = ~clk;
+|
+halcheck: *W,SEPLIN (./tb_pc.v,45|0): Use a separate line for each HDL statement.
+    initial begin
+|
+halcheck: *W,NOBLKN (./tb_pc.v,133|0): Each block should be labeled with a meaningful name.
+        if ($value$plusargs("SEED=%d", initial_seed))
+|
+halcheck: *W,NBGEND (./tb_pc.v,149|0): Missing begin/end statement in the 'if' block.
+        if ($value$plusargs("SEED=%d", initial_seed))
+|
+halcheck: *W,CONDSZ (./tb_pc.v,149|0): Expression in condition does not result in a single bit value in module/design-unit tb_pc.
+        if ($value$plusargs("SEED=%d", initial_seed))
+|
+halcheck: *W,BADSYS (./tb_pc.v,149|0): System task $value$plusargs in module 'tb_pc' is ignored.
+            $display(
+|
+halcheck: *W,BADSYS (./tb_pc.v,150|0): System task $display in module 'tb_pc' is ignored.
+            $display(
+|
+halcheck: *W,BADSYS (./tb_pc.v,155|0): System task $display in module 'tb_pc' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_pc.v,162|0): System task $display in module 'tb_pc' is ignored.
+        $display(" RV32I PROGRAM COUNTER UNIT VERIFICATION");
+|
+halcheck: *W,BADSYS (./tb_pc.v,163|0): System task $display in module 'tb_pc' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_pc.v,164|0): System task $display in module 'tb_pc' is ignored.
+        $display("Reset type : synchronous active-high");
+|
+halcheck: *W,BADSYS (./tb_pc.v,165|0): System task $display in module 'tb_pc' is ignored.
+        $display("Clock      : 10 ns period");
+|
+halcheck: *W,BADSYS (./tb_pc.v,166|0): System task $display in module 'tb_pc' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_pc.v,167|0): System task $display in module 'tb_pc' is ignored.
+        check_pc_cycle(
+|
+halcheck: *W,NEQPRM (./tb_pc.v,174|0): Size mismatch between formal 'test_name' and actual '"RESET_EN_LOW"' parameters of function 'check_pc_cycle'.
+halcheck: (./tb_pc.v,55): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_pc.v,178): Actual parameter '"RESET_EN_LOW"' is of 96 bit(s).
+halcheck: (./tb_pc.v,174): Actual parameter will be padded with 288 bit(s).
+        check_pc_cycle(
+|
+halcheck: *W,NEQPRM (./tb_pc.v,182|0): Size mismatch between formal 'test_name' and actual '"RESET_PRIORITY_OVER...' parameters of function 'check_pc_cycle'.
+halcheck: (./tb_pc.v,55): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_pc.v,186): Actual parameter '"RESET_PRIORITY_OVER...' is of 208 bit(s).
+halcheck: (./tb_pc.v,182): Actual parameter will be padded with 176 bit(s).
+        check_pc_cycle(
+|
+halcheck: *W,NEQPRM (./tb_pc.v,190|0): Size mismatch between formal 'test_name' and actual '"LOAD_PC_00000004"' parameters of function 'check_pc_cycle'.
+halcheck: (./tb_pc.v,55): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_pc.v,194): Actual parameter '"LOAD_PC_00000004"' is of 128 bit(s).
+halcheck: (./tb_pc.v,190): Actual parameter will be padded with 256 bit(s).
+        check_pc_cycle(
+|
+halcheck: *W,NEQPRM (./tb_pc.v,198|0): Size mismatch between formal 'test_name' and actual '"HOLD_PC_AT_00000004...' parameters of function 'check_pc_cycle'.
+halcheck: (./tb_pc.v,55): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_pc.v,202): Actual parameter '"HOLD_PC_AT_00000004...' is of 152 bit(s).
+halcheck: (./tb_pc.v,198): Actual parameter will be padded with 232 bit(s).
+        check_pc_cycle(
+|
+halcheck: *W,NEQPRM (./tb_pc.v,206|0): Size mismatch between formal 'test_name' and actual '"LOAD_ARBITRARY_PC"' parameters of function 'check_pc_cycle'.
+halcheck: (./tb_pc.v,55): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_pc.v,210): Actual parameter '"LOAD_ARBITRARY_PC"' is of 136 bit(s).
+halcheck: (./tb_pc.v,206): Actual parameter will be padded with 248 bit(s).
+        check_pc_cycle(
+|
+halcheck: *W,NEQPRM (./tb_pc.v,214|0): Size mismatch between formal 'test_name' and actual '"HOLD_WITH_CHANGING_...' parameters of function 'check_pc_cycle'.
+halcheck: (./tb_pc.v,55): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_pc.v,218): Actual parameter '"HOLD_WITH_CHANGING_...' is of 192 bit(s).
+halcheck: (./tb_pc.v,214): Actual parameter will be padded with 192 bit(s).
+        check_pc_cycle(
+|
+halcheck: *W,NEQPRM (./tb_pc.v,222|0): Size mismatch between formal 'test_name' and actual '"BACK_TO_BACK_LOAD_1...' parameters of function 'check_pc_cycle'.
+halcheck: (./tb_pc.v,55): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_pc.v,226): Actual parameter '"BACK_TO_BACK_LOAD_1...' is of 152 bit(s).
+halcheck: (./tb_pc.v,222): Actual parameter will be padded with 232 bit(s).
+        check_pc_cycle(
+|
+halcheck: *W,NEQPRM (./tb_pc.v,230|0): Size mismatch between formal 'test_name' and actual '"BACK_TO_BACK_LOAD_2...' parameters of function 'check_pc_cycle'.
+halcheck: (./tb_pc.v,55): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_pc.v,234): Actual parameter '"BACK_TO_BACK_LOAD_2...' is of 152 bit(s).
+halcheck: (./tb_pc.v,230): Actual parameter will be padded with 232 bit(s).
+        check_pc_cycle(
+|
+halcheck: *W,NEQPRM (./tb_pc.v,238|0): Size mismatch between formal 'test_name' and actual '"RESET_DURING_OPERAT...' parameters of function 'check_pc_cycle'.
+halcheck: (./tb_pc.v,55): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_pc.v,242): Actual parameter '"RESET_DURING_OPERAT...' is of 176 bit(s).
+halcheck: (./tb_pc.v,238): Actual parameter will be padded with 208 bit(s).
+        check_pc_cycle(
+|
+halcheck: *W,NEQPRM (./tb_pc.v,246|0): Size mismatch between formal 'test_name' and actual '"HOLD_AFTER_RESET"' parameters of function 'check_pc_cycle'.
+halcheck: (./tb_pc.v,55): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_pc.v,250): Actual parameter '"HOLD_AFTER_RESET"' is of 128 bit(s).
+halcheck: (./tb_pc.v,246): Actual parameter will be padded with 256 bit(s).
+        check_pc_cycle(
+|
+halcheck: *W,NEQPRM (./tb_pc.v,254|0): Size mismatch between formal 'test_name' and actual '"LOAD_ALL_ONES"' parameters of function 'check_pc_cycle'.
+halcheck: (./tb_pc.v,55): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_pc.v,258): Actual parameter '"LOAD_ALL_ONES"' is of 104 bit(s).
+halcheck: (./tb_pc.v,254): Actual parameter will be padded with 280 bit(s).
+        check_pc_cycle(
+|
+halcheck: *W,NEQPRM (./tb_pc.v,262|0): Size mismatch between formal 'test_name' and actual '"LOAD_ZERO_USING_ENA...' parameters of function 'check_pc_cycle'.
+halcheck: (./tb_pc.v,55): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_pc.v,266): Actual parameter '"LOAD_ZERO_USING_ENA...' is of 176 bit(s).
+halcheck: (./tb_pc.v,262): Actual parameter will be padded with 208 bit(s).
+        check_pc_cycle(
+|
+halcheck: *W,NEQPRM (./tb_pc.v,270|0): Size mismatch between formal 'test_name' and actual '"SECOND_RESET"' parameters of function 'check_pc_cycle'.
+halcheck: (./tb_pc.v,55): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_pc.v,274): Actual parameter '"SECOND_RESET"' is of 96 bit(s).
+halcheck: (./tb_pc.v,270): Actual parameter will be padded with 288 bit(s).
+        check_pc_cycle(
+|
+halcheck: *W,NEQPRM (./tb_pc.v,278|0): Size mismatch between formal 'test_name' and actual '"LOAD_PROGRAM_BASE"' parameters of function 'check_pc_cycle'.
+halcheck: (./tb_pc.v,55): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_pc.v,282): Actual parameter '"LOAD_PROGRAM_BASE"' is of 136 bit(s).
+halcheck: (./tb_pc.v,278): Actual parameter will be padded with 248 bit(s).
+        $display("------------------------------------------------------------");
+|
+halcheck: *W,BADSYS (./tb_pc.v,288|0): System task $display in module 'tb_pc' is ignored.
+        $display(
+|
+halcheck: *W,BADSYS (./tb_pc.v,289|0): System task $display in module 'tb_pc' is ignored.
+        $display("------------------------------------------------------------");
+|
+halcheck: *W,BADSYS (./tb_pc.v,293|0): System task $display in module 'tb_pc' is ignored.
+            random_pc_in = $random(seed);
+|
+halcheck: *W,BADSYS (./tb_pc.v,297|0): System task $random in module 'tb_pc' is ignored.
+            random_en    = $random(seed);
+|
+halcheck: *W,UEASTR (./tb_pc.v,298|0): Unequal length operands in assignment in module/design-unit tb_pc. Length of RHS is greater than LHS.
+halcheck: (./tb_pc.v,298): LHS 'random_en' (unsigned) - 1 bit(s), RHS '$random(seed)' (unsigned) - 32 bit(s). 31 most significant bit(s) will be lost.
+            random_en    = $random(seed);
+|
+halcheck: *W,BADSYS (./tb_pc.v,298|0): System task $random in module 'tb_pc' is ignored.
+            random_rst =
+|
+halcheck: *W,BADSYS (./tb_pc.v,303|0): System task $random in module 'tb_pc' is ignored.
+            check_pc_cycle(
+|
+halcheck: *W,NEQPRM (./tb_pc.v,306|0): Size mismatch between formal 'test_name' and actual '"RANDOM"' parameters of function 'check_pc_cycle'.
+halcheck: (./tb_pc.v,55): Formal parameter 'test_name' is of 384 bit(s).
+halcheck: (./tb_pc.v,310): Actual parameter '"RANDOM"' is of 48 bit(s).
+halcheck: (./tb_pc.v,306): Actual parameter will be padded with 336 bit(s).
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_pc.v,317|0): System task $display in module 'tb_pc' is ignored.
+        $display(" PC UNIT TEST SUMMARY");
+|
+halcheck: *W,BADSYS (./tb_pc.v,318|0): System task $display in module 'tb_pc' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_pc.v,319|0): System task $display in module 'tb_pc' is ignored.
+        $display("Directed tests : %0d", directed_count);
+|
+halcheck: *W,BADSYS (./tb_pc.v,320|0): System task $display in module 'tb_pc' is ignored.
+        $display("Random cycles  : %0d", random_count);
+|
+halcheck: *W,BADSYS (./tb_pc.v,321|0): System task $display in module 'tb_pc' is ignored.
+        $display("Total tests    : %0d", test_count);
+|
+halcheck: *W,BADSYS (./tb_pc.v,322|0): System task $display in module 'tb_pc' is ignored.
+        $display("Pass count     : %0d", pass_count);
+|
+halcheck: *W,BADSYS (./tb_pc.v,323|0): System task $display in module 'tb_pc' is ignored.
+        $display("Fail count     : %0d", fail_count);
+|
+halcheck: *W,BADSYS (./tb_pc.v,324|0): System task $display in module 'tb_pc' is ignored.
+        $display("Initial seed   : %0d", initial_seed);
+|
+halcheck: *W,BADSYS (./tb_pc.v,325|0): System task $display in module 'tb_pc' is ignored.
+        $display("============================================================");
+|
+halcheck: *W,BADSYS (./tb_pc.v,326|0): System task $display in module 'tb_pc' is ignored.
+            $display("[PASS] PC UNIT SIGNOFF");
+|
+halcheck: *W,BADSYS (./tb_pc.v,333|0): System task $display in module 'tb_pc' is ignored.
+            $display("* TEST PASS *");
+|
+halcheck: *W,BADSYS (./tb_pc.v,334|0): System task $display in module 'tb_pc' is ignored.
+            $finish;
+|
+halcheck: *W,BADSYS (./tb_pc.v,335|0): System task $finish in module 'tb_pc' is ignored.
+            $display("[FAIL] PC UNIT SIGNOFF");
+|
+halcheck: *W,BADSYS (./tb_pc.v,338|0): System task $display in module 'tb_pc' is ignored.
+            $display("* TEST FAIL *");
+|
+halcheck: *W,BADSYS (./tb_pc.v,339|0): System task $display in module 'tb_pc' is ignored.
+            $finish(1);
+|
+halcheck: *W,BADSYS (./tb_pc.v,340|0): System task $finish in module 'tb_pc' is ignored.
+        input [31:0] test_pc_in;
+|
+halcheck: *W,STYVAL (./tb_pc.v,54|0): Numeric value '31' used for identifier 'test_pc_in'. Use constants to avoid portability issues.
+        input [8*48-1:0] test_name;
+|
+halcheck: *W,STYVAL (./tb_pc.v,55|0): Numeric value '8' used for identifier 'test_name'. Use constants to avoid portability issues.
+            #1;
+|
+halcheck: *W,EMPSTM (./tb_pc.v,76|0): Module 'tb_pc' contains an empty statement.
+            if (test_rst)
+|
+halcheck: *W,NBGEND (./tb_pc.v,78|0): Missing begin/end statement in the 'if' block.
+            else if (test_en)
+|
+halcheck: *W,NBGEND (./tb_pc.v,80|0): Missing begin/end statement in the 'if' block.
+            if (pc_out === expected_pc) begin
+|
+halcheck: *W,RDBFAS (./tb_pc.v,90|0): Register 'expected_pc', assigned using blocking assignment, is being read before getting assigned.
+            if (pc_out === expected_pc) begin
+|
+halcheck: *W,LRGOPR (./tb_pc.v,90|0): Arithmetic or relational operation performed on large operands in module/design-unit tb_pc.
+            if (pc_out === expected_pc) begin
+|
+halcheck: *E,METAEQ (./tb_pc.v,90|0): In module 'tb_pc', the === comparison operator is not supported.
+                if (test_count <= directed_count) begin
+|
+halcheck: *W,LRGOPR (./tb_pc.v,93|0): Arithmetic or relational operation performed on large operands in module/design-unit tb_pc.
+                    $display(
+|
+halcheck: *W,BADSYS (./tb_pc.v,94|0): System task $display in module 'tb_pc' is ignored.
+                $display(
+|
+halcheck: *W,BADSYS (./tb_pc.v,108|0): System task $display in module 'tb_pc' is ignored.
+                $display(
+|
+halcheck: *W,BADSYS (./tb_pc.v,114|0): System task $display in module 'tb_pc' is ignored.
+                $display(
+|
+halcheck: *W,BADSYS (./tb_pc.v,121|0): System task $display in module 'tb_pc' is ignored.
+            @(negedge clk);
+|
+halcheck: *E,TCLKED (./tb_pc.v,62|0): Negedge of signal 'clk' used in task 'check_pc_cycle'.
+            @(negedge clk);
+|
+halcheck: *W,TUSEGV (./tb_pc.v,62|0): Task 'check_pc_cycle' in module 'tb_pc' uses global variable 'clk'.
+            rst   = test_rst;
+|
+halcheck: *W,TSETGV (./tb_pc.v,64|0): Task 'check_pc_cycle' in module 'tb_pc' assigns a value to global variable 'rst'.
+            en    = test_en;
+|
+halcheck: *W,TSETGV (./tb_pc.v,65|0): Task 'check_pc_cycle' in module 'tb_pc' assigns a value to global variable 'en'.
+            pc_in = test_pc_in;
+|
+halcheck: *W,TSETGV (./tb_pc.v,66|0): Task 'check_pc_cycle' in module 'tb_pc' assigns a value to global variable 'pc_in'.
+            @(posedge clk);
+|
+halcheck: *E,TCLKED (./tb_pc.v,71|0): Posedge of signal 'clk' used in task 'check_pc_cycle'.
+            @(posedge clk);
+|
+halcheck: *W,TUSEGV (./tb_pc.v,71|0): Task 'check_pc_cycle' in module 'tb_pc' uses global variable 'clk'.
+                expected_pc = 32'h00000000;
+|
+halcheck: *W,TSETGV (./tb_pc.v,79|0): Task 'check_pc_cycle' in module 'tb_pc' assigns a value to global variable 'expected_pc'.
+                expected_pc = test_pc_in;
+|
+halcheck: *W,TSETGV (./tb_pc.v,81|0): Task 'check_pc_cycle' in module 'tb_pc' assigns a value to global variable 'expected_pc'.
+            test_count = test_count + 1;
+|
+halcheck: *W,TSETGV (./tb_pc.v,88|0): Task 'check_pc_cycle' in module 'tb_pc' assigns a value to global variable 'test_count'.
+            test_count = test_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_pc.v,88|0): Task 'check_pc_cycle' in module 'tb_pc' uses global variable 'test_count'.
+            if (pc_out === expected_pc) begin
+|
+halcheck: *W,TUSEGV (./tb_pc.v,90|0): Task 'check_pc_cycle' in module 'tb_pc' uses global variable 'pc_out'.
+            if (pc_out === expected_pc) begin
+|
+halcheck: *W,TUSEGV (./tb_pc.v,90|0): Task 'check_pc_cycle' in module 'tb_pc' uses global variable 'expected_pc'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TSETGV (./tb_pc.v,91|0): Task 'check_pc_cycle' in module 'tb_pc' assigns a value to global variable 'pass_count'.
+                pass_count = pass_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_pc.v,91|0): Task 'check_pc_cycle' in module 'tb_pc' uses global variable 'pass_count'.
+                if (test_count <= directed_count) begin
+|
+halcheck: *W,TUSEGV (./tb_pc.v,93|0): Task 'check_pc_cycle' in module 'tb_pc' uses global variable 'test_count'.
+                if (test_count <= directed_count) begin
+|
+halcheck: *W,TUSEGV (./tb_pc.v,93|0): Task 'check_pc_cycle' in module 'tb_pc' uses global variable 'directed_count'.
+                    $display(
+|
+halcheck: *W,TUSEGV (./tb_pc.v,94|0): Task 'check_pc_cycle' in module 'tb_pc' uses global variable 'expected_pc'.
+                    $display(
+|
+halcheck: *W,TUSEGV (./tb_pc.v,94|0): Task 'check_pc_cycle' in module 'tb_pc' uses global variable 'pc_out'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TSETGV (./tb_pc.v,106|0): Task 'check_pc_cycle' in module 'tb_pc' assigns a value to global variable 'fail_count'.
+                fail_count = fail_count + 1;
+|
+halcheck: *W,TUSEGV (./tb_pc.v,106|0): Task 'check_pc_cycle' in module 'tb_pc' uses global variable 'fail_count'.
+                $display(
+|
+halcheck: *W,TUSEGV (./tb_pc.v,108|0): Task 'check_pc_cycle' in module 'tb_pc' uses global variable 'test_count'.
+                $display(
+|
+halcheck: *W,TUSEGV (./tb_pc.v,121|0): Task 'check_pc_cycle' in module 'tb_pc' uses global variable 'expected_pc'.
+                $display(
+|
+halcheck: *W,TUSEGV (./tb_pc.v,121|0): Task 'check_pc_cycle' in module 'tb_pc' uses global variable 'pc_out'.
+    pc dut (
+|
+halcheck: *N,IDLENG (./tb_pc.v,31|0): Identifier name 'dut' is not of appropriate length (4 to 16 characters).
+module pc (
+|
+halcheck: *N,IDLENG (./pc.v,3|0): Identifier name 'pc' is not of appropriate length (4 to 16 characters).
+`timescale 1ns/1fs
+|
+halcheck: *N,CDNOTE (./pc.v,1|0): The compiler directive '`timescale' is used in the RTL.
+        if (rst)       pc_out <= 32'b0;
+|
+halcheck: *W,BITUNS (./pc.v,11|0): Not all bits of constant '32'b0' are explicitly specified.
+halcheck: (./pc.v,11): Constant extended by 31 bits to -> 32'b(0000000000000000000000000000000)0.
+module pc (
+|
+halcheck: *N,PRTCNT (./pc.v,3|0): Module/Entity 'pc' contains '5' ports.
+halcheck: (./pc.v,3): Number of Input ports: 4.
+halcheck: (./pc.v,3): Number of Output ports: 1.
+    input      [31:0] pc_in,
+|
+halcheck: *W,STYVAL (./pc.v,7|0): Numeric value '31' used for identifier 'pc_in'. Use constants to avoid portability issues.
+    output reg [31:0] pc_out
+|
+halcheck: *W,STYVAL (./pc.v,8|0): Numeric value '31' used for identifier 'pc_out'. Use constants to avoid portability issues.
+    always @(posedge clk) begin
+|
+halcheck: *W,NOBLKN (./pc.v,10|0): Each block should be labeled with a meaningful name.
+        if (rst)       pc_out <= 32'b0;
+|
+halcheck: *W,NBGEND (./pc.v,11|0): Missing begin/end statement in the 'if' block.
+        if (rst)       pc_out <= 32'b0;
+|
+halcheck: *W,SEPLIN (./pc.v,11|0): Use a separate line for each HDL statement.
+        else if (en)   pc_out <= pc_in;
+|
+halcheck: *W,NBGEND (./pc.v,12|0): Missing begin/end statement in the 'if' block.
+        else if (en)   pc_out <= pc_in;
+|
+halcheck: *W,SEPLIN (./pc.v,12|0): Use a separate line for each HDL statement.
+halcheck: Total errors   = 3.
+halcheck: Total warnings = 108.
+
+  ==========================================================================
+Performing synthesizability checks 
+
+cfe64: 15.20.s086..-(): (c) Copyright 1995 - 2020 Cadence Design Systems, Inc.
+cfe64 Build : Mon Dec  7 22:53:08 IST 2020 ldvopt223
+halsynth: Loading design snapshot....
+halsynth: Traversing design hierarchy....
+    initial begin
+|
+halsynth: *W,INIUSP (./tb_pc.v,42|0): Module tb_pc has an initial block or a variable declaration assignment, which is ignored by synthesis tools.
+    initial begin
+|
+halsynth: *W,INIUSP (./tb_pc.v,133|0): Module tb_pc has an initial block or a variable declaration assignment, which is ignored by synthesis tools.
+halsynth: Total errors   = 0.
+halsynth: Total warnings = 2.
+
+  ==========================================================================
+Performing structural checks 
+
+halstruct(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+visadev(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+    pc dut (
+|
+halstruct: *E,UNCONI (./tb_pc.v,31|0): Input port 'clk' of entity/module 'pc' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_pc.dut'.
+halstruct: (./tb_pc.v,31): 'clk' mapped to actual expression 'clk' which is undriven.
+    pc dut (
+|
+halstruct: *E,UNCONI (./tb_pc.v,31|0): Input port 'rst' of entity/module 'pc' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_pc.dut'.
+halstruct: (./tb_pc.v,31): 'rst' mapped to actual expression 'rst' which is undriven.
+    pc dut (
+|
+halstruct: *E,UNCONI (./tb_pc.v,31|0): Input port 'en' of entity/module 'pc' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_pc.dut'.
+halstruct: (./tb_pc.v,31): 'en' mapped to actual expression 'en' which is undriven.
+    pc dut (
+|
+halstruct: *E,UNCONI (./tb_pc.v,31|0): Input port 'pc_in' of entity/module 'pc' is being used inside architecture/module, but not connected (either partially or completely) in its instance 'tb_pc.dut'.
+halstruct: (./tb_pc.v,31): 'pc_in[31:0]' mapped to actual expression 'pc_in' which is undriven.
+    pc dut (
+|
+halstruct: *W,UNCONO (./tb_pc.v,31|0): Port 'pc_out' (which is being used as an output) of entity/module 'pc' is being driven inside the design, but not connected (either partially or completely) in its instance 'tb_pc.dut'.
+        else if (en)   pc_out <= pc_in;
+|
+halstruct: *W,FFWASR (./pc.v,12|0): Flip-flop 'pc_out' does not have any asynchronous set or reset.
+    input             clk,
+|
+halstruct: *N,CLKINF (./pc.v,4|0): Signal 'tb_pc.dut.clk' was inferred as clock.
+halstruct: (./pc.v,4): Clock source is signal 'tb_pc.dut.clk'.
+halstruct: (./pc.v,12): Drives the flip-flop 'tb_pc.dut.pc_out'.
+        else if (en)   pc_out <= pc_in;
+|
+halstruct: *W,CLKNPI (./pc.v,12|0): Flip-flop 'tb_pc.dut.pc_out' has clock 'clk' which is not derived from primary input.
+halstruct: (./tb_pc.v,5): Derived from local variable 'clk'.
+module tb_pc;
+|
+halstruct: *N,NUMDFF (./tb_pc.v,3|0): Number of single-bit D flip-flops present in the hierarchy is 32.
+halstruct: Design facts generated in 'hal.design_facts'.
+halstruct: Total errors   = 4.
+halstruct: Total warnings = 3.
+
+  ==========================================================================
+
+Analysis summary :
+
+ Errors   : (7)
+  METAEQ (1)      TCLKED (2)      UNCONI (4)     
+
+ Warnings : (113)
+  BADSYS (35)     BITUNS (1)      CLKNPI (1)      CONDSZ (1)     
+  EMPSTM (1)      FFWASR (1)      INIUSP (2)      LRGOPR (2)     
+  MAXLEN (9)      NBGEND (5)      NEEDIO (1)      NEQPRM (15)    
+  NOBLKN (3)      RDBFAS (1)      SEPLIN (3)      STYVAL (8)     
+  TSETGV (8)      TUSEGV (14)     UEASTR (1)      UNCONO (1)     
+
+ Notes    : (7)
+  CDNOTE (2)      CLKINF (1)      IDLENG (2)      NUMDFF (1)     
+  PRTCNT (1)     
+
+Analysis complete.
+
+ ==========================================================================
+
+To analyze results, run following command :
+    ncbrowse -64bit -cdslib /home/ragesh/Documents/vlsid/simulation/pc/cds.lib -sortby severity -sortby category -sortby tag hal.log
+
